@@ -125,7 +125,7 @@ The rankings below compare average fantasy points per game with draft salary, us
 <h3>5–19 coins</h3>
 <div class="price-columns">
 <div class="price-card price-top"><h4>TOP 3</h4><ul><li>Jacob Fowler <span class="price-value">3.923</span></li><li>Pyotr Kochetkov <span class="price-value">2.756</span></li><li>Stuart Skinner <span class="price-value">2.489</span></li></ul></div>
-<div class="price-card price-flop"><h4>FLOP 3</h4><ul><li>Brandon Bussi <span class="price-value">1.062</span></li><li>Mackenzie Blackwood <span class="price-value">1.238</span></li><li>Dan Vladar <span class="price-value">1.334</span></li></ul></div>
+<div class="price-card price-flop"><h4>FLOP 3</h4><ul><li>Brandon Bussi <span class="price-value">1.062</span></li><li>Mack. Blackwood <span class="price-value">1.238</span></li><li>Dan Vladar <span class="price-value">1.334</span></li></ul></div>
 </div></div>
 
 <div class="price-tier">
