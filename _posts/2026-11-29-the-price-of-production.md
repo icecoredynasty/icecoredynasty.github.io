@@ -137,5 +137,3 @@ The rankings below compare average fantasy points per game with draft salary, us
 
 
 ---
-
-*The $1–4 tier is inherently less conclusive: with such a narrow salary range, small differences in production can create dramatic FP/coin values. These lists are a relative snapshot of the current season, not a definitive verdict on a player or contract.*
