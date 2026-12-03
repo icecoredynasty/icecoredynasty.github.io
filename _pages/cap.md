@@ -2,7 +2,7 @@
 ---
 layout: default
 title: "IceCore InSeason Salary Cap"
-permalink: /salary-cap/
+permalink: /cap/
 ---
 
 <iframe
