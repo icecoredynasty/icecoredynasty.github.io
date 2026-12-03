@@ -1,3 +1,7 @@
+layout: default
+title: "IceCore InSeason Salary Cap"
+permalink: /cap/
+---
 <iframe
   src="https://icecore-payroll.stanley100.workers.dev/"
   width="100%"
