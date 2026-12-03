@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: "IceCore InSeason Salary Cap"
