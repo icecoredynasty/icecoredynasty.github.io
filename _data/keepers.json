@@ -6,7 +6,16 @@
     "anchorage-prospectors": {},
     "charlotte-amalie-corsairs": {},
     "cincinnati-rivermen": {},
-    "cleveland-forge": {},
+"cleveland-forge": {
+  "keepers": [
+    {
+      "player": "Connor McDavid",
+      "pos": "C",
+      "salary": 45
+    }
+  ],
+  "farm_keepers": []
+},
     "green-bay-alliance": {},
     "halifax-privateers": {},
     "hartford-arsenal": {},
