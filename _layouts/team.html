@@ -435,6 +435,11 @@ layout: default
   </section>
 
 
+  {% assign keeper_config = site.data.keepers %}
+  {% assign keeper_team = keeper_config.teams[page.slug] %}
+
+  {% if keeper_config.display == true and keeper_team %}
+
   <!-- =====================================================
        OFFSEASON CONSTRUCTION
        ===================================================== -->
@@ -503,7 +508,7 @@ layout: default
 
         <tbody>
 
-          {% for player in page.keepers %}
+          {% for player in keeper_team.keepers %}
 
             <tr
               class="keeper-row"
@@ -595,7 +600,7 @@ layout: default
 
         <tbody>
 
-{% for player in page.farm_keepers %}
+{% for player in keeper_team.farm_keepers %}
 
 <tr
 class="farm-row"
@@ -682,6 +687,8 @@ id="farm-payroll">
 
   </section>
 
+
+  {% endif %}
 
   <!-- =====================================================
        ENTRY DRAFT
