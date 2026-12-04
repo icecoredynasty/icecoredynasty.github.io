@@ -1,93 +1,107 @@
-	season	"2027-28"
-display	true
-teams	
-amarillo-downburst	{}
-anchorage-prospectors	{}
-charlotte-amalie-corsairs	{}
-cincinnati-rivermen	{}
-cleveland-forge	
-keepers	
-0	
-player	"Robert Thomas"
-pos	"C"
-salary	39
-1	
-player	"Jiri Kulich"
-pos	"C"
-salary	4
-2	
-player	"Nico Hischier"
-pos	"C"
-salary	46
-3	
-player	"Gavin McKenna"
-pos	"LW"
-salary	63
-4	
-player	"Michael Brandsegg-Nygård"
-pos	"LW"
-salary	13
-5	
-player	"Morgan Geekie"
-pos	"C"
-salary	42
-6	
-player	"Jackson Blake"
-pos	"RW"
-salary	28
-7	
-player	"Cole Hutson"
-pos	"D"
-salary	54
-8	
-player	"Alexander Nikishin"
-pos	"D"
-salary	14
-9	
-player	"Josh Morrissey"
-pos	"D"
-salary	44
-10	
-player	"Trevor Connelly"
-pos	"LW"
-salary	10
-11	
-player	"Sergei Murashov"
-pos	"G"
-salary	25
-farm_keepers	
-0	
-player	"Carter Bear"
-pos	"LW"
-salary	1
-saved_at	null
-green-bay-alliance	{}
-halifax-privateers	{}
-hartford-arsenal	{}
-honolulu-guardians	{}
-houston-signals	{}
-kelowna-vintners	{}
-key-west-rumrunners	{}
-lancaster-keystone	{}
-memphis-riffs	{}
-new-orleans-soul	{}
-norfolk-navigators	{}
-omaha-bison	{}
-quebec-city-citadels	{}
-rapid-city-triceratops	{}
-reno-wildcards	{}
-richmond-union	{}
-roswell-greys	{}
-sacramento-sentinels	{}
-salem-ravens	{}
-salt-lake-summit	{}
-san-juan-tainos	{}
-saskatoon-prairie-drifters	{}
-tucson-saguaros	{}
-victoria-cedars	{}
-wichita-aviators	{}
-teams
-cleveland-forge
-keepers
-1
-pos
+{
+  "season": "2027-28",
+  "display": true,
+  "teams": {
+    "amarillo-downburst": {},
+    "anchorage-prospectors": {},
+    "charlotte-amalie-corsairs": {},
+    "cincinnati-rivermen": {},
+    "cleveland-forge": {
+      "keepers": [
+        {
+          "player": "Robert Thomas",
+          "pos": "C",
+          "salary": 39
+        },
+        {
+          "player": "Jiri Kulich",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Nico Hischier",
+          "pos": "C",
+          "salary": 46
+        },
+        {
+          "player": "Gavin McKenna",
+          "pos": "LW",
+          "salary": 63
+        },
+        {
+          "player": "Michael Brandsegg-Nygård",
+          "pos": "LW",
+          "salary": 13
+        },
+        {
+          "player": "Morgan Geekie",
+          "pos": "C",
+          "salary": 42
+        },
+        {
+          "player": "Jackson Blake",
+          "pos": "RW",
+          "salary": 28
+        },
+        {
+          "player": "Cole Hutson",
+          "pos": "D",
+          "salary": 54
+        },
+        {
+          "player": "Alexander Nikishin",
+          "pos": "D",
+          "salary": 14
+        },
+        {
+          "player": "Josh Morrissey",
+          "pos": "D",
+          "salary": 44
+        },
+        {
+          "player": "Trevor Connelly",
+          "pos": "LW",
+          "salary": 10
+        },
+        {
+          "player": "Sergei Murashov",
+          "pos": "G",
+          "salary": 25
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Carter Bear",
+          "pos": "LW",
+          "salary": 1
+        }
+      ],
+      "saved_at": null
+    },
+    "green-bay-alliance": {},
+    "halifax-privateers": {},
+    "hartford-arsenal": {},
+    "honolulu-guardians": {},
+    "houston-signals": {},
+    "kelowna-vintners": {},
+    "key-west-rumrunners": {},
+    "lancaster-keystone": {},
+    "memphis-riffs": {},
+    "new-orleans-soul": {},
+    "norfolk-navigators": {},
+    "omaha-bison": {},
+    "quebec-city-citadels": {},
+    "rapid-city-triceratops": {},
+    "reno-wildcards": {},
+    "richmond-union": {},
+    "roswell-greys": {},
+    "sacramento-sentinels": {},
+    "salem-ravens": {},
+    "salt-lake-summit": {},
+    "san-juan-tainos": {},
+    "saskatoon-prairie-drifters": {},
+    "tucson-saguaros": {},
+    "victoria-cedars": {},
+    "wichita-aviators": {}
+  }
+}
