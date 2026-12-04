@@ -10,8 +10,9 @@ permalink: /keepers/
     src="https://icecore-manager-board.stanley100.workers.dev/"
     title="IceCore Manager Board"
     width="100%"
-    height="3000"
-    style="display: block; width: 100%; height: 3000px; border: 0;"
+    height="5000"
+    style="display: block; width: 100%; height: 5000px; border: 0; overflow: hidden;"
+    scrolling="no"
     loading="eager">
   </iframe>
 </div>
