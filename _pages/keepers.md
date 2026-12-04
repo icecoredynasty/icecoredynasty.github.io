@@ -11,7 +11,7 @@ permalink: /keepers/
     title="IceCore Manager Board"
     width="100%"
     height="5000"
-    style="display: block; width: 100%; height: 5000px; border: 0; overflow: hidden;"
+    style="display: block; width: 100%; height: 4500px; border: 0; overflow: hidden;"
     scrolling="no"
     loading="eager">
   </iframe>
