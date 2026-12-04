@@ -947,17 +947,17 @@ rookieSalary;
      OUTPUT
      ----------------------------------------- */
 
-  document.getElementById("keeper-count").textContent =
-    keeperCount;
+  // Keeper sections are intentionally absent while display=false.
+  // Update only elements that exist on the current page.
+  function setTextIfPresent(id, value) {
+    const element = document.getElementById(id);
+    if (element) element.textContent = value;
+  }
 
-document.getElementById("farm-count").textContent =
-farmCount;
-
-  document.getElementById("rookie-count").textContent =
-    rookieCount;
-
-  document.getElementById("keeper-payroll").textContent =
-    keeperPayroll;
+  setTextIfPresent("keeper-count", keeperCount);
+  setTextIfPresent("farm-count", farmCount);
+  setTextIfPresent("rookie-count", rookieCount);
+  setTextIfPresent("keeper-payroll", keeperPayroll);
 
   const farmPayrollElement =
 document.getElementById("farm-payroll");
@@ -969,20 +969,11 @@ if(farmPayrollElement){
 
 }
 
-  document.getElementById("committed-salary").textContent =
-    committedSalary;
-
-  document.getElementById("remaining-budget").textContent =
-    remainingBudget;
-
-  document.getElementById("filled-spots").textContent =
-    protectedPlayers;
-
-  document.getElementById("remaining-spots").textContent =
-    draftSpots;
-
-  document.getElementById("draft-spots").textContent =
-    draftSpots;
+  setTextIfPresent("committed-salary", committedSalary);
+  setTextIfPresent("remaining-budget", remainingBudget);
+  setTextIfPresent("filled-spots", protectedPlayers);
+  setTextIfPresent("remaining-spots", draftSpots);
+  setTextIfPresent("draft-spots", draftSpots);
 
 });
 </script>
