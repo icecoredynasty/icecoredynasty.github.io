@@ -111,6 +111,10 @@ footer:
       icon: fa-solid fa-coins
       url: /cap/
 
+    - label: Bonus
+      icon: fa-solid fa-money-bill-trend-up
+      url: /bonus/
+
     - label: Contact
       icon: fas fa-envelope
       url: mailto:commissioner@icecoredynasty.com
