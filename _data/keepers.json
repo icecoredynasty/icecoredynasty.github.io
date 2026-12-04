@@ -6,16 +6,82 @@
     "anchorage-prospectors": {},
     "charlotte-amalie-corsairs": {},
     "cincinnati-rivermen": {},
-"cleveland-forge": {
-  "keepers": [
-    {
-      "player": "Connor McDavid",
-      "pos": "C",
-      "salary": 45
-    }
-  ],
-  "farm_keepers": []
-},
+    "cleveland-forge": {
+      "keepers": [
+        {
+          "player": "Robert Thomas",
+          "pos": "C",
+          "salary": 39
+        },
+        {
+          "player": "Mason McTavish",
+          "pos": "C",
+          "salary": 19
+        },
+        {
+          "player": "Jiri Kulich",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Nico Hischier",
+          "pos": "C",
+          "salary": 46
+        },
+        {
+          "player": "Gavin McKenna",
+          "pos": "LW",
+          "salary": 63
+        },
+        {
+          "player": "Michael Brandsegg-Nygård",
+          "pos": "LW",
+          "salary": 13
+        },
+        {
+          "player": "Morgan Geekie",
+          "pos": "C",
+          "salary": 42
+        },
+        {
+          "player": "Jackson Blake",
+          "pos": "RW",
+          "salary": 28
+        },
+        {
+          "player": "Cole Hutson",
+          "pos": "D",
+          "salary": 54
+        },
+        {
+          "player": "Josh Morrissey",
+          "pos": "D",
+          "salary": 44
+        },
+        {
+          "player": "Trevor Connelly",
+          "pos": "LW",
+          "salary": 10
+        },
+        {
+          "player": "Sergei Murashov",
+          "pos": "G",
+          "salary": 25
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Cole Reschny",
+          "pos": "C",
+          "salary": 1
+        },
+        {
+          "player": "Carter Bear",
+          "pos": "LW",
+          "salary": 1
+        }
+      ]
+    },
     "green-bay-alliance": {},
     "halifax-privateers": {},
     "hartford-arsenal": {},
