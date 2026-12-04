@@ -734,7 +734,7 @@ description: "The complete IceCore Dynasty rulebook covering the 20-team format,
 
     <p>
       General Managers do not need to calculate the system themselves. The
-      <a href="{{ '/value-board/' | relative_url }}">IceCore Value Board</a>
+      <a href="{{ '/bonus/' | relative_url }}">IceCore Value Board</a>
       publishes the current data, benchmarks and calculated increases. GMs may use
       the board as the official reference, while anyone who wants to follow the
       economy during the season can calculate a provisional increase independently
