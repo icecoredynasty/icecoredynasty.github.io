@@ -59,7 +59,7 @@ Keeper selections remain private and editable until the deadline. Once the deadl
 
 Managers who prefer the existing method can still submit their keepers through Yahoo PM. However, they will remain responsible for checking eligibility and calculating the correct salaries themselves.
 
-## 2. Preparing for IceCore 2 — Proposals for Discussion
+## 2. Preparing for future — Proposals for Discussion
 
 The current season will be completed **without any changes to the existing rules**. Everything below is being presented early so that managers have enough time to discuss the ideas, understand their implications and provide feedback before any decisions are made for the next season.
 
