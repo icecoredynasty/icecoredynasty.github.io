@@ -157,7 +157,83 @@
     "green-bay-alliance": {},
     "halifax-privateers": {},
     "hartford-arsenal": {},
-    "honolulu-guardians": {},
+    "honolulu-guardians": {
+      "keepers": [
+        {
+          "player": "Ben Kindel",
+          "pos": "C",
+          "salary": 21
+        },
+        {
+          "player": "Alex Laferriere",
+          "pos": "C",
+          "salary": 47
+        },
+        {
+          "player": "Will Cuylle",
+          "pos": "LW",
+          "salary": 34
+        },
+        {
+          "player": "Mikael Granlund",
+          "pos": "C",
+          "salary": 28
+        },
+        {
+          "player": "Owen Tippett",
+          "pos": "LW",
+          "salary": 32
+        },
+        {
+          "player": "Ian Moore",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Jacob Trouba",
+          "pos": "D",
+          "salary": 31
+        },
+        {
+          "player": "Vince Dunn",
+          "pos": "D",
+          "salary": 20
+        },
+        {
+          "player": "Mattias Samuelsson",
+          "pos": "D",
+          "salary": 29
+        },
+        {
+          "player": "Elias Pettersson",
+          "pos": "C",
+          "salary": 37
+        },
+        {
+          "player": "Joel Hofer",
+          "pos": "G",
+          "salary": 39
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Jackson Smith",
+          "pos": "D",
+          "salary": 1
+        },
+        {
+          "player": "Alexander Command",
+          "pos": "C",
+          "salary": 1
+        },
+        {
+          "player": "Jett Luchanko",
+          "pos": "C",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-06T15:55:21.089Z"
+    },
     "houston-signals": {},
     "kelowna-vintners": {},
     "key-west-rumrunners": {},
