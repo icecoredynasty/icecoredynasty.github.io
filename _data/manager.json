@@ -1,77 +1,82 @@
 {
-  "_comment": "TEMPLATE ONLY. Fill from the current Cloudflare TEAM_PASSWORDS secret during the Worker migration. Two fragments concatenate to the 4-character password. Do not deploy this blank template as live credentials.",
+  "_comment": "IceCore Manager credentials. Passwords are split into two fragments for simple obfuscation only, NOT security. Worker reconstructs part_1 + part_2 server-side. This file must be fetched by the Worker using the GitHub API; do not expose its contents to browser JavaScript.",
+  "password_rules": {
+    "length": 4,
+    "allowed_characters": "a-z",
+    "unique_across_teams": true
+  },
   "teams": {
     "amarillo-downburst": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "pi",
+      "part_2": "xo"
     },
     "anchorage-prospectors": {
       "part_1": "",
       "part_2": ""
     },
     "charlotte-amalie-corsairs": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "fe",
+      "part_2": "nu"
     },
     "cincinnati-rivermen": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "nu",
+      "part_2": "pi"
     },
     "cleveland-forge": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ve",
+      "part_2": "xo"
     },
     "green-bay-alliance": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "tu",
+      "part_2": "ko"
     },
     "halifax-privateers": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "lu",
+      "part_2": "ma"
     },
     "hartford-arsenal": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ze",
+      "part_2": "na"
     },
     "honolulu-guardians": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "so",
+      "part_2": "ki"
     },
     "houston-signals": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "we",
+      "part_2": "mi"
     },
     "kelowna-vintners": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ga",
+      "part_2": "vo"
     },
     "key-west-rumrunners": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "mi",
+      "part_2": "ra"
     },
     "lancaster-keystone": {
       "part_1": "",
       "part_2": ""
     },
     "memphis-riffs": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ne",
+      "part_2": "xa"
     },
     "new-orleans-soul": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "da",
+      "part_2": "ro"
     },
     "norfolk-navigators": {
       "part_1": "",
       "part_2": ""
     },
     "omaha-bison": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ra",
+      "part_2": "vo"
     },
     "quebec-city-citadels": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ta",
+      "part_2": "vi"
     },
     "rapid-city-triceratops": {
       "part_1": "",
@@ -82,20 +87,20 @@
       "part_2": ""
     },
     "richmond-union": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ke",
+      "part_2": "fa"
     },
     "roswell-greys": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "bo",
+      "part_2": "ki"
     },
     "sacramento-sentinels": {
       "part_1": "",
       "part_2": ""
     },
     "salem-ravens": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "be",
+      "part_2": "xa"
     },
     "salt-lake-summit": {
       "part_1": "",
@@ -106,16 +111,16 @@
       "part_2": ""
     },
     "saskatoon-prairie-drifters": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "cu",
+      "part_2": "mo"
     },
     "tucson-saguaros": {
       "part_1": "",
       "part_2": ""
     },
     "victoria-cedars": {
-      "part_1": "",
-      "part_2": ""
+      "part_1": "ju",
+      "part_2": "mi"
     },
     "wichita-aviators": {
       "part_1": "",
