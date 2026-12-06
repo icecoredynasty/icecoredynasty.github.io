@@ -236,7 +236,88 @@
     },
     "houston-signals": {},
     "kelowna-vintners": {},
-    "key-west-rumrunners": {},
+    "key-west-rumrunners": {
+      "keepers": [
+        {
+          "player": "Yakov Trenin",
+          "pos": "C",
+          "salary": 20
+        },
+        {
+          "player": "Logan Stankoven",
+          "pos": "C",
+          "salary": 30
+        },
+        {
+          "player": "Mason Marchment",
+          "pos": "LW",
+          "salary": 13
+        },
+        {
+          "player": "Ross Colton",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Claude Giroux",
+          "pos": "C",
+          "salary": 8
+        },
+        {
+          "player": "Kasperi Kapanen",
+          "pos": "RW",
+          "salary": 6
+        },
+        {
+          "player": "Zach Werenski",
+          "pos": "D",
+          "salary": 91
+        },
+        {
+          "player": "MacKenzie Weegar",
+          "pos": "D",
+          "salary": 50
+        },
+        {
+          "player": "Brock Faber",
+          "pos": "D",
+          "salary": 53
+        },
+        {
+          "player": "Elias Lindholm",
+          "pos": "C",
+          "salary": 10
+        },
+        {
+          "player": "Josh Manson",
+          "pos": "D",
+          "salary": 6
+        },
+        {
+          "player": "Linus Ullmark",
+          "pos": "G",
+          "salary": 38
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Jaxon Cover",
+          "pos": "RW",
+          "salary": 1
+        },
+        {
+          "player": "Carter Yakemchuk",
+          "pos": "D",
+          "salary": 1
+        },
+        {
+          "player": "Xavier Villeneuve",
+          "pos": "D",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-06T19:38:07.113Z"
+    },
     "lancaster-keystone": {},
     "memphis-riffs": {},
     "new-orleans-soul": {},
