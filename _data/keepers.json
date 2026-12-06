@@ -170,7 +170,98 @@
     "rapid-city-triceratops": {},
     "reno-wildcards": {},
     "richmond-union": {},
-    "roswell-greys": {},
+    "roswell-greys": {
+      "keepers": [
+        {
+          "player": "Brady Tkachuk",
+          "pos": "C",
+          "salary": 80
+        },
+        {
+          "player": "Sam Bennett",
+          "pos": "C",
+          "salary": 29
+        },
+        {
+          "player": "JJ Peterka",
+          "pos": "LW",
+          "salary": 21
+        },
+        {
+          "player": "Adam Edstrom",
+          "pos": "C",
+          "salary": 7
+        },
+        {
+          "player": "Drake Batherson",
+          "pos": "LW",
+          "salary": 50
+        },
+        {
+          "player": "Mackie Samoskevich",
+          "pos": "RW",
+          "salary": 6
+        },
+        {
+          "player": "Lenni Hameenaho",
+          "pos": "RW",
+          "salary": 4
+        },
+        {
+          "player": "Martin Necas",
+          "pos": "RW",
+          "salary": 84
+        },
+        {
+          "player": "Brandt Clarke",
+          "pos": "D",
+          "salary": 54
+        },
+        {
+          "player": "Brayden McNabb",
+          "pos": "D",
+          "salary": 11
+        },
+        {
+          "player": "Devon Toews",
+          "pos": "D",
+          "salary": 19
+        },
+        {
+          "player": "Roman Josi",
+          "pos": "D",
+          "salary": 51
+        },
+        {
+          "player": "Pavel Dorofeyev",
+          "pos": "LW",
+          "salary": 38
+        },
+        {
+          "player": "Daniil Tarasov",
+          "pos": "G",
+          "salary": 4
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Liam Ruck",
+          "pos": "RW",
+          "salary": 1
+        },
+        {
+          "player": "Markus Ruck",
+          "pos": "C",
+          "salary": 1
+        },
+        {
+          "player": "Jack Pridham",
+          "pos": "RW",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-06T15:42:50.076Z"
+    },
     "sacramento-sentinels": {},
     "salem-ravens": {},
     "salt-lake-summit": {},
