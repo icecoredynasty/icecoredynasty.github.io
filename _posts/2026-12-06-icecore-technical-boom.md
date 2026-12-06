@@ -125,7 +125,7 @@ The introduction of an in-season salary cap is already largely agreed in princip
 
 The current proposal is a cap of **550 Coins**, which is 10% above the 500-Coin draft cap.
 
-Players in IR+ and NA would not count towards the in-season cap. Once an NA player is promoted to the active roster, his salary would count as normal.
+Players in IR+ and NA would not count towards the in-season cap. Once an NA player is promoted to the active roster, his salary would count as normal. In the event of a rule violation, a warning will be issued, and the commissioner may remove a player who was added and exceeds the limit.
 
 The cap needs to strike a balance: too low a limit would make trades difficult, while a very high limit would make the restriction practically meaningless. For context, the current average in-season payroll among teams occupying playoff positions is approximately **477 Coins**.
 
