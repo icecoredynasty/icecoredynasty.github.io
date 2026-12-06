@@ -268,7 +268,83 @@
     "san-juan-tainos": {},
     "saskatoon-prairie-drifters": {},
     "tucson-saguaros": {},
-    "victoria-cedars": {},
+    "victoria-cedars": {
+      "keepers": [
+        {
+          "player": "Dalibor Dvorsky",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Oliver Moore",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Kyle Connor",
+          "pos": "LW",
+          "salary": 82
+        },
+        {
+          "player": "Ivan Miroshnichenko",
+          "pos": "LW",
+          "salary": 4
+        },
+        {
+          "player": "Matvei Michkov",
+          "pos": "LW",
+          "salary": 39
+        },
+        {
+          "player": "Rutger McGroarty",
+          "pos": "RW",
+          "salary": 5
+        },
+        {
+          "player": "Daniil But",
+          "pos": "LW",
+          "salary": 4
+        },
+        {
+          "player": "Moritz Seider",
+          "pos": "D",
+          "salary": 84
+        },
+        {
+          "player": "Sean Walker",
+          "pos": "D",
+          "salary": 27
+        },
+        {
+          "player": "Mattias Ekholm",
+          "pos": "D",
+          "salary": 18
+        },
+        {
+          "player": "Dustin Wolf",
+          "pos": "G",
+          "salary": 40
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Eric Pohlkamp",
+          "pos": "D",
+          "salary": 1
+        },
+        {
+          "player": "Carson Carels",
+          "pos": "D",
+          "salary": 1
+        },
+        {
+          "player": "Daxon Rudolph",
+          "pos": "D",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-06T15:52:01.577Z"
+    },
     "wichita-aviators": {}
   }
 }
