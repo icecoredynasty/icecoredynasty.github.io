@@ -3,7 +3,7 @@ categories:
 - league
 date: 2026-11-29
 excerpt: A snapshot of fantasy production relative to salary, and what it may tell IceCore GMs about contract value.
-featured: true
+featured: false
 image: /assets/images/journal/why-salaries-grow.jpg
 label: ANALYSIS
 league: League 1
