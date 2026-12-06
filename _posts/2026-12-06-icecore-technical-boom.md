@@ -151,7 +151,3 @@ Please take a moment to share your thoughts through the feedback form below. You
 
 <div data-seagit-form="g-1796550520254-8n70xd"></div>
 <script src="https://votense.com/embed.js" async></script>
-
----
-
-*IceCore Dynasty — Building Hockey Franchises Differently.*
