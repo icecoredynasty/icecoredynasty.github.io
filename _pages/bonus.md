@@ -15,14 +15,22 @@ permalink: /bonus/
 </iframe>
 
 <script>
-  window.addEventListener("message", function(event) {
-    if (
-      event.origin !== "https://icecore-value-board.stanley100.workers.dev" ||
-      event.source !== document.getElementById("value-board-frame").contentWindow ||
-      event.data.type !== "icecore-value-board-height"
-    ) return;
+  (function () {
+    const frame = document.getElementById("value-board-frame");
 
-    document.getElementById("value-board-frame").style.height =
-      event.data.height + "px";
-  });
+    window.addEventListener("message", function(event) {
+      if (
+        event.origin !== "https://icecore-value-board.stanley100.workers.dev" ||
+        event.source !== frame.contentWindow ||
+        !event.data ||
+        event.data.type !== "icecore-valueboard-height"
+      ) return;
+
+      const height = Number(event.data.height);
+
+      if (Number.isFinite(height) && height > 0) {
+        frame.style.height = height + "px";
+      }
+    });
+  })();
 </script>
