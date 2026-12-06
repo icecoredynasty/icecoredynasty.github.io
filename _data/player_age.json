@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:53:07.692Z",
+  "updated_at": "2026-12-06T11:53:11.767Z",
   "source": "Yahoo Fantasy + NHL API",
   "players": {
     "477.p.7516": {
@@ -3223,6 +3223,156 @@
       "nhl_team": "BOS",
       "match_status": "matched",
       "checked_at": "2026-12-06T11:53:07.692Z"
+    },
+    "477.p.9118": {
+      "yahoo_player_key": "477.p.9118",
+      "name": "Jet Greaves",
+      "position": "G",
+      "nhl_player_id": 8482982,
+      "birth_date": "2001-03-30",
+      "nhl_team": "CBJ",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.547Z"
+    },
+    "477.p.33441": {
+      "yahoo_player_key": "477.p.33441",
+      "name": "Ben Kindel",
+      "position": "C",
+      "nhl_player_id": 8485414,
+      "birth_date": "2007-04-19",
+      "nhl_team": "PIT",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.555Z"
+    },
+    "477.p.33413": {
+      "yahoo_player_key": "477.p.33413",
+      "name": "Tim Washe",
+      "position": "C",
+      "nhl_player_id": 8485512,
+      "birth_date": "2001-08-25",
+      "nhl_team": "ANA",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.570Z"
+    },
+    "477.p.5981": {
+      "yahoo_player_key": "477.p.5981",
+      "name": "Aleksander Barkov",
+      "position": "C",
+      "nhl_player_id": 8477493,
+      "birth_date": "1995-09-02",
+      "nhl_team": "FLA",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.608Z"
+    },
+    "477.p.8699": {
+      "yahoo_player_key": "477.p.8699",
+      "name": "Will Cuylle",
+      "position": "LW",
+      "nhl_player_id": 8482157,
+      "birth_date": "2002-02-05",
+      "nhl_team": "NYR",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.831Z"
+    },
+    "477.p.9312": {
+      "yahoo_player_key": "477.p.9312",
+      "name": "Luca Del Bel Belluz",
+      "position": "C",
+      "nhl_player_id": 8483432,
+      "birth_date": "2003-11-10",
+      "nhl_team": "CBJ",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.871Z"
+    },
+    "477.p.4969": {
+      "yahoo_player_key": "477.p.4969",
+      "name": "Mikael Granlund",
+      "position": "C",
+      "nhl_player_id": 8475798,
+      "birth_date": "1992-02-26",
+      "nhl_team": "ANA",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.931Z"
+    },
+    "477.p.30139": {
+      "yahoo_player_key": "477.p.30139",
+      "name": "Alex Laferriere",
+      "position": "C",
+      "nhl_player_id": 8482155,
+      "birth_date": "2001-10-28",
+      "nhl_team": "LAK",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:10.955Z"
+    },
+    "477.p.6368": {
+      "yahoo_player_key": "477.p.6368",
+      "name": "Sam Reinhart",
+      "position": "C",
+      "nhl_player_id": 8477933,
+      "birth_date": "1995-11-06",
+      "nhl_team": "FLA",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.151Z"
+    },
+    "477.p.7525": {
+      "yahoo_player_key": "477.p.7525",
+      "name": "Owen Tippett",
+      "position": "LW",
+      "nhl_player_id": 8480015,
+      "birth_date": "1999-02-16",
+      "nhl_team": "PHI",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.237Z"
+    },
+    "477.p.30860": {
+      "yahoo_player_key": "477.p.30860",
+      "name": "Jaroslav Chmelar",
+      "position": "RW",
+      "nhl_player_id": 8482877,
+      "birth_date": "2003-07-20",
+      "nhl_team": "NYR",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.270Z"
+    },
+    "477.p.5696": {
+      "yahoo_player_key": "477.p.5696",
+      "name": "Tom Wilson",
+      "position": "RW",
+      "nhl_player_id": 8476880,
+      "birth_date": "1994-03-29",
+      "nhl_team": "WSH",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.275Z"
+    },
+    "477.p.8682": {
+      "yahoo_player_key": "477.p.8682",
+      "name": "Luke Evangelista",
+      "position": "LW",
+      "nhl_player_id": 8482146,
+      "birth_date": "2002-02-21",
+      "nhl_team": "NJD",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.494Z"
+    },
+    "477.p.31617": {
+      "yahoo_player_key": "477.p.31617",
+      "name": "Ian Moore",
+      "position": "D",
+      "nhl_player_id": 8482178,
+      "birth_date": "2002-01-04",
+      "nhl_team": "ANA",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.634Z"
+    },
+    "477.p.7122": {
+      "yahoo_player_key": "477.p.7122",
+      "name": "Charlie McAvoy",
+      "position": "D",
+      "nhl_player_id": 8479325,
+      "birth_date": "1997-12-21",
+      "nhl_team": "BOS",
+      "match_status": "matched",
+      "checked_at": "2026-12-06T11:53:11.767Z"
     }
   },
   "teams": {
@@ -3234,7 +3384,7 @@
       "players_with_birth_date": 21,
       "missing_birth_dates": 2,
       "coverage_percent": 91.3,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.2": {
       "team_key": "477.l.4309.t.2",
@@ -3244,7 +3394,7 @@
       "players_with_birth_date": 21,
       "missing_birth_dates": 1,
       "coverage_percent": 95.5,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.3": {
       "team_key": "477.l.4309.t.3",
@@ -3254,7 +3404,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.4": {
       "team_key": "477.l.4309.t.4",
@@ -3264,7 +3414,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 1,
       "coverage_percent": 95.7,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.5": {
       "team_key": "477.l.4309.t.5",
@@ -3274,7 +3424,7 @@
       "players_with_birth_date": 20,
       "missing_birth_dates": 2,
       "coverage_percent": 90.9,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.6": {
       "team_key": "477.l.4309.t.6",
@@ -3284,7 +3434,7 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.7": {
       "team_key": "477.l.4309.t.7",
@@ -3294,7 +3444,7 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.8": {
       "team_key": "477.l.4309.t.8",
@@ -3304,7 +3454,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.9": {
       "team_key": "477.l.4309.t.9",
@@ -3314,7 +3464,7 @@
       "players_with_birth_date": 20,
       "missing_birth_dates": 2,
       "coverage_percent": 90.9,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.10": {
       "team_key": "477.l.4309.t.10",
@@ -3324,7 +3474,7 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.11": {
       "team_key": "477.l.4309.t.11",
@@ -3334,27 +3484,27 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 1,
       "coverage_percent": 95.7,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.12": {
       "team_key": "477.l.4309.t.12",
       "team_name": "Halifax Privateers",
-      "average_age": null,
+      "average_age": 27.36,
       "player_count": 22,
-      "players_with_birth_date": 21,
-      "missing_birth_dates": 1,
-      "coverage_percent": 95.5,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "players_with_birth_date": 22,
+      "missing_birth_dates": 0,
+      "coverage_percent": 100,
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.13": {
       "team_key": "477.l.4309.t.13",
       "team_name": "Honolulu Guardians",
       "average_age": null,
       "player_count": 23,
-      "players_with_birth_date": 0,
-      "missing_birth_dates": 23,
-      "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "players_with_birth_date": 14,
+      "missing_birth_dates": 9,
+      "coverage_percent": 60.9,
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.14": {
       "team_key": "477.l.4309.t.14",
@@ -3364,7 +3514,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 20,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.15": {
       "team_key": "477.l.4309.t.15",
@@ -3374,7 +3524,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 21,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.16": {
       "team_key": "477.l.4309.t.16",
@@ -3384,7 +3534,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 22,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.17": {
       "team_key": "477.l.4309.t.17",
@@ -3394,7 +3544,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 21,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.18": {
       "team_key": "477.l.4309.t.18",
@@ -3404,7 +3554,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 21,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.19": {
       "team_key": "477.l.4309.t.19",
@@ -3414,7 +3564,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 22,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     },
     "477.l.4309.t.20": {
       "team_key": "477.l.4309.t.20",
@@ -3424,7 +3574,7 @@
       "players_with_birth_date": 0,
       "missing_birth_dates": 23,
       "coverage_percent": 0,
-      "calculated_at": "2026-12-06T11:53:07.692Z"
+      "calculated_at": "2026-12-06T11:53:11.767Z"
     }
   },
   "overrides": {},
@@ -3432,10 +3582,10 @@
     "yahoo_teams": 20,
     "parsed_roster_players": 521,
     "unique_yahoo_players": 521,
-    "players_in_database": 315,
+    "players_in_database": 330,
     "newly_checked_this_run": 15,
     "newly_matched_this_run": 15,
     "unresolved_this_run": 0,
-    "remaining_to_check": 206
+    "remaining_to_check": 191
   }
 }
