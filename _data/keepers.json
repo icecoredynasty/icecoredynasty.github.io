@@ -4,7 +4,78 @@
   "teams": {
     "amarillo-downburst": {},
     "anchorage-prospectors": {},
-    "charlotte-amalie-corsairs": {},
+    "charlotte-amalie-corsairs": {
+      "keepers": [
+        {
+          "player": "Sebastian Aho",
+          "pos": "C",
+          "salary": 63
+        },
+        {
+          "player": "Mark Scheifele",
+          "pos": "C",
+          "salary": 60
+        },
+        {
+          "player": "Mika Zibanejad",
+          "pos": "C",
+          "salary": 65
+        },
+        {
+          "player": "Juraj Slafkovský",
+          "pos": "LW",
+          "salary": 74
+        },
+        {
+          "player": "Ryan Nugent-Hopkins",
+          "pos": "C",
+          "salary": 19
+        },
+        {
+          "player": "Artemi Panarin",
+          "pos": "LW",
+          "salary": 57
+        },
+        {
+          "player": "Ivan Barbashev",
+          "pos": "LW",
+          "salary": 17
+        },
+        {
+          "player": "Artturi Lehkonen",
+          "pos": "LW",
+          "salary": 26
+        },
+        {
+          "player": "Viktor Arvidsson",
+          "pos": "LW",
+          "salary": 14
+        },
+        {
+          "player": "Andrei Svechnikov",
+          "pos": "LW",
+          "salary": 46
+        },
+        {
+          "player": "Joonas Korpisalo",
+          "pos": "G",
+          "salary": 4
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "William Horcoff",
+          "pos": "C",
+          "salary": 1
+        },
+        {
+          "player": "Egor Shilov",
+          "pos": "C",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-06T15:34:43.655Z"
+    },
     "cincinnati-rivermen": {},
     "cleveland-forge": {
       "keepers": [
