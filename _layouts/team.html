@@ -238,7 +238,8 @@ layout: default
     </div>
 
 
-    {% if current_gm and (current_gm.motto or current_gm.favorite_nhl_team or current_gm.favorite_player_growing_up or current_gm.favorite_defenseman or current_gm.favorite_forward or current_gm.favorite_goalie or current_gm.fantasy_strategy) %}
+    {% assign gm_motto = current_gm.motto | default: "" | strip %}
+    {% if current_gm and (gm_motto != blank or current_gm.favorite_nhl_team or current_gm.favorite_player_growing_up or current_gm.favorite_defenseman or current_gm.favorite_forward or current_gm.favorite_goalie or current_gm.fantasy_strategy) %}
       <section class="gm-profile">
         <div class="gm-profile__heading">
           <span>GM PROFILE</span>
@@ -246,48 +247,6 @@ layout: default
         </div>
 
         <div class="gm-profile__grid">
-          {% if current_gm.motto %}
-            <div class="gm-profile__item">
-              <span>GM Motto</span>
-              <strong>“{{ current_gm.motto }}”</strong>
-            </div>
-          {% endif %}
-
-          {% if current_gm.favorite_nhl_team %}
-            <div class="gm-profile__item">
-              <span>Favourite Pro-Hockey Team</span>
-              <strong>{{ current_gm.favorite_nhl_team }}</strong>
-            </div>
-          {% endif %}
-
-          {% if current_gm.favorite_player_growing_up %}
-            <div class="gm-profile__item">
-              <span>Favourite Player Growing Up</span>
-              <strong>{{ current_gm.favorite_player_growing_up }}</strong>
-            </div>
-          {% endif %}
-
-          {% if current_gm.favorite_forward %}
-            <div class="gm-profile__item">
-              <span>Favourite Forward</span>
-              <strong>{{ current_gm.favorite_forward }}</strong>
-            </div>
-          {% endif %}
-
-          {% if current_gm.favorite_defenseman %}
-            <div class="gm-profile__item">
-              <span>Favourite Defenseman</span>
-              <strong>{{ current_gm.favorite_defenseman }}</strong>
-            </div>
-          {% endif %}
-
-          {% if current_gm.favorite_goalie %}
-            <div class="gm-profile__item">
-              <span>Favourite Goalie</span>
-              <strong>{{ current_gm.favorite_goalie }}</strong>
-            </div>
-          {% endif %}
-
           {% if current_gm.fantasy_strategy %}
             <div class="gm-profile__item gm-profile__item--strategy">
               <span>Fantasy Strategy</span>
@@ -299,12 +258,54 @@ layout: default
                   {% when 'balanced' %}Balanced Approach
                   {% when 'trade_strategist' %}Trade Strategist
                   {% when 'value_hunter' %}Value Hunter
-                  {% when 'youth_movement' %}
+                  {% when 'youth_movement' %}Youth Movement
                   {% when 'young' %}Youth Movement
                   {% when 'hybrid' %}Other / Hybrid
                   {% else %}{{ strategy }}
                 {% endcase %}
               </strong>
+            </div>
+          {% endif %}
+
+          {% if current_gm.favorite_nhl_team %}
+            <div class="gm-profile__item">
+              <span>Favourite Pro-Hockey Team</span>
+              <strong>{{ current_gm.favorite_nhl_team | escape }}</strong>
+            </div>
+          {% endif %}
+
+          {% if current_gm.favorite_player_growing_up %}
+            <div class="gm-profile__item">
+              <span>Favourite Player Growing Up</span>
+              <strong>{{ current_gm.favorite_player_growing_up | escape }}</strong>
+            </div>
+          {% endif %}
+
+          {% if current_gm.favorite_forward %}
+            <div class="gm-profile__item">
+              <span>Favourite Forward</span>
+              <strong>{{ current_gm.favorite_forward | escape }}</strong>
+            </div>
+          {% endif %}
+
+          {% if current_gm.favorite_defenseman %}
+            <div class="gm-profile__item">
+              <span>Favourite Defenseman</span>
+              <strong>{{ current_gm.favorite_defenseman | escape }}</strong>
+            </div>
+          {% endif %}
+
+          {% if current_gm.favorite_goalie %}
+            <div class="gm-profile__item">
+              <span>Favourite Goalie</span>
+              <strong>{{ current_gm.favorite_goalie | escape }}</strong>
+            </div>
+          {% endif %}
+
+          {% if gm_motto != blank %}
+            <div class="gm-profile__item gm-profile__item--motto" style="grid-column: 1 / -1;">
+              <span>GM Motto</span>
+              <strong>“{{ gm_motto | escape }}”</strong>
             </div>
           {% endif %}
         </div>
