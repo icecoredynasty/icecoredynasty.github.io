@@ -302,12 +302,14 @@ layout: default
             </div>
           {% endif %}
 
-          {% if gm_motto != blank %}
-            <div class="gm-profile__item gm-profile__item--motto" style="grid-column: 1 / -1;">
-              <span>GM Motto</span>
+          <div class="gm-profile__item gm-profile__item--motto" style="grid-column: 1 / -1;">
+            <span>GM Motto</span>
+            {% if gm_motto != blank %}
               <strong>“{{ gm_motto | escape }}”</strong>
-            </div>
-          {% endif %}
+            {% else %}
+              <strong class="gm-profile__empty">Add your motto in GM Profile settings.</strong>
+            {% endif %}
+          </div>
         </div>
       </section>
     {% endif %}
