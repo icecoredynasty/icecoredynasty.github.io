@@ -85,7 +85,7 @@ It would be used temporarily for transactions where Yahoo's roster restrictions 
 
 The intention is to give managers a practical way to maintain a full 20-player active roster while transactions are being processed.
 
-A script would monitor the technical slot and immediately flag any violation, both on the website and through an email alert to the commissioners. The slot would have to be cleared once the transaction is completed and the roster correctly organised.
+A script would monitor the technical slot and immediately flag any violation, both on the website and through an email alert to the commissioners. The slot would have to be cleared once the transaction is completed and the roster correctly organised. In the event of a rule violation, a warning will be issued, and the commissioner may remove a player who was added and exceeds the limit.
 
 The additional technical slot would also free up one place during the draft. After the draft, managers would still need to organise their rosters within the required 20-player structure.
 
