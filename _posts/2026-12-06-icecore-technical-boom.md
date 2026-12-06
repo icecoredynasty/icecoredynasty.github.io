@@ -2,7 +2,7 @@
 categories:
 - league
 date: 2026-12-06
-excerpt: IceCore is entering a new phase of development. Automated data, new management tools and a roadmap for IceCore 2 are all part of a bigger ambition: building a more realistic, transparent and sustainable dynasty league.
+excerpt: "IceCore is entering a new phase of development. Automated data, new management tools and a roadmap for IceCore 2 are all part of a bigger ambition: building a more realistic, transparent and sustainable dynasty league."
 featured: true
 label: LEAGUE UPDATE
 league: League 1
