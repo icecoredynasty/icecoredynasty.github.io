@@ -40,7 +40,7 @@ If a team exceeds the salary cap or occupies the restricted technical slot, the 
 
 The new [IceCore Stats](https://icecoredynasty.com/stats/) section brings player performances, fantasy lineups, team rankings and waiver-watch information directly to the website.
 
-The data is pulled from Yahoo and presented in one place, making it easier to follow the best individual performances and the teams leading the way. This is only the beginning — additional statistical features and league insights will follow.
+The data is pulled from Yahoo and NHL and presented in one place, making it easier to follow the best individual performances and the teams leading the way. This is only the beginning — additional statistical features and league insights will follow.
 
 ### Online Keeper & GM Portal
 
