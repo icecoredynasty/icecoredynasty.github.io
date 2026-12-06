@@ -1,119 +1,180 @@
-<section class="calendar">
+<section class="calendar" id="icecore-calendar">
 
   <div class="section-heading">
     <h3>Upcoming Events</h3>
   </div>
 
+  <style>
+    /* Calendar history styling */
+    #icecore-calendar .calendar-event.is-past {
+      opacity: 0.48;
+      filter: grayscale(0.75);
+    }
 
-  <article class="calendar-event">
+    #icecore-calendar .calendar-event.is-past .calendar-date {
+      background: #8b929b;
+    }
 
+    #icecore-calendar .calendar-event.is-past a {
+      color: inherit;
+    }
+
+    #icecore-calendar .calendar-event.is-tbd .calendar-date {
+      background: #64748b;
+    }
+
+    #icecore-calendar .calendar-event[hidden] {
+      display: none !important;
+    }
+  </style>
+
+  <!-- Historical events: kept in the full schedule, hidden from the homepage preview. -->
+  <article class="calendar-event" data-date="2026-09-13">
     <div class="calendar-date">
       <span>SEP</span>
       <strong>13</strong>
     </div>
-
     <div class="calendar-info">
       <h4>
         <a href="{{ '/league/#join' | relative_url }}">
           Recruitment Deadline
         </a>
       </h4>
-<p>2:00 PM PT · 23:00 CEST</p>
+      <p>2026 Season</p>
     </div>
-
   </article>
 
-
-  <article class="calendar-event">
-
+  <article class="calendar-event" data-date="2026-09-20">
     <div class="calendar-date">
       <span>SEP</span>
       <strong>20</strong>
     </div>
-
     <div class="calendar-info">
       <h4>
         <a href="{{ '/rules/#salary-cap-draft' | relative_url }}">
           Salary Cap Draft
         </a>
       </h4>
-<p>2:00 PM PT · 23:00 CEST</p>
+      <p>2:00 PM PT · 23:00 CEST</p>
     </div>
-
   </article>
 
-
-  <article class="calendar-event">
-
+  <article class="calendar-event" data-date="2026-09-29">
     <div class="calendar-date">
       <span>SEP</span>
       <strong>29</strong>
     </div>
-
     <div class="calendar-info">
       <h4>Opening Night</h4>
-<p>2:00 PM PT · 23:00 CEST</p>
+      <p>2:00 PM PT · 23:00 CEST</p>
     </div>
-
   </article>
 
+  <!-- 2027 season and offseason events -->
+  <article class="calendar-event" data-date="2027-03-03">
+    <div class="calendar-date">
+      <span>MAR</span>
+      <strong>03</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          Keeper Deadline
+        </a>
+      </h4>
+      <p>Yahoo league deadline · Time set by Yahoo</p>
+    </div>
+  </article>
 
-  <div class="calendar-hidden" id="calendar-hidden">
+  <article class="calendar-event" data-date="2027-04-04">
+    <div class="calendar-date">
+      <span>APR</span>
+      <strong>04</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          End of Regular Season
+        </a>
+      </h4>
+      <p>Yahoo season end · NHL schedule</p>
+    </div>
+  </article>
 
-    <article class="calendar-event">
+  <article class="calendar-event" data-date="2027-05-31">
+    <div class="calendar-date">
+      <span>MAY</span>
+      <strong>31</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          Keeper Submission Deadline
+        </a>
+      </h4>
+      <p>2:00 PM PT · 23:00 CEST · IceCore Time</p>
+    </div>
+  </article>
 
-      <div class="calendar-date">
-        <span>TBD</span>
-        <strong>—</strong>
-      </div>
+  <article class="calendar-event" data-date="2027-06-27">
+    <div class="calendar-date">
+      <span>JUN</span>
+      <strong>27</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          Rookie Draft Begins
+        </a>
+      </h4>
+      <p>2:00 PM PT · 23:00 CEST · IceCore Time</p>
+    </div>
+  </article>
 
-      <div class="calendar-info">
-        <h4>
-          <a href="{{ '/rules/#keepers' | relative_url }}">
-            Keeper Deadline
-          </a>
-        </h4>
-        <p>2027 Offseason</p>
-      </div>
+  <article class="calendar-event" data-date="2027-07-17">
+    <div class="calendar-date">
+      <span>JUL</span>
+      <strong>17</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          Rookie Draft Ends
+        </a>
+      </h4>
+      <p>2:00 PM PT · 23:00 CEST · IceCore Time</p>
+    </div>
+  </article>
 
-    </article>
+  <article class="calendar-event is-tbd" data-tbd="true">
+    <div class="calendar-date">
+      <span>TBD</span>
+      <strong>—</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          Salary Cap Draft
+        </a>
+      </h4>
+      <p>2027 Season · 2:00 PM PT · 23:00 CEST</p>
+    </div>
+  </article>
 
-
-    <article class="calendar-event">
-
-      <div class="calendar-date">
-        <span>TBD</span>
-        <strong>—</strong>
-      </div>
-
-      <div class="calendar-info">
-        <h4>
-          <a href="{{ '/rules/#entry-draft' | relative_url }}">
-            Entry Draft
-          </a>
-        </h4>
-        <p>2027 Offseason</p>
-      </div>
-
-    </article>
-
-
-    <article class="calendar-event">
-
-      <div class="calendar-date">
-        <span>TBD</span>
-        <strong>—</strong>
-      </div>
-
-      <div class="calendar-info">
-        <h4>Salary Cap Draft</h4>
-        <p>2027 Offseason</p>
-      </div>
-
-    </article>
-
-  </div>
-
+  <article class="calendar-event is-tbd" data-tbd="true">
+    <div class="calendar-date">
+      <span>TBD</span>
+      <strong>—</strong>
+    </div>
+    <div class="calendar-info">
+      <h4>
+        <a href="{{ '/' | relative_url }}">
+          Opening Night
+        </a>
+      </h4>
+      <p>2027 Season · 2:00 PM PT · 23:00 CEST</p>
+    </div>
+  </article>
 
   <div class="calendar-more">
     <a href="#" id="calendar-toggle">
@@ -121,28 +182,72 @@
     </a>
   </div>
 
-
   <script>
     document.addEventListener("DOMContentLoaded", function () {
+      const calendar = document.getElementById("icecore-calendar");
+      if (!calendar) return;
 
-      const toggle = document.getElementById("calendar-toggle");
-      const hidden = document.getElementById("calendar-hidden");
+      const toggle = calendar.querySelector("#calendar-toggle");
+      const events = Array.from(calendar.querySelectorAll(".calendar-event"));
+      if (!toggle || !events.length) return;
 
-      if (!toggle || !hidden) return;
+      // Use the visitor's local calendar date. ISO date strings compare safely.
+      const today = new Date();
+      const todayKey = [
+        today.getFullYear(),
+        String(today.getMonth() + 1).padStart(2, "0"),
+        String(today.getDate()).padStart(2, "0")
+      ].join("-");
 
-      hidden.style.display = "none";
+      const datedEvents = [];
+      const undatedEvents = [];
 
-      toggle.addEventListener("click", function (e) {
-        e.preventDefault();
-
-        const isHidden = hidden.style.display === "none";
-
-        hidden.style.display = isHidden ? "block" : "none";
-        toggle.innerHTML = isHidden
-          ? "Hide Schedule ▲"
-          : "Show Full Schedule ▼";
+      events.forEach(function (event) {
+        const date = event.dataset.date || "";
+        if (date) {
+          const past = date < todayKey;
+          event.classList.toggle("is-past", past);
+          event.hidden = false;
+          datedEvents.push({ element: event, past: past, date: date });
+        } else {
+          event.classList.add("is-tbd");
+          event.hidden = false;
+          undatedEvents.push(event);
+        }
       });
 
+      // The collapsed homepage preview shows only the next three dated events.
+      // Past events remain in the DOM and appear in grey in the expanded schedule.
+      const upcoming = datedEvents.filter(item => !item.past);
+      const preview = new Set(upcoming.slice(0, 3).map(item => item.element));
+
+      function showPreview() {
+        datedEvents.forEach(function (item) {
+          item.element.hidden = !preview.has(item.element);
+        });
+        undatedEvents.forEach(function (event) {
+          event.hidden = true;
+        });
+        toggle.textContent = "Show Full Schedule ▼";
+        toggle.setAttribute("aria-expanded", "false");
+      }
+
+      function showFullSchedule() {
+        events.forEach(function (event) {
+          event.hidden = false;
+        });
+        toggle.textContent = "Hide Schedule ▲";
+        toggle.setAttribute("aria-expanded", "true");
+      }
+
+      showPreview();
+
+      toggle.addEventListener("click", function (event) {
+        event.preventDefault();
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        if (expanded) showPreview();
+        else showFullSchedule();
+      });
     });
   </script>
 
