@@ -357,7 +357,12 @@
         {
           "player": "Sam Bennett",
           "pos": "C",
-          "salary": 29
+          "salary": 30
+        },
+        {
+          "player": "Brett Howden",
+          "pos": "C",
+          "salary": 6
         },
         {
           "player": "JJ Peterka",
@@ -380,11 +385,6 @@
           "salary": 6
         },
         {
-          "player": "Lenni Hameenaho",
-          "pos": "RW",
-          "salary": 4
-        },
-        {
           "player": "Martin Necas",
           "pos": "RW",
           "salary": 84
@@ -402,17 +402,22 @@
         {
           "player": "Devon Toews",
           "pos": "D",
-          "salary": 19
+          "salary": 18
         },
         {
           "player": "Roman Josi",
           "pos": "D",
-          "salary": 51
+          "salary": 53
         },
         {
           "player": "Pavel Dorofeyev",
           "pos": "LW",
           "salary": 38
+        },
+        {
+          "player": "Matt Duchene",
+          "pos": "C",
+          "salary": 13
         },
         {
           "player": "Daniil Tarasov",
@@ -432,7 +437,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-06T15:56:06.623Z"
+      "saved_at": "2026-12-07T14:54:57.560Z"
     },
     "sacramento-sentinels": {},
     "salem-ravens": {},
