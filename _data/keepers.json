@@ -165,24 +165,39 @@
           "salary": 21
         },
         {
+          "player": "Aleksander Barkov",
+          "pos": "C",
+          "salary": 62
+        },
+        {
+          "player": "Luca Del Bel Belluz",
+          "pos": "C",
+          "salary": 4
+        },
+        {
           "player": "Alex Laferriere",
           "pos": "C",
-          "salary": 47
+          "salary": 45
         },
         {
           "player": "Will Cuylle",
           "pos": "LW",
-          "salary": 34
+          "salary": 35
         },
         {
           "player": "Mikael Granlund",
           "pos": "C",
-          "salary": 28
+          "salary": 25
         },
         {
           "player": "Owen Tippett",
           "pos": "LW",
           "salary": 32
+        },
+        {
+          "player": "Jaroslav Chmelar",
+          "pos": "RW",
+          "salary": 4
         },
         {
           "player": "Ian Moore",
@@ -205,9 +220,14 @@
           "salary": 29
         },
         {
+          "player": "Bobby McMann",
+          "pos": "LW",
+          "salary": 13
+        },
+        {
           "player": "Elias Pettersson",
           "pos": "C",
-          "salary": 37
+          "salary": 38
         },
         {
           "player": "Joel Hofer",
@@ -232,7 +252,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-06T15:55:21.089Z"
+      "saved_at": "2026-12-07T11:21:02.086Z"
     },
     "houston-signals": {},
     "kelowna-vintners": {},
