@@ -415,7 +415,78 @@
       "saved_at": "2026-12-06T19:38:07.113Z"
     },
     "lancaster-keystone": {},
-    "memphis-riffs": {},
+    "memphis-riffs": {
+      "keepers": [
+        {
+          "player": "Connor McDavid",
+          "pos": "C",
+          "salary": 113
+        },
+        {
+          "player": "Leon Draisaitl",
+          "pos": "C",
+          "salary": 96
+        },
+        {
+          "player": "Vasily Podkolzin",
+          "pos": "LW",
+          "salary": 36
+        },
+        {
+          "player": "Arseny Gritsyuk",
+          "pos": "LW",
+          "salary": 15
+        },
+        {
+          "player": "Matvei Gridin",
+          "pos": "LW",
+          "salary": 11
+        },
+        {
+          "player": "T.J. Hughes",
+          "pos": "RW",
+          "salary": 9
+        },
+        {
+          "player": "Sam O'Reilly",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Evan Bouchard",
+          "pos": "D",
+          "salary": 94
+        },
+        {
+          "player": "Miro Heiskanen",
+          "pos": "D",
+          "salary": 53
+        },
+        {
+          "player": "Luca Cagnoni",
+          "pos": "D",
+          "salary": 5
+        },
+        {
+          "player": "Danila Yurov",
+          "pos": "C",
+          "salary": 7
+        },
+        {
+          "player": "Devon Levi",
+          "pos": "G",
+          "salary": 14
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Oleg Kulebiakin",
+          "pos": "RW",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-08T13:18:10.805Z"
+    },
     "new-orleans-soul": {},
     "norfolk-navigators": {},
     "omaha-bison": {},
