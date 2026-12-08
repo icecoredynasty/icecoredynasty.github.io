@@ -2,7 +2,83 @@
   "season": "2027-28",
   "display": true,
   "teams": {
-    "amarillo-downburst": {},
+    "amarillo-downburst": {
+      "keepers": [
+        {
+          "player": "Auston Matthews",
+          "pos": "C",
+          "salary": 104
+        },
+        {
+          "player": "Matty Beniers",
+          "pos": "C",
+          "salary": 13
+        },
+        {
+          "player": "Konsta Helenius",
+          "pos": "C",
+          "salary": 11
+        },
+        {
+          "player": "Kirill Kaprizov",
+          "pos": "LW",
+          "salary": 84
+        },
+        {
+          "player": "Marco Rossi",
+          "pos": "C",
+          "salary": 17
+        },
+        {
+          "player": "Bobby Brink",
+          "pos": "RW",
+          "salary": 4
+        },
+        {
+          "player": "Damon Severson",
+          "pos": "D",
+          "salary": 5
+        },
+        {
+          "player": "Justin Barron",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Marcus Pettersson",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Nathan MacKinnon",
+          "pos": "C",
+          "salary": 113
+        },
+        {
+          "player": "Jake Oettinger",
+          "pos": "G",
+          "salary": 81
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Keaton Verhoeff",
+          "pos": "D",
+          "salary": 1
+        },
+        {
+          "player": "Caleb Malhotra",
+          "pos": "C",
+          "salary": 1
+        },
+        {
+          "player": "Felix Unger Sörum",
+          "pos": "RW",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-08T11:20:45.959Z"
+    },
     "anchorage-prospectors": {},
     "charlotte-amalie-corsairs": {
       "keepers": [
