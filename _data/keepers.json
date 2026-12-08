@@ -443,7 +443,98 @@
     "salem-ravens": {},
     "salt-lake-summit": {},
     "san-juan-tainos": {},
-    "saskatoon-prairie-drifters": {},
+    "saskatoon-prairie-drifters": {
+      "keepers": [
+        {
+          "player": "Brock Nelson",
+          "pos": "C",
+          "salary": 29
+        },
+        {
+          "player": "Morgan Barron",
+          "pos": "C",
+          "salary": 14
+        },
+        {
+          "player": "Jack Hughes",
+          "pos": "C",
+          "salary": 102
+        },
+        {
+          "player": "William Carrier",
+          "pos": "LW",
+          "salary": 8
+        },
+        {
+          "player": "Judd Caulfield",
+          "pos": "RW",
+          "salary": 7
+        },
+        {
+          "player": "Rickard Rakell",
+          "pos": "C",
+          "salary": 24
+        },
+        {
+          "player": "Neal Pionk",
+          "pos": "D",
+          "salary": 19
+        },
+        {
+          "player": "Thomas Chabot",
+          "pos": "D",
+          "salary": 15
+        },
+        {
+          "player": "Filip Hronek",
+          "pos": "D",
+          "salary": 41
+        },
+        {
+          "player": "Kaedan Korczak",
+          "pos": "D",
+          "salary": 7
+        },
+        {
+          "player": "Nikolaj Ehlers",
+          "pos": "LW",
+          "salary": 39
+        },
+        {
+          "player": "Jesper Bratt",
+          "pos": "LW",
+          "salary": 44
+        },
+        {
+          "player": "Jakob Chychrun",
+          "pos": "D",
+          "salary": 51
+        },
+        {
+          "player": "Ilya Sorokin",
+          "pos": "G",
+          "salary": 67
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Elton Hermansson",
+          "pos": "RW",
+          "salary": 1
+        },
+        {
+          "player": "Adam Novotny",
+          "pos": "LW",
+          "salary": 1
+        },
+        {
+          "player": "Ilia Morozov",
+          "pos": "C",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-08T06:58:56.192Z"
+    },
     "tucson-saguaros": {},
     "victoria-cedars": {
       "keepers": [
