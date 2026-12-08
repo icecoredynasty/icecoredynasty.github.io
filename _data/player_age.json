@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:00:15.770Z",
+  "updated_at": "2026-12-08T10:00:15.402Z",
   "source": "Yahoo Fantasy + NHL API",
   "players": {
     "477.p.7516": {
@@ -5459,6 +5459,125 @@
       "nhl_team": "CBJ",
       "match_status": "matched",
       "checked_at": "2026-12-07T10:00:15.770Z"
+    },
+    "477.p.8325": {
+      "yahoo_player_key": "477.p.8325",
+      "name": "Drew Helleson",
+      "position": "D",
+      "nhl_player_id": 8481563,
+      "birth_date": "2001-03-26",
+      "nhl_team": "ANA",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:14.809Z"
+    },
+    "477.p.9006": {
+      "yahoo_player_key": "477.p.9006",
+      "name": "Jacob Melanson",
+      "position": "RW",
+      "nhl_player_id": 8482874,
+      "birth_date": "2003-04-22",
+      "nhl_team": "SEA",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:14.812Z"
+    },
+    "477.p.7829": {
+      "yahoo_player_key": "477.p.7829",
+      "name": "Pius Suter",
+      "position": "C",
+      "nhl_player_id": 8480459,
+      "birth_date": "1996-05-24",
+      "nhl_team": "STL",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:14.905Z"
+    },
+    "477.p.8668": {
+      "yahoo_player_key": "477.p.8668",
+      "name": "Ridly Greig",
+      "position": "C",
+      "nhl_player_id": 8482092,
+      "birth_date": "2002-08-08",
+      "nhl_team": "OTT",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:14.910Z"
+    },
+    "477.p.8709": {
+      "yahoo_player_key": "477.p.8709",
+      "name": "Leevi Meriläinen",
+      "position": "G",
+      "nhl_player_id": 8482447,
+      "birth_date": "2002-08-13",
+      "nhl_team": "VAN",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:15.053Z"
+    },
+    "477.p.5377": {
+      "yahoo_player_key": "477.p.5377",
+      "name": "Joel Armia",
+      "position": "RW",
+      "nhl_player_id": 8476469,
+      "birth_date": "1993-05-31",
+      "nhl_team": "LAK",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:15.099Z"
+    },
+    "477.p.5020": {
+      "yahoo_player_key": "477.p.5020",
+      "name": "Tyler Toffoli",
+      "position": "LW",
+      "nhl_player_id": 8475726,
+      "birth_date": "1992-04-24",
+      "nhl_team": "SJS",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:15.106Z"
+    },
+    "477.p.7618": {
+      "yahoo_player_key": "477.p.7618",
+      "name": "Mikey Anderson",
+      "position": "D",
+      "nhl_player_id": 8479998,
+      "birth_date": "1999-05-25",
+      "nhl_team": "LAK",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:15.158Z"
+    },
+    "477.p.5785": {
+      "yahoo_player_key": "477.p.5785",
+      "name": "Josh Anderson",
+      "position": "RW",
+      "nhl_player_id": null,
+      "birth_date": null,
+      "match_status": "ambiguous",
+      "candidates": [
+        {
+          "id": "8476981",
+          "name": "Josh Anderson"
+        },
+        {
+          "id": "8479340",
+          "name": "Josh Anderson"
+        }
+      ],
+      "checked_at": "2026-12-08T10:00:15.233Z"
+    },
+    "477.p.31771": {
+      "yahoo_player_key": "477.p.31771",
+      "name": "Nikke Kokko",
+      "position": "G",
+      "nhl_player_id": 8483668,
+      "birth_date": "2004-03-14",
+      "nhl_team": "SEA",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:15.288Z"
+    },
+    "477.p.32682": {
+      "yahoo_player_key": "477.p.32682",
+      "name": "Aleksanteri Kaskimaki",
+      "position": "C",
+      "nhl_player_id": 8483463,
+      "birth_date": "2004-02-06",
+      "nhl_team": "STL",
+      "match_status": "matched",
+      "checked_at": "2026-12-08T10:00:15.402Z"
     }
   },
   "teams": {
@@ -5470,27 +5589,27 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.2": {
       "team_key": "477.l.4309.t.2",
       "team_name": "Key West Rumrunners",
-      "average_age": 29.14,
-      "player_count": 22,
-      "players_with_birth_date": 22,
+      "average_age": 29.13,
+      "player_count": 23,
+      "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.3": {
       "team_key": "477.l.4309.t.3",
       "team_name": "Green Bay Alliance",
-      "average_age": 28.32,
+      "average_age": 28.05,
       "player_count": 22,
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.4": {
       "team_key": "477.l.4309.t.4",
@@ -5500,27 +5619,27 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.5": {
       "team_key": "477.l.4309.t.5",
       "team_name": "Roswell Greys",
-      "average_age": 28.26,
+      "average_age": 27.87,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.6": {
       "team_key": "477.l.4309.t.6",
       "team_name": "Omaha Bison",
-      "average_age": 26.74,
+      "average_age": 27.09,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.7": {
       "team_key": "477.l.4309.t.7",
@@ -5530,47 +5649,47 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.8": {
       "team_key": "477.l.4309.t.8",
       "team_name": "Richmond Union",
-      "average_age": 25.29,
-      "player_count": 21,
-      "players_with_birth_date": 21,
-      "missing_birth_dates": 0,
-      "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
-    },
-    "477.l.4309.t.9": {
-      "team_key": "477.l.4309.t.9",
-      "team_name": "New Orleans Soul",
-      "average_age": 24.4,
-      "player_count": 20,
-      "players_with_birth_date": 20,
-      "missing_birth_dates": 0,
-      "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
-    },
-    "477.l.4309.t.10": {
-      "team_key": "477.l.4309.t.10",
-      "team_name": "Houston Signals",
-      "average_age": 27.59,
+      "average_age": 25.36,
       "player_count": 22,
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
-    "477.l.4309.t.11": {
-      "team_key": "477.l.4309.t.11",
-      "team_name": "Amarillo Downburst",
-      "average_age": 29.78,
+    "477.l.4309.t.9": {
+      "team_key": "477.l.4309.t.9",
+      "team_name": "New Orleans Soul",
+      "average_age": 24.33,
+      "player_count": 21,
+      "players_with_birth_date": 21,
+      "missing_birth_dates": 0,
+      "coverage_percent": 100,
+      "calculated_at": "2026-12-08T10:00:15.402Z"
+    },
+    "477.l.4309.t.10": {
+      "team_key": "477.l.4309.t.10",
+      "team_name": "Houston Signals",
+      "average_age": 27.83,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
+    },
+    "477.l.4309.t.11": {
+      "team_key": "477.l.4309.t.11",
+      "team_name": "Amarillo Downburst",
+      "average_age": 29.43,
+      "player_count": 23,
+      "players_with_birth_date": 23,
+      "missing_birth_dates": 0,
+      "coverage_percent": 100,
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.12": {
       "team_key": "477.l.4309.t.12",
@@ -5580,7 +5699,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.13": {
       "team_key": "477.l.4309.t.13",
@@ -5590,88 +5709,88 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.14": {
       "team_key": "477.l.4309.t.14",
       "team_name": "Charlotte Amalie Corsairs",
-      "average_age": 31.05,
+      "average_age": 30.8,
       "player_count": 20,
       "players_with_birth_date": 20,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.15": {
       "team_key": "477.l.4309.t.15",
       "team_name": "Kelowna Vintners",
-      "average_age": 28.24,
-      "player_count": 21,
-      "players_with_birth_date": 21,
+      "average_age": 28.4,
+      "player_count": 20,
+      "players_with_birth_date": 20,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.16": {
       "team_key": "477.l.4309.t.16",
       "team_name": "Memphis Riffs",
-      "average_age": 26.27,
+      "average_age": 26.32,
       "player_count": 22,
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.17": {
       "team_key": "477.l.4309.t.17",
       "team_name": "Victoria Cedars",
-      "average_age": 26.38,
+      "average_age": 26.48,
       "player_count": 21,
       "players_with_birth_date": 21,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.18": {
       "team_key": "477.l.4309.t.18",
       "team_name": "Salem Ravens",
-      "average_age": 28.71,
-      "player_count": 21,
-      "players_with_birth_date": 21,
-      "missing_birth_dates": 0,
-      "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
-    },
-    "477.l.4309.t.19": {
-      "team_key": "477.l.4309.t.19",
-      "team_name": "Quebec City Citadels",
-      "average_age": 27.59,
+      "average_age": 28.27,
       "player_count": 22,
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "calculated_at": "2026-12-08T10:00:15.402Z"
+    },
+    "477.l.4309.t.19": {
+      "team_key": "477.l.4309.t.19",
+      "team_name": "Quebec City Citadels",
+      "average_age": 27.52,
+      "player_count": 21,
+      "players_with_birth_date": 21,
+      "missing_birth_dates": 0,
+      "coverage_percent": 100,
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     },
     "477.l.4309.t.20": {
       "team_key": "477.l.4309.t.20",
       "team_name": "Saskatoon Prairie Drifters",
-      "average_age": 29.96,
+      "average_age": null,
       "player_count": 23,
-      "players_with_birth_date": 23,
-      "missing_birth_dates": 0,
-      "coverage_percent": 100,
-      "calculated_at": "2026-12-07T10:00:15.770Z"
+      "players_with_birth_date": 22,
+      "missing_birth_dates": 1,
+      "coverage_percent": 95.7,
+      "calculated_at": "2026-12-08T10:00:15.402Z"
     }
   },
   "overrides": {},
   "stats": {
     "yahoo_teams": 20,
-    "parsed_roster_players": 519,
-    "unique_yahoo_players": 519,
-    "players_in_database": 532,
+    "parsed_roster_players": 521,
+    "unique_yahoo_players": 521,
+    "players_in_database": 543,
     "newly_checked_this_run": 11,
-    "newly_matched_this_run": 11,
-    "unresolved_this_run": 0,
+    "newly_matched_this_run": 10,
+    "unresolved_this_run": 1,
     "remaining_to_check": 0
   },
   "manual_birth_dates_added": 17
