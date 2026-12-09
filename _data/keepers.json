@@ -499,12 +499,12 @@
         {
           "player": "Brady Tkachuk",
           "pos": "C",
-          "salary": 80
+          "salary": 84
         },
         {
           "player": "Sam Bennett",
           "pos": "C",
-          "salary": 29
+          "salary": 30
         },
         {
           "player": "Brett Howden",
@@ -519,7 +519,7 @@
         {
           "player": "Adam Edstrom",
           "pos": "C",
-          "salary": 6
+          "salary": 7
         },
         {
           "player": "Drake Batherson",
@@ -544,7 +544,7 @@
         {
           "player": "Brayden McNabb",
           "pos": "D",
-          "salary": 11
+          "salary": 14
         },
         {
           "player": "Devon Toews",
@@ -554,7 +554,7 @@
         {
           "player": "Roman Josi",
           "pos": "D",
-          "salary": 53
+          "salary": 54
         },
         {
           "player": "Pavel Dorofeyev",
@@ -569,10 +569,15 @@
         {
           "player": "Leevi Meriläinen",
           "pos": "G",
-          "salary": 13
+          "salary": 12
         }
       ],
       "farm_keepers": [
+        {
+          "player": "Liam Ruck",
+          "pos": "RW",
+          "salary": 1
+        },
         {
           "player": "Joakim Kemell",
           "pos": "RW",
@@ -584,7 +589,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-09T05:57:17.216Z"
+      "saved_at": "2026-12-09T22:17:56.624Z"
     },
     "sacramento-sentinels": {},
     "salem-ravens": {},
