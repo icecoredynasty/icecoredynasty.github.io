@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:00:15.402Z",
+  "updated_at": "2026-12-09T10:00:14.863Z",
   "source": "Yahoo Fantasy + NHL API",
   "players": {
     "477.p.7516": {
@@ -5578,6 +5578,26 @@
       "nhl_team": "STL",
       "match_status": "matched",
       "checked_at": "2026-12-08T10:00:15.402Z"
+    },
+    "477.p.7321": {
+      "yahoo_player_key": "477.p.7321",
+      "name": "Trevor Moore",
+      "position": "LW",
+      "nhl_player_id": 8479675,
+      "birth_date": "1995-03-31",
+      "nhl_team": "LAK",
+      "match_status": "matched",
+      "checked_at": "2026-12-09T10:00:14.839Z"
+    },
+    "477.p.4519": {
+      "yahoo_player_key": "477.p.4519",
+      "name": "Jamie Benn",
+      "position": "C",
+      "nhl_player_id": 8473994,
+      "birth_date": "1989-07-18",
+      "nhl_team": "DAL",
+      "match_status": "matched",
+      "checked_at": "2026-12-09T10:00:14.863Z"
     }
   },
   "teams": {
@@ -5589,17 +5609,17 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.2": {
       "team_key": "477.l.4309.t.2",
       "team_name": "Key West Rumrunners",
-      "average_age": 29.13,
-      "player_count": 23,
-      "players_with_birth_date": 23,
+      "average_age": 28.83,
+      "player_count": 24,
+      "players_with_birth_date": 24,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.3": {
       "team_key": "477.l.4309.t.3",
@@ -5609,7 +5629,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.4": {
       "team_key": "477.l.4309.t.4",
@@ -5619,37 +5639,37 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.5": {
       "team_key": "477.l.4309.t.5",
       "team_name": "Roswell Greys",
-      "average_age": 27.87,
+      "average_age": 28,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.6": {
       "team_key": "477.l.4309.t.6",
       "team_name": "Omaha Bison",
-      "average_age": 27.09,
+      "average_age": 27.13,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.7": {
       "team_key": "477.l.4309.t.7",
       "team_name": "Cincinnati Rivermen",
-      "average_age": 28.35,
+      "average_age": 28.57,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.8": {
       "team_key": "477.l.4309.t.8",
@@ -5659,17 +5679,17 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.9": {
       "team_key": "477.l.4309.t.9",
       "team_name": "New Orleans Soul",
-      "average_age": 24.33,
+      "average_age": 23.95,
       "player_count": 21,
       "players_with_birth_date": 21,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.10": {
       "team_key": "477.l.4309.t.10",
@@ -5679,37 +5699,37 @@
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.11": {
       "team_key": "477.l.4309.t.11",
       "team_name": "Amarillo Downburst",
-      "average_age": 29.43,
+      "average_age": 29.35,
       "player_count": 23,
       "players_with_birth_date": 23,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.12": {
       "team_key": "477.l.4309.t.12",
       "team_name": "Halifax Privateers",
+      "average_age": 27.67,
+      "player_count": 21,
+      "players_with_birth_date": 21,
+      "missing_birth_dates": 0,
+      "coverage_percent": 100,
+      "calculated_at": "2026-12-09T10:00:14.863Z"
+    },
+    "477.l.4309.t.13": {
+      "team_key": "477.l.4309.t.13",
+      "team_name": "Honolulu Guardians",
       "average_age": 27.36,
       "player_count": 22,
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
-    },
-    "477.l.4309.t.13": {
-      "team_key": "477.l.4309.t.13",
-      "team_name": "Honolulu Guardians",
-      "average_age": 27.17,
-      "player_count": 23,
-      "players_with_birth_date": 23,
-      "missing_birth_dates": 0,
-      "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.14": {
       "team_key": "477.l.4309.t.14",
@@ -5719,7 +5739,7 @@
       "players_with_birth_date": 20,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.15": {
       "team_key": "477.l.4309.t.15",
@@ -5729,7 +5749,7 @@
       "players_with_birth_date": 20,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.16": {
       "team_key": "477.l.4309.t.16",
@@ -5739,17 +5759,17 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.17": {
       "team_key": "477.l.4309.t.17",
       "team_name": "Victoria Cedars",
-      "average_age": 26.48,
+      "average_age": 26.57,
       "player_count": 21,
       "players_with_birth_date": 21,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.18": {
       "team_key": "477.l.4309.t.18",
@@ -5759,7 +5779,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.19": {
       "team_key": "477.l.4309.t.19",
@@ -5769,7 +5789,7 @@
       "players_with_birth_date": 21,
       "missing_birth_dates": 0,
       "coverage_percent": 100,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     },
     "477.l.4309.t.20": {
       "team_key": "477.l.4309.t.20",
@@ -5779,7 +5799,7 @@
       "players_with_birth_date": 22,
       "missing_birth_dates": 1,
       "coverage_percent": 95.7,
-      "calculated_at": "2026-12-08T10:00:15.402Z"
+      "calculated_at": "2026-12-09T10:00:14.863Z"
     }
   },
   "overrides": {},
@@ -5787,10 +5807,10 @@
     "yahoo_teams": 20,
     "parsed_roster_players": 521,
     "unique_yahoo_players": 521,
-    "players_in_database": 543,
-    "newly_checked_this_run": 11,
-    "newly_matched_this_run": 10,
-    "unresolved_this_run": 1,
+    "players_in_database": 545,
+    "newly_checked_this_run": 2,
+    "newly_matched_this_run": 2,
+    "unresolved_this_run": 0,
     "remaining_to_check": 0
   },
   "manual_birth_dates_added": 17
