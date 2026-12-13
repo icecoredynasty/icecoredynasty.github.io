@@ -119,6 +119,10 @@ footer:
       icon: fa-solid fa-chart-line
       url: /stats/
 
+    - label: Farm
+      icon: fa-solid fa-building-columns
+      url: /farm/
+
     - label: Contact
       icon: fas fa-envelope
       url: mailto:commissioner@icecoredynasty.com
