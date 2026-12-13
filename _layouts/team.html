@@ -490,16 +490,47 @@ layout: default
 
   <section class="team-section current-roster">
 
-    <div class="team-section__heading">
-      <span class="team-section__label">Current Yahoo Roster · {{ site.data.team_rosters.season }}</span>
-      <h2>Current Roster</h2>
-      <p class="team-section__note">
-        Live roster snapshot · {{ current_roster_team.player_count }} players ·
-        Updated {{ site.data.team_rosters.updated_at | date: "%b %d, %Y %H:%M UTC" }}
+    <div class="current-roster__heading">
+      <span class="current-roster__eyebrow">ICECORE DYNASTY · {{ site.data.team_rosters.season }}</span>
+      <h2>Franchise Roster</h2>
+      <p class="current-roster__updated">
+        Updated {{ site.data.team_rosters.updated_at | date: "%b %d, %Y · %H:%M UTC" }}
       </p>
     </div>
 
     <style>
+      .current-roster {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+      .current-roster__heading {
+        margin: 0 0 30px;
+      }
+      .current-roster__eyebrow {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--muted, #7b8490);
+        font-size: .72rem;
+        font-weight: 750;
+        letter-spacing: .16em;
+        line-height: 1.4;
+        text-transform: uppercase;
+      }
+      .current-roster__heading h2 {
+        margin: 0;
+        font-size: clamp(1.8rem, 3.2vw, 2.45rem);
+        font-weight: 800;
+        letter-spacing: -.045em;
+        line-height: 1.08;
+      }
+      .current-roster__updated {
+        margin: 9px 0 0;
+        color: var(--muted, #87909b);
+        font-size: .78rem;
+        font-weight: 500;
+        letter-spacing: .025em;
+      }
       .current-roster .team-roster-summary {
         grid-template-columns: repeat(4, minmax(0, 1fr));
       }
@@ -556,16 +587,22 @@ layout: default
         vertical-align: middle;
       }
       .current-roster__table-wrap {
+        display: block;
         width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
         overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
         margin: 12px 0 22px;
         border: 1px solid rgba(148, 163, 184, .22);
         border-radius: 12px;
       }
       .current-roster__table {
-        width: 100%;
-        min-width: 760px;
+        display: table;
+        width: 100% !important;
+        min-width: 100% !important;
         border-collapse: collapse;
+        table-layout: auto;
         font-size: .9rem;
       }
       .current-roster__table th,
@@ -612,15 +649,29 @@ layout: default
         opacity: .6;
       }
       @media (max-width: 640px) {
+        .current-roster__heading {
+          margin-bottom: 24px;
+        }
         .current-roster .team-roster-summary {
           grid-template-columns: repeat(2, minmax(0, 1fr));
         }
+        .current-roster__table-wrap {
+          overflow-x: auto;
+        }
         .current-roster__table {
+          width: 760px !important;
+          min-width: 760px !important;
           font-size: .82rem;
         }
         .current-roster__table th,
         .current-roster__table td {
           padding: 9px 10px;
+        }
+        .current-roster__group-heading h3 {
+          font-size: 1.02rem;
+        }
+        .current-roster__group-count {
+          font-size: .72rem;
         }
       }
     </style>
