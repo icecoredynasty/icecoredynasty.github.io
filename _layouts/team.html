@@ -600,6 +600,8 @@ layout: default
       .current-roster__draft {
         font-size: .8rem;
         opacity: .78;
+        border-left: 1px solid rgba(148, 163, 184, .28) !important;
+        padding-left: 16px !important;
       }
       .current-roster__muted {
         opacity: .55;
@@ -693,8 +695,8 @@ layout: default
               <thead>
                 <tr>
                   <th>Player</th><th>Pos</th><th class="num">Age</th><th>NHL</th>
-                  <th>Draft</th><th class="num">GP</th><th class="num">G</th>
-                  <th class="num">A</th><th class="num">P</th><th class="num">+/-</th>
+                  <th class="num">GP</th><th class="num">G</th><th class="num">A</th>
+                  <th class="num">P</th><th class="num">+/-</th><th class="current-roster__draft">Draft</th>
                 </tr>
               </thead>
               <tbody>
@@ -715,15 +717,10 @@ layout: default
                   {% if player_in_group and player.position != "G" %}
                     {% assign group_has_skaters = true %}
                     <tr>
-                      <td><span class="current-roster__name">{{ player.name | escape }}</span>{% if player.status and player.status != "" %}<span class="current-roster__sub">{{ player.status | escape }}</span>{% endif %}</td>
+                      <td><span class="current-roster__name">{{ player.name | escape }}</span></td>
                       <td>{{ player.position | default: "—" | escape }}</td>
                       <td class="num">{{ player.age | default: "—" }}</td>
                       <td>{{ player.nhl_team | default: "—" | escape }}</td>
-                      <td class="current-roster__draft">
-                        {% if player.draft_info and player.draft_info.overall_pick %}
-                          {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
-                        {% else %}—{% endif %}
-                      </td>
                       {% if player.career_stats_available == true %}
                         <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
                         <td class="num">{{ player.career_stats.goals | default: "—" }}</td>
@@ -733,6 +730,11 @@ layout: default
                       {% else %}
                         <td class="num current-roster__muted" colspan="5">No NHL career totals</td>
                       {% endif %}
+                      <td class="current-roster__draft">
+                        {% if player.draft_info and player.draft_info.overall_pick %}
+                          {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
+                        {% else %}—{% endif %}
+                      </td>
                     </tr>
                   {% endif %}
                 {% endfor %}
@@ -748,9 +750,9 @@ layout: default
             <table class="current-roster__table">
               <thead>
                 <tr>
-                  <th>Player</th><th class="num">Age</th><th>NHL</th><th>Draft</th>
+                  <th>Player</th><th class="num">Age</th><th>NHL</th>
                   <th class="num">GP</th><th class="num">W</th><th class="num">L</th>
-                  <th class="num">SV%</th><th class="num">GAA</th><th class="num">SO</th>
+                  <th class="num">SV%</th><th class="num">GAA</th><th class="num">SO</th><th class="current-roster__draft">Draft</th>
                 </tr>
               </thead>
               <tbody>
@@ -771,14 +773,9 @@ layout: default
                   {% if player_in_group and player.position == "G" %}
                     {% assign group_has_goalies = true %}
                     <tr>
-                      <td><span class="current-roster__name">{{ player.name | escape }}</span>{% if player.status and player.status != "" %}<span class="current-roster__sub">{{ player.status | escape }}</span>{% endif %}</td>
+                      <td><span class="current-roster__name">{{ player.name | escape }}</span></td>
                       <td class="num">{{ player.age | default: "—" }}</td>
                       <td>{{ player.nhl_team | default: "—" | escape }}</td>
-                      <td class="current-roster__draft">
-                        {% if player.draft_info and player.draft_info.overall_pick %}
-                          {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
-                        {% else %}—{% endif %}
-                      </td>
                       {% if player.career_stats_available == true %}
                         <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
                         <td class="num">{{ player.career_stats.wins | default: "—" }}</td>
@@ -789,11 +786,16 @@ layout: default
                       {% else %}
                         <td class="num current-roster__muted" colspan="6">No NHL career totals</td>
                       {% endif %}
+                      <td class="current-roster__draft">
+                        {% if player.draft_info and player.draft_info.overall_pick %}
+                          {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
+                        {% else %}—{% endif %}
+                      </td>
                     </tr>
                   {% endif %}
                 {% endfor %}
                 {% unless group_has_goalies %}
-                  <tr><td colspan="10" class="current-roster__empty">No goalies in this group.</td></tr>
+                  <tr><td colspan="10" class="current-roster__empty">{% if roster_group == "INJURED" %}No injured goalies.{% elsif roster_group == "NA" %}No NA goalies.{% else %}No active goalies.{% endif %}</td></tr>
                 {% endunless %}
               </tbody>
             </table>
