@@ -500,16 +500,71 @@ layout: default
     </div>
 
     <style>
+      .current-roster .team-roster-summary {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .current-roster__group {
+        margin-top: 30px;
+      }
+      .current-roster__group-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 30px 0 12px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid rgba(148, 163, 184, .24);
+      }
+      .current-roster__group-heading h3 {
+        margin: 0;
+        font-size: 1.15rem;
+        font-weight: 700;
+      }
+      .current-roster__group-count {
+        font-size: .78rem;
+        opacity: .58;
+        white-space: nowrap;
+      }
+      .current-roster__group--ir .current-roster__group-heading {
+        border-left: 3px solid #d69a45;
+        padding-left: 12px;
+      }
+      .current-roster__group--na .current-roster__group-heading {
+        border-left: 3px solid #6688c7;
+        padding-left: 12px;
+      }
+      .current-roster__group--ir .current-roster__group-heading h3::after {
+        content: "IR";
+        display: inline-block;
+        margin-left: 9px;
+        padding: 2px 7px;
+        border-radius: 999px;
+        background: rgba(214, 154, 69, .14);
+        color: #b77927;
+        font-size: .65rem;
+        vertical-align: middle;
+      }
+      .current-roster__group--na .current-roster__group-heading h3::after {
+        content: "NA";
+        display: inline-block;
+        margin-left: 9px;
+        padding: 2px 7px;
+        border-radius: 999px;
+        background: rgba(102, 136, 199, .14);
+        color: #5578b8;
+        font-size: .65rem;
+        vertical-align: middle;
+      }
       .current-roster__table-wrap {
         width: 100%;
         overflow-x: auto;
-        margin: 18px 0 28px;
+        margin: 12px 0 22px;
         border: 1px solid rgba(148, 163, 184, .22);
         border-radius: 12px;
       }
       .current-roster__table {
         width: 100%;
-        min-width: 650px;
+        min-width: 760px;
         border-collapse: collapse;
         font-size: .9rem;
       }
@@ -538,31 +593,26 @@ layout: default
       }
       .current-roster__sub {
         display: block;
-        margin-top: 2px;
+        margin-top: 3px;
         font-size: .72rem;
-        opacity: .58;
+        opacity: .65;
+      }
+      .current-roster__draft {
+        font-size: .8rem;
+        opacity: .78;
       }
       .current-roster__muted {
         opacity: .55;
       }
-      .current-roster__section-title {
-        margin: 24px 0 10px;
-        font-size: 1.05rem;
-        font-weight: 700;
-      }
-      .current-roster__pill {
-        display: inline-block;
-        padding: 2px 7px;
-        border-radius: 999px;
-        background: rgba(148, 163, 184, .15);
-        font-size: .7rem;
-        line-height: 1.5;
-      }
       .current-roster__empty {
-        padding: 18px;
-        opacity: .65;
+        padding: 18px !important;
+        text-align: center !important;
+        opacity: .6;
       }
       @media (max-width: 640px) {
+        .current-roster .team-roster-summary {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
         .current-roster__table {
           font-size: .82rem;
         }
@@ -575,11 +625,22 @@ layout: default
 
     {% assign skater_count = 0 %}
     {% assign goalie_count = 0 %}
+    {% assign ir_count = 0 %}
+    {% assign na_count = 0 %}
+    {% assign career_count = 0 %}
     {% for player in current_roster_team.players %}
       {% if player.position == "G" %}
         {% assign goalie_count = goalie_count | plus: 1 %}
       {% else %}
         {% assign skater_count = skater_count | plus: 1 %}
+      {% endif %}
+      {% if player.status == "IR" or player.status == "IR-LT" or player.status == "O" or player.status == "DTD" %}
+        {% assign ir_count = ir_count | plus: 1 %}
+      {% elsif player.status == "NA" %}
+        {% assign na_count = na_count | plus: 1 %}
+      {% endif %}
+      {% if player.career_stats_available == true %}
+        {% assign career_count = career_count | plus: 1 %}
       {% endif %}
     {% endfor %}
 
@@ -593,125 +654,153 @@ layout: default
         <strong>{{ goalie_count }}</strong>
       </div>
       <div>
-        <span>With NHL career stats</span>
-        <strong>
-          {% assign career_count = 0 %}
-          {% for player in current_roster_team.players %}
-            {% if player.career_stats_available == true %}
-              {% assign career_count = career_count | plus: 1 %}
-            {% endif %}
-          {% endfor %}
-          {{ career_count }}
-        </strong>
+        <span>Injured reserve</span>
+        <strong>{{ ir_count }}</strong>
+      </div>
+      <div>
+        <span>Farm · NA</span>
+        <strong>{{ na_count }}</strong>
       </div>
     </div>
 
-    <h3 class="current-roster__section-title">Forwards & Defense</h3>
+    {% assign roster_groups = "ACTIVE,INJURED,NA" | split: "," %}
+    {% for roster_group in roster_groups %}
+      {% assign group_count = 0 %}
+      {% for player in current_roster_team.players %}
+        {% assign player_is_injured = false %}
+        {% if player.status == "IR" or player.status == "IR-LT" or player.status == "O" or player.status == "DTD" %}
+          {% assign player_is_injured = true %}
+        {% endif %}
+        {% if roster_group == "ACTIVE" and player_is_injured == false and player.status != "NA" %}
+          {% assign group_count = group_count | plus: 1 %}
+        {% elsif roster_group == "INJURED" and player_is_injured %}
+          {% assign group_count = group_count | plus: 1 %}
+        {% elsif player.status == roster_group %}
+          {% assign group_count = group_count | plus: 1 %}
+        {% endif %}
+      {% endfor %}
 
-    <div class="current-roster__table-wrap">
-      <table class="current-roster__table">
-        <thead>
-          <tr>
-            <th>Player</th>
-            <th>Pos</th>
-            <th class="num">Age</th>
-            <th>NHL</th>
-            <th class="num">GP</th>
-            <th class="num">G</th>
-            <th class="num">A</th>
-            <th class="num">P</th>
-            <th class="num">+/-</th>
-          </tr>
-        </thead>
-        <tbody>
-          {% assign has_skaters = false %}
-          {% for player in current_roster_team.players %}
-            {% unless player.position == "G" %}
-              {% assign has_skaters = true %}
-              <tr>
-                <td>
-                  <span class="current-roster__name">{{ player.name | escape }}</span>
-                  {% if player.status and player.status != "" %}
-                    <span class="current-roster__sub"><span class="current-roster__pill">{{ player.status | escape }}</span></span>
+      {% if group_count > 0 %}
+        <div class="current-roster__group {% if roster_group == 'INJURED' %}current-roster__group--ir{% elsif roster_group == 'NA' %}current-roster__group--na{% endif %}">
+          <div class="current-roster__group-heading">
+            <h3>{% if roster_group == "ACTIVE" %}Active Roster{% elsif roster_group == "INJURED" %}Injured / Unavailable{% else %}Farm Prospects{% endif %}</h3>
+            <span class="current-roster__group-count">{{ group_count }} players</span>
+          </div>
+
+          <h4 class="current-roster__section-title">Forwards & Defense</h4>
+          <div class="current-roster__table-wrap">
+            <table class="current-roster__table">
+              <thead>
+                <tr>
+                  <th>Player</th><th>Pos</th><th class="num">Age</th><th>NHL</th>
+                  <th>Draft</th><th class="num">GP</th><th class="num">G</th>
+                  <th class="num">A</th><th class="num">P</th><th class="num">+/-</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% assign group_has_skaters = false %}
+                {% for player in current_roster_team.players %}
+                  {% assign player_in_group = false %}
+                  {% assign player_is_injured = false %}
+                  {% if player.status == "IR" or player.status == "IR-LT" or player.status == "O" or player.status == "DTD" %}
+                    {% assign player_is_injured = true %}
                   {% endif %}
-                </td>
-                <td>{{ player.position | default: "—" | escape }}</td>
-                <td class="num">{{ player.age | default: "—" }}</td>
-                <td>{{ player.nhl_team | default: "—" | escape }}</td>
-                {% if player.career_stats_available == true %}
-                  <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.goals | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.assists | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.points | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.plusMinus | default: "—" }}</td>
-                {% else %}
-                  <td class="num current-roster__muted" colspan="5">No NHL career totals</td>
-                {% endif %}
-              </tr>
-            {% endunless %}
-          {% endfor %}
-          {% unless has_skaters %}
-            <tr><td colspan="9" class="current-roster__empty">No skaters found.</td></tr>
-          {% endunless %}
-        </tbody>
-      </table>
-    </div>
-
-    <h3 class="current-roster__section-title">Goalies</h3>
-
-    <div class="current-roster__table-wrap">
-      <table class="current-roster__table">
-        <thead>
-          <tr>
-            <th>Player</th>
-            <th class="num">Age</th>
-            <th>NHL</th>
-            <th class="num">GP</th>
-            <th class="num">W</th>
-            <th class="num">L</th>
-            <th class="num">SV%</th>
-            <th class="num">GAA</th>
-            <th class="num">SO</th>
-          </tr>
-        </thead>
-        <tbody>
-          {% assign has_goalies = false %}
-          {% for player in current_roster_team.players %}
-            {% if player.position == "G" %}
-              {% assign has_goalies = true %}
-              <tr>
-                <td>
-                  <span class="current-roster__name">{{ player.name | escape }}</span>
-                  {% if player.status and player.status != "" %}
-                    <span class="current-roster__sub"><span class="current-roster__pill">{{ player.status | escape }}</span></span>
+                  {% if roster_group == "ACTIVE" and player_is_injured == false and player.status != "NA" %}
+                    {% assign player_in_group = true %}
+                  {% elsif roster_group == "INJURED" and player_is_injured %}
+                    {% assign player_in_group = true %}
+                  {% elsif player.status == roster_group %}
+                    {% assign player_in_group = true %}
                   {% endif %}
-                </td>
-                <td class="num">{{ player.age | default: "—" }}</td>
-                <td>{{ player.nhl_team | default: "—" | escape }}</td>
-                {% if player.career_stats_available == true %}
-                  <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.wins | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.losses | default: "—" }}</td>
-                  <td class="num">
-                    {% if player.career_stats.savePctg %}
-                      {% assign save_pct = player.career_stats.savePctg | times: 100 | round: 1 %}
-                      {{ save_pct }}%
-                    {% else %}—{% endif %}
-                  </td>
-                  <td class="num">{{ player.career_stats.goalsAgainstAvg | default: "—" }}</td>
-                  <td class="num">{{ player.career_stats.shutouts | default: "—" }}</td>
-                {% else %}
-                  <td class="num current-roster__muted" colspan="6">No NHL career totals</td>
-                {% endif %}
-              </tr>
-            {% endif %}
-          {% endfor %}
-          {% unless has_goalies %}
-            <tr><td colspan="9" class="current-roster__empty">No goalies found.</td></tr>
-          {% endunless %}
-        </tbody>
-      </table>
-    </div>
+                  {% if player_in_group and player.position != "G" %}
+                    {% assign group_has_skaters = true %}
+                    <tr>
+                      <td><span class="current-roster__name">{{ player.name | escape }}</span>{% if player.status and player.status != "" %}<span class="current-roster__sub">{{ player.status | escape }}</span>{% endif %}</td>
+                      <td>{{ player.position | default: "—" | escape }}</td>
+                      <td class="num">{{ player.age | default: "—" }}</td>
+                      <td>{{ player.nhl_team | default: "—" | escape }}</td>
+                      <td class="current-roster__draft">
+                        {% if player.draft_info and player.draft_info.overall_pick %}
+                          {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
+                        {% else %}—{% endif %}
+                      </td>
+                      {% if player.career_stats_available == true %}
+                        <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.goals | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.assists | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.points | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.plusMinus | default: "—" }}</td>
+                      {% else %}
+                        <td class="num current-roster__muted" colspan="5">No NHL career totals</td>
+                      {% endif %}
+                    </tr>
+                  {% endif %}
+                {% endfor %}
+                {% unless group_has_skaters %}
+                  <tr><td colspan="10" class="current-roster__empty">No skaters in this group.</td></tr>
+                {% endunless %}
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="current-roster__section-title">Goalies</h4>
+          <div class="current-roster__table-wrap">
+            <table class="current-roster__table">
+              <thead>
+                <tr>
+                  <th>Player</th><th class="num">Age</th><th>NHL</th><th>Draft</th>
+                  <th class="num">GP</th><th class="num">W</th><th class="num">L</th>
+                  <th class="num">SV%</th><th class="num">GAA</th><th class="num">SO</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% assign group_has_goalies = false %}
+                {% for player in current_roster_team.players %}
+                  {% assign player_in_group = false %}
+                  {% assign player_is_injured = false %}
+                  {% if player.status == "IR" or player.status == "IR-LT" or player.status == "O" or player.status == "DTD" %}
+                    {% assign player_is_injured = true %}
+                  {% endif %}
+                  {% if roster_group == "ACTIVE" and player_is_injured == false and player.status != "NA" %}
+                    {% assign player_in_group = true %}
+                  {% elsif roster_group == "INJURED" and player_is_injured %}
+                    {% assign player_in_group = true %}
+                  {% elsif player.status == roster_group %}
+                    {% assign player_in_group = true %}
+                  {% endif %}
+                  {% if player_in_group and player.position == "G" %}
+                    {% assign group_has_goalies = true %}
+                    <tr>
+                      <td><span class="current-roster__name">{{ player.name | escape }}</span>{% if player.status and player.status != "" %}<span class="current-roster__sub">{{ player.status | escape }}</span>{% endif %}</td>
+                      <td class="num">{{ player.age | default: "—" }}</td>
+                      <td>{{ player.nhl_team | default: "—" | escape }}</td>
+                      <td class="current-roster__draft">
+                        {% if player.draft_info and player.draft_info.overall_pick %}
+                          {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
+                        {% else %}—{% endif %}
+                      </td>
+                      {% if player.career_stats_available == true %}
+                        <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.wins | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.losses | default: "—" }}</td>
+                        <td class="num">{% if player.career_stats.savePctg %}{{ player.career_stats.savePctg | times: 100 | round: 1 }}%{% else %}—{% endif %}</td>
+                        <td class="num">{{ player.career_stats.goalsAgainstAvg | round: 2 | default: "—" }}</td>
+                        <td class="num">{{ player.career_stats.shutouts | default: "—" }}</td>
+                      {% else %}
+                        <td class="num current-roster__muted" colspan="6">No NHL career totals</td>
+                      {% endif %}
+                    </tr>
+                  {% endif %}
+                {% endfor %}
+                {% unless group_has_goalies %}
+                  <tr><td colspan="10" class="current-roster__empty">No goalies in this group.</td></tr>
+                {% endunless %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
 
   </section>
 
