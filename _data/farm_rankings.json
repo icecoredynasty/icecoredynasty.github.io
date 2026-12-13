@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "worker_version": "1.0",
+  "worker_version": "1.1",
   "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
-  "updated_at": "2026-12-13T14:20:37.599Z",
+  "updated_at": "2026-12-13T14:40:37.304Z",
   "trigger": "cron",
   "season": "2026-27",
   "season_code": 20262027,
@@ -14,9 +14,9 @@
     "current_season_stats": "All current-season season_totals rows with games_played > 0, across every league. Rows are preserved separately and never artificially summed.",
     "development_stats": "All current-season leagues other than NHL and AHL, including junior, college and European competitions present in player_age.json.",
     "goalie_stats": "Goalie wins, losses, overtime losses, shutouts, save percentage and goals-against average are shown when supplied by the source.",
-    "farm_rating": "Farm Rating v3: draft position 35%, current-season league-adjusted performance 35%, age 20%, global Yahoo ownership tier 10%. A player must have at least 3 of these 4 data components to receive a rating. Players below the threshold have farm_rating=null (displayed as a dash) and are excluded from player and team rankings. Team rating is the arithmetic mean of rated NA players only.",
+    "farm_rating": "Farm Rating v4: players must have current-season performance data and at least 3 of 4 components. Skaters: draft 35%, performance 35%, age 20%, global Yahoo ownership 10%. Goalies: draft 25%, performance 45%, age 20%, global Yahoo ownership 10%. Players without current-season performance receive no rating and are excluded from player and team rankings. Team rating is the arithmetic mean of rated NA players only; rated_player_count shows the number rated.",
     "yahoo_percent_owned": "Global Yahoo Fantasy ownership percentage from Yahoo player percent_owned resource; not ownership within the IceCore league. Missing values remain null and are not treated as 0%.",
-    "rating_model": "Draft: pick 1=100, pick 100 or later=0, linear between. Age: 100 - 7 points per year above age 18, clamped 0-100. Yahoo ownership: 0%=0, >0-1%=33, >1-2%=66, >2%=100. Skater performance: 70% league-adjusted points per game, 20% league-adjusted plus/minus per game, 10% games-played reliability (capped at 40 GP); available submetrics are renormalized within performance. Goalie performance remains based on save percentage, GAA and wins. League coefficients: NHL 1.00, AHL 0.85, NCAA/SHL/Liiga 0.75, HockeyAllsvenskan 0.70, OHL/WHL/QMJHL 0.65, USHL 0.55, other leagues 0.65."
+    "rating_model": "Draft: pick 1=100, pick 100 or later=0, linear between. Age: ages 18 and 19=100; from age 20 subtract 7 points per year, clamped 0-100. Yahoo ownership: 0%=0, >0-1%=33, >1-2%=66, >2%=100. Skater performance: 70% league-adjusted points-per-game score, 20% league-adjusted plus/minus-per-game score, 10% league-adjusted games-played reliability (capped at 40 GP); available submetrics are renormalized within performance. Goalie performance: 60% league-adjusted save-percentage score, 25% league-adjusted GAA score, 15% league-adjusted win-rate score; available submetrics are renormalized within performance. Skater weights: draft 35%, performance 35%, age 20%, ownership 10%. Goalie weights: draft 25%, performance 45%, age 20%, ownership 10%. No current-season performance means no rating. League coefficients are applied to each league performance score (not merely to both numerator and denominator): NHL 1.00, AHL 0.85, NCAA/SHL/Liiga 0.75, HockeyAllsvenskan 0.70, OHL/WHL/QMJHL 0.65, USHL 0.55, other leagues 0.65."
   },
   "stats": {
     "yahoo_teams": 20,
@@ -34,8 +34,8 @@
     "na_players_with_current_season_stats": 79,
     "na_players_with_draft_info": 79,
     "na_players_with_yahoo_percent_owned": 24,
-    "na_players_rated": 79,
-    "na_players_excluded_insufficient_data": 2,
+    "na_players_rated": 78,
+    "na_players_excluded_insufficient_data": 3,
     "minimum_rating_data_points": 3,
     "yahoo_ownership_diagnostics": {
       "requested_players": 81,
@@ -139,7 +139,7 @@
       "team_key": "477.l.4309.t.1",
       "team_name": "Cleveland Forge",
       "na_player_count": 5,
-      "farm_rating": 64,
+      "farm_rating": 62,
       "rated_player_count": 5,
       "players": [
         {
@@ -204,7 +204,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T11:00:39.829Z",
-          "farm_rating": 69,
+          "farm_rating": 68,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -253,7 +253,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T11:00:39.829Z",
-          "farm_rating": 67,
+          "farm_rating": 65,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -302,7 +302,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T08:40:40.459Z",
-          "farm_rating": 65,
+          "farm_rating": 63,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -325,7 +325,7 @@
             "overall_pick": 58
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 8,
             "wins": 3,
@@ -394,7 +394,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T10:40:39.967Z",
-          "farm_rating": 47,
+          "farm_rating": 46,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -443,7 +443,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T08:40:40.459Z",
-          "farm_rating": 71,
+          "farm_rating": 68,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -453,7 +453,7 @@
       "team_key": "477.l.4309.t.2",
       "team_name": "Key West Rumrunners",
       "na_player_count": 3,
-      "farm_rating": 62,
+      "farm_rating": 61,
       "rated_player_count": 3,
       "players": [
         {
@@ -475,7 +475,7 @@
             "overall_pick": 7
           },
           "yahoo_percent_owned": 2,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 2,
@@ -548,7 +548,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T12:00:39.936Z",
-          "farm_rating": 63,
+          "farm_rating": 64,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -597,7 +597,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T11:40:39.961Z",
-          "farm_rating": 63,
+          "farm_rating": 59,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -646,7 +646,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T12:00:39.936Z",
-          "farm_rating": 61,
+          "farm_rating": 59,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -656,7 +656,7 @@
       "team_key": "477.l.4309.t.3",
       "team_name": "Green Bay Alliance",
       "na_player_count": 2,
-      "farm_rating": 65,
+      "farm_rating": 63,
       "rated_player_count": 2,
       "players": [
         {
@@ -678,7 +678,7 @@
             "overall_pick": 16
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 1,
@@ -751,7 +751,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T12:40:40.908Z",
-          "farm_rating": 58,
+          "farm_rating": 59,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -800,7 +800,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T12:40:40.908Z",
-          "farm_rating": 72,
+          "farm_rating": 67,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -810,7 +810,7 @@
       "team_key": "477.l.4309.t.4",
       "team_name": "Hartford Arsenal",
       "na_player_count": 4,
-      "farm_rating": 56,
+      "farm_rating": 55,
       "rated_player_count": 3,
       "players": [
         {
@@ -858,7 +858,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T13:20:40.160Z",
-          "farm_rating": 65,
+          "farm_rating": 62,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -973,7 +973,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T13:20:40.160Z",
-          "farm_rating": 50,
+          "farm_rating": 49,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1008,7 +1008,7 @@
       "team_key": "477.l.4309.t.5",
       "team_name": "Roswell Greys",
       "na_player_count": 4,
-      "farm_rating": 59,
+      "farm_rating": 56,
       "rated_player_count": 4,
       "players": [
         {
@@ -1037,12 +1037,12 @@
             {
               "league": "NCAA",
               "team": "Univ. of Denver",
-              "games_played": 19,
+              "games_played": 20,
               "goals": 6,
-              "assists": 9,
-              "points": 15,
-              "plus_minus": 4,
-              "pim": 8,
+              "assists": 11,
+              "points": 17,
+              "plus_minus": 5,
+              "pim": 10,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -1055,8 +1055,8 @@
             "season": 20262027,
             "entries": []
           },
-          "data_updated_at": "2026-12-12T12:40:39.998Z",
-          "farm_rating": 34,
+          "data_updated_at": "2026-12-13T14:20:40.994Z",
+          "farm_rating": 33,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1135,7 +1135,7 @@
               }
             ]
           },
-          "data_updated_at": "2026-12-12T12:20:40.546Z",
+          "data_updated_at": "2026-12-13T14:20:40.994Z",
           "farm_rating": 62,
           "rating_data_points": 3,
           "rating_status": "rated"
@@ -1166,11 +1166,11 @@
             {
               "league": "WHL",
               "team": "Medicine Hat Tigers",
-              "games_played": 27,
-              "goals": 11,
-              "assists": 23,
-              "points": 34,
-              "plus_minus": 10,
+              "games_played": 28,
+              "goals": 12,
+              "assists": 24,
+              "points": 36,
+              "plus_minus": 14,
               "pim": 8,
               "wins": null,
               "losses": null,
@@ -1184,8 +1184,8 @@
             "season": 20262027,
             "entries": []
           },
-          "data_updated_at": "2026-12-12T12:20:40.546Z",
-          "farm_rating": 71,
+          "data_updated_at": "2026-12-13T14:20:40.994Z",
+          "farm_rating": 66,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1215,12 +1215,12 @@
             {
               "league": "WHL",
               "team": "Medicine Hat Tigers",
-              "games_played": 27,
-              "goals": 9,
-              "assists": 32,
-              "points": 41,
-              "plus_minus": 11,
-              "pim": 16,
+              "games_played": 28,
+              "goals": 10,
+              "assists": 34,
+              "points": 44,
+              "plus_minus": 15,
+              "pim": 18,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -1233,8 +1233,8 @@
             "season": 20262027,
             "entries": []
           },
-          "data_updated_at": "2026-12-12T12:20:40.546Z",
-          "farm_rating": 67,
+          "data_updated_at": "2026-12-13T14:20:40.994Z",
+          "farm_rating": 61,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -1292,7 +1292,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T09:40:39.964Z",
-          "farm_rating": 62,
+          "farm_rating": 61,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1358,7 +1358,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T13:20:40.478Z",
-          "farm_rating": 63,
+          "farm_rating": 64,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1381,7 +1381,7 @@
             "overall_pick": 6
           },
           "yahoo_percent_owned": 2,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -1473,7 +1473,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T13:20:40.478Z",
-          "farm_rating": 61,
+          "farm_rating": 60,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -1505,7 +1505,7 @@
             "overall_pick": 30
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 18,
             "goals": 3,
@@ -1601,7 +1601,7 @@
             "overall_pick": 9
           },
           "yahoo_percent_owned": 6,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 18,
@@ -1754,7 +1754,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T14:00:39.994Z",
-          "farm_rating": 24,
+          "farm_rating": 25,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1803,7 +1803,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T14:20:39.994Z",
-          "farm_rating": 42,
+          "farm_rating": 40,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -1813,7 +1813,7 @@
       "team_key": "477.l.4309.t.8",
       "team_name": "Richmond Union",
       "na_player_count": 5,
-      "farm_rating": 61,
+      "farm_rating": 58,
       "rated_player_count": 5,
       "players": [
         {
@@ -1861,7 +1861,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 54,
+          "farm_rating": 47,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -1884,7 +1884,7 @@
             "overall_pick": 20
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -1976,7 +1976,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 54,
+          "farm_rating": 52,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -2065,7 +2065,7 @@
             "overall_pick": 21
           },
           "yahoo_percent_owned": 3,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2091,7 +2091,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 78,
+          "farm_rating": 74,
           "rating_data_points": 4,
           "rating_status": "rated"
         }
@@ -2101,8 +2101,8 @@
       "team_key": "477.l.4309.t.9",
       "team_name": "New Orleans Soul",
       "na_player_count": 6,
-      "farm_rating": 69,
-      "rated_player_count": 6,
+      "farm_rating": 65,
+      "rated_player_count": 5,
       "players": [
         {
           "player_key": "477.p.33433",
@@ -2123,7 +2123,7 @@
             "overall_pick": 5
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "goals": 0,
@@ -2252,7 +2252,7 @@
             "overall_pick": 7
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2278,7 +2278,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:00:40.008Z",
-          "farm_rating": 68,
+          "farm_rating": 65,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -2301,7 +2301,7 @@
             "overall_pick": 8
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [],
@@ -2310,9 +2310,9 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:20:40.902Z",
-          "farm_rating": 84,
+          "farm_rating": null,
           "rating_data_points": 3,
-          "rating_status": "rated"
+          "rating_status": "insufficient_data"
         },
         {
           "player_key": "477.p.33422",
@@ -2376,7 +2376,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T16:00:40.008Z",
-          "farm_rating": 59,
+          "farm_rating": 60,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -2425,7 +2425,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:00:40.008Z",
-          "farm_rating": 70,
+          "farm_rating": 67,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -2435,7 +2435,7 @@
       "team_key": "477.l.4309.t.10",
       "team_name": "Houston Signals",
       "na_player_count": 4,
-      "farm_rating": 50,
+      "farm_rating": 49,
       "rated_player_count": 4,
       "players": [
         {
@@ -2532,7 +2532,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 67,
+          "farm_rating": 65,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -2628,7 +2628,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 39,
+          "farm_rating": 40,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -2677,7 +2677,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 67,
+          "farm_rating": 64,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -2687,7 +2687,7 @@
       "team_key": "477.l.4309.t.11",
       "team_name": "Amarillo Downburst",
       "na_player_count": 4,
-      "farm_rating": 59,
+      "farm_rating": 58,
       "rated_player_count": 4,
       "players": [
         {
@@ -2709,7 +2709,7 @@
             "overall_pick": 3
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2735,7 +2735,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T17:40:40.223Z",
-          "farm_rating": 71,
+          "farm_rating": 68,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -2920,7 +2920,7 @@
             "overall_pick": 9
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2946,7 +2946,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T17:40:40.223Z",
-          "farm_rating": 65,
+          "farm_rating": 63,
           "rating_data_points": 4,
           "rating_status": "rated"
         }
@@ -2956,7 +2956,7 @@
       "team_key": "477.l.4309.t.12",
       "team_name": "Halifax Privateers",
       "na_player_count": 4,
-      "farm_rating": 58,
+      "farm_rating": 57,
       "rated_player_count": 4,
       "players": [
         {
@@ -2978,7 +2978,7 @@
             "overall_pick": 34
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3004,7 +3004,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T18:20:40.675Z",
-          "farm_rating": 58,
+          "farm_rating": 56,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -3027,7 +3027,7 @@
             "overall_pick": 17
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 75,
             "goals": 7,
@@ -3123,7 +3123,7 @@
             "overall_pick": 27
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 16,
@@ -3196,7 +3196,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T18:20:40.675Z",
-          "farm_rating": 52,
+          "farm_rating": 53,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -3272,7 +3272,7 @@
       "team_key": "477.l.4309.t.13",
       "team_name": "Honolulu Guardians",
       "na_player_count": 5,
-      "farm_rating": 64,
+      "farm_rating": 62,
       "rated_player_count": 5,
       "players": [
         {
@@ -3352,7 +3352,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 72,
+          "farm_rating": 68,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -3401,7 +3401,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 67,
+          "farm_rating": 66,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -3530,7 +3530,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 48,
+          "farm_rating": 47,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -3579,7 +3579,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:00:40.437Z",
-          "farm_rating": 72,
+          "farm_rating": 68,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -3589,7 +3589,7 @@
       "team_key": "477.l.4309.t.14",
       "team_name": "Charlotte Amalie Corsairs",
       "na_player_count": 2,
-      "farm_rating": 67,
+      "farm_rating": 62,
       "rated_player_count": 2,
       "players": [
         {
@@ -3637,7 +3637,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T20:00:40.015Z",
-          "farm_rating": 66,
+          "farm_rating": 59,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -3686,7 +3686,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T20:00:40.015Z",
-          "farm_rating": 67,
+          "farm_rating": 65,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -3718,7 +3718,7 @@
             "overall_pick": 4
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3827,7 +3827,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T20:40:40.662Z",
-          "farm_rating": 54,
+          "farm_rating": 53,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -3837,7 +3837,7 @@
       "team_key": "477.l.4309.t.16",
       "team_name": "Memphis Riffs",
       "na_player_count": 5,
-      "farm_rating": 32,
+      "farm_rating": 33,
       "rated_player_count": 4,
       "players": [
         {
@@ -3932,7 +3932,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T01:00:40.657Z",
-          "farm_rating": 23,
+          "farm_rating": 24,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -3955,7 +3955,7 @@
             "overall_pick": 106
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "wins": 0,
@@ -4008,7 +4008,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T21:40:40.924Z",
-          "farm_rating": 30,
+          "farm_rating": 33,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4088,7 +4088,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T21:20:40.058Z",
-          "farm_rating": 23,
+          "farm_rating": 24,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -4137,7 +4137,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T21:20:40.058Z",
-          "farm_rating": 52,
+          "farm_rating": 49,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -4220,7 +4220,7 @@
       "team_key": "477.l.4309.t.17",
       "team_name": "Victoria Cedars",
       "na_player_count": 5,
-      "farm_rating": 57,
+      "farm_rating": 56,
       "rated_player_count": 5,
       "players": [
         {
@@ -4242,7 +4242,7 @@
             "overall_pick": 6
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4268,7 +4268,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 66,
+          "farm_rating": 64,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4334,7 +4334,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 62,
+          "farm_rating": 61,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -4357,7 +4357,7 @@
             "overall_pick": 10
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 100,
             "goals": 18,
@@ -4430,7 +4430,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 60,
+          "farm_rating": 61,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4453,7 +4453,7 @@
             "overall_pick": 4
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4479,7 +4479,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 71,
+          "farm_rating": 68,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4575,7 +4575,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 26,
+          "farm_rating": 27,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -4585,7 +4585,7 @@
       "team_key": "477.l.4309.t.18",
       "team_name": "Salem Ravens",
       "na_player_count": 4,
-      "farm_rating": 66,
+      "farm_rating": 63,
       "rated_player_count": 4,
       "players": [
         {
@@ -4607,7 +4607,7 @@
             "overall_pick": 15
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 4,
             "goals": 0,
@@ -4662,7 +4662,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T23:20:40.758Z",
-          "farm_rating": 66,
+          "farm_rating": 63,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4685,7 +4685,7 @@
             "overall_pick": 10
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": {
             "gamesPlayed": 23,
             "goals": 3,
@@ -4758,7 +4758,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T23:00:40.698Z",
-          "farm_rating": 59,
+          "farm_rating": 61,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4823,7 +4823,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T23:20:40.758Z",
-          "farm_rating": 63,
+          "farm_rating": 61,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -4872,7 +4872,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T23:00:40.698Z",
-          "farm_rating": 74,
+          "farm_rating": 66,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -4882,7 +4882,7 @@
       "team_key": "477.l.4309.t.19",
       "team_name": "Quebec City Citadels",
       "na_player_count": 4,
-      "farm_rating": 63,
+      "farm_rating": 57,
       "rated_player_count": 4,
       "players": [
         {
@@ -4904,7 +4904,7 @@
             "overall_pick": 30
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T14:20:37.599Z",
+          "yahoo_percent_owned_updated_at": "2026-12-13T14:40:37.304Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4930,7 +4930,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 72,
+          "farm_rating": 66,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4979,7 +4979,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 60,
+          "farm_rating": 55,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -5028,7 +5028,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 55,
+          "farm_rating": 49,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -5093,7 +5093,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 66,
+          "farm_rating": 57,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -5103,7 +5103,7 @@
       "team_key": "477.l.4309.t.20",
       "team_name": "Saskatoon Prairie Drifters",
       "na_player_count": 5,
-      "farm_rating": 61,
+      "farm_rating": 59,
       "rated_player_count": 5,
       "players": [
         {
@@ -5151,7 +5151,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 69,
+          "farm_rating": 65,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -5200,7 +5200,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 64,
+          "farm_rating": 62,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -5249,7 +5249,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 64,
+          "farm_rating": 62,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
@@ -5314,7 +5314,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 58,
+          "farm_rating": 56,
           "rating_data_points": 3,
           "rating_status": "rated"
         },
