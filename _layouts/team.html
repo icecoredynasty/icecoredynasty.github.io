@@ -479,6 +479,252 @@ layout: default
   {% assign keeper_config = site.data.keepers %}
   {% assign keeper_team = keeper_config.teams[page.slug] %}
 
+  {% assign current_roster_display = keeper_config.current_roster_display %}
+  {% assign current_roster_team = site.data.team_rosters.teams[page.slug] %}
+
+  {% if current_roster_display == true and current_roster_team %}
+
+  <!-- =====================================================
+       CURRENT YAHOO ROSTER
+       ===================================================== -->
+
+  <section class="team-section current-roster">
+
+    <div class="team-section__heading">
+      <span class="team-section__label">Current Yahoo Roster · {{ site.data.team_rosters.season }}</span>
+      <h2>Current Roster</h2>
+      <p class="team-section__note">
+        Live roster snapshot · {{ current_roster_team.player_count }} players ·
+        Updated {{ site.data.team_rosters.updated_at | date: "%b %d, %Y %H:%M UTC" }}
+      </p>
+    </div>
+
+    <style>
+      .current-roster__table-wrap {
+        width: 100%;
+        overflow-x: auto;
+        margin: 18px 0 28px;
+        border: 1px solid rgba(148, 163, 184, .22);
+        border-radius: 12px;
+      }
+      .current-roster__table {
+        width: 100%;
+        min-width: 650px;
+        border-collapse: collapse;
+        font-size: .9rem;
+      }
+      .current-roster__table th,
+      .current-roster__table td {
+        padding: 10px 12px;
+        text-align: left;
+        border-bottom: 1px solid rgba(148, 163, 184, .15);
+        white-space: nowrap;
+      }
+      .current-roster__table th {
+        font-size: .72rem;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        opacity: .7;
+      }
+      .current-roster__table tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      .current-roster__table .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      .current-roster__name {
+        font-weight: 650;
+      }
+      .current-roster__sub {
+        display: block;
+        margin-top: 2px;
+        font-size: .72rem;
+        opacity: .58;
+      }
+      .current-roster__muted {
+        opacity: .55;
+      }
+      .current-roster__section-title {
+        margin: 24px 0 10px;
+        font-size: 1.05rem;
+        font-weight: 700;
+      }
+      .current-roster__pill {
+        display: inline-block;
+        padding: 2px 7px;
+        border-radius: 999px;
+        background: rgba(148, 163, 184, .15);
+        font-size: .7rem;
+        line-height: 1.5;
+      }
+      .current-roster__empty {
+        padding: 18px;
+        opacity: .65;
+      }
+      @media (max-width: 640px) {
+        .current-roster__table {
+          font-size: .82rem;
+        }
+        .current-roster__table th,
+        .current-roster__table td {
+          padding: 9px 10px;
+        }
+      }
+    </style>
+
+    {% assign skater_count = 0 %}
+    {% assign goalie_count = 0 %}
+    {% for player in current_roster_team.players %}
+      {% if player.position == "G" %}
+        {% assign goalie_count = goalie_count | plus: 1 %}
+      {% else %}
+        {% assign skater_count = skater_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+
+    <div class="team-roster-summary">
+      <div>
+        <span>Skaters</span>
+        <strong>{{ skater_count }}</strong>
+      </div>
+      <div>
+        <span>Goalies</span>
+        <strong>{{ goalie_count }}</strong>
+      </div>
+      <div>
+        <span>With NHL career stats</span>
+        <strong>
+          {% assign career_count = 0 %}
+          {% for player in current_roster_team.players %}
+            {% if player.career_stats_available == true %}
+              {% assign career_count = career_count | plus: 1 %}
+            {% endif %}
+          {% endfor %}
+          {{ career_count }}
+        </strong>
+      </div>
+    </div>
+
+    <h3 class="current-roster__section-title">Forwards & Defense</h3>
+
+    <div class="current-roster__table-wrap">
+      <table class="current-roster__table">
+        <thead>
+          <tr>
+            <th>Player</th>
+            <th>Pos</th>
+            <th class="num">Age</th>
+            <th>NHL</th>
+            <th class="num">GP</th>
+            <th class="num">G</th>
+            <th class="num">A</th>
+            <th class="num">P</th>
+            <th class="num">+/-</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% assign has_skaters = false %}
+          {% for player in current_roster_team.players %}
+            {% unless player.position == "G" %}
+              {% assign has_skaters = true %}
+              <tr>
+                <td>
+                  <span class="current-roster__name">{{ player.name | escape }}</span>
+                  {% if player.status and player.status != "" %}
+                    <span class="current-roster__sub"><span class="current-roster__pill">{{ player.status | escape }}</span></span>
+                  {% endif %}
+                </td>
+                <td>{{ player.position | default: "—" | escape }}</td>
+                <td class="num">{{ player.age | default: "—" }}</td>
+                <td>{{ player.nhl_team | default: "—" | escape }}</td>
+                {% if player.career_stats_available == true %}
+                  <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.goals | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.assists | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.points | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.plusMinus | default: "—" }}</td>
+                {% else %}
+                  <td class="num current-roster__muted" colspan="5">No NHL career totals</td>
+                {% endif %}
+              </tr>
+            {% endunless %}
+          {% endfor %}
+          {% unless has_skaters %}
+            <tr><td colspan="9" class="current-roster__empty">No skaters found.</td></tr>
+          {% endunless %}
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="current-roster__section-title">Goalies</h3>
+
+    <div class="current-roster__table-wrap">
+      <table class="current-roster__table">
+        <thead>
+          <tr>
+            <th>Player</th>
+            <th class="num">Age</th>
+            <th>NHL</th>
+            <th class="num">GP</th>
+            <th class="num">W</th>
+            <th class="num">L</th>
+            <th class="num">SV%</th>
+            <th class="num">GAA</th>
+            <th class="num">SO</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% assign has_goalies = false %}
+          {% for player in current_roster_team.players %}
+            {% if player.position == "G" %}
+              {% assign has_goalies = true %}
+              <tr>
+                <td>
+                  <span class="current-roster__name">{{ player.name | escape }}</span>
+                  {% if player.status and player.status != "" %}
+                    <span class="current-roster__sub"><span class="current-roster__pill">{{ player.status | escape }}</span></span>
+                  {% endif %}
+                </td>
+                <td class="num">{{ player.age | default: "—" }}</td>
+                <td>{{ player.nhl_team | default: "—" | escape }}</td>
+                {% if player.career_stats_available == true %}
+                  <td class="num">{{ player.career_stats.gamesPlayed | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.wins | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.losses | default: "—" }}</td>
+                  <td class="num">
+                    {% if player.career_stats.savePctg %}
+                      {% assign save_pct = player.career_stats.savePctg | times: 100 | round: 1 %}
+                      {{ save_pct }}%
+                    {% else %}—{% endif %}
+                  </td>
+                  <td class="num">{{ player.career_stats.goalsAgainstAvg | default: "—" }}</td>
+                  <td class="num">{{ player.career_stats.shutouts | default: "—" }}</td>
+                {% else %}
+                  <td class="num current-roster__muted" colspan="6">No NHL career totals</td>
+                {% endif %}
+              </tr>
+            {% endif %}
+          {% endfor %}
+          {% unless has_goalies %}
+            <tr><td colspan="9" class="current-roster__empty">No goalies found.</td></tr>
+          {% endunless %}
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+  {% elsif current_roster_display == true %}
+    <section class="team-section current-roster">
+      <div class="team-section__heading">
+        <span class="team-section__label">Current Yahoo Roster</span>
+        <h2>Current Roster</h2>
+      </div>
+      <p class="team-section__note">Roster data for this team is not available yet.</p>
+    </section>
+  {% endif %}
+
   {% if keeper_config.display == true and keeper_team %}
 
   <!-- =====================================================
