@@ -1,1 +1,2946 @@
-
+{
+  "version": 1,
+  "worker_version": "0.1",
+  "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
+  "updated_at": "2026-12-13T10:27:50.079Z",
+  "season": "2026-27",
+  "season_code": 20262027,
+  "notes": {
+    "scope": "Only players whose Yahoo roster status is NA are included.",
+    "nhl_career": "Career NHL regular-season totals from player_age.json.",
+    "ahl_current_season": "Current-season AHL rows from player_age.json season_totals; entries are preserved separately and not summed to avoid double-counting split/team totals."
+  },
+  "stats": {
+    "yahoo_teams": 20,
+    "yahoo_roster_players": 521,
+    "na_players": 81,
+    "unique_na_players": 81,
+    "duplicate_na_player_keys": 0,
+    "na_players_matched_to_database": 81,
+    "na_players_not_in_database": 0,
+    "na_players_with_age": 81,
+    "na_players_with_nhl_career_stats": 21,
+    "na_players_with_current_ahl_stats": 32,
+    "na_players_with_draft_info": 79
+  },
+  "teams": {
+    "cleveland-forge": {
+      "team_key": "477.l.4309.t.1",
+      "team_name": "Cleveland Forge",
+      "na_player_count": 5,
+      "players": [
+        {
+          "player_key": "477.p.33419",
+          "name": "Carter Bear",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-11-04",
+          "nhl_player_id": 8485362,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "DET",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 13,
+            "overall_pick": 13
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Grand Rapids Griffins",
+                "games_played": 26,
+                "goals": 8,
+                "assists": 16,
+                "points": 24,
+                "plus_minus": 7,
+                "pim": 18
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T09:20:40.113Z"
+        },
+        {
+          "player_key": "477.p.33458",
+          "name": "Cole Reschny",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-04-06",
+          "nhl_player_id": 8485371,
+          "nhl_team": "CGY",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "CGY",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 18,
+            "overall_pick": 18
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T09:20:40.113Z"
+        },
+        {
+          "player_key": "477.p.33820",
+          "name": "Ethan Belchetz",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-03-30",
+          "nhl_player_id": 8486022,
+          "nhl_team": "UTA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "UTA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 17,
+            "overall_pick": 17
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T08:40:40.459Z"
+        },
+        {
+          "player_key": "477.p.31771",
+          "name": "Nikke Kokko",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 22,
+          "birth_date": "2004-03-14",
+          "nhl_player_id": 8483668,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2022,
+            "team": "SEA",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 26,
+            "overall_pick": 58
+          },
+          "nhl_career": {
+            "gamesPlayed": 7,
+            "wins": 3,
+            "losses": 2,
+            "shutouts": 0,
+            "goalsAgainst": 22,
+            "goalsAgainstAvg": 3.479177,
+            "savePctg": 0.882979,
+            "shotsAgainst": 188,
+            "timeOnIce": "379:24"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Coachella Valley Firebirds",
+                "games_played": 12,
+                "goals": null,
+                "assists": null,
+                "points": null,
+                "plus_minus": null,
+                "pim": null
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-10T03:24:42.096Z"
+        },
+        {
+          "player_key": "477.p.33834",
+          "name": "Wyatt Cullen",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-09-08",
+          "nhl_player_id": 8486032,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "NSH",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 10,
+            "overall_pick": 10
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T08:40:40.459Z"
+        }
+      ]
+    },
+    "key-west-rumrunners": {
+      "team_key": "477.l.4309.t.2",
+      "team_name": "Key West Rumrunners",
+      "na_player_count": 3,
+      "players": [
+        {
+          "player_key": "477.p.32768",
+          "name": "Carter Yakemchuk",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-09-29",
+          "nhl_player_id": 8484759,
+          "nhl_team": "OTT",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "OTT",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 7,
+            "overall_pick": 7
+          },
+          "nhl_career": {
+            "gamesPlayed": 20,
+            "goals": 2,
+            "assists": 3,
+            "points": 5,
+            "plusMinus": -6,
+            "pim": 8,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 3,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 28,
+            "shootingPctg": 0.07139999999999999,
+            "avgToi": "16:55"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Belleville Senators",
+                "games_played": 6,
+                "goals": 1,
+                "assists": 7,
+                "points": 8,
+                "plus_minus": -5,
+                "pim": 12
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T10:00:42.069Z"
+        },
+        {
+          "player_key": "477.p.33857",
+          "name": "Jaxon Cover",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-02-13",
+          "nhl_player_id": 8486031,
+          "nhl_team": "OTT",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "OTT",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 32,
+            "overall_pick": 32
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T10:00:42.069Z"
+        },
+        {
+          "player_key": "477.p.33833",
+          "name": "Xavier Villeneuve",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-09-29",
+          "nhl_player_id": 8486113,
+          "nhl_team": "CHI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "CHI",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 2,
+            "overall_pick": 34
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T10:00:42.069Z"
+        }
+      ]
+    },
+    "green-bay-alliance": {
+      "team_key": "477.l.4309.t.3",
+      "team_name": "Green Bay Alliance",
+      "na_player_count": 2,
+      "players": [
+        {
+          "player_key": "477.p.32792",
+          "name": "Adam Jiricek",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-06-28",
+          "nhl_player_id": 8484790,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "STL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 16,
+            "overall_pick": 16
+          },
+          "nhl_career": {
+            "gamesPlayed": 20,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
+            "plusMinus": 2,
+            "pim": 14,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 23,
+            "shootingPctg": 0.0434,
+            "avgToi": "15:20"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Springfield Thunderbirds",
+                "games_played": 7,
+                "goals": 0,
+                "assists": 5,
+                "points": 5,
+                "plus_minus": -3,
+                "pim": 8
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T11:00:43.304Z"
+        },
+        {
+          "player_key": "477.p.33831",
+          "name": "Maddox Dagenais",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-03-27",
+          "nhl_player_id": 8486033,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "STL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 16,
+            "overall_pick": 16
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T11:00:43.304Z"
+        }
+      ]
+    },
+    "hartford-arsenal": {
+      "team_key": "477.l.4309.t.4",
+      "team_name": "Hartford Arsenal",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.33821",
+          "name": "JP Hurlbert",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-04-11",
+          "nhl_player_id": 8486049,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "DET",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 23,
+            "overall_pick": 23
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T11:40:41.024Z"
+        },
+        {
+          "player_key": "477.p.32890",
+          "name": "Julius Miettinen",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-01-20",
+          "nhl_player_id": 8484773,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "SEA",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 8,
+            "overall_pick": 40
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Coachella Valley Firebirds",
+                "games_played": 25,
+                "goals": 4,
+                "assists": 7,
+                "points": 11,
+                "plus_minus": 6,
+                "pim": 6
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T11:40:41.024Z"
+        },
+        {
+          "player_key": "477.p.32899",
+          "name": "Max Plante",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-02-20",
+          "nhl_player_id": 8484870,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "DET",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 15,
+            "overall_pick": 47
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T11:40:41.024Z"
+        },
+        {
+          "player_key": "477.p.32888",
+          "name": "William Zellers",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-04-04",
+          "nhl_player_id": null,
+          "nhl_team": null,
+          "match_status": "manual_birth_date",
+          "draft_info": null,
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T09:00:41.024Z"
+        }
+      ]
+    },
+    "roswell-greys": {
+      "team_key": "477.l.4309.t.5",
+      "team_name": "Roswell Greys",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.32940",
+          "name": "Jack Pridham",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-10-08",
+          "nhl_player_id": 8484868,
+          "nhl_team": "TBL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "CHI",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 27,
+            "overall_pick": 92
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T12:40:39.998Z"
+        },
+        {
+          "player_key": "477.p.9285",
+          "name": "Joakim Kemell",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 22,
+          "birth_date": "2004-04-27",
+          "nhl_player_id": 8483465,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2022,
+            "team": "NSH",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 17,
+            "overall_pick": 17
+          },
+          "nhl_career": {
+            "gamesPlayed": 18,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
+            "plusMinus": 2,
+            "pim": 0,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 20,
+            "shootingPctg": 0.05,
+            "avgToi": "10:24"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Milwaukee Admirals",
+                "games_played": 26,
+                "goals": 8,
+                "assists": 11,
+                "points": 19,
+                "plus_minus": 4,
+                "pim": 37
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T12:20:40.546Z"
+        },
+        {
+          "player_key": "477.p.33838",
+          "name": "Liam Ruck",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-02-21",
+          "nhl_player_id": 8486091,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "PIT",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 22,
+            "overall_pick": 22
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T12:20:40.546Z"
+        },
+        {
+          "player_key": "477.p.33842",
+          "name": "Markus Ruck",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-02-21",
+          "nhl_player_id": 8486092,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "PIT",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 7,
+            "overall_pick": 39
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T12:20:40.546Z"
+        }
+      ]
+    },
+    "omaha-bison": {
+      "team_key": "477.l.4309.t.6",
+      "team_name": "Omaha Bison",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.33460",
+          "name": "Cameron Reid",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-04-08",
+          "nhl_player_id": 8485372,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "NSH",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 21,
+            "overall_pick": 21
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T09:40:39.964Z"
+        },
+        {
+          "player_key": "477.p.33417",
+          "name": "Radim Mrtka",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-06-09",
+          "nhl_player_id": 8485404,
+          "nhl_team": "BUF",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "BUF",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 9,
+            "overall_pick": 9
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Rochester Americans",
+                "games_played": 23,
+                "goals": 1,
+                "assists": 2,
+                "points": 3,
+                "plus_minus": -1,
+                "pim": 10
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T13:20:40.478Z"
+        },
+        {
+          "player_key": "477.p.32772",
+          "name": "Tij Iginla",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-08-04",
+          "nhl_player_id": 8484795,
+          "nhl_team": "UTA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "UTA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 6,
+            "overall_pick": 6
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Tucson Roadrunners",
+                "games_played": 25,
+                "goals": 3,
+                "assists": 8,
+                "points": 11,
+                "plus_minus": -2,
+                "pim": 10
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T13:20:40.478Z"
+        },
+        {
+          "player_key": "477.p.33846",
+          "name": "Tommy Bleyl",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-12-01",
+          "nhl_player_id": 8486026,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "NSH",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 31,
+            "overall_pick": 31
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T13:20:40.478Z"
+        }
+      ]
+    },
+    "cincinnati-rivermen": {
+      "team_key": "477.l.4309.t.7",
+      "team_name": "Cincinnati Rivermen",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.30570",
+          "name": "Bradly Nadeau",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-05-05",
+          "nhl_player_id": 8484203,
+          "nhl_team": "CAR",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "CAR",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 30,
+            "overall_pick": 30
+          },
+          "nhl_career": {
+            "gamesPlayed": 18,
+            "goals": 3,
+            "assists": 3,
+            "points": 6,
+            "plusMinus": -3,
+            "pim": 2,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 2,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 26,
+            "shootingPctg": 0.1153,
+            "avgToi": "13:20"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Chicago Wolves",
+                "games_played": 22,
+                "goals": 11,
+                "assists": 14,
+                "points": 25,
+                "plus_minus": -4,
+                "pim": 21
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T14:00:39.994Z"
+        },
+        {
+          "player_key": "477.p.9277",
+          "name": "Matt Savoie",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 22,
+          "birth_date": "2004-01-01",
+          "nhl_player_id": 8483512,
+          "nhl_team": "EDM",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2022,
+            "team": "BUF",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 9,
+            "overall_pick": 9
+          },
+          "nhl_career": {
+            "gamesPlayed": 87,
+            "goals": 18,
+            "assists": 20,
+            "points": 38,
+            "plusMinus": 2,
+            "pim": 24,
+            "powerPlayGoals": 5,
+            "powerPlayPoints": 7,
+            "shorthandedGoals": 2,
+            "gameWinningGoals": 5,
+            "shots": 144,
+            "shootingPctg": 0.125,
+            "avgToi": "14:33"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Bakersfield Condors",
+                "games_played": 3,
+                "goals": 1,
+                "assists": 0,
+                "points": 1,
+                "plus_minus": 1,
+                "pim": 2
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T14:00:39.994Z"
+        },
+        {
+          "player_key": "477.p.30172",
+          "name": "Ryan Ufko",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 23,
+          "birth_date": "2003-05-07",
+          "nhl_player_id": 8482715,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2021,
+            "team": "NSH",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 19,
+            "overall_pick": 115
+          },
+          "nhl_career": {
+            "gamesPlayed": 20,
+            "goals": 2,
+            "assists": 9,
+            "points": 11,
+            "plusMinus": -1,
+            "pim": 6,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 2,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 12,
+            "shootingPctg": 0.1666,
+            "avgToi": "14:03"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Milwaukee Admirals",
+                "games_played": 26,
+                "goals": 3,
+                "assists": 10,
+                "points": 13,
+                "plus_minus": -2,
+                "pim": 12
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T14:00:39.994Z"
+        },
+        {
+          "player_key": "477.p.33994",
+          "name": "Yegor Rybkin",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-12-03",
+          "nhl_player_id": 8486238,
+          "nhl_team": "LAK",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "LAK",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 25,
+            "overall_pick": 89
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T14:20:39.994Z"
+        }
+      ]
+    },
+    "richmond-union": {
+      "team_key": "477.l.4309.t.8",
+      "team_name": "Richmond Union",
+      "na_player_count": 5,
+      "players": [
+        {
+          "player_key": "477.p.33887",
+          "name": "Beckett Hamilton",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-03-28",
+          "nhl_player_id": 8486044,
+          "nhl_team": "COL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "COL",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 10,
+            "overall_pick": 74
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T15:00:40.894Z"
+        },
+        {
+          "player_key": "477.p.32769",
+          "name": "Cole Eiserman",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-08-29",
+          "nhl_player_id": 8484807,
+          "nhl_team": "NYI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "NYI",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 20,
+            "overall_pick": 20
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Hamilton Hammers",
+                "games_played": 10,
+                "goals": 2,
+                "assists": 4,
+                "points": 6,
+                "plus_minus": -9,
+                "pim": 6
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T15:00:40.894Z"
+        },
+        {
+          "player_key": "477.p.32884",
+          "name": "Jack Berglund",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-04-10",
+          "nhl_player_id": 8484837,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "PHI",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 19,
+            "overall_pick": 51
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T15:00:40.894Z"
+        },
+        {
+          "player_key": "477.p.33449",
+          "name": "Justin Carbonneau",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-11-25",
+          "nhl_player_id": 8485382,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "STL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 19,
+            "overall_pick": 19
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Springfield Thunderbirds",
+                "games_played": 24,
+                "goals": 8,
+                "assists": 8,
+                "points": 16,
+                "plus_minus": -6,
+                "pim": 14
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T15:00:40.894Z"
+        },
+        {
+          "player_key": "477.p.32777",
+          "name": "Michael Hage",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-04-14",
+          "nhl_player_id": 8484799,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "MTL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 21,
+            "overall_pick": 21
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T15:00:40.894Z"
+        }
+      ]
+    },
+    "new-orleans-soul": {
+      "team_key": "477.l.4309.t.9",
+      "team_name": "New Orleans Soul",
+      "na_player_count": 6,
+      "players": [
+        {
+          "player_key": "477.p.33433",
+          "name": "Brady Martin",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-03-16",
+          "nhl_player_id": 8485405,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "NSH",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 5,
+            "overall_pick": 5
+          },
+          "nhl_career": {
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 0,
+            "pim": 0,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 2,
+            "shootingPctg": 0,
+            "avgToi": "11:25"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Milwaukee Admirals",
+                "games_played": 8,
+                "goals": 3,
+                "assists": 1,
+                "points": 4,
+                "plus_minus": 4,
+                "pim": 4
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T15:40:40.661Z"
+        },
+        {
+          "player_key": "477.p.32767",
+          "name": "Cayden Lindstrom",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-02-03",
+          "nhl_player_id": 8484780,
+          "nhl_team": "CBJ",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 4,
+            "overall_pick": 4
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T15:40:40.661Z"
+        },
+        {
+          "player_key": "477.p.33814",
+          "name": "Chase Reid",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2007-12-30",
+          "nhl_player_id": 8486087,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "SEA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 7,
+            "overall_pick": 7
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T16:00:40.008Z"
+        },
+        {
+          "player_key": "477.p.33421",
+          "name": "Jake O'Brien",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-06-16",
+          "nhl_player_id": 8485383,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "SEA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 8,
+            "overall_pick": 8
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T15:20:40.902Z"
+        },
+        {
+          "player_key": "477.p.33422",
+          "name": "Kashawn Aitcheson",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-09-21",
+          "nhl_player_id": 8485352,
+          "nhl_team": "NYI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "NYI",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 17,
+            "overall_pick": 17
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Hamilton Hammers",
+                "games_played": 26,
+                "goals": 2,
+                "assists": 6,
+                "points": 8,
+                "plus_minus": -9,
+                "pim": 58
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T16:00:40.008Z"
+        },
+        {
+          "player_key": "477.p.33818",
+          "name": "Tynan Lawrence",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-08-03",
+          "nhl_player_id": 8486059,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "STL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 11,
+            "overall_pick": 11
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T16:00:40.008Z"
+        }
+      ]
+    },
+    "houston-signals": {
+      "team_key": "477.l.4309.t.10",
+      "team_name": "Houston Signals",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.30467",
+          "name": "Benjamin Rautiainen",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-06-12",
+          "nhl_player_id": 8485587,
+          "nhl_team": "TBL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "TBL",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 12,
+            "overall_pick": 108
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T16:40:40.406Z"
+        },
+        {
+          "player_key": "477.p.32780",
+          "name": "Dean Letourneau",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-02-21",
+          "nhl_player_id": 8484879,
+          "nhl_team": "BOS",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "BOS",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 25,
+            "overall_pick": 25
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T16:40:40.406Z"
+        },
+        {
+          "player_key": "477.p.30348",
+          "name": "Nick Lardis",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-07-08",
+          "nhl_player_id": 8484185,
+          "nhl_team": "CHI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "CHI",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 3,
+            "overall_pick": 67
+          },
+          "nhl_career": {
+            "gamesPlayed": 47,
+            "goals": 10,
+            "assists": 7,
+            "points": 17,
+            "plusMinus": -24,
+            "pim": 10,
+            "powerPlayGoals": 2,
+            "powerPlayPoints": 4,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 63,
+            "shootingPctg": 0.15869999999999998,
+            "avgToi": "12:27"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Rockford IceHogs",
+                "games_played": 10,
+                "goals": 3,
+                "assists": 4,
+                "points": 7,
+                "plus_minus": -2,
+                "pim": 4
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T16:40:40.406Z"
+        },
+        {
+          "player_key": "477.p.33912",
+          "name": "Oliver Suvanto",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-09-03",
+          "nhl_player_id": 8486104,
+          "nhl_team": "WSH",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "WSH",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 18,
+            "overall_pick": 18
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T16:40:40.406Z"
+        }
+      ]
+    },
+    "amarillo-downburst": {
+      "team_key": "477.l.4309.t.11",
+      "team_name": "Amarillo Downburst",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.33816",
+          "name": "Caleb Malhotra",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-06-02",
+          "nhl_player_id": 8486065,
+          "nhl_team": "VAN",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "VAN",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 3,
+            "overall_pick": 3
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T17:40:40.223Z"
+        },
+        {
+          "player_key": "477.p.30558",
+          "name": "Charlie Stramel",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 22,
+          "birth_date": "2004-10-15",
+          "nhl_player_id": 8484231,
+          "nhl_team": "MIN",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "MIN",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 21,
+            "overall_pick": 21
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Iowa Wild",
+                "games_played": 22,
+                "goals": 4,
+                "assists": 3,
+                "points": 7,
+                "plus_minus": -5,
+                "pim": 12
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T17:40:40.223Z"
+        },
+        {
+          "player_key": "477.p.30406",
+          "name": "Felix Unger Sörum",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-09-14",
+          "nhl_player_id": 8484392,
+          "nhl_team": "CAR",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "CAR",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 30,
+            "overall_pick": 62
+          },
+          "nhl_career": {
+            "gamesPlayed": 4,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 2,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 3,
+            "shootingPctg": 0,
+            "avgToi": "12:39"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Chicago Wolves",
+                "games_played": 21,
+                "goals": 3,
+                "assists": 13,
+                "points": 16,
+                "plus_minus": -2,
+                "pim": 16
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T17:40:40.223Z"
+        },
+        {
+          "player_key": "477.p.33812",
+          "name": "Keaton Verhoeff",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-06-19",
+          "nhl_player_id": 8486112,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "SJS",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 9,
+            "overall_pick": 9
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T17:40:40.223Z"
+        }
+      ]
+    },
+    "halifax-privateers": {
+      "team_key": "477.l.4309.t.12",
+      "team_name": "Halifax Privateers",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.33426",
+          "name": "Alexander Zharovsky",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-02-22",
+          "nhl_player_id": 8485562,
+          "nhl_team": "MTL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "MTL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 2,
+            "overall_pick": 34
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T18:20:40.675Z"
+        },
+        {
+          "player_key": "477.p.30561",
+          "name": "Axel Sandin-Pellikka",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-03-11",
+          "nhl_player_id": 8484223,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "DET",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 17,
+            "overall_pick": 17
+          },
+          "nhl_career": {
+            "gamesPlayed": 75,
+            "goals": 7,
+            "assists": 15,
+            "points": 22,
+            "plusMinus": -21,
+            "pim": 22,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 7,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 74,
+            "shootingPctg": 0.09449999999999999,
+            "avgToi": "15:53"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Grand Rapids Griffins",
+                "games_played": 14,
+                "goals": 4,
+                "assists": 10,
+                "points": 14,
+                "plus_minus": 4,
+                "pim": 4
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T18:20:40.675Z"
+        },
+        {
+          "player_key": "477.p.30569",
+          "name": "Calum Ritchie",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-01-21",
+          "nhl_player_id": 8484221,
+          "nhl_team": "NYI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "COL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 27,
+            "overall_pick": 27
+          },
+          "nhl_career": {
+            "gamesPlayed": 87,
+            "goals": 16,
+            "assists": 19,
+            "points": 35,
+            "plusMinus": -22,
+            "pim": 26,
+            "powerPlayGoals": 6,
+            "powerPlayPoints": 12,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 4,
+            "shots": 106,
+            "shootingPctg": 0.1509,
+            "avgToi": "13:18"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Hamilton Hammers",
+                "games_played": 2,
+                "goals": 0,
+                "assists": 0,
+                "points": 0,
+                "plus_minus": 0,
+                "pim": 0
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T18:20:40.675Z"
+        },
+        {
+          "player_key": "477.p.32770",
+          "name": "Liam Greentree",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-01-01",
+          "nhl_player_id": 8484802,
+          "nhl_team": "NYR",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "LAK",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 26,
+            "overall_pick": 26
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Hartford Wolf Pack",
+                "games_played": 21,
+                "goals": 9,
+                "assists": 9,
+                "points": 18,
+                "plus_minus": -6,
+                "pim": 6
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T18:20:40.675Z"
+        }
+      ]
+    },
+    "honolulu-guardians": {
+      "team_key": "477.l.4309.t.13",
+      "team_name": "Honolulu Guardians",
+      "na_player_count": 5,
+      "players": [
+        {
+          "player_key": "477.p.33921",
+          "name": "Alexander Command",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-06-16",
+          "nhl_player_id": 8486030,
+          "nhl_team": "WPG",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "NJD",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 12,
+            "overall_pick": 12
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T19:20:40.979Z"
+        },
+        {
+          "player_key": "477.p.33434",
+          "name": "Jackson Smith",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-05-13",
+          "nhl_player_id": 8485361,
+          "nhl_team": "CBJ",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 14,
+            "overall_pick": 14
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T19:20:40.979Z"
+        },
+        {
+          "player_key": "477.p.32830",
+          "name": "Jett Luchanko",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-08-21",
+          "nhl_player_id": 8484779,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "PHI",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 13,
+            "overall_pick": 13
+          },
+          "nhl_career": {
+            "gamesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -6,
+            "pim": 4,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 4,
+            "shootingPctg": 0,
+            "avgToi": "11:31"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Lehigh Valley Phantoms",
+                "games_played": 11,
+                "goals": 1,
+                "assists": 5,
+                "points": 6,
+                "plus_minus": -4,
+                "pim": 8
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T19:20:40.979Z"
+        },
+        {
+          "player_key": "477.p.32860",
+          "name": "Kim Saarinen",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-07-22",
+          "nhl_player_id": 8485003,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "SEA",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 23,
+            "overall_pick": 88
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T19:20:40.979Z"
+        },
+        {
+          "player_key": "477.p.33823",
+          "name": "Oscar Hemming",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-08-13",
+          "nhl_player_id": 8486046,
+          "nhl_team": "CBJ",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 14,
+            "overall_pick": 14
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T19:00:40.437Z"
+        }
+      ]
+    },
+    "charlotte-amalie-corsairs": {
+      "team_key": "477.l.4309.t.14",
+      "team_name": "Charlotte Amalie Corsairs",
+      "na_player_count": 2,
+      "players": [
+        {
+          "player_key": "477.p.33827",
+          "name": "Egor Shilov",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-04-30",
+          "nhl_player_id": 8486099,
+          "nhl_team": "COL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "COL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 11,
+            "overall_pick": 43
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T20:00:40.015Z"
+        },
+        {
+          "player_key": "477.p.33459",
+          "name": "William Horcoff",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-01-23",
+          "nhl_player_id": 8485415,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "PIT",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 24,
+            "overall_pick": 24
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T20:00:40.015Z"
+        }
+      ]
+    },
+    "kelowna-vintners": {
+      "team_key": "477.l.4309.t.15",
+      "team_name": "Kelowna Vintners",
+      "na_player_count": 2,
+      "players": [
+        {
+          "player_key": "477.p.33416",
+          "name": "Caleb Desnoyers",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-04-11",
+          "nhl_player_id": 8485387,
+          "nhl_team": "UTA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "UTA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 4,
+            "overall_pick": 4
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Tucson Roadrunners",
+                "games_played": 25,
+                "goals": 3,
+                "assists": 11,
+                "points": 14,
+                "plus_minus": 4,
+                "pim": 8
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T20:40:40.662Z"
+        },
+        {
+          "player_key": "477.p.30595",
+          "name": "Damian Clara",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-01-13",
+          "nhl_player_id": 8484391,
+          "nhl_team": "ANA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "ANA",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 28,
+            "overall_pick": 60
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "San Diego Gulls",
+                "games_played": 12,
+                "goals": null,
+                "assists": null,
+                "points": null,
+                "plus_minus": null,
+                "pim": null
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T20:40:40.662Z"
+        }
+      ]
+    },
+    "memphis-riffs": {
+      "team_key": "477.l.4309.t.16",
+      "team_name": "Memphis Riffs",
+      "na_player_count": 5,
+      "players": [
+        {
+          "player_key": "477.p.31755",
+          "name": "Alex Bump",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 23,
+          "birth_date": "2003-11-20",
+          "nhl_player_id": 8483731,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2022,
+            "team": "PHI",
+            "team_id": null,
+            "round": 5,
+            "pick_in_round": 4,
+            "overall_pick": 133
+          },
+          "nhl_career": {
+            "gamesPlayed": 25,
+            "goals": 5,
+            "assists": 4,
+            "points": 9,
+            "plusMinus": 2,
+            "pim": 2,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 42,
+            "shootingPctg": 0.11900000000000001,
+            "avgToi": "12:47"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Lehigh Valley Phantoms",
+                "games_played": 20,
+                "goals": 11,
+                "assists": 2,
+                "points": 13,
+                "plus_minus": -15,
+                "pim": 19
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-13T01:00:40.657Z"
+        },
+        {
+          "player_key": "477.p.30741",
+          "name": "Artur Akhtyamov",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 25,
+          "birth_date": "2001-10-31",
+          "nhl_player_id": 8482515,
+          "nhl_team": "TOR",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2020,
+            "team": "TOR",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 13,
+            "overall_pick": 106
+          },
+          "nhl_career": {
+            "gamesPlayed": 3,
+            "wins": 0,
+            "losses": 2,
+            "shutouts": 0,
+            "goalsAgainst": 11,
+            "goalsAgainstAvg": 5.238094,
+            "savePctg": 0.876543,
+            "shotsAgainst": 81,
+            "timeOnIce": "126:00"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Toronto Marlies",
+                "games_played": 13,
+                "goals": null,
+                "assists": null,
+                "points": null,
+                "plus_minus": null,
+                "pim": null
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T21:40:40.924Z"
+        },
+        {
+          "player_key": "477.p.31530",
+          "name": "Connor Clattenburg",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-05-02",
+          "nhl_player_id": 8484529,
+          "nhl_team": "EDM",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "EDM",
+            "team_id": null,
+            "round": 5,
+            "pick_in_round": 31,
+            "overall_pick": 160
+          },
+          "nhl_career": {
+            "gamesPlayed": 5,
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "plusMinus": 1,
+            "pim": 13,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 3,
+            "shootingPctg": 0.3333,
+            "avgToi": "7:12"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Bakersfield Condors",
+                "games_played": 9,
+                "goals": 1,
+                "assists": 0,
+                "points": 1,
+                "plus_minus": -1,
+                "pim": 21
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T21:20:40.058Z"
+        },
+        {
+          "player_key": "477.p.33880",
+          "name": "Oleg Kulebiakin",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-01-11",
+          "nhl_player_id": 8486221,
+          "nhl_team": "TBL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "TBL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 20,
+            "overall_pick": 52
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T21:20:40.058Z"
+        },
+        {
+          "player_key": "477.p.32625",
+          "name": "Quinn Hutson",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 24,
+          "birth_date": "2002-01-01",
+          "nhl_player_id": 8485511,
+          "nhl_team": "EDM",
+          "match_status": "matched",
+          "draft_info": null,
+          "nhl_career": {
+            "gamesPlayed": 6,
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "plusMinus": -1,
+            "pim": 2,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 4,
+            "shootingPctg": 0.25,
+            "avgToi": "9:48"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Bakersfield Condors",
+                "games_played": 25,
+                "goals": 12,
+                "assists": 7,
+                "points": 19,
+                "plus_minus": -10,
+                "pim": 36
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-13T01:00:40.657Z"
+        }
+      ]
+    },
+    "victoria-cedars": {
+      "team_key": "477.l.4309.t.17",
+      "team_name": "Victoria Cedars",
+      "na_player_count": 5,
+      "players": [
+        {
+          "player_key": "477.p.33813",
+          "name": "Carson Carels",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-06-23",
+          "nhl_player_id": 8486029,
+          "nhl_team": "CGY",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "CGY",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 6,
+            "overall_pick": 6
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T22:20:40.666Z"
+        },
+        {
+          "player_key": "477.p.32835",
+          "name": "Carter George",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-05-20",
+          "nhl_player_id": 8484857,
+          "nhl_team": "LAK",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "LAK",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 25,
+            "overall_pick": 57
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Ontario Reign",
+                "games_played": 10,
+                "goals": null,
+                "assists": null,
+                "points": null,
+                "plus_minus": null,
+                "pim": null
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T22:20:40.666Z"
+        },
+        {
+          "player_key": "477.p.30555",
+          "name": "Dalibor Dvorsky",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 21,
+          "birth_date": "2005-06-15",
+          "nhl_player_id": 8484164,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "STL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 10,
+            "overall_pick": 10
+          },
+          "nhl_career": {
+            "gamesPlayed": 100,
+            "goals": 18,
+            "assists": 11,
+            "points": 29,
+            "plusMinus": -4,
+            "pim": 34,
+            "powerPlayGoals": 5,
+            "powerPlayPoints": 9,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 133,
+            "shootingPctg": 0.1353,
+            "avgToi": "13:35"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "Springfield Thunderbirds",
+                "games_played": 2,
+                "goals": 2,
+                "assists": 0,
+                "points": 2,
+                "plus_minus": 1,
+                "pim": 0
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T22:20:40.666Z"
+        },
+        {
+          "player_key": "477.p.33817",
+          "name": "Daxon Rudolph",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-03-06",
+          "nhl_player_id": 8486093,
+          "nhl_team": "BUF",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "BUF",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 4,
+            "overall_pick": 4
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T22:20:40.666Z"
+        },
+        {
+          "player_key": "477.p.30685",
+          "name": "Eric Pohlkamp",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 22,
+          "birth_date": "2004-03-23",
+          "nhl_player_id": 8484421,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2023,
+            "team": "SJS",
+            "team_id": null,
+            "round": 5,
+            "pick_in_round": 4,
+            "overall_pick": 132
+          },
+          "nhl_career": {
+            "gamesPlayed": 11,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
+            "plusMinus": 0,
+            "pim": 0,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 14,
+            "shootingPctg": 0.07139999999999999,
+            "avgToi": "16:38"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "San Jose Barracuda",
+                "games_played": 14,
+                "goals": 0,
+                "assists": 9,
+                "points": 9,
+                "plus_minus": -2,
+                "pim": 2
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T22:20:40.666Z"
+        }
+      ]
+    },
+    "salem-ravens": {
+      "team_key": "477.l.4309.t.18",
+      "team_name": "Salem Ravens",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.33830",
+          "name": "Nikita Klepov",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-06-27",
+          "nhl_player_id": 8486052,
+          "nhl_team": "ANA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "ANA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 15,
+            "overall_pick": 15
+          },
+          "nhl_career": {
+            "gamesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -2,
+            "pim": 6,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 0,
+            "avgToi": "13:03"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T23:20:40.758Z"
+        },
+        {
+          "player_key": "477.p.33418",
+          "name": "Roger McQueen",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-10-02",
+          "nhl_player_id": 8485400,
+          "nhl_team": "ANA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "ANA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 10,
+            "overall_pick": 10
+          },
+          "nhl_career": {
+            "gamesPlayed": 23,
+            "goals": 3,
+            "assists": 2,
+            "points": 5,
+            "plusMinus": -9,
+            "pim": 19,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 2,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 29,
+            "shootingPctg": 0.10339999999999999,
+            "avgToi": "12:31"
+          },
+          "nhl_career_available": true,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": [
+              {
+                "team": "San Diego Gulls",
+                "games_played": 5,
+                "goals": 3,
+                "assists": 0,
+                "points": 3,
+                "plus_minus": 0,
+                "pim": 2
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T23:00:40.698Z"
+        },
+        {
+          "player_key": "477.p.33824",
+          "name": "Ryan Lin",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-04-18",
+          "nhl_player_id": 8486062,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "SJS",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 21,
+            "overall_pick": 21
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T23:20:40.758Z"
+        },
+        {
+          "player_key": "477.p.33840",
+          "name": "Ryan Roobroeck",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-09-25",
+          "nhl_player_id": 8486089,
+          "nhl_team": "CHI",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "CHI",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 3,
+            "overall_pick": 35
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-12T23:00:40.698Z"
+        }
+      ]
+    },
+    "quebec-city-citadels": {
+      "team_key": "477.l.4309.t.19",
+      "team_name": "Quebec City Citadels",
+      "na_player_count": 4,
+      "players": [
+        {
+          "player_key": "477.p.33499",
+          "name": "Joshua Ravensbergen",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-11-27",
+          "nhl_player_id": 8485373,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "SJS",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 30,
+            "overall_pick": 30
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:00:40.177Z"
+        },
+        {
+          "player_key": "477.p.32838",
+          "name": "Mikhail Yegorov",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 20,
+          "birth_date": "2006-03-07",
+          "nhl_player_id": 8484843,
+          "nhl_team": "NJD",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "NJD",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 17,
+            "overall_pick": 49
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:00:40.177Z"
+        },
+        {
+          "player_key": "477.p.33956",
+          "name": "Tobias Trejbal",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-11-09",
+          "nhl_player_id": 8486105,
+          "nhl_team": "CGY",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "CGY",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 10,
+            "overall_pick": 42
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:00:40.177Z"
+        },
+        {
+          "player_key": "477.p.34003",
+          "name": "Yuri Ivanov",
+          "position": "G",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-09-12",
+          "nhl_player_id": 8486223,
+          "nhl_team": "BOS",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "BOS",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 24,
+            "overall_pick": 56
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:00:40.177Z"
+        }
+      ]
+    },
+    "saskatoon-prairie-drifters": {
+      "team_key": "477.l.4309.t.20",
+      "team_name": "Saskatoon Prairie Drifters",
+      "na_player_count": 5,
+      "players": [
+        {
+          "player_key": "477.p.33822",
+          "name": "Adam Novotny",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-11-13",
+          "nhl_player_id": 8486074,
+          "nhl_team": "VAN",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "VAN",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 24,
+            "overall_pick": 24
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:40:39.933Z"
+        },
+        {
+          "player_key": "477.p.33916",
+          "name": "Elton Hermansson",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-02-05",
+          "nhl_player_id": 8486047,
+          "nhl_team": "LAK",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "LAK",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 19,
+            "overall_pick": 19
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:40:39.933Z"
+        },
+        {
+          "player_key": "477.p.33819",
+          "name": "Ilia Morozov",
+          "position": "C",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-08-03",
+          "nhl_player_id": 8486068,
+          "nhl_team": "BUF",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "BUF",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 20,
+            "overall_pick": 20
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:40:39.933Z"
+        },
+        {
+          "player_key": "477.p.33917",
+          "name": "Juho Piiparinen",
+          "position": "D",
+          "yahoo_status": "NA",
+          "age": 18,
+          "birth_date": "2008-08-10",
+          "nhl_player_id": 8486083,
+          "nhl_team": "VGK",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "VGK",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 29,
+            "overall_pick": 29
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T00:40:39.933Z"
+        },
+        {
+          "player_key": "477.p.33922",
+          "name": "Simas Ignatavicius",
+          "position": "RW",
+          "yahoo_status": "NA",
+          "age": 19,
+          "birth_date": "2007-10-22",
+          "nhl_player_id": 8486050,
+          "nhl_team": "FLA",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2026,
+            "team": "FLA",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 8,
+            "overall_pick": 40
+          },
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "ahl_current_season": {
+            "season": 20262027,
+            "league": "AHL",
+            "entries": []
+          },
+          "data_updated_at": "2026-12-13T01:00:40.657Z"
+        }
+      ]
+    }
+  }
+}
