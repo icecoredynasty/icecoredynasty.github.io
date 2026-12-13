@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "worker_version": "1.1",
+  "worker_version": "1.3",
   "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
-  "updated_at": "2026-12-13T15:00:38.137Z",
+  "updated_at": "2026-12-13T15:20:37.418Z",
   "trigger": "cron",
   "season": "2026-27",
   "season_code": 20262027,
   "notes": {
-    "scope": "Only players whose Yahoo roster status is NA are included.",
+    "scope": "Only players assigned to the Yahoo NA roster slot are included. Player status alone does not determine farm eligibility.",
     "roster_refresh": "The file is rebuilt from current Yahoo team rosters on every run; acquisitions, drops and trades are reflected automatically.",
     "unmatched_players": "NA players missing from player_age.json are still included with available Yahoo fields and marked not_in_player_database.",
     "nhl_career": "Career NHL regular-season totals from player_age.json.",
@@ -15,30 +15,30 @@
     "development_stats": "All current-season leagues other than NHL and AHL, including junior, college and European competitions present in player_age.json.",
     "goalie_stats": "Goalie wins, losses, overtime losses, shutouts, save percentage and goals-against average are shown when supplied by the source.",
     "farm_rating": "Farm Rating v4: players must have current-season performance data and at least 3 of 4 components. Skaters: draft 35%, performance 35%, age 20%, global Yahoo ownership 10%. Goalies: draft 25%, performance 45%, age 20%, global Yahoo ownership 10%. Players without current-season performance receive no rating and are excluded from player and team rankings. Team rating is the arithmetic mean of rated NA players only; rated_player_count shows the number rated.",
-    "yahoo_percent_owned": "Global Yahoo Fantasy ownership percentage from Yahoo player percent_owned resource; not ownership within the IceCore league. Missing values remain null and are not treated as 0%.",
-    "rating_model": "Draft: pick 1=100, pick 100 or later=0, linear between. Age: ages 18 and 19=100; from age 20 subtract 7 points per year, clamped 0-100. Yahoo ownership: 0%=0, >0-1%=33, >1-2%=66, >2%=100. Skater performance: 70% league-adjusted points-per-game score, 20% league-adjusted plus/minus-per-game score, 10% league-adjusted games-played reliability (capped at 40 GP); available submetrics are renormalized within performance. Goalie performance: 60% league-adjusted save-percentage score, 25% league-adjusted GAA score, 15% league-adjusted win-rate score; available submetrics are renormalized within performance. Skater weights: draft 35%, performance 35%, age 20%, ownership 10%. Goalie weights: draft 25%, performance 45%, age 20%, ownership 10%. No current-season performance means no rating. League coefficients are applied to each league performance score (not merely to both numerator and denominator): NHL 1.00, AHL 0.85, NCAA/SHL/Liiga 0.75, HockeyAllsvenskan 0.70, OHL/WHL/QMJHL 0.65, USHL 0.55, other leagues 0.65."
+    "yahoo_percent_owned": "Global Yahoo Fantasy ownership percentage from Yahoo player percent_owned resource; not ownership within the IceCore league. Missing values verified as 0% are stored and scored as 0%; yahoo_percent_owned_source distinguishes Yahoo values from the default.",
+    "rating_model": "Draft: pick 1=100, pick 100 or later=0, linear between. Skater age: ages 18-20=100; from age 21 subtract 20 points per year, clamped 0-100. Goalie age: ages 18-22=100; from age 23 subtract 20 points per year, clamped 0-100. Yahoo ownership: 0%=0, >0-1%=33, >1-2%=66, >2%=100. Skater performance: 70% league-adjusted points-per-game score, 20% league-adjusted plus/minus-per-game score, 10% league-adjusted games-played reliability (capped at 40 GP); available submetrics are renormalized within performance. Goalie performance: 60% league-adjusted save-percentage score, 25% league-adjusted GAA score, 15% league-adjusted win-rate score; available submetrics are renormalized within performance. Skater weights: draft 35%, performance 35%, age 20%, ownership 10%. Goalie weights: draft 25%, performance 45%, age 20%, ownership 10%. No current-season performance means no rating. League coefficients are applied to each league performance score (not merely to both numerator and denominator): NHL 1.00, AHL 0.85, NCAA/SHL/Liiga 0.75, HockeyAllsvenskan 0.70, OHL/WHL/QMJHL 0.65, USHL 0.55, other leagues 0.65."
   },
   "stats": {
     "yahoo_teams": 20,
     "yahoo_roster_players": 521,
-    "na_players": 81,
-    "unique_na_players": 81,
+    "na_players": 83,
+    "unique_na_players": 83,
     "duplicate_na_player_keys": 0,
-    "na_players_matched_to_database": 81,
+    "na_players_matched_to_database": 83,
     "na_players_not_in_database": 0,
-    "na_players_with_age": 81,
-    "na_players_with_nhl_career_stats": 21,
-    "na_players_with_current_nhl_stats": 14,
-    "na_players_with_current_ahl_stats": 32,
+    "na_players_with_age": 83,
+    "na_players_with_nhl_career_stats": 23,
+    "na_players_with_current_nhl_stats": 16,
+    "na_players_with_current_ahl_stats": 35,
     "na_players_with_current_development_stats": 47,
-    "na_players_with_current_season_stats": 79,
-    "na_players_with_draft_info": 79,
-    "na_players_with_yahoo_percent_owned": 24,
-    "na_players_rated": 78,
-    "na_players_excluded_insufficient_data": 3,
+    "na_players_with_current_season_stats": 82,
+    "na_players_with_draft_info": 80,
+    "na_players_with_yahoo_percent_owned": 25,
+    "na_players_rated": 82,
+    "na_players_excluded_insufficient_data": 1,
     "minimum_rating_data_points": 3,
     "yahoo_ownership_diagnostics": {
-      "requested_players": 81,
+      "requested_players": 83,
       "batch_size": 25,
       "batches": [
         {
@@ -52,26 +52,26 @@
           "requested": 25,
           "http_status": 200,
           "returned_player_blocks": 25,
-          "parsed_values": 10,
+          "parsed_values": 9,
           "error": null
         },
         {
           "requested": 25,
           "http_status": 200,
           "returned_player_blocks": 25,
-          "parsed_values": 8,
+          "parsed_values": 9,
           "error": null
         },
         {
-          "requested": 6,
+          "requested": 8,
           "http_status": 200,
-          "returned_player_blocks": 6,
-          "parsed_values": 0,
+          "returned_player_blocks": 8,
+          "parsed_values": 1,
           "error": null
         }
       ],
-      "returned_player_blocks": 81,
-      "parsed_ownership_values": 24,
+      "returned_player_blocks": 83,
+      "parsed_ownership_values": 25,
       "missing_player_keys": [
         "477.p.33834",
         "477.p.33820",
@@ -113,6 +113,7 @@
         "477.p.32860",
         "477.p.33459",
         "477.p.33827",
+        "477.p.32825",
         "477.p.30595",
         "477.p.33880",
         "477.p.31530",
@@ -131,7 +132,7 @@
         "477.p.33917",
         "477.p.33922"
       ],
-      "missing_count": 57
+      "missing_count": 58
     }
   },
   "teams": {
@@ -139,7 +140,7 @@
       "team_key": "477.l.4309.t.1",
       "team_name": "Cleveland Forge",
       "na_player_count": 5,
-      "farm_rating": 62,
+      "farm_rating": 58,
       "rated_player_count": 5,
       "players": [
         {
@@ -147,6 +148,7 @@
           "name": "Carter Bear",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-11-04",
           "nhl_player_id": 8485362,
@@ -160,7 +162,8 @@
             "pick_in_round": 13,
             "overall_pick": 13
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -204,8 +207,8 @@
             ]
           },
           "data_updated_at": "2026-12-13T11:00:39.829Z",
-          "farm_rating": 68,
-          "rating_data_points": 3,
+          "farm_rating": 63,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -213,6 +216,7 @@
           "name": "Cole Reschny",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-04-06",
           "nhl_player_id": 8485371,
@@ -226,7 +230,8 @@
             "pick_in_round": 18,
             "overall_pick": 18
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -253,8 +258,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T11:00:39.829Z",
-          "farm_rating": 65,
-          "rating_data_points": 3,
+          "farm_rating": 59,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -262,6 +267,7 @@
           "name": "Ethan Belchetz",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-03-30",
           "nhl_player_id": 8486022,
@@ -275,7 +281,8 @@
             "pick_in_round": 17,
             "overall_pick": 17
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -302,8 +309,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T08:40:40.459Z",
-          "farm_rating": 63,
-          "rating_data_points": 3,
+          "farm_rating": 56,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -311,6 +318,7 @@
           "name": "Nikke Kokko",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 22,
           "birth_date": "2004-03-14",
           "nhl_player_id": 8483668,
@@ -325,7 +333,8 @@
             "overall_pick": 58
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 8,
             "wins": 3,
@@ -394,7 +403,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T10:40:39.967Z",
-          "farm_rating": 46,
+          "farm_rating": 51,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -403,6 +412,7 @@
           "name": "Wyatt Cullen",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-09-08",
           "nhl_player_id": 8486032,
@@ -416,7 +426,8 @@
             "pick_in_round": 10,
             "overall_pick": 10
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -443,8 +454,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T08:40:40.459Z",
-          "farm_rating": 68,
-          "rating_data_points": 3,
+          "farm_rating": 61,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -453,7 +464,7 @@
       "team_key": "477.l.4309.t.2",
       "team_name": "Key West Rumrunners",
       "na_player_count": 3,
-      "farm_rating": 61,
+      "farm_rating": 56,
       "rated_player_count": 3,
       "players": [
         {
@@ -461,6 +472,7 @@
           "name": "Carter Yakemchuk",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-09-29",
           "nhl_player_id": 8484759,
@@ -475,7 +487,8 @@
             "overall_pick": 7
           },
           "yahoo_percent_owned": 2,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 2,
@@ -548,7 +561,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T12:00:39.936Z",
-          "farm_rating": 64,
+          "farm_rating": 63,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -557,6 +570,7 @@
           "name": "Jaxon Cover",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-02-13",
           "nhl_player_id": 8486031,
@@ -570,7 +584,8 @@
             "pick_in_round": 32,
             "overall_pick": 32
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -597,8 +612,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T11:40:39.961Z",
-          "farm_rating": 59,
-          "rating_data_points": 3,
+          "farm_rating": 53,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -606,6 +621,7 @@
           "name": "Xavier Villeneuve",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-09-29",
           "nhl_player_id": 8486113,
@@ -619,7 +635,8 @@
             "pick_in_round": 2,
             "overall_pick": 34
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -646,8 +663,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T12:00:39.936Z",
-          "farm_rating": 59,
-          "rating_data_points": 3,
+          "farm_rating": 53,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -656,7 +673,7 @@
       "team_key": "477.l.4309.t.3",
       "team_name": "Green Bay Alliance",
       "na_player_count": 2,
-      "farm_rating": 63,
+      "farm_rating": 61,
       "rated_player_count": 2,
       "players": [
         {
@@ -664,6 +681,7 @@
           "name": "Adam Jiricek",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-06-28",
           "nhl_player_id": 8484790,
@@ -678,7 +696,8 @@
             "overall_pick": 16
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 1,
@@ -751,7 +770,7 @@
             ]
           },
           "data_updated_at": "2026-12-13T12:40:40.908Z",
-          "farm_rating": 59,
+          "farm_rating": 61,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -760,6 +779,7 @@
           "name": "Maddox Dagenais",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-03-27",
           "nhl_player_id": 8486033,
@@ -773,7 +793,8 @@
             "pick_in_round": 16,
             "overall_pick": 16
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -800,8 +821,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T12:40:40.908Z",
-          "farm_rating": 67,
-          "rating_data_points": 3,
+          "farm_rating": 60,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -810,7 +831,7 @@
       "team_key": "477.l.4309.t.4",
       "team_name": "Hartford Arsenal",
       "na_player_count": 4,
-      "farm_rating": 55,
+      "farm_rating": 51,
       "rated_player_count": 3,
       "players": [
         {
@@ -818,6 +839,7 @@
           "name": "JP Hurlbert",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-04-11",
           "nhl_player_id": 8486049,
@@ -831,7 +853,8 @@
             "pick_in_round": 23,
             "overall_pick": 23
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -858,8 +881,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T13:20:40.160Z",
-          "farm_rating": 62,
-          "rating_data_points": 3,
+          "farm_rating": 56,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -867,6 +890,7 @@
           "name": "Julius Miettinen",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-01-20",
           "nhl_player_id": 8484773,
@@ -880,7 +904,8 @@
             "pick_in_round": 8,
             "overall_pick": 40
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -924,8 +949,8 @@
             ]
           },
           "data_updated_at": "2026-12-13T13:20:40.160Z",
-          "farm_rating": 54,
-          "rating_data_points": 3,
+          "farm_rating": 50,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -933,6 +958,7 @@
           "name": "Max Plante",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-02-20",
           "nhl_player_id": 8484870,
@@ -946,7 +972,8 @@
             "pick_in_round": 15,
             "overall_pick": 47
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -973,8 +1000,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T13:20:40.160Z",
-          "farm_rating": 49,
-          "rating_data_points": 3,
+          "farm_rating": 46,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -982,13 +1009,15 @@
           "name": "William Zellers",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-04-04",
           "nhl_player_id": null,
           "nhl_team": null,
           "match_status": "manual_birth_date",
           "draft_info": null,
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -999,7 +1028,7 @@
           },
           "data_updated_at": "2026-12-13T11:00:39.829Z",
           "farm_rating": null,
-          "rating_data_points": 1,
+          "rating_data_points": 2,
           "rating_status": "insufficient_data"
         }
       ]
@@ -1008,7 +1037,7 @@
       "team_key": "477.l.4309.t.5",
       "team_name": "Roswell Greys",
       "na_player_count": 4,
-      "farm_rating": 56,
+      "farm_rating": 49,
       "rated_player_count": 4,
       "players": [
         {
@@ -1016,6 +1045,7 @@
           "name": "Jack Pridham",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-10-08",
           "nhl_player_id": 8484868,
@@ -1029,7 +1059,8 @@
             "pick_in_round": 27,
             "overall_pick": 92
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1056,8 +1087,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T14:20:40.994Z",
-          "farm_rating": 33,
-          "rating_data_points": 3,
+          "farm_rating": 29,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1065,6 +1096,7 @@
           "name": "Joakim Kemell",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 22,
           "birth_date": "2004-04-27",
           "nhl_player_id": 8483465,
@@ -1078,7 +1110,8 @@
             "pick_in_round": 17,
             "overall_pick": 17
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 18,
@@ -1136,8 +1169,8 @@
             ]
           },
           "data_updated_at": "2026-12-13T14:20:40.994Z",
-          "farm_rating": 62,
-          "rating_data_points": 3,
+          "farm_rating": 52,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1145,6 +1178,7 @@
           "name": "Liam Ruck",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-02-21",
           "nhl_player_id": 8486091,
@@ -1158,7 +1192,8 @@
             "pick_in_round": 22,
             "overall_pick": 22
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1185,8 +1220,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T14:20:40.994Z",
-          "farm_rating": 66,
-          "rating_data_points": 3,
+          "farm_rating": 59,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1194,6 +1229,7 @@
           "name": "Markus Ruck",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-02-21",
           "nhl_player_id": 8486092,
@@ -1207,7 +1243,8 @@
             "pick_in_round": 7,
             "overall_pick": 39
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1234,8 +1271,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T14:20:40.994Z",
-          "farm_rating": 61,
-          "rating_data_points": 3,
+          "farm_rating": 55,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -1244,7 +1281,7 @@
       "team_key": "477.l.4309.t.6",
       "team_name": "Omaha Bison",
       "na_player_count": 4,
-      "farm_rating": 63,
+      "farm_rating": 59,
       "rated_player_count": 4,
       "players": [
         {
@@ -1252,6 +1289,7 @@
           "name": "Cameron Reid",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-04-08",
           "nhl_player_id": 8485372,
@@ -1265,7 +1303,8 @@
             "pick_in_round": 21,
             "overall_pick": 21
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1292,8 +1331,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T09:40:39.964Z",
-          "farm_rating": 61,
-          "rating_data_points": 3,
+          "farm_rating": 55,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1301,6 +1340,7 @@
           "name": "Radim Mrtka",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-06-09",
           "nhl_player_id": 8485404,
@@ -1314,7 +1354,8 @@
             "pick_in_round": 9,
             "overall_pick": 9
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1322,11 +1363,11 @@
             {
               "league": "AHL",
               "team": "Rochester Americans",
-              "games_played": 23,
+              "games_played": 24,
               "goals": 1,
               "assists": 2,
               "points": 3,
-              "plus_minus": -1,
+              "plus_minus": 1,
               "pim": 10,
               "wins": null,
               "losses": null,
@@ -1342,11 +1383,11 @@
               {
                 "league": "AHL",
                 "team": "Rochester Americans",
-                "games_played": 23,
+                "games_played": 24,
                 "goals": 1,
                 "assists": 2,
                 "points": 3,
-                "plus_minus": -1,
+                "plus_minus": 1,
                 "pim": 10,
                 "wins": null,
                 "losses": null,
@@ -1357,9 +1398,9 @@
               }
             ]
           },
-          "data_updated_at": "2026-12-12T13:20:40.478Z",
-          "farm_rating": 64,
-          "rating_data_points": 3,
+          "data_updated_at": "2026-12-13T15:00:40.803Z",
+          "farm_rating": 58,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1367,6 +1408,7 @@
           "name": "Tij Iginla",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-08-04",
           "nhl_player_id": 8484795,
@@ -1381,18 +1423,19 @@
             "overall_pick": 6
           },
           "yahoo_percent_owned": 2,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
             {
               "league": "AHL",
               "team": "Tucson Roadrunners",
-              "games_played": 25,
+              "games_played": 26,
               "goals": 3,
-              "assists": 8,
-              "points": 11,
-              "plus_minus": -2,
+              "assists": 10,
+              "points": 13,
+              "plus_minus": -1,
               "pim": 10,
               "wins": null,
               "losses": null,
@@ -1408,11 +1451,11 @@
               {
                 "league": "AHL",
                 "team": "Tucson Roadrunners",
-                "games_played": 25,
+                "games_played": 26,
                 "goals": 3,
-                "assists": 8,
-                "points": 11,
-                "plus_minus": -2,
+                "assists": 10,
+                "points": 13,
+                "plus_minus": -1,
                 "pim": 10,
                 "wins": null,
                 "losses": null,
@@ -1423,8 +1466,8 @@
               }
             ]
           },
-          "data_updated_at": "2026-12-12T13:20:40.478Z",
-          "farm_rating": 66,
+          "data_updated_at": "2026-12-13T15:00:40.803Z",
+          "farm_rating": 68,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -1433,6 +1476,7 @@
           "name": "Tommy Bleyl",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-12-01",
           "nhl_player_id": 8486026,
@@ -1446,7 +1490,8 @@
             "pick_in_round": 31,
             "overall_pick": 31
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1454,11 +1499,11 @@
             {
               "league": "NCAA",
               "team": "Michigan State Univ.",
-              "games_played": 15,
+              "games_played": 16,
               "goals": 0,
               "assists": 11,
               "points": 11,
-              "plus_minus": 7,
+              "plus_minus": 4,
               "pim": 8,
               "wins": null,
               "losses": null,
@@ -1472,9 +1517,9 @@
             "season": 20262027,
             "entries": []
           },
-          "data_updated_at": "2026-12-12T13:20:40.478Z",
-          "farm_rating": 60,
-          "rating_data_points": 3,
+          "data_updated_at": "2026-12-13T15:00:40.803Z",
+          "farm_rating": 53,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -1483,7 +1528,7 @@
       "team_key": "477.l.4309.t.7",
       "team_name": "Cincinnati Rivermen",
       "na_player_count": 4,
-      "farm_rating": 47,
+      "farm_rating": 42,
       "rated_player_count": 4,
       "players": [
         {
@@ -1491,6 +1536,7 @@
           "name": "Bradly Nadeau",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-05-05",
           "nhl_player_id": 8484203,
@@ -1505,7 +1551,8 @@
             "overall_pick": 30
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 18,
             "goals": 3,
@@ -1578,7 +1625,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T14:00:39.994Z",
-          "farm_rating": 57,
+          "farm_rating": 56,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -1587,6 +1634,7 @@
           "name": "Matt Savoie",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 22,
           "birth_date": "2004-01-01",
           "nhl_player_id": 8483512,
@@ -1601,7 +1649,8 @@
             "overall_pick": 9
           },
           "yahoo_percent_owned": 6,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 18,
@@ -1658,7 +1707,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T14:00:39.994Z",
-          "farm_rating": 64,
+          "farm_rating": 61,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -1667,6 +1716,7 @@
           "name": "Ryan Ufko",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 23,
           "birth_date": "2003-05-07",
           "nhl_player_id": 8482715,
@@ -1680,7 +1730,8 @@
             "pick_in_round": 19,
             "overall_pick": 115
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 20,
@@ -1754,8 +1805,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T14:00:39.994Z",
-          "farm_rating": 25,
-          "rating_data_points": 3,
+          "farm_rating": 16,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1763,6 +1814,7 @@
           "name": "Yegor Rybkin",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-12-03",
           "nhl_player_id": 8486238,
@@ -1776,7 +1828,8 @@
             "pick_in_round": 25,
             "overall_pick": 89
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1803,8 +1856,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T14:20:39.994Z",
-          "farm_rating": 40,
-          "rating_data_points": 3,
+          "farm_rating": 36,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -1813,7 +1866,7 @@
       "team_key": "477.l.4309.t.8",
       "team_name": "Richmond Union",
       "na_player_count": 5,
-      "farm_rating": 58,
+      "farm_rating": 56,
       "rated_player_count": 5,
       "players": [
         {
@@ -1821,6 +1874,7 @@
           "name": "Beckett Hamilton",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-03-28",
           "nhl_player_id": 8486044,
@@ -1834,7 +1888,8 @@
             "pick_in_round": 10,
             "overall_pick": 74
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1861,8 +1916,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 47,
-          "rating_data_points": 3,
+          "farm_rating": 43,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1870,6 +1925,7 @@
           "name": "Cole Eiserman",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-08-29",
           "nhl_player_id": 8484807,
@@ -1884,7 +1940,8 @@
             "overall_pick": 20
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -1927,7 +1984,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 55,
+          "farm_rating": 57,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -1936,6 +1993,7 @@
           "name": "Jack Berglund",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-04-10",
           "nhl_player_id": 8484837,
@@ -1949,7 +2007,8 @@
             "pick_in_round": 19,
             "overall_pick": 51
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -1976,8 +2035,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 52,
-          "rating_data_points": 3,
+          "farm_rating": 49,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -1985,6 +2044,7 @@
           "name": "Justin Carbonneau",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-11-25",
           "nhl_player_id": 8485382,
@@ -1998,7 +2058,8 @@
             "pick_in_round": 19,
             "overall_pick": 19
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2042,8 +2103,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 62,
-          "rating_data_points": 3,
+          "farm_rating": 57,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2051,6 +2112,7 @@
           "name": "Michael Hage",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-04-14",
           "nhl_player_id": 8484799,
@@ -2065,7 +2127,8 @@
             "overall_pick": 21
           },
           "yahoo_percent_owned": 3,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2091,7 +2154,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:00:40.894Z",
-          "farm_rating": 74,
+          "farm_rating": 75,
           "rating_data_points": 4,
           "rating_status": "rated"
         }
@@ -2100,8 +2163,8 @@
     "new-orleans-soul": {
       "team_key": "477.l.4309.t.9",
       "team_name": "New Orleans Soul",
-      "na_player_count": 6,
-      "farm_rating": 65,
+      "na_player_count": 5,
+      "farm_rating": 61,
       "rated_player_count": 5,
       "players": [
         {
@@ -2109,6 +2172,7 @@
           "name": "Brady Martin",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-03-16",
           "nhl_player_id": 8485405,
@@ -2123,7 +2187,8 @@
             "overall_pick": 5
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "goals": 0,
@@ -2189,6 +2254,7 @@
           "name": "Cayden Lindstrom",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-02-03",
           "nhl_player_id": 8484780,
@@ -2202,7 +2268,8 @@
             "pick_in_round": 4,
             "overall_pick": 4
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2229,8 +2296,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T15:40:40.661Z",
-          "farm_rating": 66,
-          "rating_data_points": 3,
+          "farm_rating": 61,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2238,6 +2305,7 @@
           "name": "Chase Reid",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2007-12-30",
           "nhl_player_id": 8486087,
@@ -2252,7 +2320,8 @@
             "overall_pick": 7
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2283,42 +2352,11 @@
           "rating_status": "rated"
         },
         {
-          "player_key": "477.p.33421",
-          "name": "Jake O'Brien",
-          "position": "C",
-          "yahoo_status": "NA",
-          "age": 19,
-          "birth_date": "2007-06-16",
-          "nhl_player_id": 8485383,
-          "nhl_team": "SEA",
-          "match_status": "matched",
-          "draft_info": {
-            "year": 2025,
-            "team": "SEA",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 8,
-            "overall_pick": 8
-          },
-          "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
-          "nhl_career": null,
-          "nhl_career_available": false,
-          "current_season_stats": [],
-          "ahl_current_season": {
-            "season": 20262027,
-            "entries": []
-          },
-          "data_updated_at": "2026-12-12T15:20:40.902Z",
-          "farm_rating": null,
-          "rating_data_points": 3,
-          "rating_status": "insufficient_data"
-        },
-        {
           "player_key": "477.p.33422",
           "name": "Kashawn Aitcheson",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-09-21",
           "nhl_player_id": 8485352,
@@ -2332,7 +2370,8 @@
             "pick_in_round": 17,
             "overall_pick": 17
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2376,8 +2415,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T16:00:40.008Z",
-          "farm_rating": 60,
-          "rating_data_points": 3,
+          "farm_rating": 55,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2385,6 +2424,7 @@
           "name": "Tynan Lawrence",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-08-03",
           "nhl_player_id": 8486059,
@@ -2398,7 +2438,8 @@
             "pick_in_round": 11,
             "overall_pick": 11
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2425,8 +2466,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:00:40.008Z",
-          "farm_rating": 67,
-          "rating_data_points": 3,
+          "farm_rating": 60,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -2435,7 +2476,7 @@
       "team_key": "477.l.4309.t.10",
       "team_name": "Houston Signals",
       "na_player_count": 4,
-      "farm_rating": 49,
+      "farm_rating": 44,
       "rated_player_count": 4,
       "players": [
         {
@@ -2443,6 +2484,7 @@
           "name": "Benjamin Rautiainen",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-06-12",
           "nhl_player_id": 8485587,
@@ -2456,7 +2498,8 @@
             "pick_in_round": 12,
             "overall_pick": 108
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2483,8 +2526,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 27,
-          "rating_data_points": 3,
+          "farm_rating": 23,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2492,6 +2535,7 @@
           "name": "Dean Letourneau",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-02-21",
           "nhl_player_id": 8484879,
@@ -2505,7 +2549,8 @@
             "pick_in_round": 25,
             "overall_pick": 25
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2532,8 +2577,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 65,
-          "rating_data_points": 3,
+          "farm_rating": 60,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2541,6 +2586,7 @@
           "name": "Nick Lardis",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-07-08",
           "nhl_player_id": 8484185,
@@ -2554,7 +2600,8 @@
             "pick_in_round": 3,
             "overall_pick": 67
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 47,
@@ -2628,8 +2675,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 40,
-          "rating_data_points": 3,
+          "farm_rating": 34,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2637,6 +2684,7 @@
           "name": "Oliver Suvanto",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-09-03",
           "nhl_player_id": 8486104,
@@ -2650,7 +2698,8 @@
             "pick_in_round": 18,
             "overall_pick": 18
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2677,8 +2726,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T16:40:40.406Z",
-          "farm_rating": 64,
-          "rating_data_points": 3,
+          "farm_rating": 58,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -2687,7 +2736,7 @@
       "team_key": "477.l.4309.t.11",
       "team_name": "Amarillo Downburst",
       "na_player_count": 4,
-      "farm_rating": 58,
+      "farm_rating": 54,
       "rated_player_count": 4,
       "players": [
         {
@@ -2695,6 +2744,7 @@
           "name": "Caleb Malhotra",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-06-02",
           "nhl_player_id": 8486065,
@@ -2709,7 +2759,8 @@
             "overall_pick": 3
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2744,6 +2795,7 @@
           "name": "Charlie Stramel",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 22,
           "birth_date": "2004-10-15",
           "nhl_player_id": 8484231,
@@ -2757,7 +2809,8 @@
             "pick_in_round": 21,
             "overall_pick": 21
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -2801,8 +2854,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T17:40:40.223Z",
-          "farm_rating": 55,
-          "rating_data_points": 3,
+          "farm_rating": 46,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2810,6 +2863,7 @@
           "name": "Felix Unger Sörum",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-09-14",
           "nhl_player_id": 8484392,
@@ -2823,7 +2877,8 @@
             "pick_in_round": 30,
             "overall_pick": 62
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 4,
@@ -2897,8 +2952,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T17:40:40.223Z",
-          "farm_rating": 44,
-          "rating_data_points": 3,
+          "farm_rating": 39,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -2906,6 +2961,7 @@
           "name": "Keaton Verhoeff",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-06-19",
           "nhl_player_id": 8486112,
@@ -2920,7 +2976,8 @@
             "overall_pick": 9
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2956,7 +3013,7 @@
       "team_key": "477.l.4309.t.12",
       "team_name": "Halifax Privateers",
       "na_player_count": 4,
-      "farm_rating": 57,
+      "farm_rating": 56,
       "rated_player_count": 4,
       "players": [
         {
@@ -2964,6 +3021,7 @@
           "name": "Alexander Zharovsky",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-02-22",
           "nhl_player_id": 8485562,
@@ -2978,7 +3036,8 @@
             "overall_pick": 34
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3013,6 +3072,7 @@
           "name": "Axel Sandin-Pellikka",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-03-11",
           "nhl_player_id": 8484223,
@@ -3027,7 +3087,8 @@
             "overall_pick": 17
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 75,
             "goals": 7,
@@ -3100,7 +3161,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T18:20:40.675Z",
-          "farm_rating": 60,
+          "farm_rating": 59,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -3109,6 +3170,7 @@
           "name": "Calum Ritchie",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-01-21",
           "nhl_player_id": 8484221,
@@ -3123,7 +3185,8 @@
             "overall_pick": 27
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 16,
@@ -3196,7 +3259,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T18:20:40.675Z",
-          "farm_rating": 53,
+          "farm_rating": 52,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -3205,6 +3268,7 @@
           "name": "Liam Greentree",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-01-01",
           "nhl_player_id": 8484802,
@@ -3218,7 +3282,8 @@
             "pick_in_round": 26,
             "overall_pick": 26
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3262,8 +3327,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T18:20:40.675Z",
-          "farm_rating": 60,
-          "rating_data_points": 3,
+          "farm_rating": 56,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -3272,7 +3337,7 @@
       "team_key": "477.l.4309.t.13",
       "team_name": "Honolulu Guardians",
       "na_player_count": 5,
-      "farm_rating": 62,
+      "farm_rating": 56,
       "rated_player_count": 5,
       "players": [
         {
@@ -3280,6 +3345,7 @@
           "name": "Alexander Command",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-06-16",
           "nhl_player_id": 8486030,
@@ -3293,7 +3359,8 @@
             "pick_in_round": 12,
             "overall_pick": 12
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3352,8 +3419,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 68,
-          "rating_data_points": 3,
+          "farm_rating": 61,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -3361,6 +3428,7 @@
           "name": "Jackson Smith",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-05-13",
           "nhl_player_id": 8485361,
@@ -3374,7 +3442,8 @@
             "pick_in_round": 14,
             "overall_pick": 14
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3401,8 +3470,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 66,
-          "rating_data_points": 3,
+          "farm_rating": 59,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -3410,6 +3479,7 @@
           "name": "Jett Luchanko",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-08-21",
           "nhl_player_id": 8484779,
@@ -3423,7 +3493,8 @@
             "pick_in_round": 13,
             "overall_pick": 13
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 8,
@@ -3481,8 +3552,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 62,
-          "rating_data_points": 3,
+          "farm_rating": 57,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -3490,6 +3561,7 @@
           "name": "Kim Saarinen",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-07-22",
           "nhl_player_id": 8485003,
@@ -3503,7 +3575,8 @@
             "pick_in_round": 23,
             "overall_pick": 88
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3530,8 +3603,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:20:40.979Z",
-          "farm_rating": 47,
-          "rating_data_points": 3,
+          "farm_rating": 44,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -3539,6 +3612,7 @@
           "name": "Oscar Hemming",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-08-13",
           "nhl_player_id": 8486046,
@@ -3552,7 +3626,8 @@
             "pick_in_round": 14,
             "overall_pick": 14
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3579,8 +3654,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T19:00:40.437Z",
-          "farm_rating": 68,
-          "rating_data_points": 3,
+          "farm_rating": 61,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -3589,7 +3664,7 @@
       "team_key": "477.l.4309.t.14",
       "team_name": "Charlotte Amalie Corsairs",
       "na_player_count": 2,
-      "farm_rating": 62,
+      "farm_rating": 56,
       "rated_player_count": 2,
       "players": [
         {
@@ -3597,6 +3672,7 @@
           "name": "Egor Shilov",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-04-30",
           "nhl_player_id": 8486099,
@@ -3610,7 +3686,8 @@
             "pick_in_round": 11,
             "overall_pick": 43
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3637,8 +3714,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T20:00:40.015Z",
-          "farm_rating": 59,
-          "rating_data_points": 3,
+          "farm_rating": 53,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -3646,6 +3723,7 @@
           "name": "William Horcoff",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-01-23",
           "nhl_player_id": 8485415,
@@ -3659,7 +3737,8 @@
             "pick_in_round": 24,
             "overall_pick": 24
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3686,8 +3765,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T20:00:40.015Z",
-          "farm_rating": 65,
-          "rating_data_points": 3,
+          "farm_rating": 58,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -3695,15 +3774,84 @@
     "kelowna-vintners": {
       "team_key": "477.l.4309.t.15",
       "team_name": "Kelowna Vintners",
-      "na_player_count": 2,
-      "farm_rating": 60,
-      "rated_player_count": 2,
+      "na_player_count": 4,
+      "farm_rating": 57,
+      "rated_player_count": 4,
       "players": [
+        {
+          "player_key": "477.p.32825",
+          "name": "Ben Danford",
+          "position": "D",
+          "yahoo_status": null,
+          "roster_slot": "NA",
+          "age": 20,
+          "birth_date": "2006-02-06",
+          "nhl_player_id": 8484805,
+          "nhl_team": "TOR",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2024,
+            "team": "TOR",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 31,
+            "overall_pick": 31
+          },
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
+          "yahoo_percent_owned_updated_at": null,
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "current_season_stats": [
+            {
+              "league": "AHL",
+              "team": "Toronto Marlies",
+              "games_played": 13,
+              "goals": 0,
+              "assists": 4,
+              "points": 4,
+              "plus_minus": 4,
+              "pim": 13,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "ahl_current_season": {
+            "season": 20262027,
+            "entries": [
+              {
+                "league": "AHL",
+                "team": "Toronto Marlies",
+                "games_played": 13,
+                "goals": 0,
+                "assists": 4,
+                "points": 4,
+                "plus_minus": 4,
+                "pim": 13,
+                "wins": null,
+                "losses": null,
+                "ot": null,
+                "shutouts": null,
+                "save_pct": null,
+                "gaa": null
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-13T09:44:06.014Z",
+          "farm_rating": 51,
+          "rating_data_points": 4,
+          "rating_status": "rated"
+        },
         {
           "player_key": "477.p.33416",
           "name": "Caleb Desnoyers",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-04-11",
           "nhl_player_id": 8485387,
@@ -3718,7 +3866,8 @@
             "overall_pick": 4
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3770,6 +3919,7 @@
           "name": "Damian Clara",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-01-13",
           "nhl_player_id": 8484391,
@@ -3783,7 +3933,8 @@
             "pick_in_round": 28,
             "overall_pick": 60
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -3827,7 +3978,94 @@
             ]
           },
           "data_updated_at": "2026-12-12T20:40:40.662Z",
-          "farm_rating": 53,
+          "farm_rating": 51,
+          "rating_data_points": 4,
+          "rating_status": "rated"
+        },
+        {
+          "player_key": "477.p.33712",
+          "name": "Michal Postava",
+          "position": "G",
+          "yahoo_status": null,
+          "roster_slot": "NA",
+          "age": 24,
+          "birth_date": "2002-02-28",
+          "nhl_player_id": 8485545,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "draft_info": null,
+          "yahoo_percent_owned": 1,
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
+          "nhl_career": {
+            "gamesPlayed": 2,
+            "wins": 1,
+            "losses": 0,
+            "shutouts": 0,
+            "goalsAgainst": 4,
+            "goalsAgainstAvg": 2.890984,
+            "savePctg": 0.885714,
+            "shotsAgainst": 35,
+            "timeOnIce": "83:01"
+          },
+          "nhl_career_available": true,
+          "current_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Detroit Red Wings",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": null,
+              "plus_minus": null,
+              "pim": 0,
+              "wins": 1,
+              "losses": 0,
+              "ot": null,
+              "shutouts": 0,
+              "save_pct": 0.885714,
+              "gaa": 2.890986
+            },
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 12,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "pim": null,
+              "wins": 10,
+              "losses": 2,
+              "ot": null,
+              "shutouts": 1,
+              "save_pct": 0.929,
+              "gaa": 2
+            }
+          ],
+          "ahl_current_season": {
+            "season": 20262027,
+            "entries": [
+              {
+                "league": "AHL",
+                "team": "Grand Rapids Griffins",
+                "games_played": 12,
+                "goals": null,
+                "assists": null,
+                "points": null,
+                "plus_minus": null,
+                "pim": null,
+                "wins": 10,
+                "losses": 2,
+                "ot": null,
+                "shutouts": 1,
+                "save_pct": 0.929,
+                "gaa": 2
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T20:40:40.662Z",
+          "farm_rating": 59,
           "rating_data_points": 3,
           "rating_status": "rated"
         }
@@ -3837,14 +4075,15 @@
       "team_key": "477.l.4309.t.16",
       "team_name": "Memphis Riffs",
       "na_player_count": 5,
-      "farm_rating": 33,
-      "rated_player_count": 4,
+      "farm_rating": 26,
+      "rated_player_count": 5,
       "players": [
         {
           "player_key": "477.p.31755",
           "name": "Alex Bump",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 23,
           "birth_date": "2003-11-20",
           "nhl_player_id": 8483731,
@@ -3858,7 +4097,8 @@
             "pick_in_round": 4,
             "overall_pick": 133
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 25,
@@ -3932,8 +4172,8 @@
             ]
           },
           "data_updated_at": "2026-12-13T01:00:40.657Z",
-          "farm_rating": 24,
-          "rating_data_points": 3,
+          "farm_rating": 15,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -3941,6 +4181,7 @@
           "name": "Artur Akhtyamov",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 25,
           "birth_date": "2001-10-31",
           "nhl_player_id": 8482515,
@@ -3955,7 +4196,8 @@
             "overall_pick": 106
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "wins": 0,
@@ -4008,7 +4250,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T21:40:40.924Z",
-          "farm_rating": 33,
+          "farm_rating": 30,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4017,6 +4259,7 @@
           "name": "Connor Clattenburg",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-05-02",
           "nhl_player_id": 8484529,
@@ -4030,7 +4273,8 @@
             "pick_in_round": 31,
             "overall_pick": 160
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 5,
@@ -4088,8 +4332,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T21:20:40.058Z",
-          "farm_rating": 24,
-          "rating_data_points": 3,
+          "farm_rating": 20,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -4097,6 +4341,7 @@
           "name": "Oleg Kulebiakin",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-01-11",
           "nhl_player_id": 8486221,
@@ -4110,7 +4355,8 @@
             "pick_in_round": 20,
             "overall_pick": 52
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -4137,8 +4383,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T21:20:40.058Z",
-          "farm_rating": 49,
-          "rating_data_points": 3,
+          "farm_rating": 44,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -4146,13 +4392,15 @@
           "name": "Quinn Hutson",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 24,
           "birth_date": "2002-01-01",
           "nhl_player_id": 8485511,
           "nhl_team": "EDM",
           "match_status": "matched",
           "draft_info": null,
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 6,
@@ -4210,9 +4458,9 @@
             ]
           },
           "data_updated_at": "2026-12-13T01:00:40.657Z",
-          "farm_rating": null,
-          "rating_data_points": 2,
-          "rating_status": "insufficient_data"
+          "farm_rating": 20,
+          "rating_data_points": 3,
+          "rating_status": "rated"
         }
       ]
     },
@@ -4220,7 +4468,7 @@
       "team_key": "477.l.4309.t.17",
       "team_name": "Victoria Cedars",
       "na_player_count": 5,
-      "farm_rating": 56,
+      "farm_rating": 54,
       "rated_player_count": 5,
       "players": [
         {
@@ -4228,6 +4476,7 @@
           "name": "Carson Carels",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-06-23",
           "nhl_player_id": 8486029,
@@ -4242,7 +4491,8 @@
             "overall_pick": 6
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4277,6 +4527,7 @@
           "name": "Carter George",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-05-20",
           "nhl_player_id": 8484857,
@@ -4290,7 +4541,8 @@
             "pick_in_round": 25,
             "overall_pick": 57
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -4334,8 +4586,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 61,
-          "rating_data_points": 3,
+          "farm_rating": 56,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -4343,6 +4595,7 @@
           "name": "Dalibor Dvorsky",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 21,
           "birth_date": "2005-06-15",
           "nhl_player_id": 8484164,
@@ -4357,7 +4610,8 @@
             "overall_pick": 10
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 100,
             "goals": 18,
@@ -4430,7 +4684,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 61,
+          "farm_rating": 60,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4439,6 +4693,7 @@
           "name": "Daxon Rudolph",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-03-06",
           "nhl_player_id": 8486093,
@@ -4453,7 +4708,8 @@
             "overall_pick": 4
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4488,6 +4744,7 @@
           "name": "Eric Pohlkamp",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 22,
           "birth_date": "2004-03-23",
           "nhl_player_id": 8484421,
@@ -4501,7 +4758,8 @@
             "pick_in_round": 4,
             "overall_pick": 132
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": {
             "gamesPlayed": 11,
@@ -4575,8 +4833,8 @@
             ]
           },
           "data_updated_at": "2026-12-12T22:20:40.666Z",
-          "farm_rating": 27,
-          "rating_data_points": 3,
+          "farm_rating": 20,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -4584,15 +4842,114 @@
     "salem-ravens": {
       "team_key": "477.l.4309.t.18",
       "team_name": "Salem Ravens",
-      "na_player_count": 4,
-      "farm_rating": 63,
-      "rated_player_count": 4,
+      "na_player_count": 5,
+      "farm_rating": 60,
+      "rated_player_count": 5,
       "players": [
+        {
+          "player_key": "477.p.33443",
+          "name": "Braeden Cootes",
+          "position": "C",
+          "yahoo_status": null,
+          "roster_slot": "NA",
+          "age": 19,
+          "birth_date": "2007-02-09",
+          "nhl_player_id": 8485385,
+          "nhl_team": "VAN",
+          "match_status": "matched",
+          "draft_info": {
+            "year": 2025,
+            "team": "VAN",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 15,
+            "overall_pick": 15
+          },
+          "yahoo_percent_owned": 1,
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
+          "nhl_career": {
+            "gamesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plusMinus": -3,
+            "pim": 0,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 2,
+            "shootingPctg": 0,
+            "avgToi": "12:12"
+          },
+          "nhl_career_available": true,
+          "current_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -1,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Abbotsford Canucks",
+              "games_played": 14,
+              "goals": 5,
+              "assists": 7,
+              "points": 12,
+              "plus_minus": -3,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "ahl_current_season": {
+            "season": 20262027,
+            "entries": [
+              {
+                "league": "AHL",
+                "team": "Abbotsford Canucks",
+                "games_played": 14,
+                "goals": 5,
+                "assists": 7,
+                "points": 12,
+                "plus_minus": -3,
+                "pim": 0,
+                "wins": null,
+                "losses": null,
+                "ot": null,
+                "shutouts": null,
+                "save_pct": null,
+                "gaa": null
+              }
+            ]
+          },
+          "data_updated_at": "2026-12-12T23:20:40.758Z",
+          "farm_rating": 62,
+          "rating_data_points": 4,
+          "rating_status": "rated"
+        },
         {
           "player_key": "477.p.33830",
           "name": "Nikita Klepov",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-06-27",
           "nhl_player_id": 8486052,
@@ -4607,7 +4964,8 @@
             "overall_pick": 15
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 4,
             "goals": 0,
@@ -4671,6 +5029,7 @@
           "name": "Roger McQueen",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-10-02",
           "nhl_player_id": 8485400,
@@ -4685,7 +5044,8 @@
             "overall_pick": 10
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": {
             "gamesPlayed": 23,
             "goals": 3,
@@ -4758,7 +5118,7 @@
             ]
           },
           "data_updated_at": "2026-12-12T23:00:40.698Z",
-          "farm_rating": 61,
+          "farm_rating": 62,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4767,6 +5127,7 @@
           "name": "Ryan Lin",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-04-18",
           "nhl_player_id": 8486062,
@@ -4780,7 +5141,8 @@
             "pick_in_round": 21,
             "overall_pick": 21
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -4823,8 +5185,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T23:20:40.758Z",
-          "farm_rating": 61,
-          "rating_data_points": 3,
+          "farm_rating": 55,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -4832,6 +5194,7 @@
           "name": "Ryan Roobroeck",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-09-25",
           "nhl_player_id": 8486089,
@@ -4845,7 +5208,8 @@
             "pick_in_round": 3,
             "overall_pick": 35
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -4872,8 +5236,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-12T23:00:40.698Z",
-          "farm_rating": 66,
-          "rating_data_points": 3,
+          "farm_rating": 60,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -4882,7 +5246,7 @@
       "team_key": "477.l.4309.t.19",
       "team_name": "Quebec City Citadels",
       "na_player_count": 4,
-      "farm_rating": 57,
+      "farm_rating": 54,
       "rated_player_count": 4,
       "players": [
         {
@@ -4890,6 +5254,7 @@
           "name": "Joshua Ravensbergen",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-11-27",
           "nhl_player_id": 8485373,
@@ -4904,7 +5269,8 @@
             "overall_pick": 30
           },
           "yahoo_percent_owned": 1,
-          "yahoo_percent_owned_updated_at": "2026-12-13T15:00:38.137Z",
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-13T15:20:37.418Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4930,7 +5296,7 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 66,
+          "farm_rating": 67,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -4939,6 +5305,7 @@
           "name": "Mikhail Yegorov",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 20,
           "birth_date": "2006-03-07",
           "nhl_player_id": 8484843,
@@ -4952,7 +5319,8 @@
             "pick_in_round": 17,
             "overall_pick": 49
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -4979,8 +5347,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 55,
-          "rating_data_points": 3,
+          "farm_rating": 51,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -4988,6 +5356,7 @@
           "name": "Tobias Trejbal",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-11-09",
           "nhl_player_id": 8486105,
@@ -5001,7 +5370,8 @@
             "pick_in_round": 10,
             "overall_pick": 42
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5028,8 +5398,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 49,
-          "rating_data_points": 3,
+          "farm_rating": 45,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -5037,6 +5407,7 @@
           "name": "Yuri Ivanov",
           "position": "G",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-09-12",
           "nhl_player_id": 8486223,
@@ -5050,7 +5421,8 @@
             "pick_in_round": 24,
             "overall_pick": 56
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5093,8 +5465,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:00:40.177Z",
-          "farm_rating": 57,
-          "rating_data_points": 3,
+          "farm_rating": 51,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
@@ -5103,7 +5475,7 @@
       "team_key": "477.l.4309.t.20",
       "team_name": "Saskatoon Prairie Drifters",
       "na_player_count": 5,
-      "farm_rating": 59,
+      "farm_rating": 53,
       "rated_player_count": 5,
       "players": [
         {
@@ -5111,6 +5483,7 @@
           "name": "Adam Novotny",
           "position": "LW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-11-13",
           "nhl_player_id": 8486074,
@@ -5124,7 +5497,8 @@
             "pick_in_round": 24,
             "overall_pick": 24
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5151,8 +5525,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 65,
-          "rating_data_points": 3,
+          "farm_rating": 58,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -5160,6 +5534,7 @@
           "name": "Elton Hermansson",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-02-05",
           "nhl_player_id": 8486047,
@@ -5173,7 +5548,8 @@
             "pick_in_round": 19,
             "overall_pick": 19
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5200,8 +5576,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 62,
-          "rating_data_points": 3,
+          "farm_rating": 55,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -5209,6 +5585,7 @@
           "name": "Ilia Morozov",
           "position": "C",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-08-03",
           "nhl_player_id": 8486068,
@@ -5222,7 +5599,8 @@
             "pick_in_round": 20,
             "overall_pick": 20
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5249,8 +5627,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 62,
-          "rating_data_points": 3,
+          "farm_rating": 56,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -5258,6 +5636,7 @@
           "name": "Juho Piiparinen",
           "position": "D",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 18,
           "birth_date": "2008-08-10",
           "nhl_player_id": 8486083,
@@ -5271,7 +5650,8 @@
             "pick_in_round": 29,
             "overall_pick": 29
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5314,8 +5694,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T00:40:39.933Z",
-          "farm_rating": 56,
-          "rating_data_points": 3,
+          "farm_rating": 50,
+          "rating_data_points": 4,
           "rating_status": "rated"
         },
         {
@@ -5323,6 +5703,7 @@
           "name": "Simas Ignatavicius",
           "position": "RW",
           "yahoo_status": "NA",
+          "roster_slot": "NA",
           "age": 19,
           "birth_date": "2007-10-22",
           "nhl_player_id": 8486050,
@@ -5336,7 +5717,8 @@
             "pick_in_round": 8,
             "overall_pick": 40
           },
-          "yahoo_percent_owned": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
           "yahoo_percent_owned_updated_at": null,
           "nhl_career": null,
           "nhl_career_available": false,
@@ -5379,8 +5761,8 @@
             "entries": []
           },
           "data_updated_at": "2026-12-13T01:00:40.657Z",
-          "farm_rating": 51,
-          "rating_data_points": 3,
+          "farm_rating": 46,
+          "rating_data_points": 4,
           "rating_status": "rated"
         }
       ]
