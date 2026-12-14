@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "worker_version": "1.5",
+  "worker_version": "1.6",
   "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
-  "updated_at": "2026-12-14T22:40:37.540Z",
+  "updated_at": "2026-12-14T23:00:37.715Z",
   "trigger": "cron",
   "season": "2026-27",
   "season_code": 20262027,
@@ -189,8 +189,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Everett Silvertips",
+              "games_played": 53,
+              "goals": 36,
+              "assists": 41,
+              "points": 77,
+              "plus_minus": 45,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Everett Silvertips",
+              "games_played": 18,
+              "goals": 7,
+              "assists": 15,
+              "points": 22,
+              "plus_minus": 22,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -259,8 +293,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Univ. of North Dakota",
+              "games_played": 36,
+              "goals": 6,
+              "assists": 29,
+              "points": 35,
+              "plus_minus": 13,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -312,8 +358,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 4,
+              "assists": 3,
+              "points": 7,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Windsor Spitfires",
+              "games_played": 57,
+              "goals": 34,
+              "assists": 25,
+              "points": 59,
+              "plus_minus": 19,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -344,7 +424,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 8,
             "wins": 3,
@@ -391,8 +471,42 @@
               "gaa": 2.99
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Seattle Kraken",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.890244,
+              "gaa": 3.039115
+            },
+            {
+              "league": "AHL",
+              "team": "Coachella Valley Firebirds",
+              "games_played": 35,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.901,
+              "gaa": 3.13
+            },
+            {
+              "league": "AHL",
+              "team": "Coachella Valley Firebirds",
+              "games_played": 12,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.906,
+              "gaa": 2.6
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -461,8 +575,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NTDP",
+              "team": "U.S. National U18 Team",
+              "games_played": 40,
+              "goals": 16,
+              "assists": 29,
+              "points": 45,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "USHL",
+              "team": "USNTDP Juniors",
+              "games_played": 15,
+              "goals": 6,
+              "assists": 10,
+              "points": 16,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team USNTDP",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-18",
+              "team": "USA U18",
+              "games_played": 5,
+              "goals": 3,
+              "assists": 6,
+              "points": 9,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -502,7 +661,7 @@
           },
           "yahoo_percent_owned": 2,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 2,
@@ -553,8 +712,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Ottawa Senators",
+              "games_played": 4,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Belleville Senators",
+              "games_played": 54,
+              "goals": 10,
+              "assists": 30,
+              "points": 40,
+              "plus_minus": -31,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NHL",
+              "team": "Ottawa Senators",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 2,
+              "points": 2,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -623,8 +816,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "London Knights",
+              "games_played": 67,
+              "goals": 20,
+              "assists": 32,
+              "points": 52,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "London Knights",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -676,8 +892,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Blainville-Boisbriand Armada",
+              "games_played": 37,
+              "goals": 6,
+              "assists": 32,
+              "points": 38,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Blainville-Boisbriand Armada",
+              "games_played": 17,
+              "goals": 6,
+              "assists": 8,
+              "points": 14,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -717,7 +967,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 1,
@@ -768,8 +1018,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 55,
+              "goals": 19,
+              "assists": 40,
+              "points": 59,
+              "plus_minus": 31,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Czechia U20",
+              "games_played": 7,
+              "goals": 5,
+              "assists": 1,
+              "points": 6,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 15,
+              "goals": 7,
+              "assists": 15,
+              "points": 22,
+              "plus_minus": 8,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Springfield Thunderbirds",
+              "games_played": 6,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -838,8 +1133,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Québec Remparts",
+              "games_played": 62,
+              "goals": 30,
+              "assists": 32,
+              "points": 62,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-18",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Québec Remparts",
+              "games_played": 11,
+              "goals": 3,
+              "assists": 3,
+              "points": 6,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -900,8 +1240,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Kamloops Blazers",
+              "games_played": 68,
+              "goals": 42,
+              "assists": 55,
+              "points": 97,
+              "plus_minus": 13,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Kamloops Blazers",
+              "games_played": 4,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": -6,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -953,8 +1327,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Everett Silvertips",
+              "games_played": 52,
+              "goals": 35,
+              "assists": 41,
+              "points": 76,
+              "plus_minus": 60,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Finland U20",
+              "games_played": 6,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Everett Silvertips",
+              "games_played": 18,
+              "goals": 14,
+              "assists": 13,
+              "points": 27,
+              "plus_minus": 21,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1023,8 +1431,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Univ. of Minnesota-Duluth",
+              "games_played": 40,
+              "goals": 25,
+              "assists": 27,
+              "points": 52,
+              "plus_minus": 19,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1053,7 +1473,7 @@
           "nhl_career_available": false,
           "current_season_stats": [],
           "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1114,8 +1534,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Kitchener Rangers",
+              "games_played": 65,
+              "goals": 46,
+              "assists": 44,
+              "points": 90,
+              "plus_minus": 38,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Kitchener Rangers",
+              "games_played": 18,
+              "goals": 2,
+              "assists": 15,
+              "points": 17,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1181,8 +1624,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Nashville Predators",
+              "games_played": 16,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Milwaukee Admirals",
+              "games_played": 48,
+              "goals": 10,
+              "assists": 19,
+              "points": 29,
+              "plus_minus": -21,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Milwaukee Admirals",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1251,8 +1728,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Medicine Hat Tigers",
+              "games_played": 68,
+              "goals": 45,
+              "assists": 59,
+              "points": 104,
+              "plus_minus": 47,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Medicine Hat Tigers",
+              "games_played": 14,
+              "goals": 8,
+              "assists": 4,
+              "points": 12,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1304,8 +1826,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 4,
+              "points": 4,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Medicine Hat Tigers",
+              "games_played": 68,
+              "goals": 21,
+              "assists": 87,
+              "points": 108,
+              "plus_minus": 45,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Medicine Hat Tigers",
+              "games_played": 15,
+              "goals": 4,
+              "assists": 9,
+              "points": 13,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1366,8 +1922,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Kitchener Rangers",
+              "games_played": 57,
+              "goals": 15,
+              "assists": 41,
+              "points": 56,
+              "plus_minus": 25,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Kitchener Rangers",
+              "games_played": 18,
+              "goals": 2,
+              "assists": 12,
+              "points": 14,
+              "plus_minus": 11,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1419,8 +1998,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Seattle Thunderbirds",
+              "games_played": 43,
+              "goals": 1,
+              "assists": 33,
+              "points": 34,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Rochester Americans",
+              "games_played": 8,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Czechia U20",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Seattle Thunderbirds",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 3,
+              "points": 3,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Rochester Americans",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1468,7 +2103,7 @@
           },
           "yahoo_percent_owned": 2,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -1489,8 +2124,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Kelowna Rockets",
+              "games_played": 48,
+              "goals": 41,
+              "assists": 49,
+              "points": 90,
+              "plus_minus": 47,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 7,
+              "goals": 4,
+              "assists": 4,
+              "points": 8,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Kelowna Rockets",
+              "games_played": 9,
+              "goals": 7,
+              "assists": 5,
+              "points": 12,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1559,8 +2228,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Moncton Wildcats",
+              "games_played": 63,
+              "goals": 13,
+              "assists": 68,
+              "points": 81,
+              "plus_minus": 58,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Moncton Wildcats",
+              "games_played": 21,
+              "goals": 6,
+              "assists": 22,
+              "points": 28,
+              "plus_minus": 15,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1600,7 +2292,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 18,
             "goals": 3,
@@ -1651,8 +2343,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Carolina Hurricanes",
+              "games_played": 12,
+              "goals": 3,
+              "assists": 0,
+              "points": 3,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Chicago Wolves",
+              "games_played": 52,
+              "goals": 27,
+              "assists": 29,
+              "points": 56,
+              "plus_minus": 16,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Chicago Wolves",
+              "games_played": 21,
+              "goals": 7,
+              "assists": 10,
+              "points": 17,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1700,7 +2426,7 @@
           },
           "yahoo_percent_owned": 6,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 18,
@@ -1735,8 +2461,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Edmonton Oilers",
+              "games_played": 82,
+              "goals": 18,
+              "assists": 19,
+              "points": 37,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bakersfield Condors",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NHL",
+              "team": "Edmonton Oilers",
+              "games_played": 6,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1835,8 +2595,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Nashville Predators",
+              "games_played": 18,
+              "goals": 2,
+              "assists": 9,
+              "points": 11,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Milwaukee Admirals",
+              "games_played": 52,
+              "goals": 11,
+              "assists": 33,
+              "points": 44,
+              "plus_minus": -15,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Milwaukee Admirals",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1905,8 +2699,20 @@
               "gaa": 3.54
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "MHL",
+              "team": "Chaika Nizhny Novgorod",
+              "games_played": 11,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.915,
+              "gaa": 2.56
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1967,8 +2773,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Red Deer Rebels",
+              "games_played": 67,
+              "goals": 24,
+              "assists": 38,
+              "points": 62,
+              "plus_minus": -15,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-18",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 3,
+              "assists": 0,
+              "points": 3,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Red Deer Rebels",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 3,
+              "points": 5,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1999,7 +2839,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2020,8 +2860,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Boston Univ.",
+              "games_played": 32,
+              "goals": 18,
+              "assists": 10,
+              "points": 28,
+              "plus_minus": -9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "USA U20",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bridgeport Islanders",
+              "games_played": 12,
+              "goals": 2,
+              "assists": 7,
+              "points": 9,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bridgeport Islanders",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2090,8 +2975,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "SHL",
+              "team": "Färjestad BK",
+              "games_played": 40,
+              "goals": 7,
+              "assists": 5,
+              "points": 12,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U20 Nationell",
+              "team": "Färjestad BK U20",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 3,
+              "points": 3,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Sweden U20",
+              "games_played": 7,
+              "goals": 3,
+              "assists": 7,
+              "points": 10,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Lehigh Valley Phantoms",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "SHL",
+              "team": "Färjestad BK",
+              "games_played": 7,
+              "goals": 0,
+              "assists": 3,
+              "points": 3,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2143,8 +3084,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Blainville-Boisbriand Armada",
+              "games_played": 60,
+              "goals": 51,
+              "assists": 29,
+              "points": 80,
+              "plus_minus": 31,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Blainville-Boisbriand Armada",
+              "games_played": 17,
+              "goals": 9,
+              "assists": 11,
+              "points": 20,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Springfield Thunderbirds",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2192,7 +3167,7 @@
           },
           "yahoo_percent_owned": 3,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2213,8 +3188,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Univ. of Michigan",
+              "games_played": 39,
+              "goals": 13,
+              "assists": 39,
+              "points": 52,
+              "plus_minus": 15,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2254,7 +3241,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "goals": 0,
@@ -2289,8 +3276,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Nashville Predators",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Soo Greyhounds",
+              "games_played": 24,
+              "goals": 8,
+              "assists": 16,
+              "points": 24,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 6,
+              "goals": 4,
+              "assists": 4,
+              "points": 8,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Soo Greyhounds",
+              "games_played": 10,
+              "goals": 3,
+              "assists": 7,
+              "points": 10,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Milwaukee Admirals",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2359,8 +3402,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Michigan State Univ.",
+              "games_played": 31,
+              "goals": 3,
+              "assists": 7,
+              "points": 10,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2391,7 +3446,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2412,8 +3467,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Soo Greyhounds",
+              "games_played": 45,
+              "goals": 18,
+              "assists": 30,
+              "points": 48,
+              "plus_minus": 27,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "USA U20",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Soo Greyhounds",
+              "games_played": 10,
+              "goals": 3,
+              "assists": 3,
+              "points": 6,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2465,8 +3565,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Barrie Colts",
+              "games_played": 56,
+              "goals": 28,
+              "assists": 42,
+              "points": 70,
+              "plus_minus": 46,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 7,
+              "goals": 1,
+              "assists": 3,
+              "points": 4,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Barrie Colts",
+              "games_played": 19,
+              "goals": 8,
+              "assists": 19,
+              "points": 27,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2535,8 +3669,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Boston Univ.",
+              "games_played": 18,
+              "goals": 2,
+              "assists": 5,
+              "points": 7,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "USHL",
+              "team": "Muskegon Lumberjacks",
+              "games_played": 13,
+              "goals": 10,
+              "assists": 7,
+              "points": 17,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2597,8 +3765,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Liiga",
+              "team": "Tappara",
+              "games_played": 59,
+              "goals": 25,
+              "assists": 52,
+              "points": 77,
+              "plus_minus": 24,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Liiga",
+              "team": "Tappara",
+              "games_played": 18,
+              "goals": 1,
+              "assists": 6,
+              "points": 7,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2650,8 +3841,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Boston College",
+              "games_played": 36,
+              "goals": 22,
+              "assists": 17,
+              "points": 39,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2733,8 +3936,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Chicago Blackhawks",
+              "games_played": 41,
+              "goals": 10,
+              "assists": 5,
+              "points": 15,
+              "plus_minus": -18,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Rockford IceHogs",
+              "games_played": 35,
+              "goals": 18,
+              "assists": 14,
+              "points": 32,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2803,8 +4029,75 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "U20 SM-sarja",
+              "team": "Tappara U20",
+              "games_played": 3,
+              "goals": 3,
+              "assists": 0,
+              "points": 3,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Finland U18",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Liiga",
+              "team": "Tappara",
+              "games_played": 48,
+              "goals": 2,
+              "assists": 9,
+              "points": 11,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Finland U20",
+              "games_played": 7,
+              "goals": 2,
+              "assists": 0,
+              "points": 2,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U20 SM-sarja",
+              "team": "Tappara U20",
+              "games_played": 14,
+              "goals": 0,
+              "assists": 5,
+              "points": 5,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Liiga",
+              "team": "Tappara",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2844,7 +4137,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2865,8 +4158,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 67,
+              "goals": 29,
+              "assists": 55,
+              "points": 84,
+              "plus_minus": 33,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 15,
+              "goals": 13,
+              "assists": 13,
+              "points": 26,
+              "plus_minus": 10,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2918,8 +4245,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Michigan State Univ.",
+              "games_played": 37,
+              "goals": 19,
+              "assists": 25,
+              "points": 44,
+              "plus_minus": 29,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2988,8 +4327,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "SHL",
+              "team": "Timrå IK",
+              "games_played": 43,
+              "goals": 9,
+              "assists": 16,
+              "points": 25,
+              "plus_minus": 8,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Sweden U20",
+              "games_played": 7,
+              "goals": 3,
+              "assists": 5,
+              "points": 8,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 11,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3071,8 +4455,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Carolina Hurricanes",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Chicago Wolves",
+              "games_played": 72,
+              "goals": 17,
+              "assists": 49,
+              "points": 66,
+              "plus_minus": 13,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Chicago Wolves",
+              "games_played": 14,
+              "goals": 5,
+              "assists": 7,
+              "points": 12,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3120,7 +4538,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3141,8 +4559,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Univ. of North Dakota",
+              "games_played": 36,
+              "goals": 6,
+              "assists": 14,
+              "points": 20,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 3,
+              "points": 4,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 4,
+              "points": 4,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3182,7 +4634,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3203,8 +4655,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "KHL",
+              "team": "Salavat Yulaev Ufa",
+              "games_played": 59,
+              "goals": 16,
+              "assists": 26,
+              "points": 42,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "KHL",
+              "team": "Salavat Yulaev Ufa",
+              "games_played": 10,
+              "goals": 0,
+              "assists": 2,
+              "points": 2,
+              "plus_minus": -6,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3235,7 +4710,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 75,
             "goals": 7,
@@ -3286,8 +4761,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Detroit Red Wings",
+              "games_played": 68,
+              "goals": 7,
+              "assists": 14,
+              "points": 21,
+              "plus_minus": -20,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 6,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 8,
+              "goals": 1,
+              "assists": 3,
+              "points": 4,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3335,7 +4844,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 16,
@@ -3386,8 +4895,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "New York Islanders",
+              "games_played": 65,
+              "goals": 13,
+              "assists": 17,
+              "points": 30,
+              "plus_minus": -14,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bridgeport Islanders",
+              "games_played": 3,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bridgeport Islanders",
+              "games_played": 2,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3456,8 +4999,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Windsor Spitfires",
+              "games_played": 52,
+              "goals": 38,
+              "assists": 36,
+              "points": 74,
+              "plus_minus": 19,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Windsor Spitfires",
+              "games_played": 13,
+              "goals": 6,
+              "assists": 8,
+              "points": 14,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3567,8 +5144,75 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "U18 Region",
+              "team": "Örebro HK U18",
+              "games_played": 1,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U20 Nationell",
+              "team": "Örebro HK U20",
+              "games_played": 30,
+              "goals": 17,
+              "assists": 27,
+              "points": 44,
+              "plus_minus": 10,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJAC-19",
+              "team": "Sweden U18",
+              "games_played": 5,
+              "goals": 3,
+              "assists": 2,
+              "points": 5,
+              "plus_minus": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "SHL",
+              "team": "Örebro HK",
+              "games_played": 6,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U20 Nationell",
+              "team": "Örebro HK U20",
+              "games_played": 14,
+              "goals": 5,
+              "assists": 8,
+              "points": 13,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Svenska Cupen U20",
+              "team": "Örebro HK U20",
+              "games_played": 2,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3620,8 +5264,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Penn State Univ.",
+              "games_played": 35,
+              "goals": 11,
+              "assists": 15,
+              "points": 26,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3687,8 +5343,75 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Philadelphia Flyers",
+              "games_played": 4,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Guelph Storm",
+              "games_played": 11,
+              "goals": 2,
+              "assists": 15,
+              "points": 17,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 27,
+              "goals": 5,
+              "assists": 21,
+              "points": 26,
+              "plus_minus": 10,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 7,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NHL",
+              "team": "Philadelphia Flyers",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 15,
+              "goals": 2,
+              "assists": 5,
+              "points": 7,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3757,8 +5480,31 @@
               "gaa": 2.25
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Liiga",
+              "team": "HPK",
+              "games_played": 38,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.916,
+              "gaa": 2.11
+            },
+            {
+              "league": "Liiga",
+              "team": "HPK",
+              "games_played": 9,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.944,
+              "gaa": 1.68
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3810,8 +5556,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Finland U18",
+              "games_played": 5,
+              "goals": 4,
+              "assists": 2,
+              "points": 6,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NCAA",
+              "team": "Boston College",
+              "games_played": 19,
+              "goals": 1,
+              "assists": 7,
+              "points": 8,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3858,12 +5627,12 @@
             {
               "league": "QMJHL",
               "team": "Victoriaville Tigres",
-              "games_played": 29,
-              "goals": 17,
+              "games_played": 30,
+              "goals": 18,
               "assists": 31,
-              "points": 48,
-              "plus_minus": 2,
-              "pim": 8,
+              "points": 49,
+              "plus_minus": -1,
+              "pim": 10,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -3872,14 +5641,48 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Victoriaville Tigres",
+              "games_played": 63,
+              "goals": 32,
+              "assists": 50,
+              "points": 82,
+              "plus_minus": -11,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Victoriaville Tigres",
+              "games_played": 4,
+              "goals": 2,
+              "assists": 3,
+              "points": 5,
+              "plus_minus": -5,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
           },
-          "data_updated_at": "2026-12-13T22:00:42.187Z",
-          "farm_rating": 58,
+          "data_updated_at": "2026-12-14T22:40:40.713Z",
+          "farm_rating": 57,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -3925,13 +5728,25 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Univ. of Michigan",
+              "games_played": 40,
+              "goals": 25,
+              "assists": 14,
+              "points": 39,
+              "plus_minus": 10,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
           },
-          "data_updated_at": "2026-12-13T22:00:42.187Z",
+          "data_updated_at": "2026-12-14T22:40:40.713Z",
           "farm_rating": 62,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -4017,8 +5832,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Oshawa Generals",
+              "games_played": 8,
+              "goals": 1,
+              "assists": 3,
+              "points": 4,
+              "plus_minus": -10,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 37,
+              "goals": 2,
+              "assists": 14,
+              "points": 16,
+              "plus_minus": 12,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 7,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Brantford Bulldogs",
+              "games_played": 13,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Toronto Marlies",
+              "games_played": 16,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4066,7 +5937,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4087,8 +5958,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Moncton Wildcats",
+              "games_played": 45,
+              "goals": 22,
+              "assists": 56,
+              "points": 78,
+              "plus_minus": 36,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Moncton Wildcats",
+              "games_played": 21,
+              "goals": 7,
+              "assists": 18,
+              "points": 25,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4157,8 +6051,64 @@
               "gaa": 2.55
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "SHL",
+              "team": "BrynÃ¤s IF",
+              "games_played": 33,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.887,
+              "gaa": 2.52
+            },
+            {
+              "league": "OG",
+              "team": "Italy Olympics",
+              "games_played": 4,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.911,
+              "gaa": 5.13
+            },
+            {
+              "league": "AHL",
+              "team": "San Diego Gulls",
+              "games_played": 3,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.868,
+              "gaa": 4.04
+            },
+            {
+              "league": "SHL",
+              "team": "BrynÃ¤s IF",
+              "games_played": 2,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.865,
+              "gaa": 2.38
+            },
+            {
+              "league": "AHL",
+              "team": "San Diego Gulls",
+              "games_played": 2,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.877,
+              "gaa": 3.57
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4199,7 +6149,7 @@
           "draft_info": null,
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "wins": 1,
@@ -4246,8 +6196,31 @@
               "gaa": 2
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 25,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.937,
+              "gaa": 1.71
+            },
+            {
+              "league": "AHL",
+              "team": "Grand Rapids Griffins",
+              "games_played": 8,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.912,
+              "gaa": 2.09
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4355,8 +6328,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Philadelphia Flyers",
+              "games_played": 17,
+              "goals": 5,
+              "assists": 4,
+              "points": 9,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Lehigh Valley Phantoms",
+              "games_played": 36,
+              "goals": 11,
+              "assists": 15,
+              "points": 26,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NHL",
+              "team": "Philadelphia Flyers",
+              "games_played": 6,
+              "goals": 2,
+              "assists": 0,
+              "points": 2,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4455,8 +6462,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Calgary Flames",
+              "games_played": 6,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Calgary Wranglers",
+              "games_played": 57,
+              "goals": 16,
+              "assists": 8,
+              "points": 24,
+              "plus_minus": -28,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4539,8 +6569,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Edmonton Oilers",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bakersfield Condors",
+              "games_played": 32,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
+              "plus_minus": -6,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4609,8 +6662,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "QMJHL",
+              "team": "Halifax Mooseheads",
+              "games_played": 64,
+              "goals": 29,
+              "assists": 44,
+              "points": 73,
+              "plus_minus": -9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "QMJHL",
+              "team": "Halifax Mooseheads",
+              "games_played": 4,
+              "goals": 0,
+              "assists": 2,
+              "points": 2,
+              "plus_minus": -9,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -4669,8 +6745,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Edmonton Oilers",
+              "games_played": 4,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bakersfield Condors",
+              "games_played": 67,
+              "goals": 30,
+              "assists": 33,
+              "points": 63,
+              "plus_minus": -5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Bakersfield Condors",
+              "games_played": 3,
+              "goals": 3,
+              "assists": 0,
+              "points": 3,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4727,7 +6837,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4748,8 +6858,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 4,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Prince George Cougars",
+              "games_played": 58,
+              "goals": 20,
+              "assists": 53,
+              "points": 73,
+              "plus_minus": 23,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 2,
+              "points": 2,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Prince George Cougars",
+              "games_played": 10,
+              "goals": 1,
+              "assists": 9,
+              "points": 10,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -4801,8 +6967,53 @@
               "gaa": 2.25
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Soo Greyhounds",
+              "games_played": 24,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.913,
+              "gaa": 2.4
+            },
+            {
+              "league": "OHL",
+              "team": "Owen Sound Attack",
+              "games_played": 22,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.899,
+              "gaa": 3.12
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 4,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.869,
+              "gaa": 3.25
+            },
+            {
+              "league": "OHL",
+              "team": "Soo Greyhounds",
+              "games_played": 10,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.91,
+              "gaa": 2.36
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4850,7 +7061,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 100,
             "goals": 18,
@@ -4901,8 +7112,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "St. Louis Blues",
+              "games_played": 71,
+              "goals": 12,
+              "assists": 9,
+              "points": 21,
+              "plus_minus": -6,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "Springfield Thunderbirds",
+              "games_played": 6,
+              "goals": 3,
+              "assists": 2,
+              "points": 5,
+              "plus_minus": -4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OG",
+              "team": "Slovakia",
+              "games_played": 6,
+              "goals": 3,
+              "assists": 3,
+              "points": 6,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4950,7 +7195,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4971,8 +7216,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Prince Albert Raiders",
+              "games_played": 68,
+              "goals": 28,
+              "assists": 50,
+              "points": 78,
+              "plus_minus": 32,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 2,
+              "points": 2,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Prince Albert Raiders",
+              "games_played": 19,
+              "goals": 9,
+              "assists": 18,
+              "points": 27,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5054,8 +7344,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Univ. of Denver",
+              "games_played": 43,
+              "goals": 18,
+              "assists": 21,
+              "points": 39,
+              "plus_minus": 24,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Spengler Cup",
+              "team": "U.S. Collegiate Selects",
+              "games_played": 4,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "San Jose Barracuda",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -5163,8 +7487,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Seattle Thunderbirds",
+              "games_played": 17,
+              "goals": 10,
+              "assists": 13,
+              "points": 23,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Prince Albert Raiders",
+              "games_played": 28,
+              "goals": 14,
+              "assists": 26,
+              "points": 40,
+              "plus_minus": 24,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 7,
+              "goals": 2,
+              "assists": 0,
+              "points": 2,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Prince Albert Raiders",
+              "games_played": 20,
+              "goals": 7,
+              "assists": 16,
+              "points": 23,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -5212,7 +7592,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 4,
             "goals": 0,
@@ -5262,8 +7642,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "USA U18",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 5,
+              "points": 6,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Saginaw Spirit",
+              "games_played": 67,
+              "goals": 37,
+              "assists": 60,
+              "points": 97,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -3,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Saginaw Spirit",
+              "games_played": 4,
+              "goals": 1,
+              "assists": 4,
+              "points": 5,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5294,7 +7719,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": {
             "gamesPlayed": 23,
             "goals": 3,
@@ -5345,8 +7770,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Providence College",
+              "games_played": 36,
+              "goals": 11,
+              "assists": 16,
+              "points": 27,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "San Diego Gulls",
+              "games_played": 7,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "AHL",
+              "team": "San Diego Gulls",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -5431,8 +7890,42 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Canada U18",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 3,
+              "points": 5,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WHL",
+              "team": "Vancouver Giants",
+              "games_played": 53,
+              "goals": 14,
+              "assists": 43,
+              "points": 57,
+              "plus_minus": -19,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5484,8 +7977,31 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Niagara IceDogs",
+              "games_played": 49,
+              "goals": 30,
+              "assists": 28,
+              "points": 58,
+              "plus_minus": 1,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5525,7 +8041,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T23:00:37.715Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -5546,8 +8062,31 @@
               "gaa": 2.25
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "WHL",
+              "team": "Prince George Cougars",
+              "games_played": 46,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.919,
+              "gaa": 2.51
+            },
+            {
+              "league": "WHL",
+              "team": "Prince George Cougars",
+              "games_played": 12,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.918,
+              "gaa": 2.71
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5599,8 +8138,20 @@
               "gaa": 2.85
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Boston Univ.",
+              "games_played": 35,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.904,
+              "gaa": 2.73
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5652,8 +8203,31 @@
               "gaa": 3.9
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "USHL",
+              "team": "Youngstown Phantoms",
+              "games_played": 42,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.916,
+              "gaa": 2.12
+            },
+            {
+              "league": "USHL",
+              "team": "Youngstown Phantoms",
+              "games_played": 4,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.896,
+              "gaa": 1.66
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5721,8 +8295,53 @@
               "gaa": 2.85
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "MHL",
+              "team": "MHK Spartak Moskva",
+              "games_played": 17,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.924,
+              "gaa": 2.62
+            },
+            {
+              "league": "Russia U18",
+              "team": "Spartak Moskva U18",
+              "games_played": 2,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": null,
+              "gaa": 4.2
+            },
+            {
+              "league": "MHL",
+              "team": "MHK Spartak-MAH Moskva",
+              "games_played": 9,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.928,
+              "gaa": 2.68
+            },
+            {
+              "league": "MHL",
+              "team": "MHK Spartak Moskva",
+              "games_played": 16,
+              "goals": null,
+              "assists": null,
+              "points": null,
+              "plus_minus": null,
+              "save_pct": 0.928,
+              "gaa": 2.15
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5783,8 +8402,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "OHL",
+              "team": "Peterborough Petes",
+              "games_played": 58,
+              "goals": 34,
+              "assists": 31,
+              "points": 65,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Prospects Challenge",
+              "team": "Team CHL",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Czechia U20",
+              "games_played": 7,
+              "goals": 0,
+              "assists": 3,
+              "points": 3,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "OHL",
+              "team": "Peterborough Petes",
+              "games_played": 6,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": -7,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5836,8 +8500,53 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "U20 Nationell",
+              "team": "MoDo Hockey U20",
+              "games_played": 13,
+              "goals": 3,
+              "assists": 6,
+              "points": 9,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Sweden U18",
+              "games_played": 5,
+              "goals": 6,
+              "assists": 5,
+              "points": 11,
+              "plus_minus": 5,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "HockeyAllsvenskan",
+              "team": "MoDo Hockey",
+              "games_played": 38,
+              "goals": 11,
+              "assists": 10,
+              "points": 21,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "HockeyAllsvenskan",
+              "team": "MoDo Hockey",
+              "games_played": 13,
+              "goals": 1,
+              "assists": 0,
+              "points": 1,
+              "plus_minus": -1,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5889,8 +8598,20 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "NCAA",
+              "team": "Miami Univ. (Ohio)",
+              "games_played": 36,
+              "goals": 8,
+              "assists": 12,
+              "points": 20,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5958,8 +8679,75 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "Liiga",
+              "team": "Tappara",
+              "games_played": 29,
+              "goals": 0,
+              "assists": 3,
+              "points": 3,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U20 SM-sarja",
+              "team": "Tappara U20",
+              "games_played": 15,
+              "goals": 1,
+              "assists": 12,
+              "points": 13,
+              "plus_minus": 9,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Hlinka Gretzky Cup",
+              "team": "Finland U18",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 3,
+              "points": 3,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Finland U20",
+              "games_played": 4,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 6,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "Mestis",
+              "team": "Pyry Hockey",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U20 SM-sarja",
+              "team": "Tappara U20",
+              "games_played": 14,
+              "goals": 0,
+              "assists": 2,
+              "points": 2,
+              "plus_minus": 3,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -6027,8 +8815,64 @@
               "gaa": null
             }
           ],
-          "last_season_stats": [],
-          "last_season": "2026-26",
+          "last_season_stats": [
+            {
+              "league": "U21-Elit",
+              "team": "Genève Future Hockey U21",
+              "games_played": 4,
+              "goals": 4,
+              "assists": 3,
+              "points": 7,
+              "plus_minus": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NL",
+              "team": "Genève-Servette HC",
+              "games_played": 52,
+              "goals": 7,
+              "assists": 6,
+              "points": 13,
+              "plus_minus": 7,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "SL",
+              "team": "HC Thurgau",
+              "games_played": 8,
+              "goals": 7,
+              "assists": 4,
+              "points": 11,
+              "plus_minus": -2,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "U21-Elit",
+              "team": "Genève Future Hockey U21",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "NL",
+              "team": "Genève-Servette HC",
+              "games_played": 11,
+              "goals": 2,
+              "assists": 1,
+              "points": 3,
+              "plus_minus": 4,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "last_season": "2025-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
