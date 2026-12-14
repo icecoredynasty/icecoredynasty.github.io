@@ -157,29 +157,19 @@
     "cleveland-forge": {
       "keepers": [
         {
-          "player": "Robert Thomas",
-          "pos": "C",
-          "salary": 39
-        },
-        {
-          "player": "Jiri Kulich",
-          "pos": "C",
-          "salary": 4
-        },
-        {
-          "player": "Nico Hischier",
-          "pos": "C",
-          "salary": 46
-        },
-        {
-          "player": "Morgan Geekie",
-          "pos": "C",
-          "salary": 42
-        },
-        {
-          "player": "Michael Brandsegg-Nygård",
+          "player": "Trevor Connelly",
           "pos": "LW",
-          "salary": 11
+          "salary": 8
+        },
+        {
+          "player": "Roman Kantserov",
+          "pos": "C",
+          "salary": 14
+        },
+        {
+          "player": "Gavin McKenna",
+          "pos": "LW",
+          "salary": 63
         },
         {
           "player": "Ivar Stenberg",
@@ -187,9 +177,19 @@
           "salary": 49
         },
         {
+          "player": "Michael Brandsegg-Nygård",
+          "pos": "LW",
+          "salary": 12
+        },
+        {
           "player": "Jackson Blake",
           "pos": "RW",
-          "salary": 28
+          "salary": 29
+        },
+        {
+          "player": "Victor Eklund",
+          "pos": "RW",
+          "salary": 10
         },
         {
           "player": "Cole Hutson",
@@ -197,19 +197,29 @@
           "salary": 54
         },
         {
+          "player": "Simon Nemec",
+          "pos": "D",
+          "salary": 29
+        },
+        {
           "player": "Alexander Nikishin",
           "pos": "D",
           "salary": 14
         },
         {
-          "player": "Josh Morrissey",
+          "player": "Sam Rinzel",
           "pos": "D",
-          "salary": 44
+          "salary": 15
         },
         {
-          "player": "Gavin McKenna",
-          "pos": "LW",
-          "salary": 63
+          "player": "Berkly Catton",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Robert Thomas",
+          "pos": "C",
+          "salary": 39
         },
         {
           "player": "Sergei Murashov",
@@ -218,6 +228,11 @@
         }
       ],
       "farm_keepers": [
+        {
+          "player": "Wyatt Cullen",
+          "pos": "LW",
+          "salary": 1
+        },
         {
           "player": "Cole Reschny",
           "pos": "C",
@@ -229,7 +244,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-06T09:37:09.810Z"
+      "saved_at": "2026-12-14T18:41:24.751Z"
     },
     "green-bay-alliance": {},
     "halifax-privateers": {},
