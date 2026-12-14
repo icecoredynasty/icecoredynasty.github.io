@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "worker_version": "1.4",
+  "worker_version": "1.5",
   "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
-  "updated_at": "2026-12-14T22:20:37.786Z",
+  "updated_at": "2026-12-14T22:40:37.540Z",
   "trigger": "cron",
   "season": "2026-27",
   "season_code": 20262027,
@@ -11,12 +11,13 @@
     "roster_refresh": "The file is rebuilt from current Yahoo team rosters on every run; acquisitions, drops and trades are reflected automatically.",
     "unmatched_players": "NA players missing from player_age.json are still included with available Yahoo fields and marked not_in_player_database.",
     "nhl_career": "Career NHL regular-season totals from player_age.json.",
-    "current_season_stats": "All current-season season_totals rows with games_played > 0, across every league. Rows are preserved separately and never artificially summed.",
+    "current_season_stats": "Only current-season season_totals rows with games_played > 0 are used for Farm Rating and the main stats display. Rows are preserved separately and never artificially summed.",
+    "last_season_stats": "Previous-season stats are included for optional expandable display only; they do not affect Farm Rating.",
     "development_stats": "All current-season leagues other than NHL and AHL, including junior, college and European competitions present in player_age.json.",
     "goalie_stats": "Goalie wins, losses, overtime losses, shutouts, save percentage and goals-against average are shown when supplied by the source.",
-    "farm_rating": "Farm Rating v4: players must have current-season performance data and at least 3 of 4 components. Skaters: draft 35%, performance 35%, age 20%, global Yahoo ownership 10%. Goalies: draft 25%, performance 45%, age 20%, global Yahoo ownership 10%. Players without current-season performance receive no rating and are excluded from player and team rankings. Team rating is the arithmetic mean of rated NA players only; rated_player_count shows the number rated.",
+    "farm_rating": "Farm Rating v5: players must have current-season performance data and at least 3 of 4 components. Skaters: draft 35%, performance 35%, age 20%, global Yahoo ownership 10%. Goalies: draft 25%, performance 45%, age 20%, global Yahoo ownership 10%. Players without current-season performance receive no rating and are excluded from player and team rankings. Team rating is the arithmetic mean of rated NA players only; rated_player_count shows the number rated.",
     "yahoo_percent_owned": "Global Yahoo Fantasy ownership percentage from Yahoo player percent_owned resource; not ownership within the IceCore league. Missing values verified as 0% are stored and scored as 0%; yahoo_percent_owned_source distinguishes Yahoo values from the default.",
-    "rating_model": "Draft: pick 1=100, pick 100 or later=0, linear between. Skater age: ages 18-20=100; from age 21 subtract 20 points per year, clamped 0-100. Goalie age: ages 18-22=100; from age 23 subtract 20 points per year, clamped 0-100. Yahoo ownership: 0%=0, >0-1%=33, >1-2%=66, >2%=100. Skater performance: minimum 8 GP; 75% league-adjusted points-per-game score (2.00 PPG = 100), 25% league-adjusted plus/minus-per-game score (-0.50 = 0, +0.50 = 100); available metrics are renormalized. Goalie performance: minimum 8 GP; 75% league-adjusted save-percentage score (85% = 0, 93% = 100), 25% league-adjusted GAA score (4.00 = 0, 2.00 or lower = 100); available metrics are renormalized. Games played is a rating eligibility threshold, not a scoring component. Skater weights: draft 35%, performance 35%, age 20%, ownership 10%. Goalie weights: draft 25%, performance 45%, age 20%, ownership 10%. No current-season performance means no rating. League coefficients are applied to each league performance score (not merely to both numerator and denominator): NHL 1.00, AHL 0.85, NCAA/SHL/Liiga 0.75, HockeyAllsvenskan 0.70, OHL/WHL/QMJHL 0.65, USHL 0.55, other leagues 0.65."
+    "rating_model": "Draft: pick 1=100, pick 100 or later=0, linear between. Skater age: ages 18-20=100; from age 21 subtract 20 points per year, clamped 0-100. Goalie age: ages 18-22=100; from age 23 subtract 20 points per year, clamped 0-100. Yahoo ownership: 0%=0, >0-1%=33, >1-2%=66, >2%=100. Skater performance: minimum 5 GP; 75% league-adjusted points-per-game score (2.00 PPG = 100), 25% league-adjusted plus/minus-per-game score (-0.50 = 0, +0.50 = 100); available metrics are renormalized. Goalie performance: minimum 5 GP; 75% league-adjusted save-percentage score (85% = 0, 93% = 100), 25% league-adjusted GAA score (4.00 = 0, 2.00 or lower = 100); available metrics are renormalized. Minimum 5 games played is a rating eligibility threshold for both skaters and goalies, not a scoring component. Skater weights: draft 35%, performance 35%, age 20%, ownership 10%. Goalie weights: draft 25%, performance 45%, age 20%, ownership 10%. No current-season performance means no rating. League coefficients are applied to each league performance score (not merely to both numerator and denominator): NHL 1.00, AHL 0.85, NCAA/SHL/Liiga 0.75, HockeyAllsvenskan 0.70, OHL/WHL/QMJHL 0.65, USHL 0.55, other leagues 0.65."
   },
   "stats": {
     "yahoo_teams": 20,
@@ -34,8 +35,8 @@
     "na_players_with_current_season_stats": 83,
     "na_players_with_draft_info": 81,
     "na_players_with_yahoo_percent_owned": 23,
-    "na_players_rated": 80,
-    "na_players_excluded_insufficient_data": 4,
+    "na_players_rated": 81,
+    "na_players_excluded_insufficient_data": 3,
     "minimum_rating_data_points": 3,
     "yahoo_ownership_diagnostics": {
       "requested_players": 84,
@@ -188,6 +189,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -256,6 +259,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -307,6 +312,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -337,7 +344,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 8,
             "wins": 3,
@@ -384,6 +391,8 @@
               "gaa": 2.99
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -452,6 +461,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -491,7 +502,7 @@
           },
           "yahoo_percent_owned": 2,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 2,
@@ -542,6 +553,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -610,6 +623,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -661,6 +676,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -700,7 +717,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 1,
@@ -751,6 +768,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -819,6 +838,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -879,6 +900,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -930,6 +953,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -998,6 +1023,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1025,6 +1052,8 @@
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1085,6 +1114,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1150,6 +1181,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1218,6 +1251,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1269,6 +1304,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1329,6 +1366,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1380,6 +1419,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1427,7 +1468,7 @@
           },
           "yahoo_percent_owned": 2,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -1448,6 +1489,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1516,6 +1559,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1555,7 +1600,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 18,
             "goals": 3,
@@ -1606,6 +1651,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1653,7 +1700,7 @@
           },
           "yahoo_percent_owned": 6,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 18,
@@ -1688,6 +1735,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1786,6 +1835,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -1854,6 +1905,8 @@
               "gaa": 3.54
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1914,6 +1967,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -1944,7 +1999,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -1965,6 +2020,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2033,6 +2090,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2084,6 +2143,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2131,7 +2192,7 @@
           },
           "yahoo_percent_owned": 3,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2152,6 +2213,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2191,7 +2254,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "goals": 0,
@@ -2226,6 +2289,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2294,6 +2359,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2324,7 +2391,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2345,6 +2412,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2396,6 +2465,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2464,6 +2535,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2524,6 +2597,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2575,6 +2650,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2656,6 +2733,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2724,6 +2803,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2763,7 +2844,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -2784,6 +2865,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2835,6 +2918,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -2903,6 +2988,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -2984,6 +3071,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3031,7 +3120,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3052,6 +3141,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3091,7 +3182,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3112,6 +3203,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3142,7 +3235,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 75,
             "goals": 7,
@@ -3193,6 +3286,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3240,7 +3335,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 16,
@@ -3291,6 +3386,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3359,6 +3456,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3468,6 +3567,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3519,6 +3620,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3584,6 +3687,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3652,6 +3757,8 @@
               "gaa": 2.25
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3703,6 +3810,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3763,6 +3872,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3814,6 +3925,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -3904,6 +4017,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -3951,7 +4066,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3972,6 +4087,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4040,6 +4157,8 @@
               "gaa": 2.55
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4080,7 +4199,7 @@
           "draft_info": null,
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "wins": 1,
@@ -4127,6 +4246,8 @@
               "gaa": 2
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4234,6 +4355,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4332,6 +4455,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4414,6 +4539,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4482,6 +4609,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -4540,6 +4669,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4596,7 +4727,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4617,6 +4748,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -4668,6 +4801,8 @@
               "gaa": 2.25
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4715,7 +4850,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 100,
             "goals": 18,
@@ -4766,6 +4901,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -4813,7 +4950,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4834,6 +4971,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -4915,6 +5054,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -5022,6 +5163,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -5069,7 +5212,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 4,
             "goals": 0,
@@ -5119,6 +5262,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5149,7 +5294,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": {
             "gamesPlayed": 23,
             "goals": 3,
@@ -5200,6 +5345,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": [
@@ -5284,6 +5431,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5335,6 +5484,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5350,8 +5501,8 @@
       "team_key": "477.l.4309.t.19",
       "team_name": "Quebec City Citadels",
       "na_player_count": 4,
-      "farm_rating": 62,
-      "rated_player_count": 3,
+      "farm_rating": 58,
+      "rated_player_count": 4,
       "players": [
         {
           "player_key": "477.p.33499",
@@ -5374,7 +5525,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-14T22:20:37.786Z",
+          "yahoo_percent_owned_updated_at": "2026-12-14T22:40:37.540Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -5395,6 +5546,8 @@
               "gaa": 2.25
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5446,6 +5599,8 @@
               "gaa": 2.85
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5497,14 +5652,16 @@
               "gaa": 3.9
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
           },
           "data_updated_at": "2026-12-14T03:00:40.617Z",
-          "farm_rating": null,
-          "rating_data_points": 3,
-          "rating_status": "insufficient_data"
+          "farm_rating": 48,
+          "rating_data_points": 4,
+          "rating_status": "rated"
         },
         {
           "player_key": "477.p.34003",
@@ -5564,6 +5721,8 @@
               "gaa": 2.85
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5624,6 +5783,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5675,6 +5836,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5726,6 +5889,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5793,6 +5958,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
@@ -5860,6 +6027,8 @@
               "gaa": null
             }
           ],
+          "last_season_stats": [],
+          "last_season": "2026-26",
           "ahl_current_season": {
             "season": 20262027,
             "entries": []
