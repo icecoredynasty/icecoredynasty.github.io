@@ -6,7 +6,7 @@ excerpt: "IceCore's technical development is moving from building tools to putti
 featured: true
 label: LEAGUE UPDATE
 league: League 1
-image: /assets/images/journal/one-month-in.jpg
+image: /assets/images/journal/after-gw3.jpg
 season: 2026--27
 section: League News
 title: "The IceCore Platform Update: New Tools, Better Insights and What's Next"
@@ -56,30 +56,19 @@ The Dynasty Rating is intended as an additional management tool, not an absolute
 
 ### PICK'EM — Predict the Matchups
 
-Our PICK'EM feature allows managers to predict the outcomes of selected NHL matchups and compare their results with the rest of the league.
+Our PICK'EM feature allows managers to predict the outcomes of selected IC matchups and compare their results with the rest of the league.
 
 The page displays the current poll and its results. Once the matchups are completed, we can evaluate everyone's predictions and see who had the best read on the games.
 
-We have now reviewed the ten matchups from Week 10. The correct prediction sequence was:
-
-**1 – 3 – 1 – 3 – 3 – 1 – 3 – 1 – 1 – 1**
-
-(1 = home win, 2 = tie, 3 = away win.)
-
-**PICK'EM — Week 10 Results**
+**PICK'EM — Week 10 Results of TOP 3 GMs**
 
 | Position | GM | Correct predictions |
 |---|---|---:|
 | 1 | Trever | **8/10** |
 | 1 | Taylor | **8/10** |
 | 1 | Kam | **8/10** |
-| 4 | MQ | 6/10 |
-| 4 | standik | 6/10 |
-| 6 | cJ | 5/10 |
-| 7 | Trav – Key West RumRunners | 3/10 |
-| 7 | Stanley | 3/10 |
 
-Congratulations to Trever, Taylor and Kam, who share first place with eight correct predictions each. MQ and standik follow with six.
+Congratulations to Trever, Taylor and Kam, who share first place with eight correct predictions each.
 
 **Where to find it:** Website footer → **PICK'EM**.
 
