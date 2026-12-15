@@ -594,29 +594,44 @@
     "roswell-greys": {
       "keepers": [
         {
+          "player": "Sam Bennett",
+          "pos": "C",
+          "salary": 29
+        },
+        {
+          "player": "Sam Reinhart",
+          "pos": "C",
+          "salary": 61
+        },
+        {
+          "player": "Brett Howden",
+          "pos": "C",
+          "salary": 6
+        },
+        {
+          "player": "Lawson Crouse",
+          "pos": "LW",
+          "salary": 16
+        },
+        {
+          "player": "Arseny Gritsyuk",
+          "pos": "LW",
+          "salary": 16
+        },
+        {
           "player": "Brady Tkachuk",
           "pos": "C",
           "salary": 83
         },
         {
-          "player": "Sam Bennett",
-          "pos": "C",
-          "salary": 31
-        },
-        {
-          "player": "Sam Reinhart",
-          "pos": "C",
-          "salary": 59
-        },
-        {
-          "player": "JJ Peterka",
-          "pos": "LW",
-          "salary": 21
-        },
-        {
           "player": "Martin Necas",
           "pos": "RW",
           "salary": 84
+        },
+        {
+          "player": "Matt Coronato",
+          "pos": "RW",
+          "salary": 10
         },
         {
           "player": "Brandt Clarke",
@@ -626,17 +641,17 @@
         {
           "player": "Brayden McNabb",
           "pos": "D",
-          "salary": 15
+          "salary": 12
         },
         {
           "player": "Devon Toews",
           "pos": "D",
-          "salary": 17
+          "salary": 19
         },
         {
-          "player": "Roman Josi",
+          "player": "Braden Schneider",
           "pos": "D",
-          "salary": 54
+          "salary": 7
         },
         {
           "player": "Matt Duchene",
@@ -649,15 +664,20 @@
           "salary": 6
         },
         {
-          "player": "Leevi Meriläinen",
+          "player": "Adin Hill",
           "pos": "G",
-          "salary": 15
+          "salary": 4
         }
       ],
       "farm_keepers": [
         {
-          "player": "Joakim Kemell",
+          "player": "Liam Ruck",
           "pos": "RW",
+          "salary": 1
+        },
+        {
+          "player": "Markus Ruck",
+          "pos": "C",
           "salary": 1
         },
         {
@@ -666,7 +686,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-13T03:27:19.399Z"
+      "saved_at": "2026-12-15T18:20:57.390Z"
     },
     "sacramento-sentinels": {},
     "salem-ravens": {},
