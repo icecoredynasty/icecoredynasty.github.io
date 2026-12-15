@@ -9,7 +9,7 @@ league: League 1
 image: /assets/images/journal/after-gw3.jpg
 season: 2026--27
 section: League News
-title: "The IceCore Platform Update: New Tools, Better Insights and What's Next"
+title: "The IceCore Platform"
 ---
 
 IceCore has come a long way since the beginning of its first season. Over the past weeks, we have been working on a range of technical improvements designed to make league management easier, improve transparency and give every General Manager better information when making decisions.
