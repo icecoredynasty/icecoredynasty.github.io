@@ -1,16 +1,265 @@
-
 # IceCore Dynasty — protected Entry Draft rookies
-# One record per protected rookie.
-# The team value must match the team's page.slug.
+# One record per active franchise. Keep the 'team' value identical to page.slug.
+# Fill player and draft details after the Entry Draft.
 
 season: 2027
-rookies: []
+rookies:
+  - team: amarillo-downburst
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
 
-# Example record:
-# rookies:
-#   - team: cleveland-forge
-#     player: "Player Name"
-#     pos: "C"
-#     salary: 1
-#     draft_pick: 1
-#     draft_round: 1
+  - team: charlotte-amalie-corsairs
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: cincinnati-rivermen
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: cleveland-forge
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: green-bay-alliance
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: halifax-privateers
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: hartford-arsenal
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: honolulu-guardians
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: houston-signals
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: kelowna-vintners
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: key-west-rumrunners
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: memphis-riffs
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: new-orleans-soul
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: omaha-bison
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: quebec-city-citadels
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: richmond-union
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: roswell-greys
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: salem-ravens
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: saskatoon-prairie-drifters
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
+
+  - team: victoria-cedars
+    player: "TBD"
+    pos: "-"
+    salary: 1
+    age: "-"
+    draft_pick: null
+    draft_round: null
+    yahoo_player_id: ""
+    nhl_team: ""
+    birth_date: ""
+    rights_status: "protected"
+    notes: ""
