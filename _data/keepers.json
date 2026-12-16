@@ -157,19 +157,14 @@
     "cleveland-forge": {
       "keepers": [
         {
-          "player": "Nico Hischier",
-          "pos": "C",
-          "salary": 46
-        },
-        {
-          "player": "Morgan Geekie",
-          "pos": "C",
-          "salary": 42
+          "player": "Trevor Connelly",
+          "pos": "LW",
+          "salary": 7
         },
         {
           "player": "Roman Kantserov",
           "pos": "C",
-          "salary": 15
+          "salary": 13
         },
         {
           "player": "Gavin McKenna",
@@ -189,12 +184,12 @@
         {
           "player": "Jackson Blake",
           "pos": "RW",
-          "salary": 29
+          "salary": 32
         },
         {
-          "player": "Bryan Rust",
+          "player": "Victor Eklund",
           "pos": "RW",
-          "salary": 37
+          "salary": 9
         },
         {
           "player": "Cole Hutson",
@@ -209,17 +204,22 @@
         {
           "player": "Sam Rinzel",
           "pos": "D",
-          "salary": 17
+          "salary": 14
         },
         {
-          "player": "Josh Morrissey",
-          "pos": "D",
-          "salary": 44
+          "player": "Nikita Kucherov",
+          "pos": "RW",
+          "salary": 105
         },
         {
           "player": "Robert Thomas",
           "pos": "C",
           "salary": 39
+        },
+        {
+          "player": "Berkly Catton",
+          "pos": "C",
+          "salary": 4
         },
         {
           "player": "Sergei Murashov",
@@ -229,6 +229,11 @@
       ],
       "farm_keepers": [
         {
+          "player": "Tij Iginla",
+          "pos": "C",
+          "salary": 1
+        },
+        {
           "player": "Wyatt Cullen",
           "pos": "LW",
           "salary": 1
@@ -237,14 +242,9 @@
           "player": "Cole Reschny",
           "pos": "C",
           "salary": 1
-        },
-        {
-          "player": "Carter Bear",
-          "pos": "LW",
-          "salary": 1
         }
       ],
-      "saved_at": "2026-12-16T02:08:19.946Z"
+      "saved_at": "2026-12-16T18:35:54.911Z"
     },
     "green-bay-alliance": {},
     "halifax-privateers": {},
