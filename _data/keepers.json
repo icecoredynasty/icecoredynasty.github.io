@@ -587,7 +587,83 @@
     "new-orleans-soul": {},
     "norfolk-navigators": {},
     "omaha-bison": {},
-    "quebec-city-citadels": {},
+    "quebec-city-citadels": {
+      "keepers": [
+        {
+          "player": "J.T. Miller",
+          "pos": "C",
+          "salary": 39
+        },
+        {
+          "player": "Joel Eriksson Ek",
+          "pos": "C",
+          "salary": 41
+        },
+        {
+          "player": "Bo Horvat",
+          "pos": "C",
+          "salary": 37
+        },
+        {
+          "player": "Kevin Fiala",
+          "pos": "LW",
+          "salary": 26
+        },
+        {
+          "player": "Tyson Foerster",
+          "pos": "LW",
+          "salary": 17
+        },
+        {
+          "player": "Alex Tuch",
+          "pos": "LW",
+          "salary": 48
+        },
+        {
+          "player": "Jack Quinn",
+          "pos": "RW",
+          "salary": 31
+        },
+        {
+          "player": "Jackson LaCombe",
+          "pos": "D",
+          "salary": 69
+        },
+        {
+          "player": "Rasmus Dahlin",
+          "pos": "D",
+          "salary": 81
+        },
+        {
+          "player": "Alex Vlasic",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Yaroslav Askarov",
+          "pos": "G",
+          "salary": 36
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Yuri Ivanov",
+          "pos": "G",
+          "salary": 1
+        },
+        {
+          "player": "Mikhail Yegorov",
+          "pos": "G",
+          "salary": 1
+        },
+        {
+          "player": "Joshua Ravensbergen",
+          "pos": "G",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-16T00:06:30.340Z"
+    },
     "rapid-city-triceratops": {},
     "reno-wildcards": {},
     "richmond-union": {},
