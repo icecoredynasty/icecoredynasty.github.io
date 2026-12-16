@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "settings": {
+    "yahoo_salary_ic_value": 0,
+    "apply_player_overrides": 0,
+    "roster_size": 20,
+    "salary_cap": 500,
+    "minimum_draft_salary": 1
+  },
+  "player_overrides": [
+    {
+      "name": "Connor McDavid",
+      "yahoo_player_id": null,
+      "ic_salary": 50,
+      "reason": "Test salary override"
+    }
+  ]
+}
