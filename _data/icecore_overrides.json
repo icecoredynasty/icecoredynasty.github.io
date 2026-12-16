@@ -1,18 +1,23 @@
+
 {
   "version": 1,
+  "updated_at": "2026-12-16",
   "settings": {
-    "yahoo_salary_ic_value": 0,
-    "apply_player_overrides": 0,
-    "roster_size": 20,
     "salary_cap": 500,
-    "minimum_draft_salary": 1
+    "roster_size": 20,
+    "minimum_draft_salary": 1,
+    "zero_yahoo_salary_ic_value": 1,
+    "player_overrides_enabled": 0
   },
   "player_overrides": [
     {
+      "yahoo_player_key": "477.p.6743",
+      "nhl_player_id": 8478402,
       "name": "Connor McDavid",
-      "yahoo_player_id": null,
+      "position": "C",
+      "nhl_team": "EDM",
       "ic_salary": 50,
-      "reason": "Test salary override"
+      "reason": "Test individual salary override"
     }
   ]
 }
