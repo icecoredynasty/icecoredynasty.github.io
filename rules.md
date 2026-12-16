@@ -1034,7 +1034,13 @@ description: "The complete IceCore Dynasty rulebook covering the 20-team format,
       to league integrity, not ordinary differences of opinion about player value.
     </p>
 
-
+    <p>
+      Once both GMs accept a trade, the agreement is binding and cannot be unilaterally
+      withdrawn or reconsidered. If Yahoo cancels the transaction due to a roster 
+      conflict, both GMs must resubmit the same trade under the original terms after
+      correcting their rosters, unless they mutually agree otherwise. The accepted trade
+      remains valid and is not subject to a new decision.
+    </p>
 
   </div>
 
