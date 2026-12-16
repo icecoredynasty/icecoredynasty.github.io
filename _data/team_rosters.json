@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-16T16:00:52.445Z",
+  "updated_at": "2026-12-16T16:30:46.668Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -157078,15 +157078,15 @@
           "nhl_team": "FLA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 598,
+            "gamesPlayed": 599,
             "wins": 278,
             "losses": 235,
             "shutouts": 27,
-            "goalsAgainst": 1564,
-            "goalsAgainstAvg": 2.724253,
-            "savePctg": 0.906448,
-            "shotsAgainst": 16718,
-            "timeOnIce": "34446:08"
+            "goalsAgainst": 1568,
+            "goalsAgainstAvg": 2.726078,
+            "savePctg": 0.90641,
+            "shotsAgainst": 16754,
+            "timeOnIce": "34511:05"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -157986,7 +157986,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Florida Panthers",
-              "games_played": 20,
+              "games_played": 21,
               "goals": 0,
               "assists": 0,
               "points": null,
@@ -157996,27 +157996,27 @@
               "losses": 4,
               "ot": null,
               "shutouts": 2,
-              "save_pct": 0.903808,
-              "gaa": 2.473023
+              "save_pct": 0.902804,
+              "gaa": 2.537583
             }
           ],
           "featured_stats": {
             "season": 20262027,
             "current_season": {
-              "gamesPlayed": 20,
-              "goalsAgainstAvg": 2.473023,
+              "gamesPlayed": 21,
+              "goalsAgainstAvg": 2.537583,
               "losses": 4,
-              "otLosses": 1,
-              "savePctg": 0.903808,
+              "otLosses": 2,
+              "savePctg": 0.902804,
               "shutouts": 2,
               "wins": 14
             },
             "career": {
-              "gamesPlayed": 598,
-              "goalsAgainstAvg": 2.724253,
+              "gamesPlayed": 599,
+              "goalsAgainstAvg": 2.726078,
               "losses": 235,
-              "otLosses": 65,
-              "savePctg": 0.906448,
+              "otLosses": 66,
+              "savePctg": 0.90641,
               "shutouts": 27,
               "wins": 278
             }
@@ -237058,18 +237058,18 @@
           "nhl_team": "FLA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 835,
+            "gamesPlayed": 837,
             "goals": 125,
             "assists": 294,
             "points": 419,
-            "plusMinus": 93,
-            "pim": 582,
+            "plusMinus": 91,
+            "pim": 584,
             "powerPlayGoals": 43,
             "powerPlayPoints": 129,
             "shorthandedGoals": 3,
             "gameWinningGoals": 30,
-            "shots": 1933,
-            "shootingPctg": 0.0646,
+            "shots": 1938,
+            "shootingPctg": 0.0644,
             "avgToi": "22:48"
           },
           "career_stats_available": true,
@@ -237596,12 +237596,12 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Florida Panthers",
-              "games_played": 31,
+              "games_played": 33,
               "goals": 3,
               "assists": 10,
               "points": 13,
-              "plus_minus": 2,
-              "pim": 22,
+              "plus_minus": 0,
+              "pim": 24,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -237615,34 +237615,34 @@
             "current_season": {
               "assists": 10,
               "gameWinningGoals": 1,
-              "gamesPlayed": 31,
+              "gamesPlayed": 33,
               "goals": 3,
               "otGoals": 0,
-              "pim": 22,
-              "plusMinus": 2,
+              "pim": 24,
+              "plusMinus": 0,
               "points": 13,
               "powerPlayGoals": 1,
               "powerPlayPoints": 2,
-              "shootingPctg": 0.071429,
+              "shootingPctg": 0.06383,
               "shorthandedGoals": 1,
               "shorthandedPoints": 1,
-              "shots": 42
+              "shots": 47
             },
             "career": {
               "assists": 294,
               "gameWinningGoals": 30,
-              "gamesPlayed": 835,
+              "gamesPlayed": 837,
               "goals": 125,
               "otGoals": 7,
-              "pim": 582,
-              "plusMinus": 93,
+              "pim": 584,
+              "plusMinus": 91,
               "points": 419,
               "powerPlayGoals": 43,
               "powerPlayPoints": 129,
-              "shootingPctg": 0.0646,
+              "shootingPctg": 0.0644,
               "shorthandedGoals": 3,
               "shorthandedPoints": 10,
-              "shots": 1933
+              "shots": 1938
             }
           },
           "bio": {
