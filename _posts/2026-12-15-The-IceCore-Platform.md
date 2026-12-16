@@ -34,7 +34,7 @@ If a team exceeds the limit of 20 active players, the green roster checkmark cha
 
 This active-roster restriction is currently only a technical test and a possible addition to next season's rules. It has not yet been approved.
 
-**Where to find it:** Website footer → **CAP**.
+**Where to find it:** bottom website footer → **CAP**.
 
 ### Dynasty Rating — A New Way to Evaluate Teams
 
@@ -50,7 +50,7 @@ Clicking on an individual player reveals additional advanced statistics and deta
 
 The Dynasty Rating is intended as an additional management tool, not an absolute measure of a team's future success. It should help managers identify strengths, weaknesses and potentially interesting roster situations.
 
-**Where to find it:** Website footer → **CAP**.
+**Where to find it:** bottom website footer → **CAP**.
 
 ## 2. Competition & Player Value
 
@@ -70,7 +70,7 @@ The page displays the current poll and its results. Once the matchups are comple
 
 Congratulations to Trever, Taylor and Kam, who share first place with eight correct predictions each.
 
-**Where to find it:** Website footer → **PICK'EM**.
+**Where to find it:** bottom website footer → **PICK'EM**.
 
 ### Value Bonus — Know Your Future Keeper Salaries
 
@@ -84,7 +84,7 @@ Every keeper also receives the standard base increase. For the current season, t
 
 The Value Bonus and the base increase must therefore be considered together when planning your keeper budget.
 
-**Where to find it:** Website footer → **BONUS**.
+**Where to find it:** bottom website footer → **BONUS**.
 
 ## 3. GM Tools — Manager Board
 
@@ -110,7 +110,7 @@ The calculations use the currently available bonus data, which is updated automa
 
 Managers who prefer the traditional method can still submit their keepers through Yahoo PM after the season and calculate the salaries manually.
 
-**Where to find it:** Website footer → **LOGIN**.
+**Where to find it:** bottom website footer → **LOGIN**.
 
 Please remember that the Manager Board is still in test operation. If you encounter an error, incorrect calculation or unexpected behaviour, let the commissioners know.
 
@@ -124,7 +124,7 @@ You can find the best fantasy performers of the day, week and month, with the da
 
 It is a convenient way to follow outstanding performances across the league without having to browse through individual Yahoo player pages.
 
-**Where to find it:** Website footer → **STATS**.
+**Where to find it:** bottom website footer → **STATS**.
 
 ### Farm System — A Closer Look at the Future
 
@@ -143,7 +143,7 @@ The ratings also include draft information, allowing managers to see where a pro
 
 The objective is to provide a more complete picture of each farm system — not just a list of names, but a structured overview of prospect quality, development and performance.
 
-**Where to find it:** Website footer → **FARM**.
+**Where to find it:** bottom website footer → **FARM**.
 
 ## 5. Team Pages — An Updated Franchise Overview
 
@@ -155,7 +155,7 @@ After the Keeper Selection Deadline, the team pages will switch to displaying ea
 
 Keeper selections will remain private until the deadline. Managers will be able to change their selections before that date. Once the deadline passes, the selections will be locked and published on the website.
 
-**Where to find it:** Main website menu → **TEAMS**.
+**Where to find it:** main website menu → **TEAMS**.
 
 ## 6. Communication — Less Noise, More Focus
 
