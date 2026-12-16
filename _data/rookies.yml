@@ -1,0 +1,16 @@
+
+# IceCore Dynasty — protected Entry Draft rookies
+# One record per protected rookie.
+# The team value must match the team's page.slug.
+
+season: 2027
+rookies: []
+
+# Example record:
+# rookies:
+#   - team: cleveland-forge
+#     player: "Player Name"
+#     pos: "C"
+#     salary: 1
+#     draft_pick: 1
+#     draft_round: 1
