@@ -157,14 +157,19 @@
     "cleveland-forge": {
       "keepers": [
         {
-          "player": "Trevor Connelly",
-          "pos": "LW",
-          "salary": 8
+          "player": "Nico Hischier",
+          "pos": "C",
+          "salary": 46
+        },
+        {
+          "player": "Morgan Geekie",
+          "pos": "C",
+          "salary": 42
         },
         {
           "player": "Roman Kantserov",
           "pos": "C",
-          "salary": 14
+          "salary": 15
         },
         {
           "player": "Gavin McKenna",
@@ -179,7 +184,7 @@
         {
           "player": "Michael Brandsegg-Nygård",
           "pos": "LW",
-          "salary": 12
+          "salary": 11
         },
         {
           "player": "Jackson Blake",
@@ -187,19 +192,14 @@
           "salary": 29
         },
         {
-          "player": "Victor Eklund",
+          "player": "Bryan Rust",
           "pos": "RW",
-          "salary": 10
+          "salary": 37
         },
         {
           "player": "Cole Hutson",
           "pos": "D",
           "salary": 54
-        },
-        {
-          "player": "Simon Nemec",
-          "pos": "D",
-          "salary": 29
         },
         {
           "player": "Alexander Nikishin",
@@ -209,12 +209,12 @@
         {
           "player": "Sam Rinzel",
           "pos": "D",
-          "salary": 15
+          "salary": 17
         },
         {
-          "player": "Berkly Catton",
-          "pos": "C",
-          "salary": 4
+          "player": "Josh Morrissey",
+          "pos": "D",
+          "salary": 44
         },
         {
           "player": "Robert Thomas",
@@ -244,7 +244,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-14T18:41:24.751Z"
+      "saved_at": "2026-12-16T02:08:19.946Z"
     },
     "green-bay-alliance": {},
     "halifax-privateers": {},
