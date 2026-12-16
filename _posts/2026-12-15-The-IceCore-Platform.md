@@ -183,7 +183,7 @@ One important point remains unchanged: **there will be no rule changes during th
 
 In the meantime, managers should already start preparing for the next Keeper Selection period.
 
-The current keeper structure to plan around is:
+The keeper structure is:
 
 - **1 goalie**
 - **10–14 skaters** on active roster slots
