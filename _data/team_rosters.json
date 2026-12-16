@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-16T03:00:46.685Z",
+  "updated_at": "2026-12-16T03:30:47.401Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -90212,7 +90212,7 @@
           "player_key": "477.p.5364",
           "name": "Jonathan Huberdeau",
           "position": "LW",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -214607,11 +214607,11 @@
           "nhl_team": "UTA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 392,
+            "gamesPlayed": 393,
             "goals": 70,
             "assists": 101,
             "points": 171,
-            "plusMinus": -26,
+            "plusMinus": -25,
             "pim": 221,
             "powerPlayGoals": 20,
             "powerPlayPoints": 41,
@@ -214619,7 +214619,7 @@
             "gameWinningGoals": 14,
             "shots": 706,
             "shootingPctg": 0.09910000000000001,
-            "avgToi": "15:46"
+            "avgToi": "15:45"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -215128,11 +215128,11 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Utah Mammoth",
-              "games_played": 34,
+              "games_played": 35,
               "goals": 5,
               "assists": 11,
               "points": 16,
-              "plus_minus": 2,
+              "plus_minus": 3,
               "pim": 20,
               "wins": null,
               "losses": null,
@@ -215147,11 +215147,11 @@
             "current_season": {
               "assists": 11,
               "gameWinningGoals": 0,
-              "gamesPlayed": 34,
+              "gamesPlayed": 35,
               "goals": 5,
               "otGoals": 0,
               "pim": 20,
-              "plusMinus": 2,
+              "plusMinus": 3,
               "points": 16,
               "powerPlayGoals": 2,
               "powerPlayPoints": 3,
@@ -215163,11 +215163,11 @@
             "career": {
               "assists": 101,
               "gameWinningGoals": 14,
-              "gamesPlayed": 392,
+              "gamesPlayed": 393,
               "goals": 70,
               "otGoals": 2,
               "pim": 221,
-              "plusMinus": -26,
+              "plusMinus": -25,
               "points": 171,
               "powerPlayGoals": 20,
               "powerPlayPoints": 41,
