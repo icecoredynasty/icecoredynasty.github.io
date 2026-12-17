@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-17T09:30:50.682Z",
+  "updated_at": "2026-12-17T10:00:47.271Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1501,19 +1501,19 @@
           "nhl_team": "DET",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 811,
+            "gamesPlayed": 812,
             "goals": 130,
             "assists": 228,
             "points": 358,
-            "plusMinus": 73,
+            "plusMinus": 74,
             "pim": 181,
             "powerPlayGoals": 14,
             "powerPlayPoints": 44,
             "shorthandedGoals": 9,
             "gameWinningGoals": 23,
-            "shots": 1196,
+            "shots": 1197,
             "shootingPctg": 0.10859999999999999,
-            "avgToi": "15:17"
+            "avgToi": "15:18"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -2124,11 +2124,11 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Detroit Red Wings",
-              "games_played": 32,
+              "games_played": 33,
               "goals": 7,
               "assists": 8,
               "points": 15,
-              "plus_minus": -3,
+              "plus_minus": -2,
               "pim": 8,
               "wins": null,
               "losses": null,
@@ -2143,34 +2143,34 @@
             "current_season": {
               "assists": 8,
               "gameWinningGoals": 1,
-              "gamesPlayed": 32,
+              "gamesPlayed": 33,
               "goals": 7,
               "otGoals": 0,
               "pim": 8,
-              "plusMinus": -3,
+              "plusMinus": -2,
               "points": 15,
               "powerPlayGoals": 1,
               "powerPlayPoints": 4,
-              "shootingPctg": 0.134615,
+              "shootingPctg": 0.132075,
               "shorthandedGoals": 0,
               "shorthandedPoints": 0,
-              "shots": 52
+              "shots": 53
             },
             "career": {
               "assists": 228,
               "gameWinningGoals": 23,
-              "gamesPlayed": 811,
+              "gamesPlayed": 812,
               "goals": 130,
               "otGoals": 3,
               "pim": 181,
-              "plusMinus": 73,
+              "plusMinus": 74,
               "points": 358,
               "powerPlayGoals": 14,
               "powerPlayPoints": 44,
               "shootingPctg": 0.10859999999999999,
               "shorthandedGoals": 9,
               "shorthandedPoints": 17,
-              "shots": 1196
+              "shots": 1197
             }
           },
           "bio": {
