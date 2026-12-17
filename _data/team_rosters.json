@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-17T08:00:48.175Z",
+  "updated_at": "2026-12-17T08:30:47.735Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -926,14 +926,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 317,
+            "fan_points": 334,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 10,
+              "1": 11,
               "2": 13,
-              "8": 4,
+              "8": 5,
               "11": 0,
-              "14": 73,
+              "14": 80,
               "31": 18,
               "32": 17
             },
@@ -2152,12 +2152,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 383,
+            "fan_points": 401,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
-              "2": 15,
-              "8": 13,
+              "2": 17,
+              "8": 14,
               "11": 0,
               "14": 67,
               "31": 16,
@@ -4136,16 +4136,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 310,
+            "fan_points": 314,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
               "2": 6,
               "8": 3,
               "11": 0,
-              "14": 43,
+              "14": 45,
               "31": 105,
-              "32": 18
+              "32": 19
             },
             "available": true
           },
@@ -13613,12 +13613,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 177,
+            "fan_points": 196,
             "points_per_game": null,
             "stats_by_id": {
               "19": 2,
-              "22": 30,
-              "25": 257,
+              "22": 33,
+              "25": 285,
               "27": 0
             },
             "available": true
@@ -15582,7 +15582,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 240,
+            "fan_points": 245,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
@@ -15590,7 +15590,7 @@
               "8": 2,
               "11": 1,
               "14": 29,
-              "31": 112,
+              "31": 117,
               "32": 5
             },
             "available": true
@@ -16731,16 +16731,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 293,
+            "fan_points": 304,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 8,
+              "2": 9,
               "8": 6,
               "11": 0,
               "14": 66,
-              "31": 43,
-              "32": 18
+              "31": 44,
+              "32": 19
             },
             "available": true
           },
@@ -18538,15 +18538,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 304,
+            "fan_points": 320,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 4,
+              "1": 5,
               "2": 6,
               "8": 2,
               "11": 1,
-              "14": 53,
-              "31": 142,
+              "14": 56,
+              "31": 147,
               "32": 10
             },
             "available": true
@@ -24611,7 +24611,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 361,
+            "fan_points": 363,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
@@ -24620,7 +24620,7 @@
               "11": 0,
               "14": 80,
               "31": 15,
-              "32": 24
+              "32": 25
             },
             "available": true
           },
@@ -25099,16 +25099,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 338,
+            "fan_points": 347,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 17,
               "8": 6,
               "11": 0,
-              "14": 46,
-              "31": 12,
-              "32": 54
+              "14": 48,
+              "31": 13,
+              "32": 57
             },
             "available": true
           },
@@ -32844,15 +32844,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 344,
+            "fan_points": 347,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
               "2": 17,
               "8": 9,
               "11": 0,
-              "14": 85,
-              "31": 15,
+              "14": 87,
+              "31": 16,
               "32": 9
             },
             "available": true
@@ -41358,16 +41358,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 259,
+            "fan_points": 276,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 4,
+              "1": 5,
               "2": 7,
-              "8": 3,
+              "8": 4,
               "11": 0,
-              "14": 55,
+              "14": 58,
               "31": 4,
-              "32": 53
+              "32": 55
             },
             "available": true
           },
@@ -48128,7 +48128,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 412,
+            "fan_points": 417,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
@@ -48136,8 +48136,8 @@
               "8": 13,
               "11": 0,
               "14": 81,
-              "31": 73,
-              "32": 12
+              "31": 74,
+              "32": 14
             },
             "available": true
           },
@@ -49648,14 +49648,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 537,
+            "fan_points": 540,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 29,
               "8": 20,
               "11": 3,
-              "14": 98,
+              "14": 101,
               "31": 10,
               "32": 19
             },
@@ -50333,14 +50333,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 283,
+            "fan_points": 286,
             "points_per_game": null,
             "stats_by_id": {
               "1": 11,
               "2": 11,
               "8": 3,
               "11": 2,
-              "14": 55,
+              "14": 58,
               "31": 8,
               "32": 14
             },
@@ -54689,15 +54689,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 292,
+            "fan_points": 295,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 10,
               "8": 5,
               "11": 0,
-              "14": 56,
-              "31": 70,
+              "14": 57,
+              "31": 72,
               "32": 10
             },
             "available": true
@@ -57010,15 +57010,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 186,
+            "fan_points": 198,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
-              "2": 8,
+              "2": 9,
               "8": 1,
               "11": 0,
-              "14": 27,
-              "31": 21,
+              "14": 29,
+              "31": 23,
               "32": 20
             },
             "available": true
@@ -64297,16 +64297,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 110,
+            "fan_points": 121,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
-              "2": 2,
+              "2": 3,
               "8": 0,
               "11": 1,
-              "14": 19,
+              "14": 20,
               "31": 6,
-              "32": 12
+              "32": 13
             },
             "available": true
           },
@@ -69046,16 +69046,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 376,
+            "fan_points": 402,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
-              "2": 19,
-              "8": 8,
+              "2": 21,
+              "8": 10,
               "11": 0,
-              "14": 69,
+              "14": 73,
               "31": 31,
-              "32": 6
+              "32": 7
             },
             "available": true
           },
@@ -73140,16 +73140,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 367,
+            "fan_points": 375,
             "points_per_game": null,
             "stats_by_id": {
               "1": 11,
               "2": 14,
               "8": 7,
               "11": 0,
-              "14": 64,
+              "14": 66,
               "31": 17,
-              "32": 36
+              "32": 39
             },
             "available": true
           },
@@ -79608,12 +79608,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 307,
+            "fan_points": 313,
             "points_per_game": null,
             "stats_by_id": {
               "19": 10,
-              "22": 42,
-              "25": 383,
+              "22": 45,
+              "25": 398,
               "27": 0
             },
             "available": true
@@ -80289,12 +80289,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 354,
+            "fan_points": 371,
             "points_per_game": null,
             "stats_by_id": {
               "19": 4,
-              "22": 83,
-              "25": 583,
+              "22": 86,
+              "25": 609,
               "27": 0
             },
             "available": true
@@ -86498,15 +86498,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 265,
+            "fan_points": 267,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
               "2": 11,
               "8": 8,
               "11": 0,
-              "14": 65,
-              "31": 16,
+              "14": 66,
+              "31": 17,
               "32": 16
             },
             "available": true
@@ -90176,14 +90176,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 447,
+            "fan_points": 459,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 19,
+              "2": 20,
               "8": 7,
               "11": 0,
-              "14": 113,
+              "14": 117,
               "31": 22,
               "32": 37
             },
@@ -94496,12 +94496,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 368,
+            "fan_points": 392,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 7,
-              "22": 60,
-              "25": 500,
+              "19": 8,
+              "22": 62,
+              "25": 525,
               "27": 1
             },
             "available": true
@@ -98358,16 +98358,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 239,
+            "fan_points": 255,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 7,
+              "2": 8,
               "8": 2,
               "11": 0,
-              "14": 55,
-              "31": 24,
-              "32": 14
+              "14": 58,
+              "31": 25,
+              "32": 16
             },
             "available": true
           },
@@ -100308,16 +100308,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 275,
+            "fan_points": 292,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 9,
+              "1": 10,
               "2": 11,
-              "8": 9,
+              "8": 10,
               "11": 0,
-              "14": 66,
+              "14": 67,
               "31": 13,
-              "32": 9
+              "32": 12
             },
             "available": true
           },
@@ -101112,16 +101112,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 314,
+            "fan_points": 319,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 13,
               "8": 11,
               "11": 0,
-              "14": 59,
+              "14": 60,
               "31": 33,
-              "32": 8
+              "32": 10
             },
             "available": true
           },
@@ -104513,7 +104513,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 290,
+            "fan_points": 291,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
@@ -104521,7 +104521,7 @@
               "8": 0,
               "11": 0,
               "14": 51,
-              "31": 31,
+              "31": 32,
               "32": 52
             },
             "available": true
@@ -109996,12 +109996,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 364,
+            "fan_points": 381,
             "points_per_game": null,
             "stats_by_id": {
               "19": 9,
-              "22": 50,
-              "25": 456,
+              "22": 53,
+              "25": 482,
               "27": 1
             },
             "available": true
@@ -117019,15 +117019,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 437,
+            "fan_points": 459,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 17,
-              "2": 19,
-              "8": 15,
+              "1": 18,
+              "2": 20,
+              "8": 16,
               "11": 0,
-              "14": 77,
-              "31": 24,
+              "14": 80,
+              "31": 25,
               "32": 9
             },
             "available": true
@@ -118551,7 +118551,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 170,
+            "fan_points": 173,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
@@ -118559,8 +118559,8 @@
               "8": 1,
               "11": 0,
               "14": 24,
-              "31": 18,
-              "32": 35
+              "31": 19,
+              "32": 36
             },
             "available": true
           },
@@ -119459,14 +119459,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 459,
+            "fan_points": 460,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
               "2": 30,
               "8": 13,
               "11": 0,
-              "14": 80,
+              "14": 81,
               "31": 7,
               "32": 21
             },
@@ -120127,16 +120127,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 439,
+            "fan_points": 478,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
-              "2": 25,
-              "8": 9,
+              "2": 28,
+              "8": 11,
               "11": 0,
-              "14": 88,
+              "14": 93,
               "31": 5,
-              "32": 36
+              "32": 39
             },
             "available": true
           },
@@ -121484,14 +121484,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 244,
+            "fan_points": 264,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 5,
-              "2": 14,
-              "8": 7,
+              "1": 6,
+              "2": 15,
+              "8": 8,
               "11": 0,
-              "14": 34,
+              "14": 36,
               "31": 30,
               "32": 7
             },
@@ -131766,7 +131766,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 410,
+            "fan_points": 411,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
@@ -131774,7 +131774,7 @@
               "8": 15,
               "11": 0,
               "14": 65,
-              "31": 37,
+              "31": 38,
               "32": 15
             },
             "available": true
@@ -134699,15 +134699,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 215,
+            "fan_points": 218,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
               "2": 6,
               "8": 0,
               "11": 1,
-              "14": 36,
-              "31": 36,
+              "14": 37,
+              "31": 38,
               "32": 37
             },
             "available": true
@@ -141531,16 +141531,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 138,
+            "fan_points": 143,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 7,
               "8": 2,
               "11": 0,
-              "14": 37,
-              "31": 5,
-              "32": 6
+              "14": 39,
+              "31": 6,
+              "32": 7
             },
             "available": true
           },
@@ -144156,14 +144156,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 430,
+            "fan_points": 455,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 12,
+              "1": 14,
               "2": 20,
-              "8": 10,
+              "8": 12,
               "11": 0,
-              "14": 77,
+              "14": 82,
               "31": 39,
               "32": 19
             },
@@ -144729,16 +144729,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 177,
+            "fan_points": 189,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 3,
+              "1": 4,
               "2": 11,
               "8": 5,
               "11": 0,
-              "14": 35,
+              "14": 37,
               "31": 6,
-              "32": 7
+              "32": 8
             },
             "available": true
           },
@@ -145739,15 +145739,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 327,
+            "fan_points": 330,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 8,
               "8": 2,
               "11": 0,
-              "14": 69,
-              "31": 84,
+              "14": 71,
+              "31": 85,
               "32": 13
             },
             "available": true
@@ -161667,7 +161667,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 277,
+            "fan_points": 279,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
@@ -161675,7 +161675,7 @@
               "8": 6,
               "11": 0,
               "14": 60,
-              "31": 39,
+              "31": 41,
               "32": 11
             },
             "available": true
@@ -165361,15 +165361,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 405,
+            "fan_points": 417,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
-              "2": 16,
-              "8": 16,
+              "2": 17,
+              "8": 17,
               "11": 3,
-              "14": 53,
-              "31": 27,
+              "14": 54,
+              "31": 28,
               "32": 23
             },
             "available": true
@@ -166318,16 +166318,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 271,
+            "fan_points": 276,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
               "2": 8,
               "8": 0,
               "11": 1,
-              "14": 23,
-              "31": 39,
-              "32": 70
+              "14": 25,
+              "31": 40,
+              "32": 71
             },
             "available": true
           },
@@ -170000,14 +170000,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 236,
+            "fan_points": 237,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
               "2": 6,
               "8": 0,
               "11": 1,
-              "14": 20,
+              "14": 21,
               "31": 41,
               "32": 57
             },
@@ -178375,16 +178375,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 569,
+            "fan_points": 587,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 28,
+              "1": 29,
               "2": 13,
               "8": 21,
               "11": 0,
-              "14": 137,
+              "14": 145,
               "31": 36,
-              "32": 13
+              "32": 14
             },
             "available": true
           },
@@ -181017,14 +181017,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 363,
+            "fan_points": 372,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 14,
+              "1": 15,
               "2": 15,
               "8": 9,
               "11": 1,
-              "14": 87,
+              "14": 88,
               "31": 11,
               "32": 5
             },
@@ -181437,15 +181437,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 210,
+            "fan_points": 213,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 7,
               "8": 0,
               "11": 1,
-              "14": 40,
-              "31": 47,
+              "14": 42,
+              "31": 48,
               "32": 19
             },
             "available": true
@@ -183747,16 +183747,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 316,
+            "fan_points": 325,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
               "2": 17,
               "8": 2,
               "11": 0,
-              "14": 58,
-              "31": 26,
-              "32": 46
+              "14": 62,
+              "31": 27,
+              "32": 48
             },
             "available": true
           },
@@ -186147,16 +186147,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 354,
+            "fan_points": 359,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 18,
               "8": 11,
               "11": 0,
-              "14": 42,
+              "14": 45,
               "31": 60,
-              "32": 31
+              "32": 32
             },
             "available": true
           },
@@ -194669,793 +194669,6 @@
           "awards": []
         },
         {
-          "player_key": "477.p.7520",
-          "name": "Elias Pettersson",
-          "position": "C",
-          "status": "DTD",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 370,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 18,
-              "8": 10,
-              "11": 1,
-              "14": 34,
-              "31": 43,
-              "32": 34
-            },
-            "available": true
-          },
-          "age": 28,
-          "birth_date": "1998-11-12",
-          "nhl_player_id": 8480012,
-          "nhl_team": "VAN",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 572,
-            "goals": 207,
-            "assists": 326,
-            "points": 533,
-            "plusMinus": 7,
-            "pim": 112,
-            "powerPlayGoals": 68,
-            "powerPlayPoints": 182,
-            "shorthandedGoals": 8,
-            "gameWinningGoals": 33,
-            "shots": 1300,
-            "shootingPctg": 0.1592,
-            "avgToi": "19:05"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "VAN",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 5,
-            "overall_pick": 5
-          },
-          "season_totals": [
-            {
-              "season": 20132014,
-              "league": "J18 Allsvenskan",
-              "team": "Timrå IK J18",
-              "games_played": 2,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "plus_minus": 0,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20132014,
-              "league": "U16 SM",
-              "team": "Timrå IK U16",
-              "games_played": 6,
-              "goals": 3,
-              "assists": 7,
-              "points": 10,
-              "plus_minus": 0,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20132014,
-              "league": "TV-Pucken",
-              "team": "Medelpad",
-              "games_played": 5,
-              "goals": 2,
-              "assists": 2,
-              "points": 4,
-              "plus_minus": 0,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20142015,
-              "league": "SuperElit",
-              "team": "Timrå IK J20",
-              "games_played": 6,
-              "goals": 4,
-              "assists": 9,
-              "points": 13,
-              "plus_minus": 10,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20142015,
-              "league": "J18 Elit",
-              "team": "Timrå IK J18",
-              "games_played": 22,
-              "goals": 11,
-              "assists": 16,
-              "points": 27,
-              "plus_minus": 24,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20142015,
-              "league": "SuperElit",
-              "team": "Timrå IK J20",
-              "games_played": 1,
-              "goals": 1,
-              "assists": 1,
-              "points": 2,
-              "plus_minus": -2,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20142015,
-              "league": "J18 Allsvenskan",
-              "team": "Timrå IK J18",
-              "games_played": 8,
-              "goals": 5,
-              "assists": 9,
-              "points": 14,
-              "plus_minus": 6,
-              "pim": 4,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "J20 SuperElit",
-              "team": "Timrå IK J20",
-              "games_played": 22,
-              "goals": 6,
-              "assists": 8,
-              "points": 14,
-              "plus_minus": -2,
-              "pim": 20,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "J18 Elit",
-              "team": "Timrå IK J18",
-              "games_played": 2,
-              "goals": 3,
-              "assists": 1,
-              "points": 4,
-              "plus_minus": 4,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "Ivan Hlinka Memorial",
-              "team": "Sweden U18",
-              "games_played": 5,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "plus_minus": -2,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "HockeyAllsvenskan",
-              "team": "Timrå IK",
-              "games_played": 25,
-              "goals": 3,
-              "assists": 6,
-              "points": 9,
-              "plus_minus": 2,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "WJC-18",
-              "team": "Sweden U18",
-              "games_played": 7,
-              "goals": 1,
-              "assists": 7,
-              "points": 8,
-              "plus_minus": 3,
-              "pim": 4,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "J20 SuperElit",
-              "team": "Timrå IK J20",
-              "games_played": 2,
-              "goals": 4,
-              "assists": 3,
-              "points": 7,
-              "plus_minus": 5,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "HockeyAllsvenskan",
-              "team": "Timrå IK",
-              "games_played": 5,
-              "goals": 0,
-              "assists": 4,
-              "points": 4,
-              "plus_minus": 4,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20152016,
-              "league": "J18 Allsvenskan",
-              "team": "Timrå IK J18",
-              "games_played": 1,
-              "goals": 0,
-              "assists": 1,
-              "points": 1,
-              "plus_minus": 1,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20162017,
-              "league": "HockeyAllsvenskan",
-              "team": "Timrå IK",
-              "games_played": 43,
-              "goals": 19,
-              "assists": 22,
-              "points": 41,
-              "plus_minus": 15,
-              "pim": 14,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20162017,
-              "league": "WJC-20",
-              "team": "Sweden U20",
-              "games_played": 6,
-              "goals": 0,
-              "assists": 1,
-              "points": 1,
-              "plus_minus": 1,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20162017,
-              "league": "HockeyAllsvenskan",
-              "team": "Timrå IK",
-              "games_played": 3,
-              "goals": 2,
-              "assists": 4,
-              "points": 6,
-              "plus_minus": 2,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20162017,
-              "league": "J20 SuperElit",
-              "team": "Timrå IK J20",
-              "games_played": 2,
-              "goals": 0,
-              "assists": 1,
-              "points": 1,
-              "plus_minus": 1,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20172018,
-              "league": "SHL",
-              "team": "Växjö Lakers HC",
-              "games_played": 44,
-              "goals": 24,
-              "assists": 32,
-              "points": 56,
-              "plus_minus": 27,
-              "pim": 14,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20172018,
-              "league": "Champions HL",
-              "team": "Växjö Lakers HC",
-              "games_played": 11,
-              "goals": 6,
-              "assists": 3,
-              "points": 9,
-              "plus_minus": 3,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20172018,
-              "league": "WJC-20",
-              "team": "Sweden U20",
-              "games_played": 7,
-              "goals": 5,
-              "assists": 2,
-              "points": 7,
-              "plus_minus": -1,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20172018,
-              "league": "WC",
-              "team": "Sweden",
-              "games_played": 5,
-              "goals": 1,
-              "assists": 2,
-              "points": 3,
-              "plus_minus": 2,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20172018,
-              "league": "EHT",
-              "team": "Sweden",
-              "games_played": 2,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "plus_minus": 0,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20172018,
-              "league": "SHL",
-              "team": "Växjö Lakers HC",
-              "games_played": 13,
-              "goals": 10,
-              "assists": 9,
-              "points": 19,
-              "plus_minus": 17,
-              "pim": 4,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20182019,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 71,
-              "goals": 28,
-              "assists": 38,
-              "points": 66,
-              "plus_minus": 3,
-              "pim": 12,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20182019,
-              "league": "WC",
-              "team": "Sweden",
-              "games_played": 8,
-              "goals": 3,
-              "assists": 7,
-              "points": 10,
-              "plus_minus": 0,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20182019,
-              "league": "EHT",
-              "team": "Sweden",
-              "games_played": 3,
-              "goals": 0,
-              "assists": 4,
-              "points": 4,
-              "plus_minus": -1,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20192020,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 68,
-              "goals": 27,
-              "assists": 39,
-              "points": 66,
-              "plus_minus": 16,
-              "pim": 18,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20192020,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 17,
-              "goals": 7,
-              "assists": 11,
-              "points": 18,
-              "plus_minus": 2,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20202021,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 26,
-              "goals": 10,
-              "assists": 11,
-              "points": 21,
-              "plus_minus": 0,
-              "pim": 6,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20212022,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 80,
-              "goals": 32,
-              "assists": 36,
-              "points": 68,
-              "plus_minus": 1,
-              "pim": 12,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20222023,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 80,
-              "goals": 39,
-              "assists": 63,
-              "points": 102,
-              "plus_minus": 16,
-              "pim": 14,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20232024,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 82,
-              "goals": 34,
-              "assists": 55,
-              "points": 89,
-              "plus_minus": 20,
-              "pim": 12,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20232024,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 13,
-              "goals": 1,
-              "assists": 5,
-              "points": 6,
-              "plus_minus": 0,
-              "pim": 2,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20242025,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 64,
-              "goals": 15,
-              "assists": 30,
-              "points": 45,
-              "plus_minus": -10,
-              "pim": 14,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20242025,
-              "league": "4 Nations",
-              "team": "Sweden",
-              "games_played": 3,
-              "goals": 0,
-              "assists": 0,
-              "points": 0,
-              "plus_minus": 0,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20252026,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 74,
-              "goals": 15,
-              "assists": 36,
-              "points": 51,
-              "plus_minus": -30,
-              "pim": 20,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20252026,
-              "league": "OG",
-              "team": "Sweden",
-              "games_played": 5,
-              "goals": 2,
-              "assists": 0,
-              "points": 2,
-              "plus_minus": 2,
-              "pim": 0,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            },
-            {
-              "season": 20262027,
-              "league": "NHL",
-              "team": "Vancouver Canucks",
-              "games_played": 27,
-              "goals": 7,
-              "assists": 18,
-              "points": 25,
-              "plus_minus": -9,
-              "pim": 4,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            }
-          ],
-          "featured_stats": {
-            "season": 20262027,
-            "current_season": {
-              "assists": 18,
-              "gameWinningGoals": 0,
-              "gamesPlayed": 27,
-              "goals": 7,
-              "otGoals": 0,
-              "pim": 4,
-              "plusMinus": -9,
-              "points": 25,
-              "powerPlayGoals": 6,
-              "powerPlayPoints": 10,
-              "shootingPctg": 0.205882,
-              "shorthandedGoals": 0,
-              "shorthandedPoints": 1,
-              "shots": 34
-            },
-            "career": {
-              "assists": 326,
-              "gameWinningGoals": 33,
-              "gamesPlayed": 572,
-              "goals": 207,
-              "otGoals": 7,
-              "pim": 112,
-              "plusMinus": 7,
-              "points": 533,
-              "powerPlayGoals": 68,
-              "powerPlayPoints": 182,
-              "shootingPctg": 0.1592,
-              "shorthandedGoals": 8,
-              "shorthandedPoints": 16,
-              "shots": 1300
-            }
-          },
-          "bio": {
-            "nationality": "SWE",
-            "birth_city": "Sundsvall",
-            "shoots_catches": "L",
-            "height_inches": 74,
-            "weight_pounds": 176,
-            "sweater_number": 40
-          },
-          "awards": [
-            {
-              "trophy": "Calder Memorial Trophy",
-              "seasons": [
-                {
-                  "season": null,
-                  "team": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "player_key": "477.p.8699",
           "name": "Will Cuylle",
           "position": "LW",
@@ -195463,16 +194676,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 423,
+            "fan_points": 431,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 8,
               "8": 3,
               "11": 2,
-              "14": 78,
-              "31": 135,
-              "32": 13
+              "14": 80,
+              "31": 139,
+              "32": 14
             },
             "available": true
           },
@@ -195951,15 +195164,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 249,
+            "fan_points": 253,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 5,
               "8": 4,
               "11": 0,
-              "14": 62,
-              "31": 53,
+              "14": 65,
+              "31": 54,
               "32": 15
             },
             "available": true
@@ -201781,7 +200994,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 154,
+            "fan_points": 156,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
@@ -201790,7 +201003,7 @@
               "11": 0,
               "14": 28,
               "31": 14,
-              "32": 28
+              "32": 29
             },
             "available": true
           },
@@ -202303,16 +201516,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 272,
+            "fan_points": 278,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
               "2": 4,
               "8": 0,
               "11": 0,
-              "14": 58,
-              "31": 70,
-              "32": 52
+              "14": 59,
+              "31": 73,
+              "32": 53
             },
             "available": true
           },
@@ -203029,16 +202242,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 335,
+            "fan_points": 341,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 11,
               "8": 3,
               "11": 0,
-              "14": 49,
-              "31": 64,
-              "32": 52
+              "14": 50,
+              "31": 67,
+              "32": 53
             },
             "available": true
           },
@@ -205167,6 +204380,793 @@
             "sweater_number": 57
           },
           "awards": []
+        },
+        {
+          "player_key": "477.p.7520",
+          "name": "Elias Pettersson",
+          "position": "C",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 370,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 18,
+              "8": 10,
+              "11": 1,
+              "14": 34,
+              "31": 43,
+              "32": 34
+            },
+            "available": true
+          },
+          "age": 28,
+          "birth_date": "1998-11-12",
+          "nhl_player_id": 8480012,
+          "nhl_team": "VAN",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 572,
+            "goals": 207,
+            "assists": 326,
+            "points": 533,
+            "plusMinus": 7,
+            "pim": 112,
+            "powerPlayGoals": 68,
+            "powerPlayPoints": 182,
+            "shorthandedGoals": 8,
+            "gameWinningGoals": 33,
+            "shots": 1300,
+            "shootingPctg": 0.1592,
+            "avgToi": "19:05"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "VAN",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 5,
+            "overall_pick": 5
+          },
+          "season_totals": [
+            {
+              "season": 20132014,
+              "league": "J18 Allsvenskan",
+              "team": "Timrå IK J18",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20132014,
+              "league": "U16 SM",
+              "team": "Timrå IK U16",
+              "games_played": 6,
+              "goals": 3,
+              "assists": 7,
+              "points": 10,
+              "plus_minus": 0,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20132014,
+              "league": "TV-Pucken",
+              "team": "Medelpad",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 2,
+              "points": 4,
+              "plus_minus": 0,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20142015,
+              "league": "SuperElit",
+              "team": "Timrå IK J20",
+              "games_played": 6,
+              "goals": 4,
+              "assists": 9,
+              "points": 13,
+              "plus_minus": 10,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20142015,
+              "league": "J18 Elit",
+              "team": "Timrå IK J18",
+              "games_played": 22,
+              "goals": 11,
+              "assists": 16,
+              "points": 27,
+              "plus_minus": 24,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20142015,
+              "league": "SuperElit",
+              "team": "Timrå IK J20",
+              "games_played": 1,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
+              "plus_minus": -2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20142015,
+              "league": "J18 Allsvenskan",
+              "team": "Timrå IK J18",
+              "games_played": 8,
+              "goals": 5,
+              "assists": 9,
+              "points": 14,
+              "plus_minus": 6,
+              "pim": 4,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "J20 SuperElit",
+              "team": "Timrå IK J20",
+              "games_played": 22,
+              "goals": 6,
+              "assists": 8,
+              "points": 14,
+              "plus_minus": -2,
+              "pim": 20,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "J18 Elit",
+              "team": "Timrå IK J18",
+              "games_played": 2,
+              "goals": 3,
+              "assists": 1,
+              "points": 4,
+              "plus_minus": 4,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "Ivan Hlinka Memorial",
+              "team": "Sweden U18",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": -2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "HockeyAllsvenskan",
+              "team": "Timrå IK",
+              "games_played": 25,
+              "goals": 3,
+              "assists": 6,
+              "points": 9,
+              "plus_minus": 2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "WJC-18",
+              "team": "Sweden U18",
+              "games_played": 7,
+              "goals": 1,
+              "assists": 7,
+              "points": 8,
+              "plus_minus": 3,
+              "pim": 4,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "J20 SuperElit",
+              "team": "Timrå IK J20",
+              "games_played": 2,
+              "goals": 4,
+              "assists": 3,
+              "points": 7,
+              "plus_minus": 5,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "HockeyAllsvenskan",
+              "team": "Timrå IK",
+              "games_played": 5,
+              "goals": 0,
+              "assists": 4,
+              "points": 4,
+              "plus_minus": 4,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20152016,
+              "league": "J18 Allsvenskan",
+              "team": "Timrå IK J18",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20162017,
+              "league": "HockeyAllsvenskan",
+              "team": "Timrå IK",
+              "games_played": 43,
+              "goals": 19,
+              "assists": 22,
+              "points": 41,
+              "plus_minus": 15,
+              "pim": 14,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20162017,
+              "league": "WJC-20",
+              "team": "Sweden U20",
+              "games_played": 6,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20162017,
+              "league": "HockeyAllsvenskan",
+              "team": "Timrå IK",
+              "games_played": 3,
+              "goals": 2,
+              "assists": 4,
+              "points": 6,
+              "plus_minus": 2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20162017,
+              "league": "J20 SuperElit",
+              "team": "Timrå IK J20",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 1,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20172018,
+              "league": "SHL",
+              "team": "Växjö Lakers HC",
+              "games_played": 44,
+              "goals": 24,
+              "assists": 32,
+              "points": 56,
+              "plus_minus": 27,
+              "pim": 14,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20172018,
+              "league": "Champions HL",
+              "team": "Växjö Lakers HC",
+              "games_played": 11,
+              "goals": 6,
+              "assists": 3,
+              "points": 9,
+              "plus_minus": 3,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20172018,
+              "league": "WJC-20",
+              "team": "Sweden U20",
+              "games_played": 7,
+              "goals": 5,
+              "assists": 2,
+              "points": 7,
+              "plus_minus": -1,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20172018,
+              "league": "WC",
+              "team": "Sweden",
+              "games_played": 5,
+              "goals": 1,
+              "assists": 2,
+              "points": 3,
+              "plus_minus": 2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20172018,
+              "league": "EHT",
+              "team": "Sweden",
+              "games_played": 2,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20172018,
+              "league": "SHL",
+              "team": "Växjö Lakers HC",
+              "games_played": 13,
+              "goals": 10,
+              "assists": 9,
+              "points": 19,
+              "plus_minus": 17,
+              "pim": 4,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20182019,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 71,
+              "goals": 28,
+              "assists": 38,
+              "points": 66,
+              "plus_minus": 3,
+              "pim": 12,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20182019,
+              "league": "WC",
+              "team": "Sweden",
+              "games_played": 8,
+              "goals": 3,
+              "assists": 7,
+              "points": 10,
+              "plus_minus": 0,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20182019,
+              "league": "EHT",
+              "team": "Sweden",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 4,
+              "points": 4,
+              "plus_minus": -1,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20192020,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 68,
+              "goals": 27,
+              "assists": 39,
+              "points": 66,
+              "plus_minus": 16,
+              "pim": 18,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20192020,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 17,
+              "goals": 7,
+              "assists": 11,
+              "points": 18,
+              "plus_minus": 2,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20202021,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 26,
+              "goals": 10,
+              "assists": 11,
+              "points": 21,
+              "plus_minus": 0,
+              "pim": 6,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20212022,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 80,
+              "goals": 32,
+              "assists": 36,
+              "points": 68,
+              "plus_minus": 1,
+              "pim": 12,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20222023,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 80,
+              "goals": 39,
+              "assists": 63,
+              "points": 102,
+              "plus_minus": 16,
+              "pim": 14,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20232024,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 82,
+              "goals": 34,
+              "assists": 55,
+              "points": 89,
+              "plus_minus": 20,
+              "pim": 12,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20232024,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 13,
+              "goals": 1,
+              "assists": 5,
+              "points": 6,
+              "plus_minus": 0,
+              "pim": 2,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20242025,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 64,
+              "goals": 15,
+              "assists": 30,
+              "points": 45,
+              "plus_minus": -10,
+              "pim": 14,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20242025,
+              "league": "4 Nations",
+              "team": "Sweden",
+              "games_played": 3,
+              "goals": 0,
+              "assists": 0,
+              "points": 0,
+              "plus_minus": 0,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20252026,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 74,
+              "goals": 15,
+              "assists": 36,
+              "points": 51,
+              "plus_minus": -30,
+              "pim": 20,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20252026,
+              "league": "OG",
+              "team": "Sweden",
+              "games_played": 5,
+              "goals": 2,
+              "assists": 0,
+              "points": 2,
+              "plus_minus": 2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "season": 20262027,
+              "league": "NHL",
+              "team": "Vancouver Canucks",
+              "games_played": 27,
+              "goals": 7,
+              "assists": 18,
+              "points": 25,
+              "plus_minus": -9,
+              "pim": 4,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            }
+          ],
+          "featured_stats": {
+            "season": 20262027,
+            "current_season": {
+              "assists": 18,
+              "gameWinningGoals": 0,
+              "gamesPlayed": 27,
+              "goals": 7,
+              "otGoals": 0,
+              "pim": 4,
+              "plusMinus": -9,
+              "points": 25,
+              "powerPlayGoals": 6,
+              "powerPlayPoints": 10,
+              "shootingPctg": 0.205882,
+              "shorthandedGoals": 0,
+              "shorthandedPoints": 1,
+              "shots": 34
+            },
+            "career": {
+              "assists": 326,
+              "gameWinningGoals": 33,
+              "gamesPlayed": 572,
+              "goals": 207,
+              "otGoals": 7,
+              "pim": 112,
+              "plusMinus": 7,
+              "points": 533,
+              "powerPlayGoals": 68,
+              "powerPlayPoints": 182,
+              "shootingPctg": 0.1592,
+              "shorthandedGoals": 8,
+              "shorthandedPoints": 16,
+              "shots": 1300
+            }
+          },
+          "bio": {
+            "nationality": "SWE",
+            "birth_city": "Sundsvall",
+            "shoots_catches": "L",
+            "height_inches": 74,
+            "weight_pounds": 176,
+            "sweater_number": 40
+          },
+          "awards": [
+            {
+              "trophy": "Calder Memorial Trophy",
+              "seasons": [
+                {
+                  "season": null,
+                  "team": null
+                }
+              ]
+            }
+          ]
         },
         {
           "player_key": "477.p.7930",
@@ -207304,12 +207304,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 597,
+            "fan_points": 598,
             "points_per_game": null,
             "stats_by_id": {
               "19": 13,
               "22": 60,
-              "25": 673,
+              "25": 674,
               "27": 3
             },
             "available": true
@@ -207873,12 +207873,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 291,
+            "fan_points": 293,
             "points_per_game": null,
             "stats_by_id": {
               "19": 7,
               "22": 44,
-              "25": 388,
+              "25": 390,
               "27": 0
             },
             "available": true
@@ -210137,16 +210137,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 277,
+            "fan_points": 294,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 5,
+              "1": 6,
               "2": 13,
-              "8": 5,
+              "8": 6,
               "11": 0,
-              "14": 55,
+              "14": 56,
               "31": 32,
-              "32": 18
+              "32": 21
             },
             "available": true
           },
@@ -214370,15 +214370,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 324,
+            "fan_points": 335,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
-              "2": 15,
-              "8": 3,
+              "2": 16,
+              "8": 4,
               "11": 2,
               "14": 45,
-              "31": 63,
+              "31": 64,
               "32": 12
             },
             "available": true
@@ -215042,16 +215042,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 429,
+            "fan_points": 445,
             "points_per_game": null,
             "stats_by_id": {
               "1": 11,
-              "2": 19,
-              "8": 11,
+              "2": 20,
+              "8": 12,
               "11": 2,
-              "14": 65,
+              "14": 69,
               "31": 38,
-              "32": 27
+              "32": 28
             },
             "available": true
           },
@@ -216613,16 +216613,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 423,
+            "fan_points": 441,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 20,
+              "1": 21,
               "2": 12,
               "8": 5,
               "11": 0,
-              "14": 77,
+              "14": 85,
               "31": 26,
-              "32": 27
+              "32": 28
             },
             "available": true
           },
@@ -218364,15 +218364,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 149,
+            "fan_points": 154,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 3,
               "8": 0,
               "11": 0,
-              "14": 24,
-              "31": 31,
+              "14": 28,
+              "31": 32,
               "32": 23
             },
             "available": true
@@ -219680,14 +219680,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 309,
+            "fan_points": 310,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 12,
               "8": 2,
               "11": 0,
-              "14": 67,
+              "14": 68,
               "31": 40,
               "32": 39
             },
@@ -220620,16 +220620,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 290,
+            "fan_points": 302,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 9,
               "8": 2,
               "11": 1,
-              "14": 58,
+              "14": 64,
               "31": 7,
-              "32": 56
+              "32": 59
             },
             "available": true
           },
@@ -225038,14 +225038,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 644,
+            "fan_points": 655,
             "points_per_game": null,
             "stats_by_id": {
               "1": 15,
-              "2": 35,
+              "2": 36,
               "8": 19,
               "11": 1,
-              "14": 131,
+              "14": 134,
               "31": 30,
               "32": 20
             },
@@ -226184,16 +226184,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 279,
+            "fan_points": 282,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
               "2": 6,
               "8": 1,
               "11": 1,
-              "14": 70,
+              "14": 71,
               "31": 8,
-              "32": 25
+              "32": 26
             },
             "available": true
           },
@@ -228109,14 +228109,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 308,
+            "fan_points": 310,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 11,
               "8": 5,
               "11": 0,
-              "14": 50,
+              "14": 52,
               "31": 38,
               "32": 21
             },
@@ -228974,14 +228974,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 266,
+            "fan_points": 275,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 7,
+              "2": 8,
               "8": 3,
               "11": 0,
-              "14": 62,
+              "14": 63,
               "31": 46,
               "32": 12
             },
@@ -229615,16 +229615,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 469,
+            "fan_points": 484,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
-              "2": 32,
-              "8": 19,
+              "2": 33,
+              "8": 20,
               "11": 1,
-              "14": 74,
+              "14": 77,
               "31": 10,
-              "32": 19
+              "32": 20
             },
             "available": true
           },
@@ -234032,16 +234032,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 473,
+            "fan_points": 496,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
-              "2": 31,
-              "8": 14,
+              "2": 33,
+              "8": 16,
               "11": 3,
-              "14": 50,
+              "14": 51,
               "31": 10,
-              "32": 49
+              "32": 50
             },
             "available": true
           },
@@ -235750,16 +235750,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 238,
+            "fan_points": 243,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 8,
               "8": 0,
               "11": 2,
-              "14": 35,
+              "14": 38,
               "31": 13,
-              "32": 46
+              "32": 47
             },
             "available": true
           },
@@ -236585,12 +236585,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 385,
+            "fan_points": 386,
             "points_per_game": null,
             "stats_by_id": {
               "19": 17,
               "22": 35,
-              "25": 366,
+              "25": 367,
               "27": 3
             },
             "available": true
@@ -244577,14 +244577,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 307,
+            "fan_points": 310,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
               "2": 15,
               "8": 7,
               "11": 0,
-              "14": 71,
+              "14": 74,
               "31": 36,
               "32": 13
             },
@@ -248222,15 +248222,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 303,
+            "fan_points": 315,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 2,
+              "1": 3,
               "2": 3,
               "8": 0,
               "11": 0,
-              "14": 40,
-              "31": 133,
+              "14": 42,
+              "31": 135,
               "32": 45
             },
             "available": true
@@ -250920,14 +250920,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 122,
+            "fan_points": 133,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
-              "2": 3,
-              "8": 3,
+              "2": 4,
+              "8": 4,
               "11": 0,
-              "14": 35,
+              "14": 36,
               "31": 5,
               "32": 18
             },
@@ -258556,15 +258556,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 320,
+            "fan_points": 325,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
               "2": 13,
               "8": 4,
               "11": 0,
-              "14": 50,
-              "31": 66,
+              "14": 53,
+              "31": 68,
               "32": 14
             },
             "available": true
@@ -260822,14 +260822,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 316,
+            "fan_points": 326,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 15,
+              "1": 16,
               "2": 11,
               "8": 9,
               "11": 0,
-              "14": 54,
+              "14": 56,
               "31": 14,
               "32": 11
             },
@@ -266638,14 +266638,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 185,
+            "fan_points": 186,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 4,
               "8": 0,
               "11": 0,
-              "14": 41,
+              "14": 42,
               "31": 8,
               "32": 36
             },
@@ -267177,15 +267177,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 204,
+            "fan_points": 217,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
-              "2": 7,
+              "2": 8,
               "8": 6,
               "11": 0,
               "14": 51,
-              "31": 51,
+              "31": 56,
               "32": 1
             },
             "available": true
@@ -273718,14 +273718,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 395,
+            "fan_points": 407,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 25,
-              "8": 19,
+              "2": 26,
+              "8": 20,
               "11": 1,
-              "14": 55,
+              "14": 57,
               "31": 7,
               "32": 9
             },
@@ -274949,14 +274949,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 517,
+            "fan_points": 518,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
               "2": 26,
               "8": 15,
               "11": 0,
-              "14": 98,
+              "14": 99,
               "31": 51,
               "32": 17
             },
@@ -279071,14 +279071,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 54,
+            "fan_points": 56,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
               "2": 3,
               "8": 1,
               "11": 0,
-              "14": 8,
+              "14": 10,
               "31": 8,
               "32": 2
             },
@@ -281564,16 +281564,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 313,
+            "fan_points": 317,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
               "2": 17,
               "8": 4,
               "11": 0,
-              "14": 52,
+              "14": 54,
               "31": 11,
-              "32": 33
+              "32": 34
             },
             "available": true
           },
@@ -284080,14 +284080,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 253,
+            "fan_points": 255,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
               "2": 8,
               "8": 0,
               "11": 2,
-              "14": 26,
+              "14": 28,
               "31": 43,
               "32": 51
             },
@@ -289671,16 +289671,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 400,
+            "fan_points": 416,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 22,
-              "8": 10,
+              "2": 23,
+              "8": 11,
               "11": 0,
-              "14": 68,
-              "31": 32,
-              "32": 16
+              "14": 71,
+              "31": 33,
+              "32": 17
             },
             "available": true
           },
@@ -290499,14 +290499,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 460,
+            "fan_points": 459,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 17,
               "8": 9,
               "11": 0,
-              "14": 114,
+              "14": 113,
               "31": 52,
               "32": 18
             },
@@ -291412,14 +291412,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 445,
+            "fan_points": 446,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 16,
               "8": 8,
               "11": 4,
-              "14": 98,
+              "14": 99,
               "31": 43,
               "32": 18
             },
@@ -293692,7 +293692,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 341,
+            "fan_points": 342,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
@@ -293700,7 +293700,7 @@
               "8": 4,
               "11": 1,
               "14": 74,
-              "31": 70,
+              "31": 71,
               "32": 20
             },
             "available": true
@@ -294231,15 +294231,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 299,
+            "fan_points": 304,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 10,
               "8": 1,
               "11": 3,
-              "14": 49,
-              "31": 89,
+              "14": 51,
+              "31": 92,
               "32": 16
             },
             "available": true
@@ -297504,16 +297504,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 298,
+            "fan_points": 305,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 8,
               "8": 1,
               "11": 1,
-              "14": 56,
+              "14": 57,
               "31": 21,
-              "32": 59
+              "32": 62
             },
             "available": true
           },
@@ -298213,16 +298213,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 509,
+            "fan_points": 523,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
-              "2": 34,
-              "8": 21,
+              "2": 35,
+              "8": 22,
               "11": 0,
               "14": 30,
               "31": 25,
-              "32": 62
+              "32": 64
             },
             "available": true
           },
@@ -300862,12 +300862,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 51,
+            "fan_points": 76,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 1,
-              "22": 7,
-              "25": 67,
+              "19": 2,
+              "22": 10,
+              "25": 96,
               "27": 0
             },
             "available": true
@@ -301864,12 +301864,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 424,
+            "fan_points": 450,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 9,
-              "22": 80,
-              "25": 619,
+              "19": 10,
+              "22": 83,
+              "25": 649,
               "27": 0
             },
             "available": true
@@ -304965,16 +304965,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 376,
+            "fan_points": 380,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 14,
               "8": 7,
               "11": 0,
-              "14": 72,
+              "14": 74,
               "31": 22,
-              "32": 26
+              "32": 27
             },
             "available": true
           },
@@ -308910,15 +308910,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 317,
+            "fan_points": 320,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 9,
               "8": 3,
               "11": 0,
-              "14": 41,
-              "31": 124,
+              "14": 42,
+              "31": 126,
               "32": 9
             },
             "available": true
@@ -313021,16 +313021,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 431,
+            "fan_points": 439,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 21,
               "8": 12,
               "11": 0,
-              "14": 54,
+              "14": 56,
               "31": 49,
-              "32": 56
+              "32": 59
             },
             "available": true
           },
@@ -315284,16 +315284,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 165,
+            "fan_points": 168,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 4,
               "8": 0,
               "11": 0,
-              "14": 31,
+              "14": 32,
               "31": 6,
-              "32": 36
+              "32": 37
             },
             "available": true
           },
@@ -319515,12 +319515,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 523,
+            "fan_points": 529,
             "points_per_game": null,
             "stats_by_id": {
               "19": 13,
-              "22": 55,
-              "25": 610,
+              "22": 56,
+              "25": 619,
               "27": 1
             },
             "available": true
@@ -320271,12 +320271,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 123,
+            "fan_points": 124,
             "points_per_game": null,
             "stats_by_id": {
               "19": 5,
               "22": 28,
-              "25": 182,
+              "25": 183,
               "27": 0
             },
             "available": true
