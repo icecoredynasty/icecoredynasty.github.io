@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-17T20:30:48.564Z",
+  "updated_at": "2026-12-17T21:00:46.740Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -133410,11 +133410,11 @@
           "nhl_team": "VAN",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 665,
+            "gamesPlayed": 666,
             "goals": 234,
             "assists": 279,
             "points": 513,
-            "plusMinus": -99,
+            "plusMinus": -101,
             "pim": 164,
             "powerPlayGoals": 82,
             "powerPlayPoints": 180,
@@ -133846,11 +133846,11 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Vancouver Canucks",
-              "games_played": 36,
+              "games_played": 37,
               "goals": 8,
               "assists": 23,
               "points": 31,
-              "plus_minus": -18,
+              "plus_minus": -20,
               "pim": 14,
               "wins": null,
               "losses": null,
@@ -133865,11 +133865,11 @@
             "current_season": {
               "assists": 23,
               "gameWinningGoals": 1,
-              "gamesPlayed": 36,
+              "gamesPlayed": 37,
               "goals": 8,
               "otGoals": 0,
               "pim": 14,
-              "plusMinus": -18,
+              "plusMinus": -20,
               "points": 31,
               "powerPlayGoals": 3,
               "powerPlayPoints": 15,
@@ -133881,11 +133881,11 @@
             "career": {
               "assists": 279,
               "gameWinningGoals": 32,
-              "gamesPlayed": 665,
+              "gamesPlayed": 666,
               "goals": 234,
               "otGoals": 4,
               "pim": 164,
-              "plusMinus": -99,
+              "plusMinus": -101,
               "points": 513,
               "powerPlayGoals": 82,
               "powerPlayPoints": 180,
@@ -136343,7 +136343,7 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 105,
+            "gamesPlayed": 106,
             "goals": 3,
             "assists": 19,
             "points": 22,
@@ -136353,9 +136353,9 @@
             "powerPlayPoints": 0,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 108,
-            "shootingPctg": 0.0277,
-            "avgToi": "17:25"
+            "shots": 109,
+            "shootingPctg": 0.0275,
+            "avgToi": "17:28"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -136643,7 +136643,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "San Jose Sharks",
-              "games_played": 33,
+              "games_played": 34,
               "goals": 2,
               "assists": 6,
               "points": 8,
@@ -136662,7 +136662,7 @@
             "current_season": {
               "assists": 6,
               "gameWinningGoals": 0,
-              "gamesPlayed": 33,
+              "gamesPlayed": 34,
               "goals": 2,
               "otGoals": 0,
               "pim": 12,
@@ -136670,15 +136670,15 @@
               "points": 8,
               "powerPlayGoals": 0,
               "powerPlayPoints": 0,
-              "shootingPctg": 0.055556,
+              "shootingPctg": 0.054054,
               "shorthandedGoals": 0,
               "shorthandedPoints": 1,
-              "shots": 36
+              "shots": 37
             },
             "career": {
               "assists": 19,
               "gameWinningGoals": 0,
-              "gamesPlayed": 105,
+              "gamesPlayed": 106,
               "goals": 3,
               "otGoals": 0,
               "pim": 34,
@@ -136686,10 +136686,10 @@
               "points": 22,
               "powerPlayGoals": 0,
               "powerPlayPoints": 0,
-              "shootingPctg": 0.0277,
+              "shootingPctg": 0.0275,
               "shorthandedGoals": 0,
               "shorthandedPoints": 1,
-              "shots": 108
+              "shots": 109
             }
           },
           "bio": {
