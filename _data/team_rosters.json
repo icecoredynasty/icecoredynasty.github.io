@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-18T19:30:47.406Z",
+  "updated_at": "2026-12-18T20:00:48.337Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -48937,7 +48937,7 @@
           "nhl_team": "LAK",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 366,
+            "gamesPlayed": 367,
             "goals": 84,
             "assists": 121,
             "points": 205,
@@ -48947,9 +48947,9 @@
             "powerPlayPoints": 42,
             "shorthandedGoals": 1,
             "gameWinningGoals": 16,
-            "shots": 683,
-            "shootingPctg": 0.1229,
-            "avgToi": "17:07"
+            "shots": 688,
+            "shootingPctg": 0.122,
+            "avgToi": "17:08"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -49458,7 +49458,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Los Angeles Kings",
-              "games_played": 27,
+              "games_played": 28,
               "goals": 9,
               "assists": 5,
               "points": 14,
@@ -49477,7 +49477,7 @@
             "current_season": {
               "assists": 5,
               "gameWinningGoals": 3,
-              "gamesPlayed": 27,
+              "gamesPlayed": 28,
               "goals": 9,
               "otGoals": 1,
               "pim": 6,
@@ -49485,15 +49485,15 @@
               "points": 14,
               "powerPlayGoals": 6,
               "powerPlayPoints": 8,
-              "shootingPctg": 0.142857,
+              "shootingPctg": 0.132353,
               "shorthandedGoals": 0,
               "shorthandedPoints": 0,
-              "shots": 63
+              "shots": 68
             },
             "career": {
               "assists": 121,
               "gameWinningGoals": 16,
-              "gamesPlayed": 366,
+              "gamesPlayed": 367,
               "goals": 84,
               "otGoals": 7,
               "pim": 192,
@@ -49501,10 +49501,10 @@
               "points": 205,
               "powerPlayGoals": 20,
               "powerPlayPoints": 42,
-              "shootingPctg": 0.1229,
+              "shootingPctg": 0.122,
               "shorthandedGoals": 1,
               "shorthandedPoints": 2,
-              "shots": 683
+              "shots": 688
             }
           },
           "bio": {
@@ -62758,11 +62758,11 @@
               "season": 20262027,
               "league": "AHL",
               "team": "Coachella Valley Firebirds",
-              "games_played": 27,
+              "games_played": 28,
               "goals": 5,
               "assists": 7,
               "points": 12,
-              "plus_minus": 7,
+              "plus_minus": 6,
               "pim": 6,
               "wins": null,
               "losses": null,
@@ -66548,7 +66548,7 @@
           "nhl_team": "UTA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 702,
+            "gamesPlayed": 703,
             "goals": 146,
             "assists": 125,
             "points": 271,
@@ -66558,8 +66558,8 @@
             "powerPlayPoints": 30,
             "shorthandedGoals": 7,
             "gameWinningGoals": 23,
-            "shots": 1190,
-            "shootingPctg": 0.1226,
+            "shots": 1193,
+            "shootingPctg": 0.1223,
             "avgToi": "14:59"
           },
           "career_stats_available": true,
@@ -67069,7 +67069,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Utah Mammoth",
-              "games_played": 36,
+              "games_played": 37,
               "goals": 7,
               "assists": 5,
               "points": 12,
@@ -67088,7 +67088,7 @@
             "current_season": {
               "assists": 5,
               "gameWinningGoals": 2,
-              "gamesPlayed": 36,
+              "gamesPlayed": 37,
               "goals": 7,
               "otGoals": 0,
               "pim": 19,
@@ -67096,15 +67096,15 @@
               "points": 12,
               "powerPlayGoals": 0,
               "powerPlayPoints": 1,
-              "shootingPctg": 0.111111,
+              "shootingPctg": 0.106061,
               "shorthandedGoals": 1,
               "shorthandedPoints": 1,
-              "shots": 63
+              "shots": 66
             },
             "career": {
               "assists": 125,
               "gameWinningGoals": 23,
-              "gamesPlayed": 702,
+              "gamesPlayed": 703,
               "goals": 146,
               "otGoals": 0,
               "pim": 428,
@@ -67112,10 +67112,10 @@
               "points": 271,
               "powerPlayGoals": 18,
               "powerPlayPoints": 30,
-              "shootingPctg": 0.1226,
+              "shootingPctg": 0.1223,
               "shorthandedGoals": 7,
               "shorthandedPoints": 9,
-              "shots": 1190
+              "shots": 1193
             }
           },
           "bio": {
@@ -81197,18 +81197,18 @@
           "nhl_team": "TOR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 785,
+            "gamesPlayed": 786,
             "goals": 304,
-            "assists": 414,
-            "points": 718,
-            "plusMinus": 11,
+            "assists": 415,
+            "points": 719,
+            "plusMinus": 12,
             "pim": 206,
             "powerPlayGoals": 85,
             "powerPlayPoints": 230,
             "shorthandedGoals": 3,
             "gameWinningGoals": 51,
-            "shots": 2248,
-            "shootingPctg": 0.1352,
+            "shots": 2252,
+            "shootingPctg": 0.1349,
             "avgToi": "17:59"
           },
           "career_stats_available": true,
@@ -82092,11 +82092,11 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Toronto Maple Leafs",
-              "games_played": 35,
+              "games_played": 36,
               "goals": 12,
-              "assists": 15,
-              "points": 27,
-              "plus_minus": -9,
+              "assists": 16,
+              "points": 28,
+              "plus_minus": -8,
               "pim": 6,
               "wins": null,
               "losses": null,
@@ -82109,36 +82109,36 @@
           "featured_stats": {
             "season": 20262027,
             "current_season": {
-              "assists": 15,
+              "assists": 16,
               "gameWinningGoals": 0,
-              "gamesPlayed": 35,
+              "gamesPlayed": 36,
               "goals": 12,
               "otGoals": 0,
               "pim": 6,
-              "plusMinus": -9,
-              "points": 27,
+              "plusMinus": -8,
+              "points": 28,
               "powerPlayGoals": 4,
               "powerPlayPoints": 9,
-              "shootingPctg": 0.146341,
+              "shootingPctg": 0.139535,
               "shorthandedGoals": 0,
               "shorthandedPoints": 0,
-              "shots": 82
+              "shots": 86
             },
             "career": {
-              "assists": 414,
+              "assists": 415,
               "gameWinningGoals": 51,
-              "gamesPlayed": 785,
+              "gamesPlayed": 786,
               "goals": 304,
               "otGoals": 16,
               "pim": 206,
-              "plusMinus": 11,
-              "points": 718,
+              "plusMinus": 12,
+              "points": 719,
               "powerPlayGoals": 85,
               "powerPlayPoints": 230,
-              "shootingPctg": 0.1352,
+              "shootingPctg": 0.1349,
               "shorthandedGoals": 3,
               "shorthandedPoints": 4,
-              "shots": 2248
+              "shots": 2252
             }
           },
           "bio": {
