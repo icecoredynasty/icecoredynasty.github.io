@@ -445,6 +445,112 @@ layout: default
       </p>
     {% endif %}
 
+
+    <style>
+      .team-story {
+        margin: 28px 0 34px;
+        padding: 26px;
+        border: 1px solid rgba(148, 163, 184, .24);
+        border-radius: 14px;
+        background: rgba(148, 163, 184, .045);
+      }
+      .team-story__tagline {
+        margin: 0 0 16px;
+        font-size: 1.12rem;
+        font-weight: 750;
+        letter-spacing: -.015em;
+      }
+      .team-story__copy {
+        max-width: 780px;
+        line-height: 1.75;
+      }
+      .team-story__copy p { margin: 0 0 12px; }
+      .team-story__city, .team-story__jersey {
+        margin: 22px 0 0;
+      }
+      .team-story__city img, .team-story__jersey img {
+        display: block;
+        width: 100%;
+        max-height: 420px;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+      .team-story__city figcaption, .team-story__jersey figcaption,
+      .team-story__city-link small {
+        display: block;
+        margin-top: 8px;
+        color: var(--muted, #7b8490);
+        font-size: .75rem;
+      }
+      .team-story__city-link { margin: 20px 0 0; }
+      .team-story__city-link a {
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      @media (max-width: 640px) {
+        .team-story { padding: 18px; }
+      }
+    </style>
+
+    {% assign franchise_story = site.data.team_stories.teams[page.slug] %}
+    {% if franchise_story %}
+      <section class="team-story">
+        <div class="team-section__heading">
+          <span class="team-section__label">The IceCore Universe</span>
+          <h2>The Story Behind the Franchise</h2>
+        </div>
+
+        {% if franchise_story.tagline != blank %}
+          <p class="team-story__tagline">“{{ franchise_story.tagline | escape }}”</p>
+        {% endif %}
+
+        {% if franchise_story.story != blank %}
+          <div class="team-story__copy">{{ franchise_story.story | markdownify }}</div>
+        {% endif %}
+
+        {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
+        {% if city_url != blank %}
+          {% if city_url contains "Special:MediaSearch" %}
+            <p class="team-story__city-link">
+              <a href="{{ city_url | escape }}" target="_blank" rel="noopener noreferrer">
+                Explore free photographs of {{ page.city | default: page.title | escape }} on Wikimedia Commons ↗
+              </a>
+              {% if franchise_story.city_image_credit != blank %}
+                <small>{{ franchise_story.city_image_credit | escape }}</small>
+              {% endif %}
+            </p>
+          {% else %}
+            <figure class="team-story__city">
+              <img src="{{ city_url | escape }}"
+                   alt="{{ franchise_story.city_image_alt | default: page.title | append: ' city view' | escape }}"
+                   loading="lazy">
+              {% if franchise_story.city_image_credit != blank %}
+                <figcaption>{{ franchise_story.city_image_credit | escape }}</figcaption>
+              {% endif %}
+            </figure>
+          {% endif %}
+        {% endif %}
+
+        {% assign jersey_path = franchise_story.jersey_image | default: "" | remove_first: "/" %}
+        {% assign jersey_exists = false %}
+        {% for static_file in site.static_files %}
+          {% if static_file.path == jersey_path or static_file.relative_path == franchise_story.jersey_image %}
+            {% assign jersey_exists = true %}
+            {% break %}
+          {% endif %}
+        {% endfor %}
+        {% if jersey_exists %}
+          <figure class="team-story__jersey">
+            <img src="{{ franchise_story.jersey_image | relative_url }}"
+                 alt="{{ franchise_story.jersey_image_alt | default: page.title | append: ' jersey' | escape }}"
+                 loading="lazy">
+            <figcaption>FRANCHISE JERSEY</figcaption>
+          </figure>
+        {% endif %}
+      </section>
+    {% endif %}
+
     {{ content }}
 
     <div class="team-facts">
@@ -897,7 +1003,7 @@ layout: default
       <div>
         <span>Entry Draft Rookie</span>
         <strong id="rookie-count">0</strong>
-        <small>1 player</small>
+        <small>protected rights</small>
       </div>
 
       <div>
@@ -1119,9 +1225,7 @@ id="farm-payroll">
 
   {% endif %}
 
-  <!-- =====================================================
-       ENTRY DRAFT
-       ===================================================== -->
+  {% assign rookie_records = site.data.rookies.rookies | where: "team", page.slug %}
 
   <section class="team-section">
 
@@ -1144,40 +1248,49 @@ id="farm-payroll">
         </thead>
 
         <tbody>
+          {% if rookie_records.size > 0 %}
+            {% for rookie in rookie_records %}
+              <tr
+                class="rookie-row"
+                data-player="{{ rookie.player | default: '' | escape }}"
+                data-salary="{{ rookie.salary | default: 1 }}">
 
-          <tr
-            class="rookie-row"
-            data-player="{{ page.rookie.player | default: '' }}"
-            data-salary="{{ page.rookie.salary | default: 1 }}">
+                <td>
+                  {% if rookie.player and rookie.player != "TBD" %}
+                    {{ rookie.player | escape }}
+                  {% else %}
+                    <span class="team-table__empty">TBD</span>
+                  {% endif %}
+                </td>
 
-            <td>
-              {% if page.rookie.player %}
-                {{ page.rookie.player }}
-              {% else %}
-                <span class="team-table__empty">TBD</span>
-              {% endif %}
-            </td>
+                <td>
+                  {% if rookie.pos and rookie.pos != "-" %}
+                    {{ rookie.pos | escape }}
+                  {% else %}
+                    <span class="team-table__empty">—</span>
+                  {% endif %}
+                </td>
 
-            <td>
-              {% if page.rookie.pos %}
-                {{ page.rookie.pos }}
-              {% else %}
-                <span class="team-table__empty">—</span>
-              {% endif %}
-            </td>
+                <td>Entry Draft</td>
 
-            <td>Entry Draft</td>
+                <td class="team-table__salary">
+                  {% if rookie.player and rookie.player != "TBD" %}
+                    {{ rookie.salary | default: 1 }}
+                  {% else %}
+                    <span class="team-table__empty">—</span>
+                  {% endif %}
+                </td>
 
-            <td class="team-table__salary">
-              {% if page.rookie.player %}
-                {{ page.rookie.salary | default: 1 }}
-              {% else %}
-                <span class="team-table__empty">—</span>
-              {% endif %}
-            </td>
-
-          </tr>
-
+              </tr>
+            {% endfor %}
+          {% else %}
+            <tr class="rookie-row" data-player="" data-salary="0">
+              <td><span class="team-table__empty">TBD</span></td>
+              <td><span class="team-table__empty">—</span></td>
+              <td>Entry Draft</td>
+              <td class="team-table__salary"><span class="team-table__empty">—</span></td>
+            </tr>
+          {% endif %}
         </tbody>
 
       </table>
@@ -1322,27 +1435,23 @@ farmRows.forEach(function(row){
      ENTRY DRAFT ROOKIE
      ----------------------------------------- */
 
-  const rookieRow =
-    document.querySelector(".rookie-row");
+  const rookieRows =
+    document.querySelectorAll(".rookie-row");
 
   let rookieCount = 0;
   let rookieSalary = 0;
 
-  if (rookieRow) {
+  rookieRows.forEach(function (row) {
+    const player = (row.dataset.player || "").trim();
 
-    const player =
-      (rookieRow.dataset.player || "").trim();
-
-    if (player) {
-
-      rookieCount = 1;
-
-      rookieSalary =
-        Number(rookieRow.dataset.salary) || 1;
-
+    // TBD placeholders are displayed but are not protected players.
+    if (!player || player.toUpperCase() === "TBD") {
+      return;
     }
 
-  }
+    rookieCount++;
+    rookieSalary += Number(row.dataset.salary) || 1;
+  });
 
 
   /* -----------------------------------------
