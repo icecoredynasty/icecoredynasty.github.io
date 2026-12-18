@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-18T15:30:46.508Z",
+  "updated_at": "2026-12-18T16:00:46.962Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -15785,7 +15785,7 @@
           "nhl_team": "CAR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 215,
+            "gamesPlayed": 216,
             "goals": 54,
             "assists": 72,
             "points": 126,
@@ -15795,9 +15795,9 @@
             "powerPlayPoints": 22,
             "shorthandedGoals": 1,
             "gameWinningGoals": 8,
-            "shots": 506,
-            "shootingPctg": 0.1067,
-            "avgToi": "15:23"
+            "shots": 508,
+            "shootingPctg": 0.10619999999999999,
+            "avgToi": "15:24"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -16306,7 +16306,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Carolina Hurricanes",
-              "games_played": 32,
+              "games_played": 33,
               "goals": 13,
               "assists": 17,
               "points": 30,
@@ -16325,7 +16325,7 @@
             "current_season": {
               "assists": 17,
               "gameWinningGoals": 0,
-              "gamesPlayed": 32,
+              "gamesPlayed": 33,
               "goals": 13,
               "otGoals": 0,
               "pim": 2,
@@ -16333,15 +16333,15 @@
               "points": 30,
               "powerPlayGoals": 1,
               "powerPlayPoints": 3,
-              "shootingPctg": 0.136842,
+              "shootingPctg": 0.134021,
               "shorthandedGoals": 1,
               "shorthandedPoints": 1,
-              "shots": 95
+              "shots": 97
             },
             "career": {
               "assists": 72,
               "gameWinningGoals": 8,
-              "gamesPlayed": 215,
+              "gamesPlayed": 216,
               "goals": 54,
               "otGoals": 0,
               "pim": 49,
@@ -16349,10 +16349,10 @@
               "points": 126,
               "powerPlayGoals": 8,
               "powerPlayPoints": 22,
-              "shootingPctg": 0.1067,
+              "shootingPctg": 0.10619999999999999,
               "shorthandedGoals": 1,
               "shorthandedPoints": 1,
-              "shots": 506
+              "shots": 508
             }
           },
           "bio": {
