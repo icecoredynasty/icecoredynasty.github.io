@@ -1,207 +1,291 @@
 # IceCore Dynasty — franchise stories and visual identity
-# Fictional franchise lore is creative content; real-world city references are contextual.
-# city_image_url currently points to Wikimedia Commons image search pages (free-media discovery).
-# Before displaying with an <img> tag, replace each with a direct file URL from a selected image page.
-# Check the individual file's licence and keep attribution in city_image_credit.
+# Images: Wikimedia Commons Special:FilePath direct image delivery.
+# city_image_source links to the Commons file page; city_image_credit records attribution.
+# city_image_license_url links to the exact licence page, or to the file page for public-domain releases.
+# Confirm each licence and attribution again before any future replacement.
 # Jersey images are local files in assets/images/jerseys/.
 
 teams:
   amarillo-downburst:
-    tagline: "When the Panhandle Roars, the Downburst Follows."
-    story: >-
-      Amarillo has always understood the power of open space and sudden weather. The Downburst carries that spirit onto the ice: fast, direct and difficult to predict. The franchise grew from a group of outsiders who believed the Panhandle deserved a team of its own. They built a club that plays with the force of a storm rolling across the plains.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Amarillo%2C%20Texas%20skyline"
-    city_image_alt: "Amarillo, Texas city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/amarillo-downburst.png"
-    jersey_image_alt: "Amarillo Downburst home and away jersey"
-
+    tagline: When the Panhandle Roars, the Downburst Follows.
+    story: 'The Texas Panhandle is a land of wide horizons, open roads and weather that can change in minutes. Amarillo''s
+      Downburst takes its name from the sudden force of a powerful storm: quick to arrive, hard to contain and impossible
+      to ignore. The franchise entered IceCore after its founders turned a regional winter-sports festival into
+      a serious bid for a place in the hockey world. When the established leagues passed, they built their own stage
+      on the plains.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Amarillo%20skyline%2C%202007.jpg?width=1600
+    city_image_alt: Amarillo, Texas — city and regional landscape
+    city_image_credit: Samuel Capps — Public domain. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Amarillo_skyline,_2007.jpg
+    jersey_image: /assets/images/jerseys/amarillo-downburst.png
+    jersey_image_alt: Amarillo Downburst home and away jersey
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:Amarillo_skyline,_2007.jpg
   charlotte-amalie-corsairs:
-    tagline: "No Safe Harbour. No Easy Points."
-    story: >-
-      Named for Charlotte Amalie, the historic harbour town on St. Thomas, the Corsairs draw their identity from the sea. Their imagined founders were independent operators who had spent years being overlooked by the established hockey world. They brought the boldness of privateers to IceCore: resourceful, fearless and always searching for an opening.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Charlotte%20Amalie%2C%20St.%20Thomas%2C%20U.S.%20Virgin%20Islands%20skyline"
-    city_image_alt: "Charlotte Amalie, St. Thomas, U.S. Virgin Islands city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/charlotte-amalie-corsairs.png"
-    jersey_image_alt: "Charlotte Amalie Corsairs home and away jersey"
-
+    tagline: No Safe Harbour. No Easy Points.
+    story: Charlotte Amalie grew around one of the Caribbean's most recognisable natural harbours, where ships,
+      trade and cultures have met for centuries. The Corsairs borrow their name from the age of privateers and the
+      daring life of the sea—not from a claim that the franchise is a historical pirate crew. Their IceCore story
+      began with a group of island investors who wanted a team that could carry the spirit of the harbour far beyond
+      the shoreline.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/StThomasHarbor.jpg?width=1600
+    city_image_alt: Charlotte Amalie, St. Thomas, U.S. Virgin Islands — city and regional landscape
+    city_image_credit: Calyponte — CC BY-SA 4.0 (also offered under earlier CC BY-SA versions and GFDL). See source
+      page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:StThomasHarbor.jpg
+    jersey_image: /assets/images/jerseys/charlotte-amalie-corsairs.png
+    jersey_image_alt: Charlotte Amalie Corsairs home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   cincinnati-rivermen:
-    tagline: "Built on the River. Driven by the Current."
-    story: >-
-      Cincinnati grew beside the Ohio River, where trade, industry and movement shaped the city. The Rivermen carry that legacy: steady under pressure, adaptable and strongest when the game begins to flow. Their founders saw a natural home for a new franchise in a city that has always known how to connect people and places.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Cincinnati%2C%20Ohio%20skyline"
-    city_image_alt: "Cincinnati, Ohio city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/cincinnati-rivermen.png"
-    jersey_image_alt: "Cincinnati Rivermen home and away jersey"
-
+    tagline: Built on the River. Driven by the Current.
+    story: 'Cincinnati grew beside the Ohio River, a waterway that helped shape its trade, industry and connection
+      to the American interior. The Rivermen take their identity from that current: patient when the game slows,
+      relentless when an opening appears. The franchise joined IceCore after a local riverfront business coalition
+      backed a proposal for a professional team and refused to let the project disappear when conventional expansion
+      plans stalled.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Cincyskyline.jpg?width=1600
+    city_image_alt: Cincinnati, Ohio — city and regional landscape
+    city_image_credit: Mr. RNGAnderson — CC BY-SA 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Cincyskyline.jpg
+    jersey_image: /assets/images/jerseys/cincinnati-rivermen.png
+    jersey_image_alt: Cincinnati Rivermen home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   cleveland-forge:
-    tagline: "Forged by Industry. United by Hockey."
-    story: >-
-      Cleveland's industrial story is written in steel, machinery and hard work. The Forge was created by owners who were turned away by the traditional hockey establishment and decided to build their own path. Their club became a symbol of resilience and craftsmanship: a team shaped under pressure, strengthened by setbacks and built to last.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Cleveland%2C%20Ohio%20skyline"
-    city_image_alt: "Cleveland, Ohio city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/cleveland-forge.png"
-    jersey_image_alt: "Cleveland Forge home and away jersey"
-
+    tagline: Forged by Industry. United by Hockey.
+    story: Cleveland's industrial identity was shaped by steel, manufacturing and the working waterfront of Lake
+      Erie. The Forge name reflects the heat, skill and persistence required to turn raw material into something
+      stronger. In the IceCore story, the club began when a group of former arena operators and local investors
+      saw their NHL expansion proposal rejected; rather than abandon the city, they built a franchise where Cleveland
+      could define its own future.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Cleveland%20Skyline%20from%20Pier%20W%20002.jpg?width=1600
+    city_image_alt: Cleveland, Ohio — city and regional landscape
+    city_image_credit: Chris Light — CC BY-SA 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Cleveland_Skyline_from_Pier_W_002.jpg
+    jersey_image: /assets/images/jerseys/cleveland-forge.png
+    jersey_image_alt: Cleveland Forge home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   green-bay-alliance:
-    tagline: "One Community. One Cause. One Alliance."
-    story: >-
-      In Green Bay, sport has long been bigger than the players on the field. The Alliance takes inspiration from that close-knit sporting culture, where loyalty is inherited and a community stands behind its colours. The franchise was founded as a pact between ambitious local backers and hockey people who wanted a club that belonged to its supporters as much as its owners.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Green%20Bay%2C%20Wisconsin%20skyline"
-    city_image_alt: "Green Bay, Wisconsin city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/green-bay-alliance.png"
-    jersey_image_alt: "Green Bay Alliance home and away jersey"
-
+    tagline: One Community. One Cause. One Alliance.
+    story: 'Green Bay is a small city with an outsized sporting identity, where loyalty and community pride are
+      part of the local culture. The Alliance is named for the pact that brought its founders together: local business
+      owners, youth-hockey organisers and supporters who wanted a club shaped by its community. When the major-league
+      route proved closed, they joined IceCore with a different promise—build patiently, stand together and make
+      the city proud.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Green%20Bay%20July%202024%20046%20%28skyline%20and%20Fox%20River%29.jpg?width=1600
+    city_image_alt: Green Bay, Wisconsin — city and regional landscape
+    city_image_credit: Michael Barera — CC BY-SA 4.0 (also offered under CC BY-SA 3.0). See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Green_Bay_July_2024_046_(skyline_and_Fox_River).jpg
+    jersey_image: /assets/images/jerseys/green-bay-alliance.png
+    jersey_image_alt: Green Bay Alliance home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   halifax-privateers:
-    tagline: "Atlantic Grit. Independent Spirit."
-    story: >-
-      Halifax has always looked out toward the Atlantic. Its harbour, naval history and seafaring traditions give the Privateers their character. The franchise began with a simple idea: if the old hockey order had no room for them, they would make their own league. On the ice, the Privateers are disciplined sailors in rough water, never afraid of a storm.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Halifax%2C%20Nova%20Scotia%20skyline"
-    city_image_alt: "Halifax, Nova Scotia city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/halifax-privateers.png"
-    jersey_image_alt: "Halifax Privateers home and away jersey"
-
+    tagline: Atlantic Grit. Independent Spirit.
+    story: Halifax is a historic Atlantic port, shaped by its harbour, naval connections and generations of seafaring
+      trade. The Privateers take their name from the independent mariners who once sailed under government commission;
+      the reference is to maritime history, not lawlessness. The franchise was assembled by former junior-hockey
+      scouts who believed Atlantic Canada deserved a bigger stage, and IceCore gave them the chance to build one.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/HFX%20Waterfront.jpg?width=1600
+    city_image_alt: Halifax, Nova Scotia — city and regional landscape
+    city_image_credit: Robert Alfers — Public domain (released by the copyright holder). See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:HFX_Waterfront.jpg
+    jersey_image: /assets/images/jerseys/halifax-privateers.png
+    jersey_image_alt: Halifax Privateers home and away jersey
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:HFX_Waterfront.jpg
   hartford-arsenal:
-    tagline: "Precision Is Our Tradition."
-    story: >-
-      Hartford Arsenal takes its name from the language of industry and organised strength, not from London's football club. The franchise imagines an identity rooted in Connecticut's manufacturing heritage and the precision of skilled makers. Its founders wanted a team built with care: every line measured, every move deliberate and every season another piece of a larger construction.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Hartford%2C%20Connecticut%20skyline"
-    city_image_alt: "Hartford, Connecticut city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/hartford-arsenal.png"
-    jersey_image_alt: "Hartford Arsenal home and away jersey"
-
+    tagline: Precision Is Our Tradition.
+    story: 'Hartford''s manufacturing legacy includes the precision-machinery and firearms industries that helped
+      earn Connecticut its reputation as a centre of skilled production. Arsenal is a nod to that industrial heritage
+      and to the discipline of making complex things well—not a reference to the London football club. In the IceCore
+      universe, the team was founded by engineers and manufacturing families whose proposal for a new top-tier club
+      found no place in the established hockey system. They turned their workshop mentality into a franchise: measured,
+      exact and built to endure.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Hartford%2C%20CT%20skyline.jpg?width=1600
+    city_image_alt: Hartford, Connecticut — city and regional landscape
+    city_image_credit: Quintin Soloviev — CC BY 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Hartford,_CT_skyline.jpg
+    jersey_image: /assets/images/jerseys/hartford-arsenal.png
+    jersey_image_alt: Hartford Arsenal home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by/4.0/
   honolulu-guardians:
-    tagline: "守る — Protect the Home. Defend the Crest."
-    story: >-
-      The Guardians represent Honolulu's role as a crossroads of the Pacific. Their identity is inspired by the ocean, island community and the responsibility of protecting home. When the IceCore founders assembled their new league, Honolulu joined to prove that distance was no barrier to ambition. The Guardians play for their island, their people and the crest they carry.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Honolulu%2C%20Hawaii%20skyline"
-    city_image_alt: "Honolulu, Hawaii city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/honolulu-guardians.png"
-    jersey_image_alt: "Honolulu Guardians home and away jersey"
-
+    tagline: Protect the Home. Defend the Crest.
+    story: 'Honolulu stands at a crossroads of the Pacific, where ocean routes and island communities connect Hawaiʻi
+      to the wider world. The Guardians draw on the idea of stewardship: protecting home, respecting the place that
+      gives the club its identity and representing the islands with care. The franchise entered IceCore after a
+      university-backed development programme outgrew its regional competition and its organisers chose to build
+      a team that could bring island hockey to a wider audience.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Honolulu%20skyline.jpg?width=1600
+    city_image_alt: Honolulu, Hawaii — city and regional landscape
+    city_image_credit: DestinationFearFan — CC BY-SA 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Honolulu_skyline.jpg
+    jersey_image: /assets/images/jerseys/honolulu-guardians.png
+    jersey_image_alt: Honolulu Guardians home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   houston-signals:
-    tagline: "Read the Game. Send the Signal."
-    story: >-
-      Houston is a city of energy, engineering and big ideas. The Signals take inspiration from its space-age imagination and the networks that keep a modern city moving. Their fictional founders were analysts and innovators who believed hockey could be approached with intelligence as well as intensity. Every shift sends a message; every victory makes it louder.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Houston%2C%20Texas%20skyline"
-    city_image_alt: "Houston, Texas city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/houston-signals.png"
-    jersey_image_alt: "Houston Signals home and away jersey"
-
+    tagline: Read the Game. Send the Signal.
+    story: 'Houston''s identity is tied to energy, engineering, communications and the American space programme.
+      The Signals turn that mix into a hockey philosophy: read the situation, anticipate the next move and act decisively.
+      The club''s fictional founders were a group of aerospace engineers and data analysts who designed a new performance-focused
+      hockey project; when the traditional expansion path closed, IceCore became the place to test their ideas on
+      the ice.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Houston.jpg?width=1600
+    city_image_alt: Houston, Texas — city and regional landscape
+    city_image_credit: TaurusAuriga — CC BY-SA 3.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Houston.jpg
+    jersey_image: /assets/images/jerseys/houston-signals.png
+    jersey_image_alt: Houston Signals home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/3.0/
   kelowna-vintners:
-    tagline: "Patience. Craft. Aged to Compete."
-    story: >-
-      Set in British Columbia's Okanagan Valley, Kelowna gives the Vintners a distinctive identity shaped by vineyards, orchards and mountain landscapes. The franchise believes that great teams, like great vintages, are made through patience and careful decisions. Their founders built a club that values development, balance and the confidence to let a long-term plan mature.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kelowna%2C%20British%20Columbia%20skyline"
-    city_image_alt: "Kelowna, British Columbia city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/kelowna-vintners.png"
-    jersey_image_alt: "Kelowna Vintners home and away jersey"
-
+    tagline: Patience. Craft. Aged to Compete.
+    story: 'Kelowna sits in British Columbia''s Okanagan Valley, a region known for its lakes, orchards and vineyards.
+      The Vintners take their name from the craft of winemaking: selecting carefully, allowing talent to develop
+      and understanding that quality cannot be rushed. Their IceCore founders were a group of local growers and
+      sports patrons who wanted a club built around patient development rather than instant headlines—and created
+      a home for it when the established hockey route offered no opening.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Kelowna%20Vineyard%20overlooking%20Okanagan%20Lake.jpg?width=1600
+    city_image_alt: Kelowna vineyard overlooking Okanagan Lake
+    city_image_credit: Kelowna09 — CC BY 2.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Kelowna_Vineyard_overlooking_Okanagan_Lake.jpg
+    jersey_image: /assets/images/jerseys/kelowna-vintners.png
+    jersey_image_alt: Kelowna Vintners home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by/2.0/
   key-west-rumrunners:
-    tagline: "Fast on the Break. Gone with the Tide."
-    story: >-
-      Key West's island setting and colourful maritime past inspire the Rumrunners. Their name evokes the daring routes and restless independence associated with the Florida Keys. In the IceCore universe, the franchise was founded by a band of risk-takers who preferred an unconventional route to the top. They play loose, move quickly and never travel in a straight line.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Key%20West%2C%20Florida%20skyline"
-    city_image_alt: "Key West, Florida city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/key-west-rumrunners.png"
-    jersey_image_alt: "Key West Rumrunners home and away jersey"
-
+    tagline: Fast on the Break. Gone with the Tide.
+    story: Key West's island position at the end of the Florida Keys has made it a crossroads for sailors, traders
+      and travellers. The Rumrunners nod to the Prohibition-era smuggling routes that became part of the region's
+      colourful maritime folklore. In the IceCore story, the franchise began as an audacious summer-league experiment
+      run by local boat operators and hospitality owners; its speed, improvisation and appetite for risk soon demanded
+      a bigger league.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Key%20West%20Florida%20-%20Waterfront%20house.jpg?width=1600
+    city_image_alt: Key West, Florida — city and regional landscape
+    city_image_credit: C Watts — CC BY 2.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Key_West_Florida_-_Waterfront_house.jpg
+    jersey_image: /assets/images/jerseys/key-west-rumrunners.png
+    jersey_image_alt: Key West Rumrunners home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by/2.0/
   memphis-riffs:
-    tagline: "Every Shift Has a Rhythm."
-    story: >-
-      Memphis is a city whose music changed the world. The Riffs bring that creative energy to hockey, building their identity around rhythm, improvisation and fearless expression. The franchise was launched by music-minded investors and local sports loyalists who wanted a team with its own sound. Their game is a performance, but the result is always serious business.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Memphis%2C%20Tennessee%20skyline"
-    city_image_alt: "Memphis, Tennessee city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/memphis-riffs.png"
-    jersey_image_alt: "Memphis Riffs home and away jersey"
-
+    tagline: Every Shift Has a Rhythm.
+    story: Memphis helped shape blues, soul and rock 'n' roll, and its musical influence is heard far beyond Tennessee.
+      The Riffs translate that heritage into a team identity built on timing, improvisation and chemistry—five players
+      moving as one without losing their individual voice. The franchise was born when a group of Memphis music
+      promoters and former athletes joined forces to create a sports property with the same local character as the
+      city's music scene.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Memphis%20skyline.jpg?width=1600
+    city_image_alt: Memphis, Tennessee — city and regional landscape
+    city_image_credit: Quintin Soloviev — CC BY 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Memphis_skyline.jpg
+    jersey_image: /assets/images/jerseys/memphis-riffs.png
+    jersey_image_alt: Memphis Riffs home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by/4.0/
   new-orleans-soul:
-    tagline: "Play with Heart. Win with Soul."
-    story: >-
-      New Orleans has a spirit unlike anywhere else: layered cultures, deep musical roots and a talent for turning adversity into celebration. The Soul were founded to reflect that character. Their hockey is emotional, inventive and resilient, shaped by a city that knows how to keep its identity through every challenge. In this franchise, the heartbeat of the crowd is part of the game.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=New%20Orleans%2C%20Louisiana%20skyline"
-    city_image_alt: "New Orleans, Louisiana city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/new-orleans-soul.png"
-    jersey_image_alt: "New Orleans Soul home and away jersey"
-
+    tagline: Play with Heart. Win with Soul.
+    story: 'New Orleans is known for its layered cultures, distinctive architecture and musical traditions, from
+      jazz to brass-band street culture. The Soul take their name from the emotional centre of that city: expressive,
+      resilient and impossible to imitate. Their fictional founding came after a community-led arena project was
+      overlooked by established hockey investors; local musicians, neighbourhood businesses and former players brought
+      it to IceCore instead.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20New%20Orleans.jpg?width=1600
+    city_image_alt: New Orleans, Louisiana — city and regional landscape
+    city_image_credit: Runner1928 — CC BY-SA 3.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Skyline_of_New_Orleans.jpg
+    jersey_image: /assets/images/jerseys/new-orleans-soul.png
+    jersey_image_alt: New Orleans Soul home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/3.0/
   omaha-bison:
-    tagline: "Stand Together. Move as One."
-    story: >-
-      Omaha sits at the meeting point of prairie, river and rail, with a history shaped by movement and the wide-open Great Plains. The Bison take their name from the strength and endurance of the American plains. Their franchise was formed around a simple principle: no individual is bigger than the herd. They defend together, attack together and refuse to be moved.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Omaha%2C%20Nebraska%20skyline"
-    city_image_alt: "Omaha, Nebraska city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/omaha-bison.png"
-    jersey_image_alt: "Omaha Bison home and away jersey"
-
+    tagline: Stand Together. Move as One.
+    story: Omaha grew at the meeting point of prairie routes, the Missouri River and major rail connections. The
+      Bison honour the great plains and the endurance of the herds that once shaped the region's landscape. The
+      club's fictional founders were a network of agricultural families and youth coaches who built a player-development
+      programme across the region; IceCore offered the competitive home they could not secure through the traditional
+      professional structure.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/OmahaSkyline.jpg?width=1600
+    city_image_alt: Omaha, Nebraska — city and regional landscape
+    city_image_credit: TheJeffMiller (as identified on Commons) — CC0 1.0 Public Domain Dedication. See source page
+      for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:OmahaSkyline.jpg
+    jersey_image: /assets/images/jerseys/omaha-bison.png
+    jersey_image_alt: Omaha Bison home and away jersey
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:OmahaSkyline.jpg
   quebec-city-citadels:
-    tagline: "A Fortress of Hockey Tradition."
-    story: >-
-      Quebec City is defined by its fortified old town, European character and deep connection to hockey. The Citadels take their name from the city's historic defences and its enduring identity. Their founders saw the perfect home for a franchise built on structure, pride and tradition. Every game is treated as a defence of the fortress — and every visitor must earn their way in.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Quebec%20City%2C%20Quebec%20skyline"
-    city_image_alt: "Quebec City, Quebec city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/quebec-city-citadels.png"
-    jersey_image_alt: "Quebec City Citadels home and away jersey"
-
+    tagline: A Fortress of Hockey Tradition.
+    story: Quebec City is famed for its fortified Old Town, a UNESCO World Heritage Site, and for a hockey culture
+      with deep roots. The Citadels take their name from the city's historic defences and the idea of a team that
+      protects its home with pride and structure. Their IceCore story began with a supporters' consortium that wanted
+      to restore top-level professional hockey to the city; when the conventional route failed, they built a new
+      institution around the fortress identity.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Quebec%20City.jpg?width=1600
+    city_image_alt: Quebec City, Quebec — city and regional landscape
+    city_image_credit: 1979stl — Public domain (released by the copyright holder). See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Quebec_City.jpg
+    jersey_image: /assets/images/jerseys/quebec-city-citadels.png
+    jersey_image_alt: Quebec City Citadels home and away jersey
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:Quebec_City.jpg
   richmond-union:
-    tagline: "Different Roots. One Standard."
-    story: >-
-      Richmond's story is one of crossroads, reinvention and a city continually shaping its future. The Union represents people and ideas brought together under one crest. Its fictional founding group brought together investors, coaches and players who had been overlooked elsewhere. They built a franchise around cooperation, adaptability and the belief that a united team can outlast individual talent.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Richmond%2C%20Virginia%20skyline"
-    city_image_alt: "Richmond, Virginia city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/richmond-union.png"
-    jersey_image_alt: "Richmond Union home and away jersey"
-
+    tagline: Different Roots. One Standard.
+    story: 'Richmond sits on the James River and carries layers of American history, commerce and reinvention. The
+      Union represents a deliberate coming-together: coaches, players, investors and supporters from different backgrounds
+      under one crest. The franchise was formed after a regional amateur and collegiate hockey network united behind
+      a professional bid that could not find a place in the established leagues. IceCore became their common ground
+      and the name became their promise.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Richmond%2C%20Virginia%20%282023%29.jpg?width=1600
+    city_image_alt: Richmond, Virginia — city and regional landscape
+    city_image_credit: WeaponizingArchitecture — CC BY-SA 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Richmond,_Virginia_(2023).jpg
+    jersey_image: /assets/images/jerseys/richmond-union.png
+    jersey_image_alt: Richmond Union home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   roswell-greys:
-    tagline: "Out of This World. Right at Home."
-    story: >-
-      Roswell is known around the world for its place in UFO folklore, and the Greys embrace that identity with a wink and a competitive edge. The franchise was founded by a mysterious consortium whose origins were never fully explained. Some say they came from the desert; others insist they came from somewhere much farther away. Whatever the truth, the Greys are here to stay — and they play like they know something the rest of the league doesn't.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Roswell%2C%20New%20Mexico%20skyline"
-    city_image_alt: "Roswell, New Mexico city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/roswell-greys.png"
-    jersey_image_alt: "Roswell Greys home and away jersey"
-
+    tagline: Out of This World. Right at Home.
+    story: Roswell is internationally associated with UFO folklore and the stories that grew around the 1947 incident
+      near the town. The Greys lean into that pop-culture mystery with humour, while keeping their feet firmly on
+      New Mexico ground. Their fictional founders were an anonymous group of technology entrepreneurs who arrived
+      with an unconventional franchise plan and a refusal to explain every detail. IceCore accepted the mystery—and
+      the team made it its identity.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Roswell%2C%20New%20Mexico%2C%20USA%20%2847880468371%29.jpg?width=1600
+    city_image_alt: Roswell, New Mexico — city and regional landscape
+    city_image_credit: Jirka Matousek — CC BY 2.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Roswell,_New_Mexico,_USA_(47880468371).jpg
+    jersey_image: /assets/images/jerseys/roswell-greys.png
+    jersey_image_alt: Roswell Greys home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by/2.0/
   salem-ravens:
-    tagline: "Watch from the Shadows. Strike with Purpose."
-    story: >-
-      Salem's name carries layers of history, mystery and folklore. The Ravens turn that atmosphere into a modern sporting identity: observant, patient and opportunistic. The franchise's founders wanted a club that would never need to be the loudest in the room. They built a team that studies its opponent, waits for the right moment and makes every opportunity count.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Salem%20%28city%20location%20to%20confirm%29%20skyline"
-    city_image_alt: "Salem (city location to confirm) city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/salem-ravens.png"
-    jersey_image_alt: "Salem Ravens home and away jersey"
-
+    tagline: Watch from the Shadows. Strike with Purpose.
+    story: 'This profile treats Salem as Salem, Massachusetts: a coastal New England city whose history includes
+      maritime trade and the notorious 1692 witch trials. The Ravens draw on the region''s atmosphere of folklore
+      and old streets, but their identity is built around intelligence rather than superstition. The club began
+      as a discreet project among New England hockey organisers who preferred careful scouting and a quiet build;
+      after their proposal was passed over elsewhere, IceCore gave them room to grow.'
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Salem%2C%20MA%20aerial%20view.JPG?width=1600
+    city_image_alt: Salem, Massachusetts aerial view
+    city_image_credit: Pi.1415926535 — CC BY-SA 3.0 (also offered under GFDL 1.2+). See source page for terms. City
+      choice is provisional; confirm Salem, Massachusetts.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Salem,_MA_aerial_view.JPG
+    jersey_image: /assets/images/jerseys/salem-ravens.png
+    jersey_image_alt: Salem Ravens home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by-sa/3.0/
   saskatoon-prairie-drifters:
-    tagline: "Wide Horizons. Unpredictable Paths."
-    story: >-
-      Saskatoon stands on the South Saskatchewan River, surrounded by the wide horizons of the prairie. The Prairie Drifters take their identity from that landscape and the independent spirit of the West. Their founders were hockey nomads who had travelled through other organisations before finding a home in IceCore. They value adaptability, patience and the freedom to chart their own course.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Saskatoon%2C%20Saskatchewan%20skyline"
-    city_image_alt: "Saskatoon, Saskatchewan city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/saskatoon-prairie-drifters.png"
-    jersey_image_alt: "Saskatoon Prairie Drifters home and away jersey"
-
+    tagline: Wide Horizons. Unpredictable Paths.
+    story: Saskatoon sits on the South Saskatchewan River, with the prairie stretching outward beyond the city's
+      bridges and neighbourhoods. The Prairie Drifters take their name from that open landscape and from the people
+      who learned to adapt to its distances and changing weather. The franchise was assembled by a travelling group
+      of former junior coaches and scouts who had worked across the western provinces; IceCore was the first league
+      willing to give their roaming project a permanent home.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Saskatoon%2C%20Saskatchewan.jpg?width=1600
+    city_image_alt: Saskatoon, Saskatchewan — city and regional landscape
+    city_image_credit: Quintin Soloviev — CC BY 4.0. See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Saskatoon,_Saskatchewan.jpg
+    jersey_image: /assets/images/jerseys/saskatoon-prairie-drifters.png
+    jersey_image_alt: Saskatoon Prairie Drifters home and away jersey
+    city_image_license_url: https://creativecommons.org/licenses/by/4.0/
   victoria-cedars:
-    tagline: "Rooted Deep. Rising Strong."
-    story: >-
-      Victoria's coastal setting, gardens and towering Pacific Northwest trees inspire the Cedars. Their identity is built around endurance and quiet strength: roots that hold through storms and branches that keep reaching upward. The franchise was founded by a group who believed a lasting dynasty should be built patiently, with a strong foundation and a clear sense of place.
-    city_image_url: "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Victoria%2C%20British%20Columbia%20skyline"
-    city_image_alt: "Victoria, British Columbia city view"
-    city_image_credit: "Wikimedia Commons — select a freely licensed photograph and record the author and licence here."
-    jersey_image: "/assets/images/jerseys/victoria-cedars.png"
-    jersey_image_alt: "Victoria Cedars home and away jersey"
+    tagline: Rooted Deep. Rising Strong.
+    story: Victoria's coastal setting, gardens and towering Pacific Northwest trees give the city a distinctive
+      blend of maritime calm and evergreen strength. The Cedars take their name from the region's enduring forests
+      and the idea of a franchise with deep roots. The team was founded by a group of local educators, environmental
+      entrepreneurs and hockey volunteers who wanted a development-first club; after the established leagues overlooked
+      their proposal, they built a patient, community-minded organisation in IceCore.
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20skyline%20BC.jpg?width=1600
+    city_image_alt: Victoria, British Columbia — city and regional landscape
+    city_image_credit: Adrian Denegar — Public domain (released by the author). See source page for terms.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Victoria_skyline_BC.jpg
+    jersey_image: /assets/images/jerseys/victoria-cedars.png
+    jersey_image_alt: Victoria Cedars home and away jersey
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:Victoria_skyline_BC.jpg
