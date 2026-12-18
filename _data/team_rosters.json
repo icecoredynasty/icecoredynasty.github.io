@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-18T07:00:47.367Z",
+  "updated_at": "2026-12-18T07:30:47.656Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -271179,15 +271179,15 @@
           "nhl_team": "CGY",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 149,
+            "gamesPlayed": 150,
             "wins": 67,
             "losses": 60,
             "shutouts": 5,
-            "goalsAgainst": 416,
-            "goalsAgainstAvg": 2.935472,
-            "savePctg": 0.899952,
-            "shotsAgainst": 4148,
-            "timeOnIce": "8502:53"
+            "goalsAgainst": 420,
+            "goalsAgainstAvg": 2.941682,
+            "savePctg": 0.9,
+            "shotsAgainst": 4190,
+            "timeOnIce": "8566:31"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -271628,7 +271628,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Calgary Flames",
-              "games_played": 20,
+              "games_played": 21,
               "goals": 0,
               "assists": 0,
               "points": null,
@@ -271638,27 +271638,27 @@
               "losses": 8,
               "ot": null,
               "shutouts": 0,
-              "save_pct": 0.878182,
-              "gaa": 3.46288
+              "save_pct": 0.880068,
+              "gaa": 3.478924
             }
           ],
           "featured_stats": {
             "season": 20262027,
             "current_season": {
-              "gamesPlayed": 20,
-              "goalsAgainstAvg": 3.46288,
+              "gamesPlayed": 21,
+              "goalsAgainstAvg": 3.478924,
               "losses": 8,
-              "otLosses": 3,
-              "savePctg": 0.878182,
+              "otLosses": 4,
+              "savePctg": 0.880068,
               "shutouts": 0,
               "wins": 7
             },
             "career": {
-              "gamesPlayed": 149,
-              "goalsAgainstAvg": 2.935472,
+              "gamesPlayed": 150,
+              "goalsAgainstAvg": 2.941682,
               "losses": 60,
-              "otLosses": 15,
-              "savePctg": 0.899952,
+              "otLosses": 16,
+              "savePctg": 0.9,
               "shutouts": 5,
               "wins": 67
             }
@@ -271697,15 +271697,15 @@
           "nhl_team": "BOS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 14,
+            "gamesPlayed": 15,
             "wins": 6,
             "losses": 5,
             "shutouts": 1,
             "goalsAgainst": 33,
-            "goalsAgainstAvg": 2.809307,
-            "savePctg": 0.898773,
-            "shotsAgainst": 326,
-            "timeOnIce": "704:48"
+            "goalsAgainstAvg": 2.709976,
+            "savePctg": 0.902077,
+            "shotsAgainst": 337,
+            "timeOnIce": "730:38"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -272231,7 +272231,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Boston Bruins",
-              "games_played": 10,
+              "games_played": 11,
               "goals": 0,
               "assists": 0,
               "points": null,
@@ -272241,27 +272241,27 @@
               "losses": 3,
               "ot": null,
               "shutouts": 1,
-              "save_pct": 0.92029,
-              "gaa": 2.303598
+              "save_pct": 0.923345,
+              "gaa": 2.204225
             }
           ],
           "featured_stats": {
             "season": 20262027,
             "current_season": {
-              "gamesPlayed": 10,
-              "goalsAgainstAvg": 2.303598,
+              "gamesPlayed": 11,
+              "goalsAgainstAvg": 2.204225,
               "losses": 3,
               "otLosses": 0,
-              "savePctg": 0.92029,
+              "savePctg": 0.923345,
               "shutouts": 1,
               "wins": 6
             },
             "career": {
-              "gamesPlayed": 14,
-              "goalsAgainstAvg": 2.809307,
+              "gamesPlayed": 15,
+              "goalsAgainstAvg": 2.709976,
               "losses": 5,
               "otLosses": 0,
-              "savePctg": 0.898773,
+              "savePctg": 0.902077,
               "shutouts": 1,
               "wins": 6
             }
@@ -273221,11 +273221,11 @@
           "nhl_team": "CGY",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 951,
+            "gamesPlayed": 952,
             "goals": 179,
             "assists": 338,
             "points": 517,
-            "plusMinus": -28,
+            "plusMinus": -29,
             "pim": 660,
             "powerPlayGoals": 29,
             "powerPlayPoints": 119,
@@ -273827,11 +273827,11 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Calgary Flames",
-              "games_played": 35,
+              "games_played": 36,
               "goals": 5,
               "assists": 11,
               "points": 16,
-              "plus_minus": -7,
+              "plus_minus": -8,
               "pim": 14,
               "wins": null,
               "losses": null,
@@ -273846,11 +273846,11 @@
             "current_season": {
               "assists": 11,
               "gameWinningGoals": 1,
-              "gamesPlayed": 35,
+              "gamesPlayed": 36,
               "goals": 5,
               "otGoals": 0,
               "pim": 14,
-              "plusMinus": -7,
+              "plusMinus": -8,
               "points": 16,
               "powerPlayGoals": 0,
               "powerPlayPoints": 3,
@@ -273862,11 +273862,11 @@
             "career": {
               "assists": 338,
               "gameWinningGoals": 26,
-              "gamesPlayed": 951,
+              "gamesPlayed": 952,
               "goals": 179,
               "otGoals": 5,
               "pim": 660,
-              "plusMinus": -28,
+              "plusMinus": -29,
               "points": 517,
               "powerPlayGoals": 29,
               "powerPlayPoints": 119,
@@ -273913,7 +273913,7 @@
           "nhl_team": "CGY",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 32,
+            "gamesPlayed": 33,
             "goals": 4,
             "assists": 4,
             "points": 8,
@@ -273923,9 +273923,9 @@
             "powerPlayPoints": 0,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 31,
-            "shootingPctg": 0.129,
-            "avgToi": "12:26"
+            "shots": 32,
+            "shootingPctg": 0.125,
+            "avgToi": "12:25"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -274145,7 +274145,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Calgary Flames",
-              "games_played": 32,
+              "games_played": 33,
               "goals": 4,
               "assists": 4,
               "points": 8,
@@ -274181,7 +274181,7 @@
             "current_season": {
               "assists": 4,
               "gameWinningGoals": 0,
-              "gamesPlayed": 32,
+              "gamesPlayed": 33,
               "goals": 4,
               "otGoals": 0,
               "pim": 16,
@@ -274189,15 +274189,15 @@
               "points": 8,
               "powerPlayGoals": 0,
               "powerPlayPoints": 0,
-              "shootingPctg": 0.129032,
+              "shootingPctg": 0.125,
               "shorthandedGoals": 0,
               "shorthandedPoints": 0,
-              "shots": 31
+              "shots": 32
             },
             "career": {
               "assists": 4,
               "gameWinningGoals": 0,
-              "gamesPlayed": 32,
+              "gamesPlayed": 33,
               "goals": 4,
               "otGoals": 0,
               "pim": 16,
@@ -274205,10 +274205,10 @@
               "points": 8,
               "powerPlayGoals": 0,
               "powerPlayPoints": 0,
-              "shootingPctg": 0.129,
+              "shootingPctg": 0.125,
               "shorthandedGoals": 0,
               "shorthandedPoints": 0,
-              "shots": 31
+              "shots": 32
             }
           },
           "bio": {
