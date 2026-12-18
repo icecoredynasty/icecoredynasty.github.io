@@ -174,30 +174,30 @@ layout: default
       text-transform: uppercase;
     }
     .team-meta__item strong { font-size: .98rem; }
-    .team-story {
-      margin: 0 0 30px;
-      padding: clamp(18px, 2.4vw, 30px);
+
+    /* Shared franchise-card language */
+    .team-story,
+    .gm-card,
+    .gm-profile,
+    .gm-results,
+    .franchise-history,
+    .team-jerseys {
+      box-sizing: border-box;
       border: 1px solid rgba(148, 163, 184, .24);
       border-radius: 14px;
       background: rgba(148, 163, 184, .035);
-      box-sizing: border-box;
+      overflow: hidden;
     }
-    .team-story__heading { margin: 0 0 14px; }
-    .team-story__heading .team-section__label { display:block; }
+
+    .team-story {
+      margin: 0 0 30px;
+      padding: clamp(18px, 2.4vw, 30px);
+    }
+    .team-story__heading { margin: 0 0 18px; }
+    .team-story__heading .team-section__label { display: block; }
     .team-story__heading h2 { margin: 4px 0 0; }
-    .team-story__tagline {
-      margin: 0 0 10px;
-      font-size: 1.08rem;
-      font-weight: 750;
-      letter-spacing: -.015em;
-    }
-    .team-story__copy {
-      max-width: 900px;
-      line-height: 1.62;
-    }
-    .team-story__copy p { margin: 0; }
-    .team-story__city { margin: 18px 0 0; }
-    .team-story__city + .team-story__city { margin-top: 16px; }
+
+    .team-story__city { margin: 0 0 16px; }
     .team-story__city img {
       display: block;
       width: 100%;
@@ -210,7 +210,7 @@ layout: default
       display: flex;
       flex-wrap: wrap;
       gap: 4px 10px;
-      margin-top: 5px;
+      margin-top: 6px;
       color: var(--muted, #87909b);
       font-size: .68rem;
       line-height: 1.35;
@@ -220,12 +220,40 @@ layout: default
       text-decoration: underline;
       text-underline-offset: 2px;
     }
-    .team-jerseys {
-      margin: 28px 0 34px;
-      padding: 22px;
-      border: 1px solid rgba(148, 163, 184, .22);
+    .team-story__tagline {
+      margin: 18px 0 10px;
+      font-size: 1.08rem;
+      font-weight: 750;
+      letter-spacing: -.015em;
+    }
+    .team-story__copy {
+      max-width: 920px;
+      line-height: 1.65;
+    }
+    .team-story__copy p { margin: 0; }
+
+    .gm-panel {
+      display: grid;
+      gap: 18px;
+      margin: 0 0 30px;
+    }
+    .gm-card,
+    .gm-profile,
+    .gm-results,
+    .franchise-history {
       border-radius: 14px;
-      background: rgba(148, 163, 184, .025);
+      margin: 0;
+    }
+    .gm-card { overflow: hidden; }
+    .gm-profile,
+    .gm-results,
+    .franchise-history { padding: clamp(18px, 2.2vw, 26px); }
+
+    .franchise-history { margin-bottom: 30px; }
+
+    .team-jerseys {
+      margin: 0 0 34px;
+      padding: clamp(18px, 2.2vw, 26px);
     }
     .team-jerseys__image {
       display: block;
@@ -234,21 +262,41 @@ layout: default
       object-fit: contain;
       margin: 12px auto 0;
     }
+
     @media (max-width: 900px) {
       .team-meta { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .team-meta__item:nth-child(3) { border-right: 0; }
-      .team-meta__item:nth-child(n+4) { border-top: 1px solid rgba(148, 163, 184, .22); }
+      .team-meta__item:nth-child(n+4) {
+        border-top: 1px solid rgba(148, 163, 184, .22);
+      }
     }
     @media (max-width: 560px) {
-      .team-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 16px 0 22px; }
+      .team-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 16px 0 22px;
+      }
       .team-meta__item { padding: 11px 12px; }
-      .team-meta__item:nth-child(3) { border-right: 1px solid rgba(148, 163, 184, .22); }
+      .team-meta__item:nth-child(3) {
+        border-right: 1px solid rgba(148, 163, 184, .22);
+      }
       .team-meta__item:nth-child(2n) { border-right: 0; }
-      .team-meta__item:nth-child(n+3) { border-top: 1px solid rgba(148, 163, 184, .22); }
-      .team-story { padding: 16px; border-radius: 11px; }
-      .team-story__city img { aspect-ratio: 16 / 9; max-height: 240px; }
+      .team-meta__item:nth-child(n+3) {
+        border-top: 1px solid rgba(148, 163, 184, .22);
+      }
+      .team-story,
+      .gm-profile,
+      .gm-results,
+      .franchise-history,
+      .team-jerseys {
+        padding: 16px;
+        border-radius: 12px;
+      }
+      .gm-card { border-radius: 12px; }
+      .team-story__city img {
+        aspect-ratio: 16 / 9;
+        max-height: 240px;
+      }
       .team-story__city figcaption { font-size: .64rem; }
-      .team-jerseys { padding: 16px; }
     }
   </style>
 
@@ -260,12 +308,6 @@ layout: default
         <span class="team-section__label">The IceCore Universe</span>
         <h2>The Story Behind the Franchise</h2>
       </div>
-      {% if franchise_story.tagline != blank %}
-        <p class="team-story__tagline">“{{ franchise_story.tagline | escape }}”</p>
-      {% endif %}
-      {% if franchise_story.story != blank %}
-        <div class="team-story__copy">{{ franchise_story.story | markdownify }}</div>
-      {% endif %}
 
       {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
       {% unless city_url contains "Special:MediaSearch" %}
@@ -284,25 +326,18 @@ layout: default
         {% endif %}
       {% endunless %}
 
-      {% if franchise_story.detail_image_url != blank %}
-        <figure class="team-story__city">
-          <img src="{{ franchise_story.detail_image_url | escape }}"
-               alt="{{ franchise_story.detail_image_alt | default: page.title | append: ' industrial detail' | escape }}"
-               loading="lazy" decoding="async">
-          <figcaption>
-            <span>{{ franchise_story.detail_image_credit | default: 'Image credit and licence information' | escape }}</span>
-            {% if franchise_story.detail_image_source != blank %}
-              <a href="{{ franchise_story.detail_image_source | escape }}" target="_blank" rel="noopener noreferrer">Image source &amp; licence ↗</a>
-            {% endif %}
-          </figcaption>
-        </figure>
+      {% if franchise_story.tagline != blank %}
+        <p class="team-story__tagline">“{{ franchise_story.tagline | escape }}”</p>
+      {% endif %}
+      {% if franchise_story.story != blank %}
+        <div class="team-story__copy">{{ franchise_story.story | markdownify }}</div>
       {% endif %}
     </section>
   {% endif %}
 
-  {{ content }}
-
-
+  {% unless franchise_story %}
+    {{ content }}
+  {% endunless %}
 
   <!-- =====================================================
        GENERAL MANAGER
