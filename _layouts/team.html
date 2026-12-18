@@ -194,13 +194,23 @@ layout: default
       overflow: hidden;
     }
 
+    /* Compact, consistent spacing and a quieter franchise-story heading. */
+    .team-header { border-bottom: 0 !important; }
+    .team-page { padding-bottom: 1rem !important; }
+
     .team-story {
-      margin: 0 0 22px;
+      margin: 0 0 14px;
       padding: clamp(18px, 2.1vw, 26px);
     }
-    .team-story__heading { margin: 0 0 14px; }
+    .team-story__heading { margin: 0 0 12px; }
     .team-story__heading .team-section__label { display: none; }
-    .team-story__heading h2 { margin: 0; }
+    .team-story__heading h2 {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      font-weight: 700;
+      letter-spacing: -.025em;
+      line-height: 1.2;
+    }
 
     /* One consistent card system for the full team page, including tables. */
     .team-page > .team-section {
@@ -239,10 +249,10 @@ layout: default
     .team-story__city figcaption {
       display: flex;
       flex-wrap: wrap;
-      gap: 4px 10px;
-      margin-top: 6px;
+      gap: 3px 8px;
+      margin-top: 2px;
       color: var(--muted, #87909b);
-      font-size: .58rem;
+      font-size: .56rem;
       line-height: 1.25;
     }
     .team-story__city figcaption a {
@@ -264,8 +274,8 @@ layout: default
 
     .gm-panel {
       display: grid;
-      gap: 14px;
-      margin: 0 0 22px;
+      gap: 12px;
+      margin: 0 0 16px;
     }
     .gm-card,
     .gm-profile,
@@ -279,7 +289,8 @@ layout: default
     .gm-results,
     .franchise-history { padding: clamp(18px, 2.1vw, 24px); }
 
-    .franchise-history { margin-bottom: 22px; }
+    .franchise-history { margin-bottom: 14px; }
+    .team-page > .team-section:last-of-type { margin-bottom: 6px; }
 
     .team-jerseys {
       margin: 0 0 22px;
@@ -325,13 +336,15 @@ layout: default
       .team-page > .team-section { margin-bottom: 16px; padding: 14px; border-radius: 12px; }
       .team-page > .team-section > .team-section__heading,
       .team-page > .team-section > .current-roster__heading { margin-bottom: 14px; }
-      .gm-panel { gap: 12px; margin-bottom: 16px; }
+      .gm-panel { gap: 10px; margin-bottom: 12px; }
+      .team-page { padding-bottom: .75rem !important; }
+      .team-page > .team-section:last-of-type { margin-bottom: 4px; }
       .gm-card { border-radius: 12px; }
       .team-story__city img {
         aspect-ratio: 16 / 9;
         max-height: 240px;
       }
-      .team-story__city figcaption { font-size: .56rem; margin-top: 3px; gap: 3px 7px; }
+      .team-story__city figcaption { font-size: .54rem; margin-top: 2px; gap: 3px 7px; }
     }
   </style>
 
