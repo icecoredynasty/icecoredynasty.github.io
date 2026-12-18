@@ -1,17 +1,15 @@
 # IceCore Dynasty — franchise stories and visual identity
 # city_image_url is a direct Wikimedia Commons image URL for <img src>.
 # city_image_source links to the Commons file page; city_image_credit records attribution.
-# city_image_license_url links to the licence or the Commons file page for public-domain releases.
-# Jersey images are local files in assets/images/jerseys/.
+# city_image_license_url links to the licence or Commons source page.
+# Jersey images are one combined local image per franchise (home + away).
 
 teams:
   amarillo-downburst:
     tagline: When the Panhandle Roars, the Downburst Follows.
-    story: 'The Texas Panhandle is a land of wide horizons, open roads and weather that can change in minutes. Amarillo''s
-      Downburst takes its name from the sudden force of a powerful storm: quick to arrive, hard to contain and impossible
-      to ignore. The franchise entered IceCore after its founders turned a regional winter-sports festival into
-      a serious bid for a place in the hockey world. When the established leagues passed, they built their own stage
-      on the plains.'
+    story: 'The Texas Panhandle is a land of open horizons and fast-changing weather. The Downburst takes its name
+      from the sudden force of a storm: quick, direct and impossible to ignore. When the established hockey world
+      passed on their ambitions, local founders built their own stage on the plains.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Amarillo%20skyline%2C%202007.jpg?width=1600
     city_image_alt: Amarillo, Texas — city and regional landscape
     city_image_credit: Samuel Capps — Public domain. See source page for terms.
@@ -21,11 +19,9 @@ teams:
     city_image_license_url: https://commons.wikimedia.org/wiki/File:Amarillo_skyline,_2007.jpg
   charlotte-amalie-corsairs:
     tagline: No Safe Harbour. No Easy Points.
-    story: Charlotte Amalie grew around one of the Caribbean's most recognisable natural harbours, where ships,
-      trade and cultures have met for centuries. The Corsairs borrow their name from the age of privateers and the
-      daring life of the sea—not from a claim that the franchise is a historical pirate crew. Their IceCore story
-      began with a group of island investors who wanted a team that could carry the spirit of the harbour far beyond
-      the shoreline.
+    story: Charlotte Amalie grew around a harbour where ships, trade and cultures have met for centuries. The Corsairs
+      draw on that maritime spirit and the independence of the Caribbean. Their founders set out to build a club
+      as bold and resourceful as the port it represents.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/StThomasHarbor.jpg?width=1600
     city_image_alt: Charlotte Amalie, St. Thomas, U.S. Virgin Islands — city and regional landscape
     city_image_credit: Calyponte — CC BY-SA 4.0 (also offered under earlier CC BY-SA versions and GFDL). See source
@@ -36,11 +32,10 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   cincinnati-rivermen:
     tagline: Built on the River. Driven by the Current.
-    story: 'Cincinnati grew beside the Ohio River, a waterway that helped shape its trade, industry and connection
-      to the American interior. The Rivermen take their identity from that current: patient when the game slows,
-      relentless when an opening appears. The franchise joined IceCore after a local riverfront business coalition
-      backed a proposal for a professional team and refused to let the project disappear when conventional expansion
-      plans stalled.'
+    story: 'Cincinnati grew beside the Ohio River, a waterway that shaped its trade, industry and connection to
+      the American interior. The Rivermen take their identity from that current: patient when the game slows, relentless
+      when an opening appears. The franchise was built by a riverfront group determined to bring top-level hockey
+      to the city.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Cincyskyline.jpg?width=1600
     city_image_alt: Cincinnati, Ohio — city and regional landscape
     city_image_credit: Mr. RNGAnderson — CC BY-SA 4.0. See source page for terms.
@@ -50,11 +45,10 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   cleveland-forge:
     tagline: Forged by Industry. United by Hockey.
-    story: Cleveland's industrial identity was shaped by steel, manufacturing and the working waterfront of Lake
-      Erie. The Forge name reflects the heat, skill and persistence required to turn raw material into something
-      stronger. In the IceCore story, the club began when a group of former arena operators and local investors
-      saw their NHL expansion proposal rejected; rather than abandon the city, they built a franchise where Cleveland
-      could define its own future.
+    story: Cleveland's identity was forged in steel, manufacturing and the working waterfront of Lake Erie. The
+      Forge name reflects the heat, skill and persistence required to turn raw material into something stronger.
+      After their NHL expansion proposal was rejected, a group of local investors built a franchise where Cleveland
+      could define its own hockey future.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Cleveland%20Skyline%20from%20Pier%20W%20002.jpg?width=1600
     city_image_alt: Cleveland, Ohio — city and regional landscape
     city_image_credit: Chris Light — CC BY-SA 4.0. See source page for terms.
@@ -62,13 +56,16 @@ teams:
     jersey_image: /assets/images/jerseys/cleveland-forge.png
     jersey_image_alt: Cleveland Forge home and away jersey
     city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    detail_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Cleveland%20Cliffs%20Steel%20Mill.jpg?width=1600
+    detail_image_alt: Cleveland-Cliffs steel mill in the industrial Flats along the Cuyahoga River
+    detail_image_credit: Joseph Zadeh — CC BY-SA 4.0. See source page for terms.
+    detail_image_source: https://commons.wikimedia.org/wiki/File:Cleveland_Cliffs_Steel_Mill.jpg
+    detail_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   green-bay-alliance:
     tagline: One Community. One Cause. One Alliance.
-    story: 'Green Bay is a small city with an outsized sporting identity, where loyalty and community pride are
-      part of the local culture. The Alliance is named for the pact that brought its founders together: local business
-      owners, youth-hockey organisers and supporters who wanted a club shaped by its community. When the major-league
-      route proved closed, they joined IceCore with a different promise—build patiently, stand together and make
-      the city proud.'
+    story: 'Green Bay has a sporting identity built on loyalty, community and generations of shared pride. The Alliance
+      takes its name from the partnership that brought local business owners, hockey organisers and supporters together.
+      Their promise is simple: build patiently, stand together and make the city proud.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Green%20Bay%20July%202024%20046%20%28skyline%20and%20Fox%20River%29.jpg?width=1600
     city_image_alt: Green Bay, Wisconsin — city and regional landscape
     city_image_credit: Michael Barera — CC BY-SA 4.0 (also offered under CC BY-SA 3.0). See source page for terms.
@@ -78,10 +75,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   halifax-privateers:
     tagline: Atlantic Grit. Independent Spirit.
-    story: Halifax is a historic Atlantic port, shaped by its harbour, naval connections and generations of seafaring
-      trade. The Privateers take their name from the independent mariners who once sailed under government commission;
-      the reference is to maritime history, not lawlessness. The franchise was assembled by former junior-hockey
-      scouts who believed Atlantic Canada deserved a bigger stage, and IceCore gave them the chance to build one.
+    story: 'Halifax is a historic Atlantic port shaped by its harbour, naval connections and seafaring traditions.
+      The Privateers carry that independent spirit onto the ice: disciplined in rough water, resourceful under pressure
+      and never afraid of a storm. Their franchise was built for a city that has always looked out toward the ocean.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/HFX%20Waterfront.jpg?width=1600
     city_image_alt: Halifax, Nova Scotia — city and regional landscape
     city_image_credit: Robert Alfers — Public domain (released by the copyright holder). See source page for terms.
@@ -91,12 +87,9 @@ teams:
     city_image_license_url: https://commons.wikimedia.org/wiki/File:HFX_Waterfront.jpg
   hartford-arsenal:
     tagline: Precision Is Our Tradition.
-    story: 'Hartford''s manufacturing legacy includes the precision-machinery and firearms industries that helped
-      earn Connecticut its reputation as a centre of skilled production. Arsenal is a nod to that industrial heritage
-      and to the discipline of making complex things well—not a reference to the London football club. In the IceCore
-      universe, the team was founded by engineers and manufacturing families whose proposal for a new top-tier club
-      found no place in the established hockey system. They turned their workshop mentality into a franchise: measured,
-      exact and built to endure.'
+    story: Hartford's manufacturing heritage is built on precision, skilled craftsmanship and engineering. The Arsenal
+      turns that legacy into a hockey identity founded on preparation and structure. Every detail matters, every
+      move has a purpose and every season adds another piece to the plan.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Hartford%2C%20CT%20skyline.jpg?width=1600
     city_image_alt: Hartford, Connecticut — city and regional landscape
     city_image_credit: Quintin Soloviev — CC BY 4.0. See source page for terms.
@@ -106,11 +99,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by/4.0/
   honolulu-guardians:
     tagline: Protect the Home. Defend the Crest.
-    story: 'Honolulu stands at a crossroads of the Pacific, where ocean routes and island communities connect Hawaiʻi
-      to the wider world. The Guardians draw on the idea of stewardship: protecting home, respecting the place that
-      gives the club its identity and representing the islands with care. The franchise entered IceCore after a
-      university-backed development programme outgrew its regional competition and its organisers chose to build
-      a team that could bring island hockey to a wider audience.'
+    story: Honolulu stands at a crossroads of the Pacific, where ocean routes and island communities connect. The
+      Guardians represent the responsibility of protecting home and carrying the island spirit beyond the shoreline.
+      Their identity is rooted in unity, resilience and pride in the crest.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Honolulu%20skyline.jpg?width=1600
     city_image_alt: Honolulu, Hawaii — city and regional landscape
     city_image_credit: DestinationFearFan — CC BY-SA 4.0. See source page for terms.
@@ -120,11 +111,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   houston-signals:
     tagline: Read the Game. Send the Signal.
-    story: 'Houston''s identity is tied to energy, engineering, communications and the American space programme.
-      The Signals turn that mix into a hockey philosophy: read the situation, anticipate the next move and act decisively.
-      The club''s fictional founders were a group of aerospace engineers and data analysts who designed a new performance-focused
-      hockey project; when the traditional expansion path closed, IceCore became the place to test their ideas on
-      the ice.'
+    story: Houston is a city of energy, engineering and bold ideas, with a special place in the history of space
+      exploration. The Signals take inspiration from the networks that keep a modern city moving. Their game is
+      built on intelligence, timing and the ability to read what comes next.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Houston.jpg?width=1600
     city_image_alt: Houston, Texas — city and regional landscape
     city_image_credit: TaurusAuriga — CC BY-SA 3.0. See source page for terms.
@@ -134,11 +123,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/3.0/
   kelowna-vintners:
     tagline: Patience. Craft. Aged to Compete.
-    story: 'Kelowna sits in British Columbia''s Okanagan Valley, a region known for its lakes, orchards and vineyards.
-      The Vintners take their name from the craft of winemaking: selecting carefully, allowing talent to develop
-      and understanding that quality cannot be rushed. Their IceCore founders were a group of local growers and
-      sports patrons who wanted a club built around patient development rather than instant headlines—and created
-      a home for it when the established hockey route offered no opening.'
+    story: Set in British Columbia's Okanagan Valley, Kelowna is surrounded by vineyards, orchards, mountains and
+      lake country. The Vintners reflect the patience and craft behind the region's winemaking tradition. Their
+      franchise believes that lasting success is developed carefully, season by season.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Kelowna%20Vineyard%20overlooking%20Okanagan%20Lake.jpg?width=1600
     city_image_alt: Kelowna vineyard overlooking Okanagan Lake
     city_image_credit: Kelowna09 — CC BY 2.0. See source page for terms.
@@ -148,11 +135,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by/2.0/
   key-west-rumrunners:
     tagline: Fast on the Break. Gone with the Tide.
-    story: Key West's island position at the end of the Florida Keys has made it a crossroads for sailors, traders
-      and travellers. The Rumrunners nod to the Prohibition-era smuggling routes that became part of the region's
-      colourful maritime folklore. In the IceCore story, the franchise began as an audacious summer-league experiment
-      run by local boat operators and hospitality owners; its speed, improvisation and appetite for risk soon demanded
-      a bigger league.
+    story: At the end of the Florida Keys, Key West has long been shaped by sailors, trade and life on the water.
+      The Rumrunners borrow the daring spirit of the island's maritime past. They play with pace, take unconventional
+      routes and are always searching for an opening.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Key%20West%20Florida%20-%20Waterfront%20house.jpg?width=1600
     city_image_alt: Key West, Florida — city and regional landscape
     city_image_credit: C Watts — CC BY 2.0. See source page for terms.
@@ -162,11 +147,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by/2.0/
   memphis-riffs:
     tagline: Every Shift Has a Rhythm.
-    story: Memphis helped shape blues, soul and rock 'n' roll, and its musical influence is heard far beyond Tennessee.
-      The Riffs translate that heritage into a team identity built on timing, improvisation and chemistry—five players
-      moving as one without losing their individual voice. The franchise was born when a group of Memphis music
-      promoters and former athletes joined forces to create a sports property with the same local character as the
-      city's music scene.
+    story: Memphis helped shape blues, soul and rock 'n' roll, giving the city a rhythm recognised around the world.
+      The Riffs bring that creative energy to hockey through timing, improvisation and fearless expression. Their
+      game has its own sound, but the result is always serious business.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Memphis%20skyline.jpg?width=1600
     city_image_alt: Memphis, Tennessee — city and regional landscape
     city_image_credit: Quintin Soloviev — CC BY 4.0. See source page for terms.
@@ -176,11 +159,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by/4.0/
   new-orleans-soul:
     tagline: Play with Heart. Win with Soul.
-    story: 'New Orleans is known for its layered cultures, distinctive architecture and musical traditions, from
-      jazz to brass-band street culture. The Soul take their name from the emotional centre of that city: expressive,
-      resilient and impossible to imitate. Their fictional founding came after a community-led arena project was
-      overlooked by established hockey investors; local musicians, neighbourhood businesses and former players brought
-      it to IceCore instead.'
+    story: New Orleans is known for its distinctive architecture, layered cultures and deep musical roots. The Soul
+      were founded to reflect a city that turns adversity into expression and community into strength. Their hockey
+      is inventive, emotional and resilient, with the heartbeat of the crowd always close to the game.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20of%20New%20Orleans.jpg?width=1600
     city_image_alt: New Orleans, Louisiana — city and regional landscape
     city_image_credit: Runner1928 — CC BY-SA 3.0. See source page for terms.
@@ -190,11 +171,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/3.0/
   omaha-bison:
     tagline: Stand Together. Move as One.
-    story: Omaha grew at the meeting point of prairie routes, the Missouri River and major rail connections. The
-      Bison honour the great plains and the endurance of the herds that once shaped the region's landscape. The
-      club's fictional founders were a network of agricultural families and youth coaches who built a player-development
-      programme across the region; IceCore offered the competitive home they could not secure through the traditional
-      professional structure.
+    story: 'Omaha grew where prairie routes, the Missouri River and major rail connections meet. The Bison take
+      their name from the strength and endurance of the Great Plains. Their identity is built around a simple principle:
+      move together, defend together and never be pushed aside.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/OmahaSkyline.jpg?width=1600
     city_image_alt: Omaha, Nebraska — city and regional landscape
     city_image_credit: TheJeffMiller (as identified on Commons) — CC0 1.0 Public Domain Dedication. See source page
@@ -205,11 +184,9 @@ teams:
     city_image_license_url: https://commons.wikimedia.org/wiki/File:OmahaSkyline.jpg
   quebec-city-citadels:
     tagline: A Fortress of Hockey Tradition.
-    story: Quebec City is famed for its fortified Old Town, a UNESCO World Heritage Site, and for a hockey culture
-      with deep roots. The Citadels take their name from the city's historic defences and the idea of a team that
-      protects its home with pride and structure. Their IceCore story began with a supporters' consortium that wanted
-      to restore top-level professional hockey to the city; when the conventional route failed, they built a new
-      institution around the fortress identity.
+    story: 'Quebec City is defined by its fortified Old Town, European character and deep connection to hockey.
+      The Citadels take their name from the city''s historic defences and enduring identity. Their franchise is
+      built on structure, pride and tradition: every visitor must earn their way in.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Quebec%20City.jpg?width=1600
     city_image_alt: Quebec City, Quebec — city and regional landscape
     city_image_credit: 1979stl — Public domain (released by the copyright holder). See source page for terms.
@@ -219,11 +196,9 @@ teams:
     city_image_license_url: https://commons.wikimedia.org/wiki/File:Quebec_City.jpg
   richmond-union:
     tagline: Different Roots. One Standard.
-    story: 'Richmond sits on the James River and carries layers of American history, commerce and reinvention. The
-      Union represents a deliberate coming-together: coaches, players, investors and supporters from different backgrounds
-      under one crest. The franchise was formed after a regional amateur and collegiate hockey network united behind
-      a professional bid that could not find a place in the established leagues. IceCore became their common ground
-      and the name became their promise.'
+    story: Richmond sits on the James River and carries layers of American history, commerce and reinvention. The
+      Union represents people and ideas brought together under one crest. Its founders built a franchise around
+      cooperation, adaptability and the belief that a united team can outlast individual talent.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Richmond%2C%20Virginia%20%282023%29.jpg?width=1600
     city_image_alt: Richmond, Virginia — city and regional landscape
     city_image_credit: WeaponizingArchitecture — CC BY-SA 4.0. See source page for terms.
@@ -233,11 +208,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   roswell-greys:
     tagline: Out of This World. Right at Home.
-    story: Roswell is internationally associated with UFO folklore and the stories that grew around the 1947 incident
-      near the town. The Greys lean into that pop-culture mystery with humour, while keeping their feet firmly on
-      New Mexico ground. Their fictional founders were an anonymous group of technology entrepreneurs who arrived
-      with an unconventional franchise plan and a refusal to explain every detail. IceCore accepted the mystery—and
-      the team made it its identity.
+    story: 'Roswell is internationally associated with UFO folklore and the stories surrounding the 1947 incident.
+      The Greys embrace that identity with a sense of mystery and a competitive edge. Their origins may invite questions,
+      but their place in IceCore is clear: they are here to stay.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Roswell%2C%20New%20Mexico%2C%20USA%20%2847880468371%29.jpg?width=1600
     city_image_alt: Roswell, New Mexico — city and regional landscape
     city_image_credit: Jirka Matousek — CC BY 2.0. See source page for terms.
@@ -247,11 +220,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by/2.0/
   salem-ravens:
     tagline: Watch from the Shadows. Strike with Purpose.
-    story: 'This profile treats Salem as Salem, Massachusetts: a coastal New England city whose history includes
-      maritime trade and the notorious 1692 witch trials. The Ravens draw on the region''s atmosphere of folklore
-      and old streets, but their identity is built around intelligence rather than superstition. The club began
-      as a discreet project among New England hockey organisers who preferred careful scouting and a quiet build;
-      after their proposal was passed over elsewhere, IceCore gave them room to grow.'
+    story: Salem's coastal New England setting and layered history give the Ravens a distinctive identity. The team
+      draws on the atmosphere of old streets, maritime weather and the watchful bird that gives it its name. The
+      Ravens value patience, awareness and striking decisively when the moment arrives.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Salem%2C%20MA%20aerial%20view.JPG?width=1600
     city_image_alt: Salem, Massachusetts aerial view
     city_image_credit: Pi.1415926535 — CC BY-SA 3.0 (also offered under GFDL 1.2+). See source page for terms. City
@@ -262,11 +233,9 @@ teams:
     city_image_license_url: https://creativecommons.org/licenses/by-sa/3.0/
   saskatoon-prairie-drifters:
     tagline: Wide Horizons. Unpredictable Paths.
-    story: Saskatoon sits on the South Saskatchewan River, with the prairie stretching outward beyond the city's
-      bridges and neighbourhoods. The Prairie Drifters take their name from that open landscape and from the people
-      who learned to adapt to its distances and changing weather. The franchise was assembled by a travelling group
-      of former junior coaches and scouts who had worked across the western provinces; IceCore was the first league
-      willing to give their roaming project a permanent home.
+    story: 'Saskatoon sits on the South Saskatchewan River, with the prairie stretching far beyond the city. The
+      Prairie Drifters take their character from that open landscape: adaptable, persistent and difficult to pin
+      down. They follow their own path and make every shift count.'
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Saskatoon%2C%20Saskatchewan.jpg?width=1600
     city_image_alt: Saskatoon, Saskatchewan — city and regional landscape
     city_image_credit: Quintin Soloviev — CC BY 4.0. See source page for terms.
@@ -277,10 +246,8 @@ teams:
   victoria-cedars:
     tagline: Rooted Deep. Rising Strong.
     story: Victoria's coastal setting, gardens and towering Pacific Northwest trees give the city a distinctive
-      blend of maritime calm and evergreen strength. The Cedars take their name from the region's enduring forests
-      and the idea of a franchise with deep roots. The team was founded by a group of local educators, environmental
-      entrepreneurs and hockey volunteers who wanted a development-first club; after the established leagues overlooked
-      their proposal, they built a patient, community-minded organisation in IceCore.
+      character. The Cedars take their name from the strength and longevity of the region's forests. Their franchise
+      is rooted in patience, community and the belief that strong foundations endure.
     city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Victoria%20skyline%20BC.jpg?width=1600
     city_image_alt: Victoria, British Columbia — city and regional landscape
     city_image_credit: Adrian Denegar — Public domain (released by the author). See source page for terms.
