@@ -1,8 +1,7 @@
 # IceCore Dynasty — franchise stories and visual identity
-# Images: Wikimedia Commons Special:FilePath direct image delivery.
+# city_image_url is a direct Wikimedia Commons image URL for <img src>.
 # city_image_source links to the Commons file page; city_image_credit records attribution.
-# city_image_license_url links to the exact licence page, or to the file page for public-domain releases.
-# Confirm each licence and attribution again before any future replacement.
+# city_image_license_url links to the licence or the Commons file page for public-domain releases.
 # Jersey images are local files in assets/images/jerseys/.
 
 teams:
