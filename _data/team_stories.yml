@@ -2,6 +2,7 @@
 # city_image_url is a direct Wikimedia Commons image URL for <img src>.
 # city_image_source links to the Commons file page; city_image_credit records attribution.
 # city_image_license_url links to the licence or Commons source page.
+# Attribution is retained as a courtesy even for CC0/Public Domain images.
 # Jersey images are one combined local image per franchise (home + away).
 
 teams:
@@ -28,10 +29,10 @@ teams:
       waterfront and island communities, giving the club a distinctly maritime character. In IceCore,
       the Corsairs play like a crew that knows every current — patient when the waters are calm and
       dangerous when the opportunity appears.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Peter%20and%20Paul%20Cathedral%20St%20Thomas.jpg?width=1600
-    city_image_alt: Saint Peter and Paul Cathedral in Charlotte Amalie, St. Thomas
-    city_image_credit: Calettso2 — CC0 1.0 Public Domain Dedication.
-    city_image_source: https://commons.wikimedia.org/wiki/File:Saint_Peter_and_Paul_Cathedral_St_Thomas.jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Charlotte%20Amalie%20USVI%20fort.JPG?width=1600
+    city_image_alt: Fort Christian stone bastion at Saint Thomas Harbor, Charlotte Amalie
+    city_image_credit: Smallbones — CC0 1.0 Public Domain Dedication.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Charlotte_Amalie_USVI_fort.JPG
     jersey_image: /assets/images/jerseys/charlotte-amalie-corsairs.png
     jersey_image_alt: Charlotte Amalie Corsairs home and away jersey
     city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -57,10 +58,10 @@ teams:
       a tribute to the mills where heat, pressure and skilled hands turn raw material into something
       stronger. The team carries that origin onto the ice: hard-working, resilient and proud of every
       player who earns a place in the lineup.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Skyline%20from%20Civic%20Center%2C%20Cleveland%2C%20OH%20%2828726180898%29.jpg?width=1600
-    city_image_alt: Cleveland skyline viewed from the Civic Center
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Old%20FirstEnergy%20Powerhouse%2C%20Cleveland%2C%20OH%20%2828692225207%29.jpg?width=1600
+    city_image_alt: Old FirstEnergy Powerhouse, Cleveland — industrial waterfront landmark
     city_image_credit: Warren LeMay — CC0 1.0 Public Domain Dedication.
-    city_image_source: https://commons.wikimedia.org/wiki/File:Skyline_from_Civic_Center,_Cleveland,_OH_(28726180898).jpg
+    city_image_source: https://commons.wikimedia.org/wiki/File:Old_FirstEnergy_Powerhouse,_Cleveland,_OH_(28692225207).jpg
     jersey_image: /assets/images/jerseys/cleveland-forge.png
     jersey_image_alt: Cleveland Forge home and away jersey
     city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -73,10 +74,10 @@ teams:
       celebrate partnership rather than rivalry: one community, many voices, one common purpose. The
       Alliance wants to build more than a roster; it wants to become another reason for Green Bay to
       come together on game night.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/The%20Bay%20of%20Green%20Bay%2C%20Wisconsin.jpg?width=1600
-    city_image_alt: The Bay of Green Bay, Wisconsin
-    city_image_credit: Quincy Gordon — CC0 1.0 Public Domain Dedication.
-    city_image_source: https://commons.wikimedia.org/wiki/File:The_Bay_of_Green_Bay,_Wisconsin.jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Lambeau%20Field%20in%20December%202016%20during%20a%20game%20versus%20the%20Seattle%20Seahawks.jpg?width=1600
+    city_image_alt: Panoramic view of Lambeau Field during a Green Bay Packers game
+    city_image_credit: Mtyson84 — CC0 1.0 Public Domain Dedication.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Lambeau_Field_in_December_2016_during_a_game_versus_the_Seattle_Seahawks.jpg
     jersey_image: /assets/images/jerseys/green-bay-alliance.png
     jersey_image_alt: Green Bay Alliance home and away jersey
     city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -134,13 +135,13 @@ teams:
       identity reflects the systems that keep a modern metropolis moving: information, timing and
       clear communication. The Signals look for patterns before others see them, turning quick
       decisions and coordinated movement into their competitive edge.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Houston%20Galleria.jpg?width=1600
-    city_image_alt: The Galleria, a major commercial landmark in Houston, Texas
-    city_image_credit: Hequals2henry — CC0 1.0 Public Domain Dedication.
-    city_image_source: https://commons.wikimedia.org/wiki/File:Houston_Galleria.jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Houston%20%28Iss067e031423%29.jpg?width=1600
+    city_image_alt: Houston, Texas and the surrounding region photographed from the International Space Station
+    city_image_credit: NASA/JSC — Public domain (U.S. government work).
+    city_image_source: https://commons.wikimedia.org/wiki/File:Houston_(Iss067e031423).jpg
     jersey_image: /assets/images/jerseys/houston-signals.png
     jersey_image_alt: Houston Signals home and away jersey
-    city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:Houston_(Iss067e031423).jpg
   kelowna-vintners:
     tagline: ""
     story: 'Set in British Columbia''s Okanagan Valley, Kelowna is surrounded by vineyards, orchards,
@@ -149,13 +150,13 @@ teams:
       both demand patience, craft and a willingness to think in seasons rather than days. Their club
       values careful development and a strong local foundation. The aim is not a quick vintage, but a
       team whose quality deepens year after year.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Kelowna%20from%20Bear%20Creek%20Prov%20Park.JPG?width=1600
-    city_image_alt: Kelowna viewed from Bear Creek Provincial Park
-    city_image_credit: Orlandkurtenbach — Public domain (released by the author).
-    city_image_source: https://commons.wikimedia.org/wiki/File:Kelowna_from_Bear_Creek_Prov_Park.JPG
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Russdionnedotcom%20Kelowna%20Ogopogo%20Sails%20and%20Fintry%20Queen%20Panarama.jpg?width=1600
+    city_image_alt: Ogopogo sculpture, sails and the Fintry Queen in downtown Kelowna
+    city_image_credit: Accuruss — CC0 1.0 Public Domain Dedication.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Russdionnedotcom_Kelowna_Ogopogo_Sails_and_Fintry_Queen_Panarama.jpg
     jersey_image: /assets/images/jerseys/kelowna-vintners.png
     jersey_image_alt: Kelowna Vintners home and away jersey
-    city_image_license_url: https://commons.wikimedia.org/wiki/File:Kelowna_from_Bear_Creek_Prov_Park.JPG
+    city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
   key-west-rumrunners:
     tagline: ""
     story: 'At the end of the Florida Keys, Key West grew through seafaring, trade and a reputation for
@@ -194,13 +195,13 @@ teams:
       who wanted a franchise that reflected that character. Their identity is expressive but
       resilient: creativity in attack, composure under pressure and a belief that a team becomes
       stronger when the whole community feels part of it.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/NewOrleansSkylineFromCauseway.jpg?width=1600
-    city_image_alt: New Orleans skyline viewed from Lake Pontchartrain Causeway
-    city_image_credit: Jan Kronsell — Public domain (released by the author).
-    city_image_source: https://commons.wikimedia.org/wiki/File:NewOrleansSkylineFromCauseway.jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/New%20Orleans%20French%20Quarter%201.jpg?width=1600
+    city_image_alt: Street scene in the French Quarter of New Orleans
+    city_image_credit: Aropasa — CC0 1.0 Public Domain Dedication.
+    city_image_source: https://commons.wikimedia.org/wiki/File:New_Orleans_French_Quarter_1.jpg
     jersey_image: /assets/images/jerseys/new-orleans-soul.png
     jersey_image_alt: New Orleans Soul home and away jersey
-    city_image_license_url: https://commons.wikimedia.org/wiki/File:NewOrleansSkylineFromCauseway.jpg
+    city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
   omaha-bison:
     tagline: ""
     story: 'Omaha grew where prairie routes, the Missouri River and major rail connections meet. The Bison
@@ -209,13 +210,13 @@ teams:
       not just the city centre. Their identity is collective and uncompromising. They move as a unit,
       protect their territory and believe that a team built to withstand pressure can outlast one
       built on individual brilliance.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/City%20of%20Omaha%2C%20Nebraska%20Skyline%20on%20Gene%20Leahy%20Mall.jpg?width=1600
-    city_image_alt: Downtown Omaha skyline viewed from Gene Leahy Mall
-    city_image_credit: JNOJ1423 — CC0 1.0 Public Domain Dedication.
-    city_image_source: https://commons.wikimedia.org/wiki/File:City_of_Omaha,_Nebraska_Skyline_on_Gene_Leahy_Mall.jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/OmahaSkyline.jpg?width=1600
+    city_image_alt: Omaha, Nebraska skyline viewed from the southeast
+    city_image_credit: TheJeffMiller — Public domain (released worldwide by the author).
+    city_image_source: https://commons.wikimedia.org/wiki/File:OmahaSkyline.jpg
     jersey_image: /assets/images/jerseys/omaha-bison.png
     jersey_image_alt: Omaha Bison home and away jersey
-    city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    city_image_license_url: https://commons.wikimedia.org/wiki/File:OmahaSkyline.jpg
   quebec-city-citadels:
     tagline: ""
     story: 'Quebec City is defined by its fortified Old Town, European character and deep connection to
@@ -268,10 +269,10 @@ teams:
       and hockey supporters who drew inspiration from the city''s old streets, harbour weather and the
       watchful bird that gives the team its name. The Ravens prize patience and awareness. They study
       the game, wait for a mistake and strike decisively when the moment arrives.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Launching%20of%20the%20Ship%20Fame%2C%20by%20George%20Ropes%20Jr.%2C%20Salem%20Harbor%20in%20Salem%20MA%2C%201802%2C%20oil%20on%20canvas%20-%20Peabody%20Essex%20Museum%20-%20DSC07202.jpg?width=1600
-    city_image_alt: Historic painting of the launch of the ship Fame in Salem Harbor, 1802
-    city_image_credit: Daderot — CC0 1.0 Public Domain Dedication (museum artwork photograph).
-    city_image_source: https://commons.wikimedia.org/wiki/File:Launching_of_the_Ship_Fame,_by_George_Ropes_Jr.,_Salem_Harbor_in_Salem_MA,_1802,_oil_on_canvas_-_Peabody_Essex_Museum_-_DSC07202.jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Square%20Rigged%20Ships%20Anchored%20at%20Sunset%2C%20by%20Mary%20Blood%20Mellen%2C%20c.%201860%2C%20oil%20on%20canvas%20-%20Peabody%20Essex%20Museum%20-%20DSC07195.jpg?width=1600
+    city_image_alt: Square-rigged sailing ships at sunset, artwork exhibited at the Peabody Essex Museum in Salem
+    city_image_credit: Daderot — CC0 1.0 Public Domain Dedication; depicted artwork is also public domain.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Square_Rigged_Ships_Anchored_at_Sunset,_by_Mary_Blood_Mellen,_c._1860,_oil_on_canvas_-_Peabody_Essex_Museum_-_DSC07195.jpg
     jersey_image: /assets/images/jerseys/salem-ravens.png
     jersey_image_alt: Salem Ravens home and away jersey
     city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
@@ -283,10 +284,10 @@ teams:
       style: adaptable, persistent and difficult to read. They can slow a game down, open it up or
       change direction without warning. Their supporters value independence, effort and a club that
       never stops moving.'
-    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Saskatoon%2C%20Canada%20%28Unsplash%29.jpg?width=1600
-    city_image_alt: Saskatoon, Saskatchewan — city view
-    city_image_credit: Joshua Reddekopp — CC0 1.0 Public Domain Dedication (Unsplash image).
-    city_image_source: https://commons.wikimedia.org/wiki/File:Saskatoon,_Canada_(Unsplash).jpg
+    city_image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Sunset%20Saskatoon%20landscape%20reflection%20saskatchewan%20sky%20water%20river-959544.jpg?width=1600
+    city_image_alt: Saskatoon skyline reflected in the South Saskatchewan River at sunset
+    city_image_credit: Pxhere — CC0 1.0 Public Domain Dedication.
+    city_image_source: https://commons.wikimedia.org/wiki/File:Sunset_Saskatoon_landscape_reflection_saskatchewan_sky_water_river-959544.jpg
     jersey_image: /assets/images/jerseys/saskatoon-prairie-drifters.png
     jersey_image_alt: Saskatoon Prairie Drifters home and away jersey
     city_image_license_url: https://creativecommons.org/publicdomain/zero/1.0/
