@@ -156,12 +156,17 @@ layout: default
       display: grid;
       grid-template-columns: repeat(6, minmax(0, 1fr));
       gap: 0;
-      margin: 22px 0 30px;
+      margin: 16px 0 22px;
+      border: 1px solid rgba(148, 163, 184, .24);
+      border-radius: 14px;
+      background: rgba(148, 163, 184, .025);
+      overflow: hidden;
+      box-sizing: border-box;
     }
     .team-meta__item {
       min-width: 0;
-      padding: 14px 16px;
-      border-right: 1px solid rgba(148, 163, 184, .22);
+      padding: 12px 14px;
+      border-right: 1px solid rgba(148, 163, 184, .18);
     }
     .team-meta__item:last-child { border-right: 0; }
     .team-meta__item span {
@@ -190,12 +195,37 @@ layout: default
     }
 
     .team-story {
-      margin: 0 0 30px;
-      padding: clamp(18px, 2.4vw, 30px);
+      margin: 0 0 22px;
+      padding: clamp(18px, 2.1vw, 26px);
     }
-    .team-story__heading { margin: 0 0 18px; }
-    .team-story__heading .team-section__label { display: block; }
-    .team-story__heading h2 { margin: 4px 0 0; }
+    .team-story__heading { margin: 0 0 14px; }
+    .team-story__heading .team-section__label { display: none; }
+    .team-story__heading h2 { margin: 0; }
+
+    /* One consistent card system for the full team page, including tables. */
+    .team-page > .team-section {
+      box-sizing: border-box;
+      margin: 0 0 22px;
+      padding: clamp(18px, 2.1vw, 26px);
+      border: 1px solid rgba(148, 163, 184, .24);
+      border-radius: 14px;
+      background: rgba(148, 163, 184, .035);
+      overflow: hidden;
+    }
+    .team-page > .team-section > .team-section__heading,
+    .team-page > .team-section > .current-roster__heading {
+      margin: 0 0 18px;
+    }
+    .team-page > .team-section .team-table-wrap,
+    .team-page > .team-section .current-roster__table-wrap {
+      border-radius: 10px;
+      overflow: auto;
+    }
+    .team-page > .team-section .team-budget {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .team-page > .team-section .team-section__heading h2 { margin-bottom: 0; }
 
     .team-story__city { margin: 0 0 16px; }
     .team-story__city img {
@@ -212,8 +242,8 @@ layout: default
       gap: 4px 10px;
       margin-top: 6px;
       color: var(--muted, #87909b);
-      font-size: .68rem;
-      line-height: 1.35;
+      font-size: .58rem;
+      line-height: 1.25;
     }
     .team-story__city figcaption a {
       color: inherit;
@@ -221,8 +251,8 @@ layout: default
       text-underline-offset: 2px;
     }
     .team-story__tagline {
-      margin: 18px 0 10px;
-      font-size: 1.08rem;
+      margin: 14px 0 8px;
+      font-size: 1.02rem;
       font-weight: 750;
       letter-spacing: -.015em;
     }
@@ -234,8 +264,8 @@ layout: default
 
     .gm-panel {
       display: grid;
-      gap: 18px;
-      margin: 0 0 30px;
+      gap: 14px;
+      margin: 0 0 22px;
     }
     .gm-card,
     .gm-profile,
@@ -247,13 +277,13 @@ layout: default
     .gm-card { overflow: hidden; }
     .gm-profile,
     .gm-results,
-    .franchise-history { padding: clamp(18px, 2.2vw, 26px); }
+    .franchise-history { padding: clamp(18px, 2.1vw, 24px); }
 
-    .franchise-history { margin-bottom: 30px; }
+    .franchise-history { margin-bottom: 22px; }
 
     .team-jerseys {
-      margin: 0 0 34px;
-      padding: clamp(18px, 2.2vw, 26px);
+      margin: 0 0 22px;
+      padding: clamp(18px, 2.1vw, 24px);
     }
     .team-jerseys__image {
       display: block;
@@ -267,15 +297,16 @@ layout: default
       .team-meta { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .team-meta__item:nth-child(3) { border-right: 0; }
       .team-meta__item:nth-child(n+4) {
-        border-top: 1px solid rgba(148, 163, 184, .22);
+        border-top: 1px solid rgba(148, 163, 184, .18);
       }
     }
     @media (max-width: 560px) {
       .team-meta {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        margin: 16px 0 22px;
+        margin: 14px 0 18px;
+        border-radius: 12px;
       }
-      .team-meta__item { padding: 11px 12px; }
+      .team-meta__item { padding: 10px 11px; }
       .team-meta__item:nth-child(3) {
         border-right: 1px solid rgba(148, 163, 184, .22);
       }
@@ -288,15 +319,19 @@ layout: default
       .gm-results,
       .franchise-history,
       .team-jerseys {
-        padding: 16px;
+        padding: 14px;
         border-radius: 12px;
       }
+      .team-page > .team-section { margin-bottom: 16px; padding: 14px; border-radius: 12px; }
+      .team-page > .team-section > .team-section__heading,
+      .team-page > .team-section > .current-roster__heading { margin-bottom: 14px; }
+      .gm-panel { gap: 12px; margin-bottom: 16px; }
       .gm-card { border-radius: 12px; }
       .team-story__city img {
         aspect-ratio: 16 / 9;
         max-height: 240px;
       }
-      .team-story__city figcaption { font-size: .64rem; }
+      .team-story__city figcaption { font-size: .56rem; margin-top: 3px; gap: 3px 7px; }
     }
   </style>
 
@@ -305,8 +340,7 @@ layout: default
   {% if franchise_story %}
     <section class="team-story">
       <div class="team-story__heading team-section__heading">
-        <span class="team-section__label">The IceCore Universe</span>
-        <h2>The Story Behind the Franchise</h2>
+        <h2>The IceCore Universe — The Story Behind the Franchise</h2>
       </div>
 
       {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
