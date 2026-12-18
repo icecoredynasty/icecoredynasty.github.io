@@ -169,6 +169,11 @@ layout: default
       border-right: 1px solid rgba(148, 163, 184, .18);
     }
     .team-meta__item:last-child { border-right: 0; }
+
+    /* Keep the first metadata cell aligned with the inner spacing of the others. */
+    .team-meta > .team-meta__item:first-child {
+      padding-left: 14px !important;
+    }
     .team-meta__item span {
       display: block;
       margin-bottom: 5px;
@@ -369,6 +374,7 @@ layout: default
             alt="{{ franchise_story.city_image_alt | default: page.title | append: ' city view' | escape }}"
             loading="lazy"
             decoding="async">
+          <figcaption>© IceCore Dynasty · AI-crafted visions of an alternate hockey universe.</figcaption>
         </figure>
       {% endif %}
 
