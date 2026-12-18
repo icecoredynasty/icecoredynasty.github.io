@@ -361,21 +361,17 @@ layout: default
         <span class="team-section__label">The IceCore Universe — Story Behind Franchise</span>
       </div>
 
-      {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
-      {% unless city_url contains "Special:MediaSearch" %}
-        {% if city_url != blank %}
-          <figure class="team-story__city">
-            <img src="{{ city_url | escape }}"
-                 alt="{{ franchise_story.city_image_alt | default: page.title | append: ' city view' | escape }}"
-                 loading="lazy" decoding="async">
-            <figcaption>
-              <span>{{ franchise_story.city_image_credit | default: 'Image credit and licence information' | escape }}</span>
-              {% if franchise_story.city_image_source != blank %}
-                <a href="{{ franchise_story.city_image_source | escape }}" target="_blank" rel="noopener noreferrer">Image source &amp; licence ↗</a>
-              {% endif %}
-            </figcaption>
-          </figure>
-        {% endif %}
+{% assign city_image = franchise_story.city_image | default: "" | strip %}
+
+{% if city_image != blank %}
+  <figure class="team-story__city">
+    <img
+      src="{{ city_image | relative_url | escape }}"
+      alt="{{ franchise_story.city_image_alt | default: page.title | append: ' city view' | escape }}"
+      loading="lazy"
+      decoding="async">
+  </figure>
+{% endif %}
       {% endunless %}
 
       {% if franchise_story.tagline != blank %}
