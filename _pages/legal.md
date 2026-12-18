@@ -234,6 +234,23 @@ permalink: /legal/
 
   </section>
 
+    <section class="ic-legal__section">
+    <h2>AI-Generated Visual Content</h2>
+
+<p>
+  Certain visual elements used throughout the IceCore universe, including 
+  cityscapes, team environments and other illustrative artwork, are 
+  AI-generated creative works. They represent fictional interpretations 
+  created for the IceCore fantasy hockey universe and are not intended 
+  to depict authentic documentary photographs or exact representations of 
+  real-world locations.
+
+  IceCore is an independent fantasy hockey project and is not affiliated 
+  with or endorsed by the NHL.
+</p>
+
+  </section>
+
 </div>
 
 <style>
