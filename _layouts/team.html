@@ -208,16 +208,11 @@ layout: default
       padding: clamp(18px, 2.1vw, 26px);
     }
     .team-story__heading { margin: 0 0 12px; }
-    .team-story__heading .team-section__label { display: none; }
-.team-story__heading h2 {
-  margin: 0;
-  font-size: .78rem;
-  font-weight: 800;
-  letter-spacing: .14em;
-  line-height: 1.5;
-  text-transform: uppercase;
-  color: var(--muted, #7b8490);
-}
+    /* Use the exact shared eyebrow label style used by GENERAL MANAGER and other cards. */
+    .team-story__heading .team-section__label {
+      display: block;
+      margin: 0;
+    }
 
     /* One consistent card system for the full team page, including tables. */
     .team-page > .team-section {
@@ -363,7 +358,7 @@ layout: default
   {% if franchise_story %}
     <section class="team-story">
       <div class="team-story__heading team-section__heading">
-        <h2>The IceCore Universe — The Story Behind the Franchise</h2>
+        <span class="team-section__label">The IceCore Universe — The Story Behind the Franchise</span>
       </div>
 
       {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
