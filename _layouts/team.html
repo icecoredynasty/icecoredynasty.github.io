@@ -114,17 +114,14 @@ layout: default
   {% endcase %}
 
   <section class="team-meta">
-
     <div class="team-meta__item">
       <span>League</span>
-      <strong>League {{ page.league }}</strong>
+      <strong>{{ page.league }}</strong>
     </div>
-
     <div class="team-meta__item">
       <span>Division</span>
       <strong>{{ page.division | default: "—" }}</strong>
     </div>
-
     <div class="team-meta__item">
       <span>Status</span>
       {% case page.status %}
@@ -135,15 +132,176 @@ layout: default
           {% if current_gm %}<strong>Active</strong>{% else %}<strong>Available</strong>{% endif %}
       {% endcase %}
     </div>
-
     <div class="team-meta__item">
       <span>State</span>
-      <strong>
-        {{ page.state }}{% if country_flag %} {{ country_flag }}{% endif %}
-      </strong>
+      <strong>{{ page.state }}{% if country_flag %} {{ country_flag }}{% endif %}</strong>
     </div>
-
+    <div class="team-meta__item">
+      <span>Founded</span>
+      <strong>{{ page.founded | default: page.founded_on | default: "—" }}</strong>
+    </div>
+    <div class="team-meta__item">
+      <span>Arena</span>
+      <strong>{{ page.arena | default: "—" }}</strong>
+    </div>
   </section>
+
+
+  <!-- =====================================================
+       FRANCHISE STORY / THE ICECORE UNIVERSE
+       ===================================================== -->
+
+  <style>
+    .team-meta {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0;
+      margin: 22px 0 30px;
+    }
+    .team-meta__item {
+      min-width: 0;
+      padding: 14px 16px;
+      border-right: 1px solid rgba(148, 163, 184, .22);
+    }
+    .team-meta__item:last-child { border-right: 0; }
+    .team-meta__item span {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted, #7b8490);
+      font-size: .68rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .team-meta__item strong { font-size: .98rem; }
+    .team-story {
+      margin: 0 0 30px;
+      padding: clamp(18px, 2.4vw, 30px);
+      border: 1px solid rgba(148, 163, 184, .24);
+      border-radius: 14px;
+      background: rgba(148, 163, 184, .035);
+      box-sizing: border-box;
+    }
+    .team-story__heading { margin: 0 0 14px; }
+    .team-story__heading .team-section__label { display:block; }
+    .team-story__heading h2 { margin: 4px 0 0; }
+    .team-story__tagline {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 750;
+      letter-spacing: -.015em;
+    }
+    .team-story__copy {
+      max-width: 900px;
+      line-height: 1.62;
+    }
+    .team-story__copy p { margin: 0; }
+    .team-story__city { margin: 18px 0 0; }
+    .team-story__city + .team-story__city { margin-top: 16px; }
+    .team-story__city img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 7;
+      max-height: 390px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .team-story__city figcaption {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 10px;
+      margin-top: 5px;
+      color: var(--muted, #87909b);
+      font-size: .68rem;
+      line-height: 1.35;
+    }
+    .team-story__city figcaption a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .team-jerseys {
+      margin: 28px 0 34px;
+      padding: 22px;
+      border: 1px solid rgba(148, 163, 184, .22);
+      border-radius: 14px;
+      background: rgba(148, 163, 184, .025);
+    }
+    .team-jerseys__image {
+      display: block;
+      width: 100%;
+      max-height: 460px;
+      object-fit: contain;
+      margin: 12px auto 0;
+    }
+    @media (max-width: 900px) {
+      .team-meta { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .team-meta__item:nth-child(3) { border-right: 0; }
+      .team-meta__item:nth-child(n+4) { border-top: 1px solid rgba(148, 163, 184, .22); }
+    }
+    @media (max-width: 560px) {
+      .team-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 16px 0 22px; }
+      .team-meta__item { padding: 11px 12px; }
+      .team-meta__item:nth-child(3) { border-right: 1px solid rgba(148, 163, 184, .22); }
+      .team-meta__item:nth-child(2n) { border-right: 0; }
+      .team-meta__item:nth-child(n+3) { border-top: 1px solid rgba(148, 163, 184, .22); }
+      .team-story { padding: 16px; border-radius: 11px; }
+      .team-story__city img { aspect-ratio: 16 / 9; max-height: 240px; }
+      .team-story__city figcaption { font-size: .64rem; }
+      .team-jerseys { padding: 16px; }
+    }
+  </style>
+
+  {% assign franchise_story = site.data.team_stories.teams[page.slug] %}
+  {% assign founded_value = page.founded | default: page.founded_on %}
+  {% if franchise_story %}
+    <section class="team-story">
+      <div class="team-story__heading team-section__heading">
+        <span class="team-section__label">The IceCore Universe</span>
+        <h2>The Story Behind the Franchise</h2>
+      </div>
+      {% if franchise_story.tagline != blank %}
+        <p class="team-story__tagline">“{{ franchise_story.tagline | escape }}”</p>
+      {% endif %}
+      {% if franchise_story.story != blank %}
+        <div class="team-story__copy">{{ franchise_story.story | markdownify }}</div>
+      {% endif %}
+
+      {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
+      {% unless city_url contains "Special:MediaSearch" %}
+        {% if city_url != blank %}
+          <figure class="team-story__city">
+            <img src="{{ city_url | escape }}"
+                 alt="{{ franchise_story.city_image_alt | default: page.title | append: ' city view' | escape }}"
+                 loading="lazy" decoding="async">
+            <figcaption>
+              <span>{{ franchise_story.city_image_credit | default: 'Image credit and licence information' | escape }}</span>
+              {% if franchise_story.city_image_source != blank %}
+                <a href="{{ franchise_story.city_image_source | escape }}" target="_blank" rel="noopener noreferrer">Image source &amp; licence ↗</a>
+              {% endif %}
+            </figcaption>
+          </figure>
+        {% endif %}
+      {% endunless %}
+
+      {% if franchise_story.detail_image_url != blank %}
+        <figure class="team-story__city">
+          <img src="{{ franchise_story.detail_image_url | escape }}"
+               alt="{{ franchise_story.detail_image_alt | default: page.title | append: ' industrial detail' | escape }}"
+               loading="lazy" decoding="async">
+          <figcaption>
+            <span>{{ franchise_story.detail_image_credit | default: 'Image credit and licence information' | escape }}</span>
+            {% if franchise_story.detail_image_source != blank %}
+              <a href="{{ franchise_story.detail_image_source | escape }}" target="_blank" rel="noopener noreferrer">Image source &amp; licence ↗</a>
+            {% endif %}
+          </figcaption>
+        </figure>
+      {% endif %}
+    </section>
+  {% endif %}
+
+  {{ content }}
+
 
 
   <!-- =====================================================
@@ -356,28 +514,7 @@ layout: default
   </section>
 
 
-  {% if page.jersey_home != blank or page.jersey_away != blank %}
-    <section class="team-jerseys">
-      <div class="team-section__heading">
-        <span class="team-section__label">TEAM IDENTITY</span>
-        <h2>Official Team Jerseys</h2>
-      </div>
-      <div class="team-jerseys__grid">
-        {% if page.jersey_home != blank %}
-          <figure class="team-jerseys__item">
-            <img src="{{ page.jersey_home | relative_url }}" alt="{{ page.title }} home jersey" loading="lazy">
-            <figcaption>HOME</figcaption>
-          </figure>
-        {% endif %}
-        {% if page.jersey_away != blank %}
-          <figure class="team-jerseys__item">
-            <img src="{{ page.jersey_away | relative_url }}" alt="{{ page.title }} away jersey" loading="lazy">
-            <figcaption>AWAY</figcaption>
-          </figure>
-        {% endif %}
-      </div>
-    </section>
-  {% endif %}
+
 
 
   <!-- =====================================================
@@ -428,159 +565,30 @@ layout: default
   </section>
 
 
-  <!-- =====================================================
-       FRANCHISE
-       ===================================================== -->
 
-  <section class="team-section team-franchise">
 
-    <div class="team-section__heading">
-      <span class="team-section__label">Franchise</span>
-      <h2>{{ page.city }}, {{ page.state }}</h2>
-    </div>
-
-    {% if page.founded_on %}
-      <p class="team-franchise__origin">
-        {{ page.founded_on }}
-      </p>
+  {% assign franchise_story = site.data.team_stories.teams[page.slug] %}
+  {% assign jersey_path = franchise_story.jersey_image | default: "" | remove_first: "/" %}
+  {% assign jersey_exists = false %}
+  {% for static_file in site.static_files %}
+    {% if static_file.path == jersey_path or static_file.relative_path == franchise_story.jersey_image %}
+      {% assign jersey_exists = true %}
+      {% break %}
     {% endif %}
-
-
-    <style>
-      .team-story {
-        margin: 28px 0 34px;
-        padding: 26px;
-        border: 1px solid rgba(148, 163, 184, .24);
-        border-radius: 14px;
-        background: rgba(148, 163, 184, .045);
-      }
-      .team-story__tagline {
-        margin: 0 0 16px;
-        font-size: 1.12rem;
-        font-weight: 750;
-        letter-spacing: -.015em;
-      }
-      .team-story__copy {
-        max-width: 780px;
-        line-height: 1.75;
-      }
-      .team-story__copy p { margin: 0 0 12px; }
-      .team-story__city, .team-story__jersey {
-        margin: 22px 0 0;
-      }
-      .team-story__city img, .team-story__jersey img {
-        display: block;
-        width: 100%;
-        max-height: 420px;
-        object-fit: cover;
-        border-radius: 12px;
-      }
-      .team-story__city figcaption, .team-story__jersey figcaption,
-      .team-story__city-link small {
-        display: block;
-        margin-top: 8px;
-        color: var(--muted, #7b8490);
-        font-size: .75rem;
-      }
-      .team-story__city-link { margin: 20px 0 0; }
-      .team-story__city-link a {
-        font-weight: 700;
-        text-decoration: underline;
-        text-underline-offset: 3px;
-      }
-      @media (max-width: 640px) {
-        .team-story { padding: 18px; }
-      }
-    </style>
-
-    {% assign franchise_story = site.data.team_stories.teams[page.slug] %}
-    {% if franchise_story %}
-      <section class="team-story">
-        <div class="team-section__heading">
-          <span class="team-section__label">The IceCore Universe</span>
-          <h2>The Story Behind the Franchise</h2>
-        </div>
-
-        {% if franchise_story.tagline != blank %}
-          <p class="team-story__tagline">“{{ franchise_story.tagline | escape }}”</p>
-        {% endif %}
-
-        {% if franchise_story.story != blank %}
-          <div class="team-story__copy">{{ franchise_story.story | markdownify }}</div>
-        {% endif %}
-
-        {% assign city_url = franchise_story.city_image_url | default: "" | strip %}
-        {% unless city_url contains "Special:MediaSearch" %}
-          {% if city_url != blank %}
-            <figure class="team-story__city">
-              <img
-                src="{{ city_url | escape }}"
-                alt="{{ franchise_story.city_image_alt | default: page.title | append: ' city view' | escape }}"
-                loading="lazy"
-                decoding="async">
-              <figcaption>
-                {% if franchise_story.city_image_credit != blank %}
-                  <span>{{ franchise_story.city_image_credit | escape }}</span>
-                {% endif %}
-                {% if franchise_story.city_image_source != blank %}
-                  <a href="{{ franchise_story.city_image_source | escape }}"
-                     target="_blank" rel="noopener noreferrer">
-                    Image source &amp; licence ↗
-                  </a>
-                {% endif %}
-              </figcaption>
-            </figure>
-          {% endif %}
-        {% endunless %}
-
-        {% assign jersey_path = franchise_story.jersey_image | default: "" | remove_first: "/" %}
-        {% assign jersey_exists = false %}
-        {% for static_file in site.static_files %}
-          {% if static_file.path == jersey_path or static_file.relative_path == franchise_story.jersey_image %}
-            {% assign jersey_exists = true %}
-            {% break %}
-          {% endif %}
-        {% endfor %}
-        {% if jersey_exists %}
-          <figure class="team-story__jersey">
-            <img src="{{ franchise_story.jersey_image | relative_url }}"
-                 alt="{{ franchise_story.jersey_image_alt | default: page.title | append: ' jersey' | escape }}"
-                 loading="lazy">
-            <figcaption>FRANCHISE JERSEY</figcaption>
-          </figure>
-        {% endif %}
-      </section>
-    {% endif %}
-
-    {{ content }}
-
-    <div class="team-facts">
-
-      <div>
-        <span>Founded</span>
-        <strong>{{ page.founded }}</strong>
+  {% endfor %}
+  {% if jersey_exists %}
+    <section class="team-jerseys">
+      <div class="team-section__heading">
+        <span class="team-section__label">Team Identity</span>
+        <h2>Official Team Jerseys</h2>
       </div>
+      <img class="team-jerseys__image"
+           src="{{ franchise_story.jersey_image | relative_url }}"
+           alt="{{ franchise_story.jersey_image_alt | default: page.title | append: ' home and away jerseys' | escape }}"
+           loading="lazy" decoding="async">
+    </section>
+  {% endif %}
 
-      <div>
-        <span>Home</span>
-        <strong>{{ page.city }}, {{ page.state }}</strong>
-      </div>
-
-      <div>
-        <span>Arena</span>
-        <strong>{{ page.arena }}</strong>
-      </div>
-
-      <div>
-        <span>Roster</span>
-        <strong>
-          {{ page.roster_size }} + {{ page.ir_slots }} IR + {{ page.na_slots }} NA
-        </strong>
-      </div>
-
-    </div>
-
-  </section>
 
 
   {% assign keeper_config = site.data.keepers %}
