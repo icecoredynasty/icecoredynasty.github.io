@@ -194,8 +194,13 @@ layout: default
       overflow: hidden;
     }
 
-    /* Compact, consistent spacing and a quieter franchise-story heading. */
-    .team-header { border-bottom: 0 !important; }
+    /* Compact franchise header and a quieter editorial story heading. */
+    .team-header {
+      border-bottom: 0 !important;
+      padding: 1.2rem 0 1.05rem !important;
+    }
+    .team-header__eyebrow { margin-bottom: .28rem !important; }
+    .team-header__motto { margin-top: .48rem !important; }
     .team-page { padding-bottom: 1rem !important; }
 
     .team-story {
@@ -206,10 +211,11 @@ layout: default
     .team-story__heading .team-section__label { display: none; }
     .team-story__heading h2 {
       margin: 0;
-      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
-      font-weight: 700;
-      letter-spacing: -.025em;
-      line-height: 1.2;
+      font-size: clamp(1.2rem, 1.9vw, 1.48rem);
+      font-weight: 650;
+      letter-spacing: -.018em;
+      line-height: 1.3;
+      color: var(--heading-color, #3d4650);
     }
 
     /* One consistent card system for the full team page, including tables. */
@@ -312,6 +318,10 @@ layout: default
       }
     }
     @media (max-width: 560px) {
+      .team-header { padding: .8rem 0 .75rem !important; }
+      .team-header__eyebrow { margin-bottom: .22rem !important; }
+      .team-header__motto { margin-top: .38rem !important; }
+      .team-story__heading h2 { font-size: 1.18rem; line-height: 1.28; }
       .team-meta {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         margin: 14px 0 18px;
