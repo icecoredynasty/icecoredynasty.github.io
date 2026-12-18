@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-18T15:00:46.945Z",
+  "updated_at": "2026-12-18T15:30:46.508Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -12753,15 +12753,15 @@
           "nhl_team": "PIT",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 19,
+            "gamesPlayed": 20,
             "wins": 7,
             "losses": 8,
             "shutouts": 1,
-            "goalsAgainst": 55,
-            "goalsAgainstAvg": 2.932549,
-            "savePctg": 0.893822,
-            "shotsAgainst": 518,
-            "timeOnIce": "1125:18"
+            "goalsAgainst": 58,
+            "goalsAgainstAvg": 2.924244,
+            "savePctg": 0.897163,
+            "shotsAgainst": 564,
+            "timeOnIce": "1190:03"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -13134,7 +13134,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Pittsburgh Penguins",
-              "games_played": 14,
+              "games_played": 15,
               "goals": 0,
               "assists": 0,
               "points": null,
@@ -13144,27 +13144,27 @@
               "losses": 7,
               "ot": null,
               "shutouts": 0,
-              "save_pct": 0.893035,
-              "gaa": 3.056812
+              "save_pct": 0.897321,
+              "gaa": 3.037083
             }
           ],
           "featured_stats": {
             "season": 20262027,
             "current_season": {
-              "gamesPlayed": 14,
-              "goalsAgainstAvg": 3.056812,
+              "gamesPlayed": 15,
+              "goalsAgainstAvg": 3.037083,
               "losses": 7,
-              "otLosses": 1,
-              "savePctg": 0.893035,
+              "otLosses": 2,
+              "savePctg": 0.897321,
               "shutouts": 0,
               "wins": 6
             },
             "career": {
-              "gamesPlayed": 19,
-              "goalsAgainstAvg": 2.932549,
+              "gamesPlayed": 20,
+              "goalsAgainstAvg": 2.924244,
               "losses": 8,
-              "otLosses": 3,
-              "savePctg": 0.893822,
+              "otLosses": 4,
+              "savePctg": 0.897163,
               "shutouts": 1,
               "wins": 7
             }
@@ -13840,15 +13840,15 @@
           "nhl_team": "LAK",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 509,
+            "gamesPlayed": 510,
             "wins": 239,
             "losses": 168,
             "shutouts": 40,
-            "goalsAgainst": 1250,
-            "goalsAgainstAvg": 2.588396,
-            "savePctg": 0.911827,
-            "shotsAgainst": 14154,
-            "timeOnIce": "28975:27"
+            "goalsAgainst": 1252,
+            "goalsAgainstAvg": 2.589926,
+            "savePctg": 0.911736,
+            "shotsAgainst": 14162,
+            "timeOnIce": "29004:40"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -14629,7 +14629,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Los Angeles Kings",
-              "games_played": 20,
+              "games_played": 21,
               "goals": 0,
               "assists": 2,
               "points": null,
@@ -14639,27 +14639,27 @@
               "losses": 8,
               "ot": null,
               "shutouts": 1,
-              "save_pct": 0.889892,
-              "gaa": 3.14433
+              "save_pct": 0.8879,
+              "gaa": 3.167907
             }
           ],
           "featured_stats": {
             "season": 20262027,
             "current_season": {
-              "gamesPlayed": 20,
-              "goalsAgainstAvg": 3.14433,
+              "gamesPlayed": 21,
+              "goalsAgainstAvg": 3.167907,
               "losses": 8,
               "otLosses": 1,
-              "savePctg": 0.889892,
+              "savePctg": 0.8879,
               "shutouts": 1,
               "wins": 11
             },
             "career": {
-              "gamesPlayed": 509,
-              "goalsAgainstAvg": 2.588396,
+              "gamesPlayed": 510,
+              "goalsAgainstAvg": 2.589926,
               "losses": 168,
               "otLosses": 69,
-              "savePctg": 0.911827,
+              "savePctg": 0.911736,
               "shutouts": 40,
               "wins": 239
             }
