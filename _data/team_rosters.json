@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-17T23:30:51.948Z",
+  "updated_at": "2026-12-18T00:00:46.677Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -2187,7 +2187,7 @@
           "player_key": "477.p.7535",
           "name": "Robert Thomas",
           "position": "C",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -6757,7 +6757,7 @@
           "player_key": "477.p.5425",
           "name": "Nikita Kucherov",
           "position": "RW",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -129244,7 +129244,7 @@
             },
             "available": true
           },
-          "age": 28,
+          "age": 29,
           "birth_date": "1997-12-18",
           "nhl_player_id": 8479337,
           "nhl_team": "DET",
@@ -166237,18 +166237,18 @@
           "nhl_team": "PHI",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 486,
+            "gamesPlayed": 487,
             "goals": 15,
             "assists": 65,
             "points": 80,
             "plusMinus": 15,
-            "pim": 355,
+            "pim": 361,
             "powerPlayGoals": 0,
             "powerPlayPoints": 0,
             "shorthandedGoals": 0,
             "gameWinningGoals": 2,
-            "shots": 504,
-            "shootingPctg": 0.0297,
+            "shots": 506,
+            "shootingPctg": 0.0296,
             "avgToi": "15:30"
           },
           "career_stats_available": true,
@@ -166724,12 +166724,12 @@
               "season": 20262027,
               "league": "NHL",
               "team": "Philadelphia Flyers",
-              "games_played": 33,
+              "games_played": 34,
               "goals": 0,
               "assists": 8,
               "points": 8,
               "plus_minus": -1,
-              "pim": 18,
+              "pim": 24,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -166743,10 +166743,10 @@
             "current_season": {
               "assists": 8,
               "gameWinningGoals": 0,
-              "gamesPlayed": 33,
+              "gamesPlayed": 34,
               "goals": 0,
               "otGoals": 0,
-              "pim": 18,
+              "pim": 24,
               "plusMinus": -1,
               "points": 8,
               "powerPlayGoals": 0,
@@ -166754,23 +166754,23 @@
               "shootingPctg": 0,
               "shorthandedGoals": 0,
               "shorthandedPoints": 1,
-              "shots": 23
+              "shots": 25
             },
             "career": {
               "assists": 65,
               "gameWinningGoals": 2,
-              "gamesPlayed": 486,
+              "gamesPlayed": 487,
               "goals": 15,
               "otGoals": 0,
-              "pim": 355,
+              "pim": 361,
               "plusMinus": 15,
               "points": 80,
               "powerPlayGoals": 0,
               "powerPlayPoints": 0,
-              "shootingPctg": 0.0297,
+              "shootingPctg": 0.0296,
               "shorthandedGoals": 0,
               "shorthandedPoints": 6,
-              "shots": 504
+              "shots": 506
             }
           },
           "bio": {
@@ -169919,7 +169919,7 @@
           "nhl_team": "NYR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 638,
+            "gamesPlayed": 639,
             "goals": 22,
             "assists": 165,
             "points": 187,
@@ -169929,9 +169929,9 @@
             "powerPlayPoints": 8,
             "shorthandedGoals": 0,
             "gameWinningGoals": 4,
-            "shots": 669,
+            "shots": 670,
             "shootingPctg": 0.032799999999999996,
-            "avgToi": "19:24"
+            "avgToi": "19:25"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -170780,7 +170780,7 @@
               "season": 20262027,
               "league": "NHL",
               "team": "New York Rangers",
-              "games_played": 34,
+              "games_played": 35,
               "goals": 1,
               "assists": 6,
               "points": 7,
@@ -170799,7 +170799,7 @@
             "current_season": {
               "assists": 6,
               "gameWinningGoals": 1,
-              "gamesPlayed": 34,
+              "gamesPlayed": 35,
               "goals": 1,
               "otGoals": 0,
               "pim": 19,
@@ -170807,15 +170807,15 @@
               "points": 7,
               "powerPlayGoals": 0,
               "powerPlayPoints": 0,
-              "shootingPctg": 0.05,
+              "shootingPctg": 0.047619,
               "shorthandedGoals": 0,
               "shorthandedPoints": 1,
-              "shots": 20
+              "shots": 21
             },
             "career": {
               "assists": 165,
               "gameWinningGoals": 4,
-              "gamesPlayed": 638,
+              "gamesPlayed": 639,
               "goals": 22,
               "otGoals": 1,
               "pim": 393,
@@ -170826,7 +170826,7 @@
               "shootingPctg": 0.032799999999999996,
               "shorthandedGoals": 0,
               "shorthandedPoints": 3,
-              "shots": 669
+              "shots": 670
             }
           },
           "bio": {
@@ -174351,11 +174351,11 @@
               "season": 20262027,
               "league": "AHL",
               "team": "Chicago Wolves",
-              "games_played": 23,
+              "games_played": 24,
               "goals": 3,
-              "assists": 13,
-              "points": 16,
-              "plus_minus": -4,
+              "assists": 14,
+              "points": 17,
+              "plus_minus": -8,
               "pim": 16,
               "wins": null,
               "losses": null,
@@ -176034,7 +176034,7 @@
             },
             "available": true
           },
-          "age": 27,
+          "age": 28,
           "birth_date": "1998-12-18",
           "nhl_player_id": 8479979,
           "nhl_team": "DAL",
@@ -184399,7 +184399,7 @@
             },
             "available": true
           },
-          "age": 35,
+          "age": 36,
           "birth_date": "1990-12-18",
           "nhl_player_id": 8475167,
           "nhl_team": "TBL",
