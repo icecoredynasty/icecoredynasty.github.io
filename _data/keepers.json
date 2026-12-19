@@ -157,9 +157,14 @@
     "cleveland-forge": {
       "keepers": [
         {
+          "player": "Robert Thomas",
+          "pos": "C",
+          "salary": 40
+        },
+        {
           "player": "Trevor Connelly",
           "pos": "LW",
-          "salary": 7
+          "salary": 10
         },
         {
           "player": "Roman Kantserov",
@@ -182,19 +187,14 @@
           "salary": 11
         },
         {
-          "player": "Jackson Blake",
-          "pos": "RW",
-          "salary": 32
-        },
-        {
           "player": "Victor Eklund",
           "pos": "RW",
           "salary": 9
         },
         {
-          "player": "Cole Hutson",
-          "pos": "D",
-          "salary": 54
+          "player": "Nikita Kucherov",
+          "pos": "RW",
+          "salary": 105
         },
         {
           "player": "Alexander Nikishin",
@@ -205,16 +205,6 @@
           "player": "Sam Rinzel",
           "pos": "D",
           "salary": 14
-        },
-        {
-          "player": "Nikita Kucherov",
-          "pos": "RW",
-          "salary": 105
-        },
-        {
-          "player": "Robert Thomas",
-          "pos": "C",
-          "salary": 39
         },
         {
           "player": "Berkly Catton",
@@ -244,7 +234,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-16T18:35:54.911Z"
+      "saved_at": "2026-12-19T08:10:19.792Z"
     },
     "green-bay-alliance": {},
     "halifax-privateers": {},
