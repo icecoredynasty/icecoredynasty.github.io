@@ -182,6 +182,11 @@
           "salary": 11
         },
         {
+          "player": "Jackson Blake",
+          "pos": "RW",
+          "salary": 30
+        },
+        {
           "player": "Victor Eklund",
           "pos": "RW",
           "salary": 9
@@ -190,6 +195,11 @@
           "player": "Nikita Kucherov",
           "pos": "RW",
           "salary": 105
+        },
+        {
+          "player": "Cole Hutson",
+          "pos": "D",
+          "salary": 54
         },
         {
           "player": "Alexander Nikishin",
@@ -219,7 +229,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-19T08:10:43.623Z"
+      "saved_at": "2026-12-19T08:10:52.434Z"
     },
     "green-bay-alliance": {},
     "halifax-privateers": {},
