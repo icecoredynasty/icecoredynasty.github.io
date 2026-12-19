@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-19T20:00:46.809Z",
+  "updated_at": "2026-12-19T20:30:48.103Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -125215,7 +125215,7 @@
           "player_key": "477.p.30832",
           "name": "Logan Cooley",
           "position": "C",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
