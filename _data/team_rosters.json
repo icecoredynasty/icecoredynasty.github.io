@@ -1,7 +1,7 @@
 {
   "version": 1.1,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-20T04:00:46.190Z",
+  "updated_at": "2026-12-20T04:30:48.046Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -296869,7 +296869,7 @@
           "player_key": "477.p.8722",
           "name": "Nico Daws",
           "position": "G",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
