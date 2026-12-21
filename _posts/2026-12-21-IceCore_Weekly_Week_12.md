@@ -3,7 +3,7 @@ categories:
 - league
 date: 2026-12-21
 excerpt: "Week 12 brought a five-point thriller, two dominant statements and a spectacular 107-point performance from Cale Makar. Catch up on all ten IceCore Dynasty matchups."
-featured: false
+featured: true
 image: /assets/images/journal/icecore-weekly.jpg
 label: RECAP
 league: League 1
