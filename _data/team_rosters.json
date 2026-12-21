@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-21T16:30:50.972Z",
+  "updated_at": "2026-12-21T17:00:47.285Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 516,
-    "players_matched_to_database": 516,
+    "yahoo_roster_players": 515,
+    "players_matched_to_database": 515,
     "players_not_in_database": 0,
-    "players_with_age": 515,
-    "players_with_career_stats": 454,
-    "players_with_fantasy_stats": 516,
+    "players_with_age": 514,
+    "players_with_career_stats": 453,
+    "players_with_fantasy_stats": 515,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -4878,7 +4878,7 @@
     "roswell-greys": {
       "team_key": "477.l.4309.t.5",
       "team_name": "Roswell Greys",
-      "player_count": 27,
+      "player_count": 26,
       "players": [
         {
           "player_key": "477.p.6370",
@@ -4929,57 +4929,6 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
-          }
-        },
-        {
-          "player_key": "477.p.7540",
-          "name": "Ryan Poehling",
-          "position": "C",
-          "status": "DTD",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 127,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 5,
-              "2": 3,
-              "8": 0,
-              "11": 1,
-              "14": 22,
-              "31": 6,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-01-03",
-          "nhl_player_id": 8480068,
-          "nhl_team": "ANA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 374,
-            "goals": 59,
-            "assists": 80,
-            "points": 139,
-            "plusMinus": -29,
-            "pim": 56,
-            "powerPlayGoals": 5,
-            "powerPlayPoints": 8,
-            "shorthandedGoals": 8,
-            "gameWinningGoals": 6,
-            "shots": 482,
-            "shootingPctg": 0.12240000000000001,
-            "avgToi": "13:33"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "MTL",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 25,
-            "overall_pick": 25
           }
         },
         {
@@ -22759,7 +22708,7 @@
           "player_key": "477.p.5988",
           "name": "Bo Horvat",
           "position": "C",
-          "status": "O",
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
