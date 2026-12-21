@@ -2,7 +2,7 @@
   "version": 1,
   "worker_version": "1.7",
   "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
-  "updated_at": "2026-12-21T08:30:31.915Z",
+  "updated_at": "2026-12-21T09:00:31.353Z",
   "trigger": "cron",
   "season": "2026-27",
   "season_code": 20262027,
@@ -21,25 +21,25 @@
   },
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 510,
-    "na_players": 81,
-    "unique_na_players": 81,
+    "yahoo_roster_players": 516,
+    "na_players": 82,
+    "unique_na_players": 82,
     "duplicate_na_player_keys": 0,
-    "na_players_matched_to_database": 81,
+    "na_players_matched_to_database": 82,
     "na_players_not_in_database": 0,
-    "na_players_with_age": 81,
+    "na_players_with_age": 80,
     "na_players_with_nhl_career_stats": 21,
     "na_players_with_current_nhl_stats": 15,
     "na_players_with_current_ahl_stats": 31,
-    "na_players_with_current_development_stats": 50,
-    "na_players_with_current_season_stats": 81,
-    "na_players_with_draft_info": 80,
-    "na_players_with_yahoo_percent_owned": 20,
-    "na_players_rated": 80,
-    "na_players_excluded_insufficient_data": 1,
+    "na_players_with_current_development_stats": 49,
+    "na_players_with_current_season_stats": 80,
+    "na_players_with_draft_info": 79,
+    "na_players_with_yahoo_percent_owned": 21,
+    "na_players_rated": 79,
+    "na_players_excluded_insufficient_data": 3,
     "minimum_rating_data_points": 3,
     "yahoo_ownership_diagnostics": {
-      "requested_players": 81,
+      "requested_players": 82,
       "batch_size": 25,
       "batches": [
         {
@@ -64,15 +64,15 @@
           "error": null
         },
         {
-          "requested": 6,
+          "requested": 7,
           "http_status": 200,
-          "returned_player_blocks": 6,
-          "parsed_values": 0,
+          "returned_player_blocks": 7,
+          "parsed_values": 1,
           "error": null
         }
       ],
-      "returned_player_blocks": 81,
-      "parsed_ownership_values": 20,
+      "returned_player_blocks": 82,
+      "parsed_ownership_values": 21,
       "missing_player_keys": [
         "477.p.33834",
         "477.p.33820",
@@ -98,9 +98,9 @@
         "477.p.33449",
         "477.p.32884",
         "477.p.33887",
-        "477.p.32767",
         "477.p.33818",
         "477.p.33422",
+        "477.p.8897",
         "477.p.32780",
         "477.p.33912",
         "477.p.30467",
@@ -320,7 +320,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 8,
             "wins": 3,
@@ -450,7 +450,7 @@
           },
           "yahoo_percent_owned": 2,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -833,7 +833,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 1,
@@ -2259,7 +2259,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 18,
             "goals": 3,
@@ -2688,7 +2688,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3016,7 +3016,7 @@
           },
           "yahoo_percent_owned": 3,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3066,8 +3066,8 @@
       "team_key": "477.l.4309.t.9",
       "team_name": "New Orleans Soul",
       "na_player_count": 5,
-      "farm_rating": 63,
-      "rated_player_count": 5,
+      "farm_rating": 64,
+      "rated_player_count": 4,
       "players": [
         {
           "player_key": "477.p.33433",
@@ -3090,7 +3090,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "goals": 0,
@@ -3210,71 +3210,6 @@
           "rating_status": "rated"
         },
         {
-          "player_key": "477.p.32767",
-          "name": "Cayden Lindstrom",
-          "position": "C",
-          "yahoo_status": "NA",
-          "roster_slot": "NA",
-          "age": 20,
-          "birth_date": "2006-02-03",
-          "nhl_player_id": 8484780,
-          "nhl_team": "CBJ",
-          "match_status": "matched",
-          "draft_info": {
-            "year": 2024,
-            "team": "CBJ",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 4,
-            "overall_pick": 4
-          },
-          "yahoo_percent_owned": 0,
-          "yahoo_percent_owned_source": "default_zero",
-          "yahoo_percent_owned_updated_at": null,
-          "nhl_career": null,
-          "nhl_career_available": false,
-          "current_season_stats": [
-            {
-              "league": "NCAA",
-              "team": "Michigan State Univ.",
-              "games_played": 15,
-              "goals": 4,
-              "assists": 1,
-              "points": 5,
-              "plus_minus": 4,
-              "pim": 24,
-              "wins": null,
-              "losses": null,
-              "ot": null,
-              "shutouts": null,
-              "save_pct": null,
-              "gaa": null
-            }
-          ],
-          "last_season_stats": [
-            {
-              "league": "NCAA",
-              "team": "Michigan State Univ.",
-              "games_played": 31,
-              "goals": 3,
-              "assists": 7,
-              "points": 10,
-              "plus_minus": 1,
-              "save_pct": null,
-              "gaa": null
-            }
-          ],
-          "last_season": "2025-26",
-          "ahl_current_season": {
-            "season": 20262027,
-            "entries": []
-          },
-          "data_updated_at": "2026-12-20T07:00:39.027Z",
-          "farm_rating": 62,
-          "rating_data_points": 4,
-          "rating_status": "rated"
-        },
-        {
           "player_key": "477.p.33814",
           "name": "Chase Reid",
           "position": "D",
@@ -3295,7 +3230,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -3562,6 +3497,35 @@
           "farm_rating": 64,
           "rating_data_points": 4,
           "rating_status": "rated"
+        },
+        {
+          "player_key": "477.p.8897",
+          "name": "Xavier Bourgault",
+          "position": "C",
+          "yahoo_status": "NA",
+          "roster_slot": "NA",
+          "age": null,
+          "birth_date": null,
+          "nhl_player_id": null,
+          "nhl_team": null,
+          "match_status": "not_in_player_database",
+          "draft_info": null,
+          "yahoo_percent_owned": 0,
+          "yahoo_percent_owned_source": "default_zero",
+          "yahoo_percent_owned_updated_at": null,
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "current_season_stats": [],
+          "last_season_stats": [],
+          "last_season": "2025-26",
+          "ahl_current_season": {
+            "season": 20262027,
+            "entries": []
+          },
+          "data_updated_at": null,
+          "farm_rating": null,
+          "rating_data_points": 1,
+          "rating_status": "insufficient_data"
         }
       ]
     },
@@ -3986,7 +3950,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4387,7 +4351,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4483,7 +4447,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -4559,7 +4523,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 75,
             "goals": 7,
@@ -4693,7 +4657,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 16,
@@ -5630,7 +5594,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -6085,7 +6049,7 @@
     "memphis-riffs": {
       "team_key": "477.l.4309.t.16",
       "team_name": "Memphis Riffs",
-      "na_player_count": 4,
+      "na_player_count": 5,
       "farm_rating": 26,
       "rated_player_count": 4,
       "players": [
@@ -6331,6 +6295,35 @@
           "rating_status": "rated"
         },
         {
+          "player_key": "477.p.31876",
+          "name": "Isaac Howard",
+          "position": "LW",
+          "yahoo_status": "NA",
+          "roster_slot": "NA",
+          "age": null,
+          "birth_date": null,
+          "nhl_player_id": null,
+          "nhl_team": null,
+          "match_status": "not_in_player_database",
+          "draft_info": null,
+          "yahoo_percent_owned": 1,
+          "yahoo_percent_owned_source": "yahoo",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
+          "nhl_career": null,
+          "nhl_career_available": false,
+          "current_season_stats": [],
+          "last_season_stats": [],
+          "last_season": "2025-26",
+          "ahl_current_season": {
+            "season": 20262027,
+            "entries": []
+          },
+          "data_updated_at": null,
+          "farm_rating": null,
+          "rating_data_points": 1,
+          "rating_status": "insufficient_data"
+        },
+        {
           "player_key": "477.p.33880",
           "name": "Oleg Kulebiakin",
           "position": "RW",
@@ -6547,7 +6540,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -6656,7 +6649,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 100,
             "goals": 18,
@@ -6790,7 +6783,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
@@ -7187,7 +7180,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 4,
             "goals": 0,
@@ -7314,7 +7307,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": {
             "gamesPlayed": 23,
             "goals": 3,
@@ -7636,7 +7629,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-21T08:30:31.915Z",
+          "yahoo_percent_owned_updated_at": "2026-12-21T09:00:31.353Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "current_season_stats": [
