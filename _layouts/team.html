@@ -154,7 +154,7 @@ layout: default
   <style>
     .team-meta {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-columns: .72fr .82fr .86fr 1.12fr .82fr 1.66fr;
       gap: 0;
       margin: 16px 0 22px;
       border: 1px solid rgba(148, 163, 184, .24);
@@ -323,7 +323,8 @@ layout: default
       .team-header__eyebrow { margin-bottom: .22rem !important; }
       .team-header__motto { margin-top: .38rem !important; }
       .team-meta {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        /* Three compact rows: a narrower label/value cell beside a wider one. */
+        grid-template-columns: .78fr 1.22fr;
         margin: 14px 0 18px;
         border-radius: 12px;
       }
@@ -839,24 +840,24 @@ layout: default
       .current-roster__table--skaters th:nth-child(2), .current-roster__table--skaters td:nth-child(2) { width: 5%; }
       .current-roster__table--skaters th:nth-child(3), .current-roster__table--skaters td:nth-child(3) { width: 5%; }
       .current-roster__table--skaters th:nth-child(4), .current-roster__table--skaters td:nth-child(4) { width: 6%; }
-      .current-roster__table--skaters th:nth-child(5), .current-roster__table--skaters td:nth-child(5) { width: 7%; }
+      .current-roster__table--skaters th:nth-child(5), .current-roster__table--skaters td:nth-child(5) { width: 8%; }
       .current-roster__table--skaters th:nth-child(6), .current-roster__table--skaters td:nth-child(6),
       .current-roster__table--skaters th:nth-child(7), .current-roster__table--skaters td:nth-child(7),
       .current-roster__table--skaters th:nth-child(8), .current-roster__table--skaters td:nth-child(8),
-      .current-roster__table--skaters th:nth-child(9), .current-roster__table--skaters td:nth-child(9) { width: 6%; }
-      .current-roster__table--skaters th:nth-child(10), .current-roster__table--skaters td:nth-child(10) { width: 20%; }
-      .current-roster__table--skaters th:nth-child(11), .current-roster__table--skaters td:nth-child(11) { width: 8%; }
+      .current-roster__table--skaters th:nth-child(9), .current-roster__table--skaters td:nth-child(9) { width: 7%; }
+      .current-roster__table--skaters th:nth-child(10), .current-roster__table--skaters td:nth-child(10) { width: 17%; }
+      .current-roster__table--skaters th:nth-child(11), .current-roster__table--skaters td:nth-child(11) { width: 7%; }
       .current-roster__table--goalies th:nth-child(1), .current-roster__table--goalies td:nth-child(1) { width: 25%; }
       .current-roster__table--goalies th:nth-child(2), .current-roster__table--goalies td:nth-child(2) { width: 5%; }
       .current-roster__table--goalies th:nth-child(3), .current-roster__table--goalies td:nth-child(3) { width: 7%; }
       .current-roster__table--goalies th:nth-child(4), .current-roster__table--goalies td:nth-child(4),
       .current-roster__table--goalies th:nth-child(5), .current-roster__table--goalies td:nth-child(5),
-      .current-roster__table--goalies th:nth-child(6), .current-roster__table--goalies td:nth-child(6) { width: 6%; }
+      .current-roster__table--goalies th:nth-child(6), .current-roster__table--goalies td:nth-child(6) { width: 7%; }
       .current-roster__table--goalies th:nth-child(7), .current-roster__table--goalies td:nth-child(7),
       .current-roster__table--goalies th:nth-child(8), .current-roster__table--goalies td:nth-child(8) { width: 8%; }
-      .current-roster__table--goalies th:nth-child(9), .current-roster__table--goalies td:nth-child(9) { width: 5%; }
-      .current-roster__table--goalies th:nth-child(10), .current-roster__table--goalies td:nth-child(10) { width: 15%; }
-      .current-roster__table--goalies th:nth-child(11), .current-roster__table--goalies td:nth-child(11) { width: 8%; }
+      .current-roster__table--goalies th:nth-child(9), .current-roster__table--goalies td:nth-child(9) { width: 6%; }
+      .current-roster__table--goalies th:nth-child(10), .current-roster__table--goalies td:nth-child(10) { width: 13%; }
+      .current-roster__table--goalies th:nth-child(11), .current-roster__table--goalies td:nth-child(11) { width: 7%; }
       .current-roster__table .current-roster__draft {
         padding-left: 7px !important;
         font-size: .68rem;
