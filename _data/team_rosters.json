@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-21T19:30:47.611Z",
+  "updated_at": "2026-12-21T19:49:15.842Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -68,6 +68,11 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 33
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -119,6 +124,11 @@
             "round": 4,
             "pick_in_round": 13,
             "overall_pick": 104
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -170,6 +180,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -221,6 +236,11 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -272,6 +292,11 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 44
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -323,6 +348,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -374,6 +404,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
+            }
           }
         },
         {
@@ -425,6 +460,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -476,6 +516,11 @@
             "round": 4,
             "pick_in_round": 13,
             "overall_pick": 109
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -527,6 +572,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -578,6 +628,11 @@
             "round": 2,
             "pick_in_round": 28,
             "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -629,6 +684,11 @@
             "round": 2,
             "pick_in_round": 11,
             "overall_pick": 43
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -680,6 +740,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -731,6 +796,11 @@
             "round": 3,
             "pick_in_round": 7,
             "overall_pick": 69
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
+            }
           }
         },
         {
@@ -782,6 +852,11 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -833,6 +908,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
+            }
           }
         },
         {
@@ -884,6 +964,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
           }
         },
         {
@@ -913,7 +998,8 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33834",
@@ -942,7 +1028,8 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33820",
@@ -971,7 +1058,8 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33458",
@@ -1000,7 +1088,8 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.7569",
@@ -1044,6 +1133,11 @@
             "round": 2,
             "pick_in_round": 23,
             "overall_pick": 54
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         },
         {
@@ -1088,6 +1182,11 @@
             "round": 3,
             "pick_in_round": 27,
             "overall_pick": 88
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 11
+            }
           }
         },
         {
@@ -1132,6 +1231,11 @@
             "round": 2,
             "pick_in_round": 4,
             "overall_pick": 34
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -1176,6 +1280,11 @@
             "round": 4,
             "pick_in_round": 21,
             "overall_pick": 118
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         },
         {
@@ -1220,6 +1329,11 @@
             "round": 6,
             "pick_in_round": 11,
             "overall_pick": 161
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -1264,6 +1378,11 @@
             "round": 2,
             "pick_in_round": 26,
             "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
           }
         }
       ]
@@ -1322,6 +1441,11 @@
             "round": 2,
             "pick_in_round": 15,
             "overall_pick": 47
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -1373,6 +1497,11 @@
             "round": 4,
             "pick_in_round": 27,
             "overall_pick": 118
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -1424,6 +1553,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -1475,6 +1609,11 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -1519,7 +1658,12 @@
             "avgToi": "13:50"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
+          }
         },
         {
           "player_key": "477.p.5999",
@@ -1570,6 +1714,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -1614,7 +1763,12 @@
             "avgToi": "15:26"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
         },
         {
           "player_key": "477.p.4002",
@@ -1665,6 +1819,11 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -1716,6 +1875,11 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -1767,6 +1931,11 @@
             "round": 1,
             "pick_in_round": 29,
             "overall_pick": 29
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -1818,6 +1987,11 @@
             "round": 3,
             "pick_in_round": 5,
             "overall_pick": 66
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -1869,6 +2043,11 @@
             "round": 7,
             "pick_in_round": 25,
             "overall_pick": 206
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -1920,6 +2099,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
+            }
           }
         },
         {
@@ -1971,6 +2155,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -2022,6 +2211,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
+            }
           }
         },
         {
@@ -2073,6 +2267,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -2124,6 +2323,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -2175,6 +2379,11 @@
             "round": 2,
             "pick_in_round": 14,
             "overall_pick": 45
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
+            }
           }
         },
         {
@@ -2226,6 +2435,11 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 55
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
           }
         },
         {
@@ -2277,6 +2491,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         },
         {
@@ -2328,6 +2547,11 @@
             "round": 6,
             "pick_in_round": 9,
             "overall_pick": 160
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 13
+            }
           }
         },
         {
@@ -2357,7 +2581,8 @@
             "round": 1,
             "pick_in_round": 32,
             "overall_pick": 32
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33833",
@@ -2386,7 +2611,8 @@
             "round": 2,
             "pick_in_round": 2,
             "overall_pick": 34
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.5853",
@@ -2430,6 +2656,11 @@
             "round": 6,
             "pick_in_round": 12,
             "overall_pick": 163
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         }
       ]
@@ -2488,6 +2719,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -2539,6 +2775,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -2590,6 +2831,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -2634,7 +2880,12 @@
             "avgToi": "15:52"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
         },
         {
           "player_key": "477.p.8654",
@@ -2685,6 +2936,11 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -2736,6 +2992,11 @@
             "round": 6,
             "pick_in_round": 2,
             "overall_pick": 152
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -2787,6 +3048,11 @@
             "round": 3,
             "pick_in_round": 14,
             "overall_pick": 75
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -2838,6 +3104,11 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -2889,6 +3160,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -2940,6 +3216,11 @@
             "round": 1,
             "pick_in_round": 26,
             "overall_pick": 26
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -2991,6 +3272,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -3042,6 +3328,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -3093,6 +3384,11 @@
             "round": 1,
             "pick_in_round": 27,
             "overall_pick": 27
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -3144,6 +3440,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -3195,6 +3496,11 @@
             "round": 1,
             "pick_in_round": 26,
             "overall_pick": 26
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -3246,6 +3552,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -3297,6 +3608,11 @@
             "round": 1,
             "pick_in_round": 31,
             "overall_pick": 31
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
           }
         },
         {
@@ -3348,6 +3664,11 @@
             "round": 5,
             "pick_in_round": 12,
             "overall_pick": 133
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -3399,6 +3720,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -3450,6 +3776,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         },
         {
@@ -3501,6 +3832,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
           }
         },
         {
@@ -3552,6 +3888,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         },
         {
@@ -3581,7 +3922,8 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.5820",
@@ -3625,6 +3967,11 @@
             "round": 5,
             "pick_in_round": 9,
             "overall_pick": 130
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
           }
         },
         {
@@ -3662,7 +4009,12 @@
             "timeOnIce": "47612:26"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 18
+            }
+          }
         }
       ]
     },
@@ -3720,6 +4072,11 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -3771,6 +4128,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
           }
         },
         {
@@ -3822,6 +4184,11 @@
             "round": 1,
             "pick_in_round": 28,
             "overall_pick": 28
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -3873,6 +4240,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -3924,6 +4296,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -3975,6 +4352,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -4026,6 +4408,11 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 55
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -4077,6 +4464,11 @@
             "round": 1,
             "pick_in_round": 24,
             "overall_pick": 24
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -4128,6 +4520,11 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 57
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -4179,6 +4576,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -4230,6 +4632,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -4281,6 +4688,11 @@
             "round": 3,
             "pick_in_round": 20,
             "overall_pick": 80
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
           }
         },
         {
@@ -4332,6 +4744,11 @@
             "round": 2,
             "pick_in_round": 15,
             "overall_pick": 46
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -4383,6 +4800,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         },
         {
@@ -4434,6 +4856,11 @@
             "round": 1,
             "pick_in_round": 29,
             "overall_pick": 29
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         },
         {
@@ -4485,6 +4912,11 @@
             "round": 2,
             "pick_in_round": 13,
             "overall_pick": 43
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -4536,6 +4968,11 @@
             "round": 7,
             "pick_in_round": 13,
             "overall_pick": 194
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         },
         {
@@ -4587,6 +5024,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -4638,6 +5080,11 @@
             "round": 1,
             "pick_in_round": 28,
             "overall_pick": 28
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
           }
         },
         {
@@ -4667,7 +5114,8 @@
             "round": 2,
             "pick_in_round": 15,
             "overall_pick": 47
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32888",
@@ -4696,7 +5144,8 @@
             "round": 3,
             "pick_in_round": 11,
             "overall_pick": 76
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33821",
@@ -4725,7 +5174,8 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32890",
@@ -4754,7 +5204,8 @@
             "round": 2,
             "pick_in_round": 8,
             "overall_pick": 40
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32803",
@@ -4783,7 +5234,8 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.6078",
@@ -4827,6 +5279,11 @@
             "round": 4,
             "pick_in_round": 8,
             "overall_pick": 99
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -4871,6 +5328,11 @@
             "round": 3,
             "pick_in_round": 14,
             "overall_pick": 75
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         }
       ]
@@ -4929,6 +5391,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -4980,6 +5447,11 @@
             "round": 1,
             "pick_in_round": 30,
             "overall_pick": 30
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -5031,6 +5503,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -5082,6 +5559,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -5133,6 +5615,11 @@
             "round": 5,
             "pick_in_round": 5,
             "overall_pick": 129
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -5184,6 +5671,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -5235,6 +5727,11 @@
             "round": 3,
             "pick_in_round": 17,
             "overall_pick": 79
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -5286,6 +5783,11 @@
             "round": 5,
             "pick_in_round": 3,
             "overall_pick": 131
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
           }
         },
         {
@@ -5330,7 +5832,12 @@
             "avgToi": "11:57"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 12
+            }
+          }
         },
         {
           "player_key": "477.p.7114",
@@ -5381,6 +5888,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -5432,6 +5944,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -5483,6 +6000,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -5534,6 +6056,11 @@
             "round": 4,
             "pick_in_round": 18,
             "overall_pick": 108
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -5585,6 +6112,11 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 35
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -5636,6 +6168,11 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -5687,6 +6224,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -5738,6 +6280,11 @@
             "round": 1,
             "pick_in_round": 24,
             "overall_pick": 24
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
           }
         },
         {
@@ -5789,6 +6336,11 @@
             "round": 1,
             "pick_in_round": 27,
             "overall_pick": 27
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -5832,6 +6384,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 57
+            }
           }
         },
         {
@@ -5861,7 +6418,8 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33842",
@@ -5890,7 +6448,8 @@
             "round": 2,
             "pick_in_round": 7,
             "overall_pick": 39
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32940",
@@ -5919,7 +6478,8 @@
             "round": 3,
             "pick_in_round": 27,
             "overall_pick": 92
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.30599",
@@ -5962,6 +6522,11 @@
             "round": 3,
             "pick_in_round": 11,
             "overall_pick": 75
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -6006,6 +6571,11 @@
             "round": 3,
             "pick_in_round": 15,
             "overall_pick": 76
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 18
+            }
           }
         },
         {
@@ -6050,6 +6620,11 @@
             "round": 3,
             "pick_in_round": 9,
             "overall_pick": 71
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -6094,6 +6669,11 @@
             "round": 4,
             "pick_in_round": 28,
             "overall_pick": 118
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         }
       ]
@@ -6152,6 +6732,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -6203,6 +6788,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -6254,6 +6844,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -6305,6 +6900,11 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -6356,6 +6956,11 @@
             "round": 3,
             "pick_in_round": 10,
             "overall_pick": 75
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -6407,6 +7012,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -6458,6 +7068,11 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -6509,6 +7124,11 @@
             "round": 2,
             "pick_in_round": 18,
             "overall_pick": 49
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
           }
         },
         {
@@ -6560,6 +7180,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -6611,6 +7236,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -6662,6 +7292,11 @@
             "round": 3,
             "pick_in_round": 5,
             "overall_pick": 67
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -6713,6 +7348,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 3
+            }
           }
         },
         {
@@ -6764,6 +7404,11 @@
             "round": 2,
             "pick_in_round": 30,
             "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -6815,6 +7460,11 @@
             "round": 2,
             "pick_in_round": 7,
             "overall_pick": 37
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -6866,6 +7516,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -6917,6 +7572,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -6968,6 +7628,11 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 43
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -6997,7 +7662,8 @@
             "round": 1,
             "pick_in_round": 21,
             "overall_pick": 21
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33846",
@@ -7026,7 +7692,8 @@
             "round": 1,
             "pick_in_round": 31,
             "overall_pick": 31
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33417",
@@ -7055,7 +7722,8 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33419",
@@ -7084,7 +7752,8 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.7156",
@@ -7128,6 +7797,11 @@
             "round": 2,
             "pick_in_round": 18,
             "overall_pick": 48
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
           }
         },
         {
@@ -7172,6 +7846,11 @@
             "round": 3,
             "pick_in_round": 1,
             "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -7216,6 +7895,11 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 42
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         }
       ]
@@ -7274,6 +7958,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -7325,6 +8014,11 @@
             "round": 3,
             "pick_in_round": 19,
             "overall_pick": 79
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -7376,6 +8070,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
+            }
           }
         },
         {
@@ -7427,6 +8126,11 @@
             "round": 1,
             "pick_in_round": 30,
             "overall_pick": 30
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
           }
         },
         {
@@ -7478,6 +8182,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -7529,6 +8238,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -7580,6 +8294,11 @@
             "round": 1,
             "pick_in_round": 24,
             "overall_pick": 24
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 12
+            }
           }
         },
         {
@@ -7631,6 +8350,11 @@
             "round": 2,
             "pick_in_round": 28,
             "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -7682,6 +8406,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -7733,6 +8462,11 @@
             "round": 3,
             "pick_in_round": 3,
             "overall_pick": 64
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -7784,6 +8518,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -7835,6 +8574,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 2
+            }
           }
         },
         {
@@ -7886,6 +8630,11 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -7937,6 +8686,11 @@
             "round": 6,
             "pick_in_round": 8,
             "overall_pick": 159
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -7988,6 +8742,11 @@
             "round": 3,
             "pick_in_round": 17,
             "overall_pick": 78
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -8032,7 +8791,12 @@
             "avgToi": "18:31"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
+          }
         },
         {
           "player_key": "477.p.30551",
@@ -8083,6 +8847,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -8134,6 +8903,11 @@
             "round": 2,
             "pick_in_round": 13,
             "overall_pick": 44
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -8185,6 +8959,11 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -8236,6 +9015,11 @@
             "round": 1,
             "pick_in_round": 30,
             "overall_pick": 30
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 3
+            }
           }
         },
         {
@@ -8287,6 +9071,11 @@
             "round": 4,
             "pick_in_round": 19,
             "overall_pick": 115
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 1
+            }
           }
         },
         {
@@ -8331,6 +9120,11 @@
             "round": 4,
             "pick_in_round": 10,
             "overall_pick": 103
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -8368,7 +9162,12 @@
             "timeOnIce": "3207:39"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
+          }
         },
         {
           "player_key": "477.p.33994",
@@ -8397,7 +9196,8 @@
             "round": 3,
             "pick_in_round": 25,
             "overall_pick": 89
-          }
+          },
+          "featured_stats": null
         }
       ]
     },
@@ -8455,6 +9255,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -8506,6 +9311,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -8557,6 +9367,11 @@
             "round": 3,
             "pick_in_round": 11,
             "overall_pick": 72
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -8608,6 +9423,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
           }
         },
         {
@@ -8659,6 +9479,11 @@
             "round": 7,
             "pick_in_round": 9,
             "overall_pick": 201
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -8710,6 +9535,11 @@
             "round": 3,
             "pick_in_round": 8,
             "overall_pick": 71
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -8761,6 +9591,11 @@
             "round": 3,
             "pick_in_round": 29,
             "overall_pick": 91
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -8812,6 +9647,11 @@
             "round": 3,
             "pick_in_round": 31,
             "overall_pick": 95
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -8863,6 +9703,11 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -8914,6 +9759,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -8965,6 +9815,11 @@
             "round": 4,
             "pick_in_round": 12,
             "overall_pick": 105
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -9016,6 +9871,11 @@
             "round": 2,
             "pick_in_round": 8,
             "overall_pick": 39
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -9067,6 +9927,11 @@
             "round": 2,
             "pick_in_round": 21,
             "overall_pick": 52
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
           }
         },
         {
@@ -9118,6 +9983,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 12
+            }
           }
         },
         {
@@ -9169,6 +10039,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -9220,6 +10095,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -9271,6 +10151,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -9322,6 +10207,11 @@
             "round": 2,
             "pick_in_round": 1,
             "overall_pick": 33
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 11
+            }
           }
         },
         {
@@ -9373,6 +10263,11 @@
             "round": 4,
             "pick_in_round": 1,
             "overall_pick": 92
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -9402,7 +10297,8 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32884",
@@ -9431,7 +10327,8 @@
             "round": 2,
             "pick_in_round": 19,
             "overall_pick": 51
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33887",
@@ -9460,7 +10357,8 @@
             "round": 3,
             "pick_in_round": 10,
             "overall_pick": 74
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32769",
@@ -9489,7 +10387,8 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32777",
@@ -9518,7 +10417,8 @@
             "round": 1,
             "pick_in_round": 21,
             "overall_pick": 21
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.30201",
@@ -9562,6 +10462,11 @@
             "round": 3,
             "pick_in_round": 5,
             "overall_pick": 69
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -9599,7 +10504,12 @@
             "timeOnIce": "2909:56"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
+          }
         },
         {
           "player_key": "477.p.7163",
@@ -9643,6 +10553,11 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 55
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         }
       ]
@@ -9701,6 +10616,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -9752,6 +10672,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -9803,6 +10728,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -9854,6 +10784,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -9905,6 +10840,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
           }
         },
         {
@@ -9956,6 +10896,11 @@
             "round": 2,
             "pick_in_round": 9,
             "overall_pick": 39
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -10007,6 +10952,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
           }
         },
         {
@@ -10058,6 +11008,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -10109,6 +11064,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -10160,6 +11120,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -10211,6 +11176,11 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 35
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 10
+            }
           }
         },
         {
@@ -10262,6 +11232,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -10313,6 +11288,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -10364,6 +11344,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -10415,6 +11400,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         },
         {
@@ -10466,6 +11456,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -10495,7 +11490,8 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.6549",
@@ -10546,6 +11542,11 @@
             "round": 7,
             "pick_in_round": 1,
             "overall_pick": 181
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -10597,6 +11598,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -10648,6 +11654,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -10691,6 +11702,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 3
+            }
           }
         },
         {
@@ -10720,7 +11736,8 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33818",
@@ -10749,7 +11766,8 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33422",
@@ -10778,7 +11796,8 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.8897",
@@ -10829,6 +11848,11 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 2
+            }
           }
         },
         {
@@ -10873,6 +11897,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -10917,6 +11946,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -10961,6 +11995,11 @@
             "round": 2,
             "pick_in_round": 7,
             "overall_pick": 37
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         }
       ]
@@ -11019,6 +12058,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
           }
         },
         {
@@ -11070,6 +12114,11 @@
             "round": 2,
             "pick_in_round": 1,
             "overall_pick": 32
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -11121,6 +12170,11 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -11172,6 +12226,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -11223,6 +12282,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -11274,6 +12338,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -11318,7 +12387,12 @@
             "avgToi": "12:08"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
         },
         {
           "player_key": "477.p.8293",
@@ -11369,6 +12443,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -11420,6 +12499,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -11464,7 +12548,12 @@
             "avgToi": "13:16"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
+          }
         },
         {
           "player_key": "477.p.30742",
@@ -11515,6 +12604,11 @@
             "round": 1,
             "pick_in_round": 24,
             "overall_pick": 24
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -11566,6 +12660,11 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 55
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -11617,6 +12716,11 @@
             "round": 3,
             "pick_in_round": 13,
             "overall_pick": 74
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -11661,7 +12765,12 @@
             "avgToi": "14:04"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
         },
         {
           "player_key": "477.p.6749",
@@ -11712,6 +12821,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
+            }
           }
         },
         {
@@ -11763,6 +12877,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -11814,6 +12933,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
           }
         },
         {
@@ -11865,6 +12989,11 @@
             "round": 6,
             "pick_in_round": 8,
             "overall_pick": 159
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -11916,6 +13045,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
           }
         },
         {
@@ -11945,7 +13079,8 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33912",
@@ -11974,7 +13109,8 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.30467",
@@ -12003,7 +13139,8 @@
             "round": 4,
             "pick_in_round": 12,
             "overall_pick": 108
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.30348",
@@ -12054,6 +13191,11 @@
             "round": 3,
             "pick_in_round": 3,
             "overall_pick": 67
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 6
+            }
           }
         },
         {
@@ -12098,6 +13240,11 @@
             "round": 2,
             "pick_in_round": 1,
             "overall_pick": 31
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -12142,6 +13289,11 @@
             "round": 5,
             "pick_in_round": 12,
             "overall_pick": 136
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         },
         {
@@ -12186,6 +13338,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         }
       ]
@@ -12244,6 +13401,11 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         },
         {
@@ -12295,6 +13457,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -12346,6 +13513,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         },
         {
@@ -12397,6 +13569,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -12448,6 +13625,11 @@
             "round": 3,
             "pick_in_round": 21,
             "overall_pick": 82
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -12499,6 +13681,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -12550,6 +13737,11 @@
             "round": 5,
             "pick_in_round": 14,
             "overall_pick": 135
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -12601,6 +13793,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -12652,6 +13849,11 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 34
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -12703,6 +13905,11 @@
             "round": 2,
             "pick_in_round": 5,
             "overall_pick": 35
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
+            }
           }
         },
         {
@@ -12754,6 +13961,11 @@
             "round": 6,
             "pick_in_round": 28,
             "overall_pick": 178
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -12805,6 +14017,11 @@
             "round": 5,
             "pick_in_round": 8,
             "overall_pick": 129
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -12856,6 +14073,11 @@
             "round": 5,
             "pick_in_round": 10,
             "overall_pick": 131
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -12907,6 +14129,11 @@
             "round": 2,
             "pick_in_round": 30,
             "overall_pick": 60
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -12958,6 +14185,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -13009,6 +14241,11 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -13060,6 +14297,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -13111,6 +14353,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -13162,6 +14409,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 6
+            }
           }
         },
         {
@@ -13213,6 +14465,11 @@
             "round": 5,
             "pick_in_round": 27,
             "overall_pick": 148
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -13242,7 +14499,8 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33816",
@@ -13271,7 +14529,8 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.30406",
@@ -13322,6 +14581,11 @@
             "round": 2,
             "pick_in_round": 30,
             "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 3
+            }
           }
         },
         {
@@ -13351,7 +14615,8 @@
             "round": 1,
             "pick_in_round": 21,
             "overall_pick": 21
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33431",
@@ -13380,7 +14645,8 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 44
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.8155",
@@ -13417,7 +14683,12 @@
             "timeOnIce": "13365:26"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
+          }
         },
         {
           "player_key": "477.p.7541",
@@ -13461,6 +14732,11 @@
             "round": 1,
             "pick_in_round": 26,
             "overall_pick": 26
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         }
       ]
@@ -13519,6 +14795,11 @@
             "round": 3,
             "pick_in_round": 24,
             "overall_pick": 85
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -13570,6 +14851,11 @@
             "round": 1,
             "pick_in_round": 26,
             "overall_pick": 26
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -13621,6 +14907,11 @@
             "round": 1,
             "pick_in_round": 27,
             "overall_pick": 27
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -13672,6 +14963,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -13723,6 +15019,11 @@
             "round": 3,
             "pick_in_round": 16,
             "overall_pick": 77
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -13774,6 +15075,11 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -13825,6 +15131,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
+            }
           }
         },
         {
@@ -13876,6 +15187,11 @@
             "round": 2,
             "pick_in_round": 28,
             "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -13920,7 +15236,12 @@
             "avgToi": "16:12"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
         },
         {
           "player_key": "477.p.4921",
@@ -13964,7 +15285,12 @@
             "avgToi": "18:04"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
+            }
+          }
         },
         {
           "player_key": "477.p.33674",
@@ -14008,7 +15334,12 @@
             "avgToi": "14:20"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
         },
         {
           "player_key": "477.p.7527",
@@ -14059,6 +15390,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -14103,7 +15439,12 @@
             "avgToi": "16:52"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
+          }
         },
         {
           "player_key": "477.p.5777",
@@ -14154,6 +15495,11 @@
             "round": 3,
             "pick_in_round": 25,
             "overall_pick": 86
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -14205,6 +15551,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
           }
         },
         {
@@ -14256,6 +15607,11 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 55
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
+            }
           }
         },
         {
@@ -14307,6 +15663,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 10
+            }
           }
         },
         {
@@ -14358,6 +15719,11 @@
             "round": 3,
             "pick_in_round": 15,
             "overall_pick": 80
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -14409,6 +15775,11 @@
             "round": 2,
             "pick_in_round": 7,
             "overall_pick": 37
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -14460,6 +15831,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         },
         {
@@ -14489,7 +15865,8 @@
             "round": 1,
             "pick_in_round": 26,
             "overall_pick": 26
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33426",
@@ -14518,7 +15895,8 @@
             "round": 2,
             "pick_in_round": 2,
             "overall_pick": 34
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.30561",
@@ -14569,6 +15947,11 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 7
+            }
           }
         },
         {
@@ -14620,6 +16003,11 @@
             "round": 1,
             "pick_in_round": 27,
             "overall_pick": 27
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 15
+            }
           }
         },
         {
@@ -14664,6 +16052,11 @@
             "round": 4,
             "pick_in_round": 18,
             "overall_pick": 111
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -14701,7 +16094,12 @@
             "timeOnIce": "5475:19"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 18
+            }
+          }
         }
       ]
     },
@@ -14759,6 +16157,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -14810,6 +16213,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -14861,6 +16269,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -14912,6 +16325,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -14963,6 +16381,11 @@
             "round": 1,
             "pick_in_round": 28,
             "overall_pick": 28
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -15014,6 +16437,11 @@
             "round": 2,
             "pick_in_round": 29,
             "overall_pick": 60
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -15065,6 +16493,11 @@
             "round": 4,
             "pick_in_round": 28,
             "overall_pick": 121
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -15109,7 +16542,12 @@
             "avgToi": "17:06"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
+          }
         },
         {
           "player_key": "477.p.30139",
@@ -15160,6 +16598,11 @@
             "round": 3,
             "pick_in_round": 21,
             "overall_pick": 83
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -15211,6 +16654,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -15262,6 +16710,11 @@
             "round": 2,
             "pick_in_round": 11,
             "overall_pick": 42
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -15313,6 +16766,11 @@
             "round": 3,
             "pick_in_round": 3,
             "overall_pick": 67
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -15364,6 +16822,11 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -15415,6 +16878,11 @@
             "round": 3,
             "pick_in_round": 5,
             "overall_pick": 67
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
           }
         },
         {
@@ -15466,6 +16934,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -15517,6 +16990,11 @@
             "round": 2,
             "pick_in_round": 26,
             "overall_pick": 56
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -15568,6 +17046,11 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -15619,6 +17102,11 @@
             "round": 3,
             "pick_in_round": 1,
             "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -15670,6 +17158,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -15721,6 +17214,11 @@
             "round": 1,
             "pick_in_round": 21,
             "overall_pick": 21
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
           }
         },
         {
@@ -15772,6 +17270,11 @@
             "round": 2,
             "pick_in_round": 1,
             "overall_pick": 32
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
           }
         },
         {
@@ -15801,7 +17304,8 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33434",
@@ -15830,7 +17334,8 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33921",
@@ -15859,7 +17364,8 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32830",
@@ -15902,6 +17408,11 @@
             "round": 1,
             "pick_in_round": 13,
             "overall_pick": 13
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
           }
         },
         {
@@ -15946,6 +17457,11 @@
             "round": 4,
             "pick_in_round": 14,
             "overall_pick": 107
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -15990,6 +17506,11 @@
             "round": 4,
             "pick_in_round": 22,
             "overall_pick": 112
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
           }
         },
         {
@@ -16019,7 +17540,8 @@
             "round": 3,
             "pick_in_round": 23,
             "overall_pick": 88
-          }
+          },
+          "featured_stats": null
         }
       ]
     },
@@ -16077,6 +17599,11 @@
             "round": 2,
             "pick_in_round": 5,
             "overall_pick": 35
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -16128,6 +17655,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -16179,6 +17711,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -16230,6 +17767,11 @@
             "round": 2,
             "pick_in_round": 28,
             "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -16274,7 +17816,12 @@
             "avgToi": "19:49"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
+          }
         },
         {
           "player_key": "477.p.5362",
@@ -16325,6 +17872,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -16376,6 +17928,11 @@
             "round": 3,
             "pick_in_round": 14,
             "overall_pick": 75
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -16427,6 +17984,11 @@
             "round": 3,
             "pick_in_round": 13,
             "overall_pick": 78
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         },
         {
@@ -16471,7 +18033,12 @@
             "avgToi": "14:22"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
+          }
         },
         {
           "player_key": "477.p.5367",
@@ -16522,6 +18089,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -16573,6 +18145,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -16624,6 +18201,11 @@
             "round": 4,
             "pick_in_round": 22,
             "overall_pick": 112
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -16675,6 +18257,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -16726,6 +18313,11 @@
             "round": 2,
             "pick_in_round": 23,
             "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -16777,6 +18369,11 @@
             "round": 2,
             "pick_in_round": 27,
             "overall_pick": 57
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -16821,7 +18418,12 @@
             "avgToi": "19:54"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
         },
         {
           "player_key": "477.p.9278",
@@ -16872,6 +18474,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -16901,7 +18508,8 @@
             "round": 1,
             "pick_in_round": 24,
             "overall_pick": 24
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33827",
@@ -16930,7 +18538,8 @@
             "round": 2,
             "pick_in_round": 11,
             "overall_pick": 43
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.5753",
@@ -16974,6 +18583,11 @@
             "round": 3,
             "pick_in_round": 1,
             "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 11
+            }
           }
         },
         {
@@ -17018,6 +18632,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 12
+            }
           }
         },
         {
@@ -17062,6 +18681,11 @@
             "round": 7,
             "pick_in_round": 7,
             "overall_pick": 188
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         }
       ]
@@ -17120,6 +18744,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -17171,6 +18800,11 @@
             "round": 2,
             "pick_in_round": 6,
             "overall_pick": 38
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -17222,6 +18856,11 @@
             "round": 2,
             "pick_in_round": 23,
             "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -17273,6 +18912,11 @@
             "round": 1,
             "pick_in_round": 28,
             "overall_pick": 28
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -17324,6 +18968,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -17375,6 +19024,11 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -17426,6 +19080,11 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 33
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -17477,6 +19136,11 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -17528,6 +19192,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -17579,6 +19248,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -17630,6 +19304,11 @@
             "round": 3,
             "pick_in_round": 5,
             "overall_pick": 66
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -17681,6 +19360,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -17732,6 +19416,11 @@
             "round": 1,
             "pick_in_round": 31,
             "overall_pick": 31
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
           }
         },
         {
@@ -17783,6 +19472,11 @@
             "round": 2,
             "pick_in_round": 27,
             "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -17827,7 +19521,12 @@
             "avgToi": "16:51"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 13
+            }
+          }
         },
         {
           "player_key": "477.p.5708",
@@ -17878,6 +19577,11 @@
             "round": 1,
             "pick_in_round": 28,
             "overall_pick": 28
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -17929,6 +19633,11 @@
             "round": 6,
             "pick_in_round": 5,
             "overall_pick": 156
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -17958,7 +19667,8 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.9022",
@@ -18001,6 +19711,11 @@
             "round": 5,
             "pick_in_round": 19,
             "overall_pick": 147
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 2
+            }
           }
         },
         {
@@ -18052,6 +19767,11 @@
             "round": 3,
             "pick_in_round": 12,
             "overall_pick": 77
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
           }
         },
         {
@@ -18096,6 +19816,11 @@
             "round": 2,
             "pick_in_round": 15,
             "overall_pick": 45
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
           }
         },
         {
@@ -18140,6 +19865,11 @@
             "round": 2,
             "pick_in_round": 5,
             "overall_pick": 36
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -18177,7 +19907,12 @@
             "timeOnIce": "223:00"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
+          }
         },
         {
           "player_key": "477.p.30595",
@@ -18206,7 +19941,8 @@
             "round": 2,
             "pick_in_round": 28,
             "overall_pick": 60
-          }
+          },
+          "featured_stats": null
         }
       ]
     },
@@ -18264,6 +20000,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -18315,6 +20056,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -18366,6 +20112,11 @@
             "round": 2,
             "pick_in_round": 19,
             "overall_pick": 49
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -18417,6 +20168,11 @@
             "round": 1,
             "pick_in_round": 32,
             "overall_pick": 32
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 13
+            }
           }
         },
         {
@@ -18468,6 +20224,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 18
+            }
           }
         },
         {
@@ -18519,6 +20280,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -18570,6 +20336,11 @@
             "round": 1,
             "pick_in_round": 28,
             "overall_pick": 28
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -18621,6 +20392,11 @@
             "round": 6,
             "pick_in_round": 6,
             "overall_pick": 161
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -18665,7 +20441,12 @@
             "avgToi": "15:38"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
+          }
         },
         {
           "player_key": "477.p.4498",
@@ -18716,6 +20497,11 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -18760,7 +20546,12 @@
             "avgToi": "10:45"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
         },
         {
           "player_key": "477.p.8674",
@@ -18811,6 +20602,11 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 34
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -18862,6 +20658,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -18913,6 +20714,11 @@
             "round": 2,
             "pick_in_round": 22,
             "overall_pick": 52
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -18964,6 +20770,11 @@
             "round": 1,
             "pick_in_round": 3,
             "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -19015,6 +20826,11 @@
             "round": 2,
             "pick_in_round": 8,
             "overall_pick": 38
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -19066,6 +20882,11 @@
             "round": 4,
             "pick_in_round": 27,
             "overall_pick": 123
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -19096,7 +20917,8 @@
           "match_status": "ambiguous",
           "career_stats": null,
           "career_stats_available": false,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32773",
@@ -19147,6 +20969,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -19198,6 +21025,11 @@
             "round": 5,
             "pick_in_round": 3,
             "overall_pick": 123
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         },
         {
@@ -19227,7 +21059,8 @@
             "round": 2,
             "pick_in_round": 20,
             "overall_pick": 52
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.31530",
@@ -19270,6 +21103,11 @@
             "round": 5,
             "pick_in_round": 31,
             "overall_pick": 160
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         },
         {
@@ -19321,6 +21159,11 @@
             "round": 5,
             "pick_in_round": 4,
             "overall_pick": 133
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 8
+            }
           }
         },
         {
@@ -19357,7 +21200,12 @@
             "avgToi": "9:48"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
+          }
         },
         {
           "player_key": "477.p.31876",
@@ -19408,6 +21256,11 @@
             "round": 1,
             "pick_in_round": 31,
             "overall_pick": 31
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
+            }
           }
         },
         {
@@ -19452,6 +21305,11 @@
             "round": 7,
             "pick_in_round": 26,
             "overall_pick": 212
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -19496,6 +21354,11 @@
             "round": 2,
             "pick_in_round": 14,
             "overall_pick": 44
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
+            }
           }
         }
       ]
@@ -19554,6 +21417,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -19605,6 +21473,11 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -19656,6 +21529,11 @@
             "round": 3,
             "pick_in_round": 8,
             "overall_pick": 73
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         },
         {
@@ -19700,7 +21578,12 @@
             "avgToi": "13:37"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
+          }
         },
         {
           "player_key": "477.p.4685",
@@ -19751,6 +21634,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -19802,6 +21690,11 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -19853,6 +21746,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 10
+            }
           }
         },
         {
@@ -19904,6 +21802,11 @@
             "round": 1,
             "pick_in_round": 7,
             "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -19955,6 +21858,11 @@
             "round": 1,
             "pick_in_round": 14,
             "overall_pick": 14
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         },
         {
@@ -20006,6 +21914,11 @@
             "round": 2,
             "pick_in_round": 5,
             "overall_pick": 37
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -20057,6 +21970,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -20108,6 +22026,11 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -20152,7 +22075,12 @@
             "avgToi": "18:18"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
+          }
         },
         {
           "player_key": "477.p.5329",
@@ -20203,6 +22131,11 @@
             "round": 4,
             "pick_in_round": 11,
             "overall_pick": 102
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -20254,6 +22187,11 @@
             "round": 2,
             "pick_in_round": 2,
             "overall_pick": 34
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -20305,6 +22243,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 30
+            }
           }
         },
         {
@@ -20356,6 +22299,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -20407,6 +22355,11 @@
             "round": 5,
             "pick_in_round": 4,
             "overall_pick": 132
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 11
+            }
           }
         },
         {
@@ -20436,7 +22389,8 @@
             "round": 1,
             "pick_in_round": 6,
             "overall_pick": 6
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33817",
@@ -20465,7 +22419,8 @@
             "round": 1,
             "pick_in_round": 4,
             "overall_pick": 4
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.7983",
@@ -20509,6 +22464,11 @@
             "round": 3,
             "pick_in_round": 23,
             "overall_pick": 85
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 18
+            }
           }
         },
         {
@@ -20543,7 +22503,8 @@
             "round": 2,
             "pick_in_round": 25,
             "overall_pick": 57
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.8489",
@@ -20587,6 +22548,11 @@
             "round": 7,
             "pick_in_round": 28,
             "overall_pick": 214
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -20631,6 +22597,11 @@
             "round": 3,
             "pick_in_round": 2,
             "overall_pick": 64
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 12
+            }
           }
         },
         {
@@ -20670,6 +22641,11 @@
             "round": 2,
             "pick_in_round": 6,
             "overall_pick": 36
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
+            }
           }
         }
       ]
@@ -20728,6 +22704,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -20779,6 +22760,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -20830,6 +22816,11 @@
             "round": 2,
             "pick_in_round": 30,
             "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -20881,6 +22872,11 @@
             "round": 3,
             "pick_in_round": 1,
             "overall_pick": 63
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -20932,6 +22928,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -20983,6 +22984,11 @@
             "round": 3,
             "pick_in_round": 1,
             "overall_pick": 63
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -21034,6 +23040,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 7
+            }
           }
         },
         {
@@ -21078,7 +23089,12 @@
             "avgToi": "15:38"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
+          }
         },
         {
           "player_key": "477.p.8898",
@@ -21129,6 +23145,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -21180,6 +23201,11 @@
             "round": 3,
             "pick_in_round": 30,
             "overall_pick": 90
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -21231,6 +23257,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -21282,6 +23313,11 @@
             "round": 1,
             "pick_in_round": 25,
             "overall_pick": 25
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -21333,6 +23369,11 @@
             "round": 2,
             "pick_in_round": 21,
             "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -21384,6 +23425,11 @@
             "round": 2,
             "pick_in_round": 1,
             "overall_pick": 32
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -21428,7 +23474,12 @@
             "avgToi": "18:23"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
         },
         {
           "player_key": "477.p.7126",
@@ -21479,6 +23530,11 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -21530,6 +23586,11 @@
             "round": 2,
             "pick_in_round": 18,
             "overall_pick": 49
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -21581,6 +23642,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -21632,6 +23698,11 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
           }
         },
         {
@@ -21683,6 +23754,11 @@
             "round": 1,
             "pick_in_round": 10,
             "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
+            }
           }
         },
         {
@@ -21712,7 +23788,8 @@
             "round": 2,
             "pick_in_round": 3,
             "overall_pick": 35
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33824",
@@ -21741,7 +23818,8 @@
             "round": 1,
             "pick_in_round": 21,
             "overall_pick": 21
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33443",
@@ -21792,6 +23870,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 3
+            }
           }
         },
         {
@@ -21842,6 +23925,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 4
+            }
           }
         },
         {
@@ -21886,6 +23974,11 @@
             "round": 5,
             "pick_in_round": 24,
             "overall_pick": 145
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         },
         {
@@ -21930,6 +24023,11 @@
             "round": 3,
             "pick_in_round": 16,
             "overall_pick": 78
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         }
       ]
@@ -21988,6 +24086,11 @@
             "round": 1,
             "pick_in_round": 15,
             "overall_pick": 15
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -22039,6 +24142,11 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -22090,6 +24198,11 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 44
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         },
         {
@@ -22141,6 +24254,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 18
+            }
           }
         },
         {
@@ -22192,6 +24310,11 @@
             "round": 1,
             "pick_in_round": 23,
             "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -22243,6 +24366,11 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 43
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -22294,6 +24422,11 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -22345,6 +24478,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -22396,6 +24534,11 @@
             "round": 6,
             "pick_in_round": 5,
             "overall_pick": 156
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
           }
         },
         {
@@ -22447,6 +24590,11 @@
             "round": 1,
             "pick_in_round": 12,
             "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -22498,6 +24646,11 @@
             "round": 1,
             "pick_in_round": 17,
             "overall_pick": 17
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -22549,6 +24702,11 @@
             "round": 2,
             "pick_in_round": 8,
             "overall_pick": 39
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -22600,6 +24758,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
+            }
           }
         },
         {
@@ -22651,6 +24814,11 @@
             "round": 2,
             "pick_in_round": 14,
             "overall_pick": 44
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -22702,6 +24870,11 @@
             "round": 5,
             "pick_in_round": 6,
             "overall_pick": 126
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -22753,6 +24926,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -22797,6 +24975,11 @@
             "round": 2,
             "pick_in_round": 6,
             "overall_pick": 38
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 5
+            }
           }
         },
         {
@@ -22834,7 +25017,12 @@
             "timeOnIce": "33260:02"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
+          }
         },
         {
           "player_key": "477.p.8433",
@@ -22878,6 +25066,11 @@
             "round": 6,
             "pick_in_round": 1,
             "overall_pick": 156
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
           }
         },
         {
@@ -22922,6 +25115,11 @@
             "round": 3,
             "pick_in_round": 22,
             "overall_pick": 84
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
+            }
           }
         },
         {
@@ -22966,6 +25164,11 @@
             "round": 1,
             "pick_in_round": 11,
             "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -22995,7 +25198,8 @@
             "round": 2,
             "pick_in_round": 24,
             "overall_pick": 56
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.32838",
@@ -23024,7 +25228,8 @@
             "round": 2,
             "pick_in_round": 17,
             "overall_pick": 49
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33499",
@@ -23053,7 +25258,8 @@
             "round": 1,
             "pick_in_round": 30,
             "overall_pick": 30
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33956",
@@ -23082,7 +25288,8 @@
             "round": 2,
             "pick_in_round": 10,
             "overall_pick": 42
-          }
+          },
+          "featured_stats": null
         }
       ]
     },
@@ -23140,6 +25347,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -23191,6 +25403,11 @@
             "round": 1,
             "pick_in_round": 8,
             "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -23242,6 +25459,11 @@
             "round": 1,
             "pick_in_round": 30,
             "overall_pick": 30
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -23293,6 +25515,11 @@
             "round": 6,
             "pick_in_round": 19,
             "overall_pick": 174
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -23344,6 +25571,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         },
         {
@@ -23395,6 +25627,11 @@
             "round": 2,
             "pick_in_round": 27,
             "overall_pick": 57
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
           }
         },
         {
@@ -23446,6 +25683,11 @@
             "round": 1,
             "pick_in_round": 9,
             "overall_pick": 9
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -23497,6 +25739,11 @@
             "round": 6,
             "pick_in_round": 11,
             "overall_pick": 162
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
           }
         },
         {
@@ -23548,6 +25795,11 @@
             "round": 5,
             "pick_in_round": 21,
             "overall_pick": 145
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -23599,6 +25851,11 @@
             "round": 1,
             "pick_in_round": 30,
             "overall_pick": 30
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -23650,6 +25907,11 @@
             "round": 1,
             "pick_in_round": 22,
             "overall_pick": 22
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
           }
         },
         {
@@ -23701,6 +25963,11 @@
             "round": 4,
             "pick_in_round": 29,
             "overall_pick": 120
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
           }
         },
         {
@@ -23745,7 +26012,12 @@
             "avgToi": "21:58"
           },
           "career_stats_available": true,
-          "draft_info": null
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
+          }
         },
         {
           "player_key": "477.p.6760",
@@ -23796,6 +26068,11 @@
             "round": 1,
             "pick_in_round": 18,
             "overall_pick": 18
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
+            }
           }
         },
         {
@@ -23847,6 +26124,11 @@
             "round": 2,
             "pick_in_round": 23,
             "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
           }
         },
         {
@@ -23898,6 +26180,11 @@
             "round": 2,
             "pick_in_round": 10,
             "overall_pick": 41
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
           }
         },
         {
@@ -23949,6 +26236,11 @@
             "round": 2,
             "pick_in_round": 1,
             "overall_pick": 32
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -24000,6 +26292,11 @@
             "round": 1,
             "pick_in_round": 5,
             "overall_pick": 5
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
           }
         },
         {
@@ -24051,6 +26348,11 @@
             "round": 1,
             "pick_in_round": 16,
             "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
           }
         },
         {
@@ -24102,6 +26404,11 @@
             "round": 1,
             "pick_in_round": 1,
             "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
+            }
           }
         },
         {
@@ -24131,7 +26438,8 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33822",
@@ -24160,7 +26468,8 @@
             "round": 1,
             "pick_in_round": 24,
             "overall_pick": 24
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33819",
@@ -24189,7 +26498,8 @@
             "round": 1,
             "pick_in_round": 20,
             "overall_pick": 20
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33917",
@@ -24218,7 +26528,8 @@
             "round": 1,
             "pick_in_round": 29,
             "overall_pick": 29
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.33922",
@@ -24247,7 +26558,8 @@
             "round": 2,
             "pick_in_round": 8,
             "overall_pick": 40
-          }
+          },
+          "featured_stats": null
         },
         {
           "player_key": "477.p.6447",
@@ -24291,6 +26603,11 @@
             "round": 3,
             "pick_in_round": 18,
             "overall_pick": 78
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 26
+            }
           }
         },
         {
@@ -24335,6 +26652,11 @@
             "round": 4,
             "pick_in_round": 25,
             "overall_pick": 122
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 10
+            }
           }
         },
         {
@@ -24379,6 +26701,11 @@
             "round": 1,
             "pick_in_round": 19,
             "overall_pick": 19
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 25
+            }
           }
         }
       ]
