@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-21T17:00:47.285Z",
+  "updated_at": "2026-12-21T17:30:47.022Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -811,19 +811,19 @@
           "nhl_team": "WPG",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 760,
+            "gamesPlayed": 762,
             "goals": 96,
-            "assists": 345,
-            "points": 441,
+            "assists": 346,
+            "points": 442,
             "plusMinus": 99,
-            "pim": 357,
+            "pim": 359,
             "powerPlayGoals": 21,
             "powerPlayPoints": 136,
             "shorthandedGoals": 1,
             "gameWinningGoals": 20,
-            "shots": 1434,
-            "shootingPctg": 0.0669,
-            "avgToi": "22:58"
+            "shots": 1439,
+            "shootingPctg": 0.0667,
+            "avgToi": "22:59"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -1898,7 +1898,7 @@
           "nhl_team": "EDM",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 862,
+            "gamesPlayed": 864,
             "goals": 48,
             "assists": 133,
             "points": 181,
@@ -11449,19 +11449,19 @@
           "nhl_team": "DAL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 58,
+            "gamesPlayed": 60,
             "goals": 10,
             "assists": 9,
             "points": 19,
-            "plusMinus": 3,
+            "plusMinus": 0,
             "pim": 13,
             "powerPlayGoals": 0,
             "powerPlayPoints": 0,
             "shorthandedGoals": 2,
             "gameWinningGoals": 1,
-            "shots": 87,
-            "shootingPctg": 0.1149,
-            "avgToi": "13:08"
+            "shots": 89,
+            "shootingPctg": 0.11230000000000001,
+            "avgToi": "13:16"
           },
           "career_stats_available": true,
           "draft_info": null
@@ -15972,15 +15972,15 @@
           "nhl_team": "SEA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 420,
+            "gamesPlayed": 421,
             "wins": 186,
             "losses": 156,
             "shutouts": 22,
-            "goalsAgainst": 1026,
-            "goalsAgainstAvg": 2.664587,
-            "savePctg": 0.907676,
-            "shotsAgainst": 11113,
-            "timeOnIce": "23103:00"
+            "goalsAgainst": 1031,
+            "goalsAgainstAvg": 2.670401,
+            "savePctg": 0.9075,
+            "shotsAgainst": 11146,
+            "timeOnIce": "23165:03"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -16331,7 +16331,7 @@
           "player_key": "477.p.6055",
           "name": "Pavel Buchnevich",
           "position": "C",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -20808,19 +20808,19 @@
           "nhl_team": "EDM",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 116,
+            "gamesPlayed": 118,
             "goals": 14,
             "assists": 17,
             "points": 31,
             "plusMinus": -17,
-            "pim": 94,
+            "pim": 100,
             "powerPlayGoals": 1,
             "powerPlayPoints": 4,
             "shorthandedGoals": 0,
             "gameWinningGoals": 2,
-            "shots": 135,
-            "shootingPctg": 0.10369999999999999,
-            "avgToi": "12:17"
+            "shots": 138,
+            "shootingPctg": 0.1014,
+            "avgToi": "12:18"
           },
           "career_stats_available": true,
           "draft_info": {
