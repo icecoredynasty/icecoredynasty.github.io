@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-21T22:00:51.879Z",
+  "updated_at": "2026-12-21T22:30:46.876Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -195,14 +195,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 334,
+            "fan_points": 343,
             "points_per_game": null,
             "stats_by_id": {
               "1": 11,
-              "2": 13,
+              "2": 14,
               "8": 5,
               "11": 0,
-              "14": 80,
+              "14": 81,
               "31": 18,
               "32": 17
             },
@@ -643,15 +643,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 450,
+            "fan_points": 457,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
               "2": 19,
               "8": 14,
               "11": 0,
-              "14": 80,
-              "31": 36,
+              "14": 85,
+              "31": 38,
               "32": 21
             },
             "available": true
@@ -1946,16 +1946,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 328,
+            "fan_points": 337,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
               "2": 12,
               "8": 0,
               "11": 1,
-              "14": 37,
-              "31": 56,
-              "32": 63
+              "14": 38,
+              "31": 58,
+              "32": 66
             },
             "available": true
           },
@@ -2133,18 +2133,18 @@
           "nhl_team": "PHI",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 332,
+            "gamesPlayed": 333,
             "goals": 28,
-            "assists": 95,
-            "points": 123,
-            "plusMinus": -90,
+            "assists": 96,
+            "points": 124,
+            "plusMinus": -89,
             "pim": 97,
             "powerPlayGoals": 4,
             "powerPlayPoints": 37,
             "shorthandedGoals": 0,
             "gameWinningGoals": 5,
-            "shots": 441,
-            "shootingPctg": 0.0634,
+            "shots": 442,
+            "shootingPctg": 0.0633,
             "avgToi": "20:29"
           },
           "career_stats_available": true,
@@ -2158,7 +2158,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -2697,19 +2697,19 @@
           "nhl_team": "CBJ",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 246,
-            "goals": 76,
+            "gamesPlayed": 247,
+            "goals": 77,
             "assists": 79,
-            "points": 155,
-            "plusMinus": -37,
-            "pim": 80,
+            "points": 156,
+            "plusMinus": -36,
+            "pim": 82,
             "powerPlayGoals": 10,
             "powerPlayPoints": 25,
             "shorthandedGoals": 1,
             "gameWinningGoals": 8,
-            "shots": 610,
-            "shootingPctg": 0.1245,
-            "avgToi": "17:54"
+            "shots": 615,
+            "shootingPctg": 0.1252,
+            "avgToi": "17:55"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -2722,7 +2722,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 33
+              "gamesPlayed": 34
             }
           }
         },
@@ -2914,18 +2914,18 @@
           "nhl_team": "STL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 261,
-            "goals": 68,
+            "gamesPlayed": 262,
+            "goals": 69,
             "assists": 89,
-            "points": 157,
-            "plusMinus": 25,
+            "points": 158,
+            "plusMinus": 26,
             "pim": 96,
             "powerPlayGoals": 14,
             "powerPlayPoints": 26,
             "shorthandedGoals": 0,
-            "gameWinningGoals": 11,
-            "shots": 526,
-            "shootingPctg": 0.1292,
+            "gameWinningGoals": 12,
+            "shots": 527,
+            "shootingPctg": 0.1309,
             "avgToi": "15:01"
           },
           "career_stats_available": true,
@@ -2939,7 +2939,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
@@ -2970,7 +2970,7 @@
           "nhl_team": "UTA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 960,
+            "gamesPlayed": 961,
             "goals": 315,
             "assists": 254,
             "points": 569,
@@ -2980,8 +2980,8 @@
             "powerPlayPoints": 135,
             "shorthandedGoals": 0,
             "gameWinningGoals": 47,
-            "shots": 2389,
-            "shootingPctg": 0.1318,
+            "shots": 2390,
+            "shootingPctg": 0.1317,
             "avgToi": "16:12"
           },
           "career_stats_available": true,
@@ -2995,7 +2995,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -3026,11 +3026,11 @@
           "nhl_team": "MIN",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 730,
+            "gamesPlayed": 731,
             "goals": 184,
-            "assists": 165,
-            "points": 349,
-            "plusMinus": 60,
+            "assists": 166,
+            "points": 350,
+            "plusMinus": 61,
             "pim": 540,
             "powerPlayGoals": 14,
             "powerPlayPoints": 20,
@@ -3051,7 +3051,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -3082,18 +3082,18 @@
           "nhl_team": "STL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 346,
-            "goals": 70,
+            "gamesPlayed": 347,
+            "goals": 71,
             "assists": 97,
-            "points": 167,
-            "plusMinus": -9,
+            "points": 168,
+            "plusMinus": -7,
             "pim": 134,
             "powerPlayGoals": 9,
             "powerPlayPoints": 24,
             "shorthandedGoals": 1,
             "gameWinningGoals": 13,
-            "shots": 607,
-            "shootingPctg": 0.1153,
+            "shots": 608,
+            "shootingPctg": 0.1167,
             "avgToi": "15:05"
           },
           "career_stats_available": true,
@@ -3107,7 +3107,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 31
+              "gamesPlayed": 32
             }
           }
         },
@@ -3138,18 +3138,18 @@
           "nhl_team": "WPG",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 326,
-            "goals": 70,
+            "gamesPlayed": 328,
+            "goals": 71,
             "assists": 114,
-            "points": 184,
-            "plusMinus": 32,
+            "points": 185,
+            "plusMinus": 34,
             "pim": 74,
-            "powerPlayGoals": 20,
-            "powerPlayPoints": 50,
+            "powerPlayGoals": 21,
+            "powerPlayPoints": 51,
             "shorthandedGoals": 0,
             "gameWinningGoals": 11,
-            "shots": 622,
-            "shootingPctg": 0.1125,
+            "shots": 624,
+            "shootingPctg": 0.1137,
             "avgToi": "15:07"
           },
           "career_stats_available": true,
@@ -3163,7 +3163,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 38
             }
           }
         },
@@ -3194,14 +3194,14 @@
           "nhl_team": "STL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 316,
+            "gamesPlayed": 317,
             "goals": 80,
-            "assists": 77,
-            "points": 157,
+            "assists": 78,
+            "points": 158,
             "plusMinus": -27,
             "pim": 168,
             "powerPlayGoals": 19,
-            "powerPlayPoints": 44,
+            "powerPlayPoints": 45,
             "shorthandedGoals": 0,
             "gameWinningGoals": 11,
             "shots": 476,
@@ -3219,7 +3219,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
@@ -3250,7 +3250,7 @@
           "nhl_team": "STL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 110,
+            "gamesPlayed": 111,
             "goals": 42,
             "assists": 43,
             "points": 85,
@@ -3260,9 +3260,9 @@
             "powerPlayPoints": 18,
             "shorthandedGoals": 0,
             "gameWinningGoals": 8,
-            "shots": 254,
-            "shootingPctg": 0.1653,
-            "avgToi": "17:01"
+            "shots": 257,
+            "shootingPctg": 0.1634,
+            "avgToi": "17:00"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -3275,7 +3275,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 33
+              "gamesPlayed": 34
             }
           }
         },
@@ -3306,18 +3306,18 @@
           "nhl_team": "COL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 1097,
-            "goals": 332,
+            "gamesPlayed": 1098,
+            "goals": 333,
             "assists": 454,
-            "points": 786,
+            "points": 787,
             "plusMinus": -79,
             "pim": 820,
             "powerPlayGoals": 101,
             "powerPlayPoints": 239,
             "shorthandedGoals": 1,
-            "gameWinningGoals": 48,
-            "shots": 3077,
-            "shootingPctg": 0.10779999999999999,
+            "gameWinningGoals": 49,
+            "shots": 3081,
+            "shootingPctg": 0.10800000000000001,
             "avgToi": "17:32"
           },
           "career_stats_available": true,
@@ -3331,7 +3331,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
@@ -3455,16 +3455,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 276,
+            "fan_points": 285,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
               "2": 7,
               "8": 4,
               "11": 0,
-              "14": 58,
+              "14": 61,
               "31": 4,
-              "32": 55
+              "32": 58
             },
             "available": true
           },
@@ -3698,7 +3698,7 @@
           "nhl_team": "DAL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 749,
+            "gamesPlayed": 750,
             "goals": 333,
             "assists": 491,
             "points": 824,
@@ -3708,9 +3708,9 @@
             "powerPlayPoints": 302,
             "shorthandedGoals": 0,
             "gameWinningGoals": 51,
-            "shots": 2053,
-            "shootingPctg": 0.16219999999999998,
-            "avgToi": "20:23"
+            "shots": 2054,
+            "shootingPctg": 0.16210000000000002,
+            "avgToi": "20:22"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -3723,7 +3723,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 33
+              "gamesPlayed": 34
             }
           }
         },
@@ -3982,12 +3982,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 286,
+            "fan_points": 308,
             "points_per_game": null,
             "stats_by_id": {
               "19": 3,
-              "22": 63,
-              "25": 460,
+              "22": 66,
+              "25": 491,
               "27": 0
             },
             "available": true
@@ -4031,15 +4031,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 417,
+            "fan_points": 432,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 12,
+              "1": 13,
               "2": 14,
-              "8": 13,
+              "8": 14,
               "11": 0,
-              "14": 81,
-              "31": 74,
+              "14": 85,
+              "31": 75,
               "32": 14
             },
             "available": true
@@ -4703,16 +4703,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 271,
+            "fan_points": 283,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
-              "2": 8,
+              "2": 9,
               "8": 0,
               "11": 0,
               "14": 17,
-              "31": 58,
-              "32": 66
+              "31": 60,
+              "32": 67
             },
             "available": true
           },
@@ -4815,7 +4815,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 63,
+            "fan_points": 74,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
@@ -4823,8 +4823,8 @@
               "8": 1,
               "11": 0,
               "14": 6,
-              "31": 17,
-              "32": 11
+              "31": 18,
+              "32": 16
             },
             "available": true
           },
@@ -4927,16 +4927,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 286,
+            "fan_points": 289,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 8,
               "8": 0,
               "11": 0,
-              "14": 38,
+              "14": 39,
               "31": 64,
-              "32": 48
+              "32": 49
             },
             "available": true
           },
@@ -6691,14 +6691,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 350,
+            "fan_points": 353,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
               "2": 19,
               "8": 8,
               "11": 0,
-              "14": 62,
+              "14": 65,
               "31": 8,
               "32": 24
             },
@@ -6747,14 +6747,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 375,
+            "fan_points": 376,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
               "2": 16,
               "8": 9,
               "11": 0,
-              "14": 86,
+              "14": 87,
               "31": 13,
               "32": 17
             },
@@ -6859,16 +6859,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 339,
+            "fan_points": 343,
             "points_per_game": null,
             "stats_by_id": {
               "1": 11,
               "2": 15,
               "8": 2,
               "11": 0,
-              "14": 81,
-              "31": 22,
-              "32": 12
+              "14": 82,
+              "31": 23,
+              "32": 13
             },
             "available": true
           },
@@ -6915,15 +6915,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 232,
+            "fan_points": 242,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 5,
+              "1": 6,
               "2": 12,
               "8": 7,
               "11": 0,
-              "14": 34,
-              "31": 14,
+              "14": 35,
+              "31": 15,
               "32": 17
             },
             "available": true
@@ -7083,14 +7083,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 259,
+            "fan_points": 261,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 11,
               "8": 9,
               "11": 0,
-              "14": 57,
+              "14": 59,
               "31": 26,
               "32": 7
             },
@@ -7763,12 +7763,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 282,
+            "fan_points": 300,
             "points_per_game": null,
             "stats_by_id": {
               "19": 9,
-              "22": 52,
-              "25": 393,
+              "22": 55,
+              "25": 420,
               "27": 0
             },
             "available": true
@@ -9382,14 +9382,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 239,
+            "fan_points": 241,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
               "2": 10,
               "8": 3,
               "11": 0,
-              "14": 41,
+              "14": 43,
               "31": 18,
               "32": 15
             },
@@ -9550,14 +9550,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 254,
+            "fan_points": 258,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 14,
               "8": 0,
               "11": 0,
-              "14": 60,
+              "14": 64,
               "31": 20,
               "32": 15
             },
@@ -12297,16 +12297,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 429,
+            "fan_points": 449,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 13,
+              "1": 14,
               "2": 16,
               "8": 12,
               "11": 0,
-              "14": 92,
-              "31": 49,
-              "32": 16
+              "14": 97,
+              "31": 50,
+              "32": 19
             },
             "available": true
           },
@@ -13416,15 +13416,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 540,
+            "fan_points": 544,
             "points_per_game": null,
             "stats_by_id": {
               "1": 16,
               "2": 22,
               "8": 14,
               "11": 0,
-              "14": 115,
-              "31": 33,
+              "14": 118,
+              "31": 34,
               "32": 30
             },
             "available": true
@@ -13864,14 +13864,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 199,
+            "fan_points": 201,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
               "2": 10,
               "8": 7,
               "11": 0,
-              "14": 36,
+              "14": 38,
               "31": 7,
               "32": 7
             },
@@ -13920,14 +13920,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 417,
+            "fan_points": 420,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 17,
               "8": 17,
               "11": 3,
-              "14": 54,
+              "14": 57,
               "31": 28,
               "32": 23
             },
@@ -14256,7 +14256,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 272,
+            "fan_points": 276,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
@@ -14264,8 +14264,8 @@
               "8": 1,
               "11": 0,
               "14": 36,
-              "31": 14,
-              "32": 42
+              "31": 16,
+              "32": 43
             },
             "available": true
           },
@@ -14656,13 +14656,13 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 447,
+            "fan_points": 489,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 14,
+              "19": 15,
               "22": 70,
-              "25": 561,
-              "27": 2
+              "25": 585,
+              "27": 3
             },
             "available": true
           },
@@ -16359,19 +16359,19 @@
           "nhl_team": "OTT",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 280,
+            "gamesPlayed": 281,
             "goals": 45,
-            "assists": 70,
-            "points": 115,
-            "plusMinus": 24,
+            "assists": 71,
+            "points": 116,
+            "plusMinus": 23,
             "pim": 248,
             "powerPlayGoals": 6,
             "powerPlayPoints": 17,
             "shorthandedGoals": 5,
             "gameWinningGoals": 5,
-            "shots": 430,
-            "shootingPctg": 0.10460000000000001,
-            "avgToi": "16:10"
+            "shots": 432,
+            "shootingPctg": 0.1041,
+            "avgToi": "16:11"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -16384,7 +16384,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 33
+              "gamesPlayed": 34
             }
           }
         },
@@ -16613,15 +16613,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 295,
+            "fan_points": 298,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
               "2": 8,
               "8": 1,
               "11": 1,
-              "14": 54,
-              "31": 76,
+              "14": 55,
+              "31": 78,
               "32": 27
             },
             "available": true
@@ -17670,14 +17670,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 540,
+            "fan_points": 555,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
-              "2": 29,
-              "8": 20,
+              "2": 30,
+              "8": 21,
               "11": 3,
-              "14": 101,
+              "14": 106,
               "31": 10,
               "32": 19
             },
@@ -18272,7 +18272,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 302,
+            "fan_points": 305,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
@@ -18280,8 +18280,8 @@
               "8": 2,
               "11": 1,
               "14": 64,
-              "31": 7,
-              "32": 59
+              "31": 8,
+              "32": 60
             },
             "available": true
           },
@@ -18384,16 +18384,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 428,
+            "fan_points": 432,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 22,
               "8": 12,
               "11": 0,
-              "14": 97,
+              "14": 99,
               "31": 27,
-              "32": 40
+              "32": 41
             },
             "available": true
           },
@@ -18815,14 +18815,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 282,
+            "fan_points": 291,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
-              "2": 6,
+              "2": 7,
               "8": 1,
               "11": 1,
-              "14": 71,
+              "14": 72,
               "31": 8,
               "32": 26
             },
@@ -18871,15 +18871,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 341,
+            "fan_points": 344,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 12,
               "8": 1,
               "11": 1,
-              "14": 66,
-              "31": 56,
+              "14": 67,
+              "31": 58,
               "32": 18
             },
             "available": true
@@ -19039,15 +19039,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 335,
+            "fan_points": 341,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 16,
               "8": 4,
               "11": 2,
-              "14": 45,
-              "31": 64,
+              "14": 48,
+              "31": 67,
               "32": 12
             },
             "available": true
@@ -19095,15 +19095,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 484,
+            "fan_points": 511,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 6,
-              "2": 33,
-              "8": 20,
+              "1": 7,
+              "2": 34,
+              "8": 21,
               "11": 1,
-              "14": 77,
-              "31": 10,
+              "14": 84,
+              "31": 12,
               "32": 20
             },
             "available": true
@@ -19375,16 +19375,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 21,
+            "fan_points": 29,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
               "2": 1,
               "8": 0,
               "11": 0,
-              "14": 1,
+              "14": 3,
               "31": 2,
-              "32": 5
+              "32": 8
             },
             "available": true
           },
@@ -20673,15 +20673,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 315,
+            "fan_points": 321,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 3,
               "8": 0,
               "11": 0,
-              "14": 42,
-              "31": 135,
+              "14": 44,
+              "31": 139,
               "32": 45
             },
             "available": true
@@ -21376,15 +21376,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 279,
+            "fan_points": 282,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 11,
               "8": 7,
               "11": 0,
-              "14": 60,
-              "31": 25,
+              "14": 61,
+              "31": 27,
               "32": 18
             },
             "available": true
@@ -21705,15 +21705,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 77,
+            "fan_points": 87,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
-              "2": 2,
+              "2": 3,
               "8": 1,
               "11": 0,
-              "14": 14,
-              "31": 19,
+              "14": 15,
+              "31": 20,
               "32": 5
             },
             "available": true
@@ -24381,15 +24381,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 396,
+            "fan_points": 405,
             "points_per_game": null,
             "stats_by_id": {
               "1": 16,
-              "2": 9,
+              "2": 10,
               "8": 4,
               "11": 2,
               "14": 82,
-              "31": 34,
+              "31": 35,
               "32": 31
             },
             "available": true
@@ -24773,16 +24773,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 304,
+            "fan_points": 313,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
               "2": 6,
               "8": 0,
               "11": 0,
-              "14": 39,
-              "31": 43,
-              "32": 83
+              "14": 41,
+              "31": 46,
+              "32": 85
             },
             "available": true
           },
@@ -26251,16 +26251,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 168,
+            "fan_points": 172,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 4,
               "8": 0,
               "11": 0,
-              "14": 32,
+              "14": 34,
               "31": 6,
-              "32": 37
+              "32": 38
             },
             "available": true
           },
