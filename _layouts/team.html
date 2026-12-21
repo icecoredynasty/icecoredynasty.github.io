@@ -804,12 +804,12 @@ layout: default
         width: 100% !important;
         min-width: 100% !important;
         border-collapse: collapse;
-        table-layout: auto;
-        font-size: .9rem;
+        table-layout: fixed;
+        font-size: .82rem;
       }
       .current-roster__table th,
       .current-roster__table td {
-        padding: 10px 12px;
+        padding: 8px 7px;
         text-align: left;
         border-bottom: 1px solid rgba(148, 163, 184, .15);
         white-space: nowrap;
@@ -828,8 +828,23 @@ layout: default
         font-variant-numeric: tabular-nums;
       }
       .current-roster__name {
+        display: block;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
         font-weight: 650;
       }
+      /* Keep the complete roster table visible on laptop-sized layouts. */
+      .current-roster__table th:first-child,
+      .current-roster__table td:first-child { width: 21%; }
+      .current-roster__table th:last-child,
+      .current-roster__table td:last-child { width: 5%; }
+      .current-roster__table .current-roster__draft {
+        width: 19%;
+        padding-left: 8px !important;
+        font-size: .72rem;
+      }
+      .current-roster__table th:nth-child(2):not(:first-child) { width: 6%; }
       .current-roster__sub {
         display: block;
         margin-top: 3px;
@@ -887,8 +902,10 @@ layout: default
         .current-roster__table {
           width: 760px !important;
           min-width: 760px !important;
+          table-layout: auto;
           font-size: .82rem;
         }
+        .current-roster__name { max-width: none; overflow: visible; text-overflow: clip; }
         .current-roster__table th,
         .current-roster__table td {
           padding: 9px 10px;
