@@ -202,9 +202,9 @@ layout: default
     /* Compact franchise header and a quieter editorial story heading. */
     .team-header {
       border-bottom: 0 !important;
-      padding: .48rem 0 .72rem !important;
+      padding: .28rem 0 .58rem !important;
     }
-    .team-header__eyebrow { margin-bottom: .28rem !important; }
+    .team-header__eyebrow { margin-bottom: .20rem !important; }
     .team-header__motto { margin-top: .48rem !important; }
     .team-page { padding-bottom: 1rem !important; }
 
@@ -835,7 +835,7 @@ layout: default
         font-weight: 650;
       }
       /* Fixed column budgets keep the Draft and Career controls inside laptop view. */
-      .current-roster__table--skaters th:nth-child(1), .current-roster__table--skaters td:nth-child(1) { width: 21%; }
+      .current-roster__table--skaters th:nth-child(1), .current-roster__table--skaters td:nth-child(1) { width: 24%; }
       .current-roster__table--skaters th:nth-child(2), .current-roster__table--skaters td:nth-child(2) { width: 5%; }
       .current-roster__table--skaters th:nth-child(3), .current-roster__table--skaters td:nth-child(3) { width: 5%; }
       .current-roster__table--skaters th:nth-child(4), .current-roster__table--skaters td:nth-child(4) { width: 6%; }
@@ -844,9 +844,9 @@ layout: default
       .current-roster__table--skaters th:nth-child(7), .current-roster__table--skaters td:nth-child(7),
       .current-roster__table--skaters th:nth-child(8), .current-roster__table--skaters td:nth-child(8),
       .current-roster__table--skaters th:nth-child(9), .current-roster__table--skaters td:nth-child(9) { width: 6%; }
-      .current-roster__table--skaters th:nth-child(10), .current-roster__table--skaters td:nth-child(10) { width: 23%; }
-      .current-roster__table--skaters th:nth-child(11), .current-roster__table--skaters td:nth-child(11) { width: 9%; }
-      .current-roster__table--goalies th:nth-child(1), .current-roster__table--goalies td:nth-child(1) { width: 22%; }
+      .current-roster__table--skaters th:nth-child(10), .current-roster__table--skaters td:nth-child(10) { width: 20%; }
+      .current-roster__table--skaters th:nth-child(11), .current-roster__table--skaters td:nth-child(11) { width: 8%; }
+      .current-roster__table--goalies th:nth-child(1), .current-roster__table--goalies td:nth-child(1) { width: 25%; }
       .current-roster__table--goalies th:nth-child(2), .current-roster__table--goalies td:nth-child(2) { width: 5%; }
       .current-roster__table--goalies th:nth-child(3), .current-roster__table--goalies td:nth-child(3) { width: 7%; }
       .current-roster__table--goalies th:nth-child(4), .current-roster__table--goalies td:nth-child(4),
@@ -855,8 +855,8 @@ layout: default
       .current-roster__table--goalies th:nth-child(7), .current-roster__table--goalies td:nth-child(7),
       .current-roster__table--goalies th:nth-child(8), .current-roster__table--goalies td:nth-child(8) { width: 8%; }
       .current-roster__table--goalies th:nth-child(9), .current-roster__table--goalies td:nth-child(9) { width: 5%; }
-      .current-roster__table--goalies th:nth-child(10), .current-roster__table--goalies td:nth-child(10) { width: 17%; }
-      .current-roster__table--goalies th:nth-child(11), .current-roster__table--goalies td:nth-child(11) { width: 9%; }
+      .current-roster__table--goalies th:nth-child(10), .current-roster__table--goalies td:nth-child(10) { width: 15%; }
+      .current-roster__table--goalies th:nth-child(11), .current-roster__table--goalies td:nth-child(11) { width: 8%; }
       .current-roster__table .current-roster__draft {
         padding-left: 7px !important;
         font-size: .68rem;
@@ -882,18 +882,18 @@ layout: default
         text-align: center !important;
         opacity: .6;
       }
-      .current-roster__career { text-align: center !important; }
+      .current-roster__career { text-align: center !important; vertical-align: middle; padding-left: 4px !important; padding-right: 4px !important; }
       .career-toggle {
-        display: inline-flex; align-items: center; justify-content: center;
-        width: 30px; height: 30px; border: 1px solid rgba(47,111,220,.28);
-        border-radius: 9px; background: rgba(47,111,220,.10); color: #2867c7;
-        font: inherit; font-size: 1.25rem; font-weight: 650; line-height: 1;
-        cursor: pointer; box-shadow: 0 1px 2px rgba(15,23,42,.06);
-        transition: background .15s ease, transform .15s ease, box-shadow .15s ease;
+        display: inline-flex; align-items: center; justify-content: center; vertical-align: middle;
+        width: 28px; height: 28px; padding: 0; border: 1px solid rgba(100,116,139,.38);
+        border-radius: 7px; background: #fff; color: #202833;
+        font-family: Arial, sans-serif; font-size: 1.2rem; font-weight: 500; line-height: 1;
+        cursor: pointer; box-shadow: 0 1px 2px rgba(15,23,42,.05);
+        transition: background .15s ease, border-color .15s ease, transform .15s ease;
       }
-      .career-toggle:hover { background: rgba(47,111,220,.18); box-shadow: 0 2px 6px rgba(15,23,42,.10); transform: translateY(-1px); }
-      .career-toggle:focus-visible { outline: 2px solid #3478df; outline-offset: 2px; }
-      .career-toggle[aria-expanded="true"] { background: #2867c7; color: #fff; border-color: #2867c7; }
+      .career-toggle:hover { background: #f1f3f5; border-color: rgba(51,65,85,.65); transform: translateY(-1px); }
+      .career-toggle:focus-visible { outline: 2px solid #64748b; outline-offset: 2px; }
+      .career-toggle[aria-expanded="true"] { background: #e9edf1; color: #111827; border-color: #64748b; }
       .career-detail-row > td { padding: 0 !important; white-space: normal !important; }
       .career-detail-content {
         padding: 18px; background: rgba(148,163,184,.055);
@@ -1700,6 +1700,12 @@ if(farmPayrollElement){
     return el;
   }
 
+  function formatCareerSeason(value) {
+    const raw = String(value == null ? "" : value).trim();
+    if (/^\d{8}$/.test(raw)) return raw.slice(0, 4) + "/" + raw.slice(4);
+    return raw || "—";
+  }
+
   function renderCareer(container, player) {
     container.replaceChildren();
     const seasons = Array.isArray(player.season_totals) ? player.season_totals.slice() : [];
@@ -1737,10 +1743,10 @@ if(farmPayrollElement){
         for (const row of groups.get(league)) {
           const tr = node("tr");
           const vals = goalie
-            ? [row.season, row.team, row.games_played, row.wins, row.losses,
+            ? [formatCareerSeason(row.season), row.team, row.games_played, row.wins, row.losses,
                row.save_pct == null ? "—" : (Number(row.save_pct) * 100).toFixed(1) + "%",
                row.gaa == null ? "—" : Number(row.gaa).toFixed(2), row.shutouts]
-            : [row.season, row.team, row.games_played, row.goals, row.assists,
+            : [formatCareerSeason(row.season), row.team, row.games_played, row.goals, row.assists,
                row.points, row.plus_minus];
           vals.forEach(value => tr.append(node("td", "", value == null ? "—" : value)));
           tbody.append(tr);
