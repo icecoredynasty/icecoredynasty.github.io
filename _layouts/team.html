@@ -850,6 +850,30 @@ layout: default
         text-align: center !important;
         opacity: .6;
       }
+      .current-roster__career { text-align: center !important; width: 58px; }
+      .career-toggle {
+        width: 28px; height: 28px; border: 1px solid rgba(148,163,184,.35);
+        border-radius: 7px; background: transparent; color: inherit;
+        font: inherit; font-size: 1.15rem; line-height: 1; cursor: pointer;
+      }
+      .career-toggle:hover { background: rgba(148,163,184,.12); }
+      .career-detail-row > td { padding: 0 !important; white-space: normal !important; }
+      .career-detail-content {
+        padding: 18px; background: rgba(148,163,184,.055);
+        border-bottom: 1px solid rgba(148,163,184,.2);
+        white-space: normal; min-width: 0;
+      }
+      .career-detail-content h4 { margin: 14px 0 8px; }
+      .career-detail-content h4:first-child { margin-top: 0; }
+      .career-detail-content .career-table-wrap { overflow-x: auto; margin: 8px 0 16px; }
+      .career-detail-content table { width: 100%; border-collapse: collapse; font-size: .82rem; }
+      .career-detail-content th, .career-detail-content td {
+        padding: 7px 9px; border-bottom: 1px solid rgba(148,163,184,.15);
+        text-align: right; white-space: nowrap;
+      }
+      .career-detail-content th:first-child, .career-detail-content td:first-child,
+      .career-detail-content th:nth-child(2), .career-detail-content td:nth-child(2) { text-align: left; }
+      .career-detail-content .career-muted { opacity: .65; font-size: .82rem; }
       @media (max-width: 640px) {
         .current-roster__heading {
           margin-bottom: 24px;
@@ -949,7 +973,7 @@ layout: default
                 <tr>
                   <th>Player</th><th>Pos</th><th class="num">Age</th><th>NHL</th>
                   <th class="num">GP</th><th class="num">G</th><th class="num">A</th>
-                  <th class="num">P</th><th class="num">+/-</th><th class="current-roster__draft">Draft</th>
+                  <th class="num">P</th><th class="num">+/-</th><th class="current-roster__draft">Draft</th><th class="current-roster__career">Career</th>
                 </tr>
               </thead>
               <tbody>
@@ -988,6 +1012,12 @@ layout: default
                           {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
                         {% else %}—{% endif %}
                       </td>
+                      <td class="current-roster__career">
+                        <button type="button" class="career-toggle" data-career-toggle data-player-key="{{ player.player_key | escape }}" aria-expanded="false" aria-label="Show career history for {{ player.name | escape }}">+</button>
+                      </td>
+                    </tr>
+                    <tr class="career-detail-row" data-career-panel="{{ player.player_key | escape }}" hidden>
+                      <td colspan="11"><div class="career-detail-content">Select + to load career history.</div></td>
                     </tr>
                   {% endif %}
                 {% endfor %}
@@ -1005,7 +1035,7 @@ layout: default
                 <tr>
                   <th>Player</th><th class="num">Age</th><th>NHL</th>
                   <th class="num">GP</th><th class="num">W</th><th class="num">L</th>
-                  <th class="num">SV%</th><th class="num">GAA</th><th class="num">SO</th><th class="current-roster__draft">Draft</th>
+                  <th class="num">SV%</th><th class="num">GAA</th><th class="num">SO</th><th class="current-roster__draft">Draft</th><th class="current-roster__career">Career</th>
                 </tr>
               </thead>
               <tbody>
@@ -1044,6 +1074,12 @@ layout: default
                           {{ player.draft_info.year }} · R{{ player.draft_info.round }} · #{{ player.draft_info.overall_pick }}
                         {% else %}—{% endif %}
                       </td>
+                      <td class="current-roster__career">
+                        <button type="button" class="career-toggle" data-career-toggle data-player-key="{{ player.player_key | escape }}" aria-expanded="false" aria-label="Show career history for {{ player.name | escape }}">+</button>
+                      </td>
+                    </tr>
+                    <tr class="career-detail-row" data-career-panel="{{ player.player_key | escape }}" hidden>
+                      <td colspan="11"><div class="career-detail-content">Select + to load career history.</div></td>
                     </tr>
                   {% endif %}
                 {% endfor %}
@@ -1610,4 +1646,146 @@ if(farmPayrollElement){
   setTextIfPresent("draft-spots", draftSpots);
 
 });
+</script>
+
+
+<script>
+(() => {
+  const cacheByUrl = new Map();
+  const pendingByUrl = new Map();
+
+  function node(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined && text !== null) el.textContent = String(text);
+    return el;
+  }
+
+  function renderCareer(container, player) {
+    container.replaceChildren();
+    const seasons = Array.isArray(player.season_totals) ? player.season_totals.slice() : [];
+    if (!seasons.length) {
+      container.append(node("p", "career-muted", "No season-by-season history is available for this player."));
+    } else {
+      const groups = new Map();
+      seasons.sort((a, b) => Number(b.season || 0) - Number(a.season || 0));
+      for (const row of seasons) {
+        const league = String(row.league || "Other");
+        if (!groups.has(league)) groups.set(league, []);
+        groups.get(league).push(row);
+      }
+      const preferred = ["NHL", "AHL"];
+      const leagueNames = [...groups.keys()].sort((a, b) => {
+        const ai = preferred.indexOf(a), bi = preferred.indexOf(b);
+        if (ai !== -1 || bi !== -1) return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
+        return a.localeCompare(b);
+      });
+
+      for (const league of leagueNames) {
+        container.append(node("h4", "", league));
+        const wrap = node("div", "career-table-wrap");
+        const table = node("table");
+        const thead = node("thead");
+        const header = node("tr");
+        const goalie = groups.get(league).some(r => r.save_pct !== null && r.save_pct !== undefined);
+        const cols = goalie
+          ? ["Season", "Team", "GP", "W", "L", "SV%", "GAA", "SO"]
+          : ["Season", "Team", "GP", "G", "A", "P", "+/-"];
+        cols.forEach(label => header.append(node("th", "", label)));
+        thead.append(header);
+        table.append(thead);
+        const tbody = node("tbody");
+        for (const row of groups.get(league)) {
+          const tr = node("tr");
+          const vals = goalie
+            ? [row.season, row.team, row.games_played, row.wins, row.losses,
+               row.save_pct == null ? "—" : (Number(row.save_pct) * 100).toFixed(1) + "%",
+               row.gaa == null ? "—" : Number(row.gaa).toFixed(2), row.shutouts]
+            : [row.season, row.team, row.games_played, row.goals, row.assists,
+               row.points, row.plus_minus];
+          vals.forEach(value => tr.append(node("td", "", value == null ? "—" : value)));
+          tbody.append(tr);
+        }
+        table.append(tbody);
+        wrap.append(table);
+        container.append(wrap);
+      }
+    }
+
+    if (Array.isArray(player.awards) && player.awards.length) {
+      container.append(node("h4", "", "Awards"));
+      const list = node("ul");
+      player.awards.forEach(award => {
+        const label = typeof award === "string" ? award :
+          [award.name, award.season, award.team].filter(Boolean).join(" · ");
+        if (label) list.append(node("li", "", label));
+      });
+      if (list.childElementCount) container.append(list);
+    }
+    if (player.bio && typeof player.bio === "object") {
+      const bioValues = Object.entries(player.bio).filter(([, value]) =>
+        value !== null && value !== "" && typeof value !== "object"
+      );
+      if (bioValues.length) {
+        container.append(node("h4", "", "Player Profile"));
+        bioValues.slice(0, 12).forEach(([key, value]) => {
+          const p = node("p", "career-muted", key.replace(/_/g, " ") + ": " + value);
+          container.append(p);
+        });
+      }
+    }
+  }
+
+  async function loadTeamCareer(url) {
+    if (cacheByUrl.has(url)) return cacheByUrl.get(url);
+    if (pendingByUrl.has(url)) return pendingByUrl.get(url);
+    const request = fetch(url, { cache: "no-cache" }).then(response => {
+      if (!response.ok) throw new Error("Career database request failed: HTTP " + response.status);
+      return response.json();
+    }).then(data => {
+      cacheByUrl.set(url, data);
+      pendingByUrl.delete(url);
+      return data;
+    }).catch(error => {
+      pendingByUrl.delete(url);
+      throw error;
+    });
+    pendingByUrl.set(url, request);
+    return request;
+  }
+
+  document.addEventListener("click", async event => {
+    const button = event.target.closest("[data-career-toggle]");
+    if (!button) return;
+    const key = button.dataset.playerKey;
+    const row = button.closest("tr");
+    const panel = row && row.nextElementSibling;
+    if (!panel || !panel.matches("[data-career-panel]")) return;
+
+    const opening = panel.hidden;
+    panel.hidden = !opening;
+    button.textContent = opening ? "−" : "+";
+    button.setAttribute("aria-expanded", opening ? "true" : "false");
+    if (!opening || panel.dataset.loaded === "true") return;
+
+    const content = panel.querySelector(".career-detail-content");
+    content.textContent = "Loading career history…";
+    const url = button.dataset.careerUrl;
+    try {
+      const data = await loadTeamCareer(url);
+      const player = data.players && data.players[key];
+      if (!player) {
+        content.textContent = "No career history found for this player.";
+        return;
+      }
+      renderCareer(content, player);
+      panel.dataset.loaded = "true";
+    } catch (error) {
+      content.textContent = error.message || "Could not load career history.";
+    }
+  });
+  document.querySelectorAll("[data-career-toggle]").forEach(button => {
+    button.dataset.careerUrl = "{{ '/assets/data/player-careers.json' | relative_url }}";
+  });
+})();
 </script>
