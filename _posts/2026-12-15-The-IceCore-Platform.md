@@ -3,7 +3,7 @@ categories:
 - league
 date: 2026-12-15
 excerpt: "IceCore's technical development is moving from building tools to putting them into the hands of managers. Explore the latest features, learn where to find them and see what's coming next."
-featured: true
+featured: false
 label: LEAGUE UPDATE
 league: League 1
 image: /assets/images/journal/after-gw3.jpg
