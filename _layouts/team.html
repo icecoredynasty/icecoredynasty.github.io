@@ -912,6 +912,89 @@ layout: default
       .career-detail-content th:first-child, .career-detail-content td:first-child,
       .career-detail-content th:nth-child(2), .career-detail-content td:nth-child(2) { text-align: left; }
       .career-detail-content .career-muted { opacity: .65; font-size: .82rem; }
+      /* Desktop: keep the complete roster table inside the card without a horizontal scrollbar. */
+      @media (min-width: 641px) {
+        .current-roster__table-wrap {
+          overflow-x: hidden !important;
+          width: 100%;
+          max-width: 100%;
+        }
+        .current-roster__table {
+          width: 100% !important;
+          min-width: 0 !important;
+          max-width: 100% !important;
+          table-layout: fixed !important;
+          font-size: .75rem;
+        }
+        .current-roster__table th,
+        .current-roster__table td {
+          padding-left: 5px;
+          padding-right: 5px;
+        }
+        .current-roster__table--skaters th:nth-child(1),
+        .current-roster__table--skaters td:nth-child(1) { width: 23%; }
+        .current-roster__table--skaters th:nth-child(2),
+        .current-roster__table--skaters td:nth-child(2),
+        .current-roster__table--skaters th:nth-child(3),
+        .current-roster__table--skaters td:nth-child(3) { width: 4.5%; }
+        .current-roster__table--skaters th:nth-child(4),
+        .current-roster__table--skaters td:nth-child(4) { width: 5.5%; }
+        .current-roster__table--skaters th:nth-child(5),
+        .current-roster__table--skaters td:nth-child(5),
+        .current-roster__table--skaters th:nth-child(6),
+        .current-roster__table--skaters td:nth-child(6),
+        .current-roster__table--skaters th:nth-child(7),
+        .current-roster__table--skaters td:nth-child(7),
+        .current-roster__table--skaters th:nth-child(8),
+        .current-roster__table--skaters td:nth-child(8),
+        .current-roster__table--skaters th:nth-child(9),
+        .current-roster__table--skaters td:nth-child(9) { width: 6.5%; }
+        .current-roster__table--skaters th:nth-child(10),
+        .current-roster__table--skaters td:nth-child(10) { width: 15%; }
+        .current-roster__table--skaters th:nth-child(11),
+        .current-roster__table--skaters td:nth-child(11) { width: 6%; }
+
+        .current-roster__table--goalies th:nth-child(1),
+        .current-roster__table--goalies td:nth-child(1) { width: 24%; }
+        .current-roster__table--goalies th:nth-child(2),
+        .current-roster__table--goalies td:nth-child(2) { width: 4.5%; }
+        .current-roster__table--goalies th:nth-child(3),
+        .current-roster__table--goalies td:nth-child(3) { width: 6%; }
+        .current-roster__table--goalies th:nth-child(4),
+        .current-roster__table--goalies td:nth-child(4),
+        .current-roster__table--goalies th:nth-child(5),
+        .current-roster__table--goalies td:nth-child(5),
+        .current-roster__table--goalies th:nth-child(6),
+        .current-roster__table--goalies td:nth-child(6) { width: 6.5%; }
+        .current-roster__table--goalies th:nth-child(7),
+        .current-roster__table--goalies td:nth-child(7),
+        .current-roster__table--goalies th:nth-child(8),
+        .current-roster__table--goalies td:nth-child(8) { width: 7.5%; }
+        .current-roster__table--goalies th:nth-child(9),
+        .current-roster__table--goalies td:nth-child(9) { width: 5.5%; }
+        .current-roster__table--goalies th:nth-child(10),
+        .current-roster__table--goalies td:nth-child(10) { width: 13%; }
+        .current-roster__table--goalies th:nth-child(11),
+        .current-roster__table--goalies td:nth-child(11) { width: 6%; }
+
+        .current-roster__table .current-roster__draft {
+          padding-left: 5px !important;
+          padding-right: 3px !important;
+          font-size: .64rem;
+          letter-spacing: -.04em;
+        }
+        .current-roster__career {
+          padding-left: 2px !important;
+          padding-right: 2px !important;
+          text-align: center !important;
+        }
+        .career-toggle {
+          width: 26px;
+          height: 26px;
+          margin: 0 auto;
+        }
+      }
+
       @media (max-width: 640px) {
         .current-roster__heading {
           margin-bottom: 24px;
