@@ -1,7 +1,6 @@
-
 {
   "version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-21",
   "settings": {
     "salary_cap": 500,
     "salary_cap_inseason": 550,
@@ -20,9 +19,7 @@
       "ic_salary": 50,
       "reason": "Test individual salary override"
     }
-  ]
-}
-{
+  ],
   "birth_date_overrides": [
     {
       "yahoo_player_key": "477.p.5785",
