@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-22T13:30:48.502Z",
+  "updated_at": "2026-12-22T14:00:47.337Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -11665,7 +11665,7 @@
           "player_key": "477.p.6549",
           "name": "Victor Olofsson",
           "position": "LW",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -16711,6 +16711,62 @@
           }
         },
         {
+          "player_key": "477.p.7525",
+          "name": "Owen Tippett",
+          "position": "LW",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 256,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 5,
+              "8": 4,
+              "11": 0,
+              "14": 68,
+              "31": 54,
+              "32": 15
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-02-16",
+          "nhl_player_id": 8480015,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 457,
+            "goals": 128,
+            "assists": 120,
+            "points": 248,
+            "plusMinus": -60,
+            "pim": 105,
+            "powerPlayGoals": 22,
+            "powerPlayPoints": 44,
+            "shorthandedGoals": 3,
+            "gameWinningGoals": 16,
+            "shots": 1225,
+            "shootingPctg": 0.10439999999999999,
+            "avgToi": "15:33"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "FLA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 10,
+            "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
+          }
+        },
+        {
           "player_key": "477.p.30139",
           "name": "Alex Laferriere",
           "position": "C",
@@ -17323,62 +17379,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 27
-            }
-          }
-        },
-        {
-          "player_key": "477.p.7525",
-          "name": "Owen Tippett",
-          "position": "LW",
-          "status": "O",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 256,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 5,
-              "8": 4,
-              "11": 0,
-              "14": 68,
-              "31": 54,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-02-16",
-          "nhl_player_id": 8480015,
-          "nhl_team": "PHI",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 457,
-            "goals": 128,
-            "assists": 120,
-            "points": 248,
-            "plusMinus": -60,
-            "pim": 105,
-            "powerPlayGoals": 22,
-            "powerPlayPoints": 44,
-            "shorthandedGoals": 3,
-            "gameWinningGoals": 16,
-            "shots": 1225,
-            "shootingPctg": 0.10439999999999999,
-            "avgToi": "15:33"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "FLA",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 10,
-            "overall_pick": 10
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 29
             }
           }
         },
@@ -18703,55 +18703,6 @@
           "featured_stats": null
         },
         {
-          "player_key": "477.p.5753",
-          "name": "Joonas Korpisalo",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 219,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 6,
-              "22": 36,
-              "25": 284,
-              "27": 1
-            },
-            "available": true
-          },
-          "age": 32,
-          "birth_date": "1994-04-28",
-          "nhl_player_id": 8476914,
-          "nhl_team": "NYR",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 345,
-            "wins": 146,
-            "losses": 130,
-            "shutouts": 9,
-            "goalsAgainst": 979,
-            "goalsAgainstAvg": 3.068651,
-            "savePctg": 0.899641,
-            "shotsAgainst": 9745,
-            "timeOnIce": "19141:57"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2012,
-            "team": "CBJ",
-            "team_id": null,
-            "round": 3,
-            "pick_in_round": 1,
-            "overall_pick": 62
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 11
-            }
-          }
-        },
-        {
           "player_key": "477.p.4003",
           "name": "Semyon Varlamov",
           "position": "G",
@@ -18846,6 +18797,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 14
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5753",
+          "name": "Joonas Korpisalo",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 219,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 6,
+              "22": 36,
+              "25": 284,
+              "27": 1
+            },
+            "available": true
+          },
+          "age": 32,
+          "birth_date": "1994-04-28",
+          "nhl_player_id": 8476914,
+          "nhl_team": "NYR",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 345,
+            "wins": 146,
+            "losses": 130,
+            "shutouts": 9,
+            "goalsAgainst": 979,
+            "goalsAgainstAvg": 3.068651,
+            "savePctg": 0.899641,
+            "shotsAgainst": 9745,
+            "timeOnIce": "19141:57"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2012,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 1,
+            "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 11
             }
           }
         }
@@ -21892,7 +21892,7 @@
           "player_key": "477.p.30548",
           "name": "Matvei Michkov",
           "position": "LW",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
