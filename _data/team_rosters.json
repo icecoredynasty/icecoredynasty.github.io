@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-22T18:00:47.147Z",
+  "updated_at": "2026-12-22T18:30:51.610Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -21724,7 +21724,7 @@
           "player_key": "477.p.6759",
           "name": "Kyle Connor",
           "position": "LW",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
