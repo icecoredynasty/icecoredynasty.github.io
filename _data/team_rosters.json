@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-22T09:00:46.911Z",
+  "updated_at": "2026-12-22T09:30:46.723Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1092,55 +1092,6 @@
           "featured_stats": null
         },
         {
-          "player_key": "477.p.7569",
-          "name": "Ukko-Pekka Luukkonen",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 375,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 12,
-              "22": 61,
-              "25": 485,
-              "27": 1
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-03-09",
-          "nhl_player_id": 8480045,
-          "nhl_team": "BUF",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 211,
-            "wins": 105,
-            "losses": 80,
-            "shutouts": 9,
-            "goalsAgainst": 599,
-            "goalsAgainstAvg": 2.970194,
-            "savePctg": 0.899087,
-            "shotsAgainst": 5916,
-            "timeOnIce": "12100:13"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "BUF",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 23,
-            "overall_pick": 54
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 21
-            }
-          }
-        },
-        {
           "player_key": "477.p.30866",
           "name": "Sergei Murashov",
           "position": "G",
@@ -1190,55 +1141,6 @@
           }
         },
         {
-          "player_key": "477.p.4589",
-          "name": "Jake Allen",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 240,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 9,
-              "22": 45,
-              "25": 330,
-              "27": 0
-            },
-            "available": true
-          },
-          "age": 36,
-          "birth_date": "1990-08-07",
-          "nhl_player_id": 8474596,
-          "nhl_team": "NJD",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 511,
-            "wins": 234,
-            "losses": 206,
-            "shutouts": 29,
-            "goalsAgainst": 1336,
-            "goalsAgainstAvg": 2.768803,
-            "savePctg": 0.906574,
-            "shotsAgainst": 14268,
-            "timeOnIce": "28951:06"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2008,
-            "team": "STL",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 4,
-            "overall_pick": 34
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 14
-            }
-          }
-        },
-        {
           "player_key": "477.p.6462",
           "name": "Ville Husso",
           "position": "G",
@@ -1284,6 +1186,104 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 15
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7569",
+          "name": "Ukko-Pekka Luukkonen",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 375,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 12,
+              "22": 61,
+              "25": 485,
+              "27": 1
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-03-09",
+          "nhl_player_id": 8480045,
+          "nhl_team": "BUF",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 211,
+            "wins": 105,
+            "losses": 80,
+            "shutouts": 9,
+            "goalsAgainst": 599,
+            "goalsAgainstAvg": 2.970194,
+            "savePctg": 0.899087,
+            "shotsAgainst": 5916,
+            "timeOnIce": "12100:13"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "BUF",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 23,
+            "overall_pick": 54
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
+          }
+        },
+        {
+          "player_key": "477.p.4589",
+          "name": "Jake Allen",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 240,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 9,
+              "22": 45,
+              "25": 330,
+              "27": 0
+            },
+            "available": true
+          },
+          "age": 36,
+          "birth_date": "1990-08-07",
+          "nhl_player_id": 8474596,
+          "nhl_team": "NJD",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 511,
+            "wins": 234,
+            "losses": 206,
+            "shutouts": 29,
+            "goalsAgainst": 1336,
+            "goalsAgainstAvg": 2.768803,
+            "savePctg": 0.906574,
+            "shotsAgainst": 14268,
+            "timeOnIce": "28951:06"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2008,
+            "team": "STL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 4,
+            "overall_pick": 34
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 14
             }
           }
         },
@@ -12563,6 +12563,55 @@
           }
         },
         {
+          "player_key": "477.p.7321",
+          "name": "Trevor Moore",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 212,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 4,
+              "8": 1,
+              "11": 1,
+              "14": 66,
+              "31": 21,
+              "32": 15
+            },
+            "available": true
+          },
+          "age": 31,
+          "birth_date": "1995-03-31",
+          "nhl_player_id": 8479675,
+          "nhl_team": "LAK",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 517,
+            "goals": 114,
+            "assists": 144,
+            "points": 258,
+            "plusMinus": 35,
+            "pim": 114,
+            "powerPlayGoals": 7,
+            "powerPlayPoints": 23,
+            "shorthandedGoals": 13,
+            "gameWinningGoals": 12,
+            "shots": 1161,
+            "shootingPctg": 0.0981,
+            "avgToi": "15:48"
+          },
+          "career_stats_available": true,
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
+          }
+        },
+        {
           "player_key": "477.p.8293",
           "name": "Cole Caufield",
           "position": "LW",
@@ -13105,55 +13154,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 30
-            }
-          }
-        },
-        {
-          "player_key": "477.p.7321",
-          "name": "Trevor Moore",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 212,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 4,
-              "8": 1,
-              "11": 1,
-              "14": 66,
-              "31": 21,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 31,
-          "birth_date": "1995-03-31",
-          "nhl_player_id": 8479675,
-          "nhl_team": "LAK",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 517,
-            "goals": 114,
-            "assists": 144,
-            "points": 258,
-            "plusMinus": 35,
-            "pim": 114,
-            "powerPlayGoals": 7,
-            "powerPlayPoints": 23,
-            "shorthandedGoals": 13,
-            "gameWinningGoals": 12,
-            "shots": 1161,
-            "shootingPctg": 0.0981,
-            "avgToi": "15:48"
-          },
-          "career_stats_available": true,
-          "draft_info": null,
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 32
             }
           }
         },
