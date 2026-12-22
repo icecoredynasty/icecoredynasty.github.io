@@ -6,6 +6,11 @@
     "amarillo-downburst": {
       "keepers": [
         {
+          "player": "Konsta Helenius",
+          "pos": "C",
+          "salary": 11
+        },
+        {
           "player": "Auston Matthews",
           "pos": "C",
           "salary": 104
@@ -13,22 +18,27 @@
         {
           "player": "Matty Beniers",
           "pos": "C",
-          "salary": 13
+          "salary": 19
         },
         {
-          "player": "Konsta Helenius",
+          "player": "Nathan MacKinnon",
           "pos": "C",
-          "salary": 11
-        },
-        {
-          "player": "Kirill Kaprizov",
-          "pos": "LW",
-          "salary": 84
+          "salary": 113
         },
         {
           "player": "Marco Rossi",
           "pos": "C",
           "salary": 17
+        },
+        {
+          "player": "Kirill Kaprizov",
+          "pos": "LW",
+          "salary": 82
+        },
+        {
+          "player": "Simon Holmstrom",
+          "pos": "LW",
+          "salary": 4
         },
         {
           "player": "Bobby Brink",
@@ -44,16 +54,6 @@
           "player": "Justin Barron",
           "pos": "D",
           "salary": 4
-        },
-        {
-          "player": "Marcus Pettersson",
-          "pos": "D",
-          "salary": 4
-        },
-        {
-          "player": "Nathan MacKinnon",
-          "pos": "C",
-          "salary": 113
         },
         {
           "player": "Jake Oettinger",
@@ -78,7 +78,7 @@
           "salary": 1
         }
       ],
-      "saved_at": "2026-12-08T11:20:45.959Z"
+      "saved_at": "2026-12-22T12:09:50.405Z"
     },
     "anchorage-prospectors": {},
     "charlotte-amalie-corsairs": {
