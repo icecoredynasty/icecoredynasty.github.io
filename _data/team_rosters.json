@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-22T12:00:52.252Z",
+  "updated_at": "2026-12-22T12:30:46.572Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -13682,62 +13682,6 @@
           }
         },
         {
-          "player_key": "477.p.8887",
-          "name": "Cole Sillinger",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 251,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 6,
-              "8": 0,
-              "11": 0,
-              "14": 44,
-              "31": 71,
-              "32": 16
-            },
-            "available": true
-          },
-          "age": 23,
-          "birth_date": "2003-05-16",
-          "nhl_player_id": 8482705,
-          "nhl_team": "CBJ",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 401,
-            "goals": 58,
-            "assists": 95,
-            "points": 153,
-            "plusMinus": -71,
-            "pim": 198,
-            "powerPlayGoals": 5,
-            "powerPlayPoints": 10,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 7,
-            "shots": 707,
-            "shootingPctg": 0.08199999999999999,
-            "avgToi": "15:05"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2021,
-            "team": "CBJ",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 12,
-            "overall_pick": 12
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 34
-            }
-          }
-        },
-        {
           "player_key": "477.p.8878",
           "name": "Matty Beniers",
           "position": "C",
@@ -13790,6 +13734,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 35
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5980",
+          "name": "Nathan MacKinnon",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 373,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 12,
+              "2": 20,
+              "8": 9,
+              "11": 0,
+              "14": 77,
+              "31": 12,
+              "32": 5
+            },
+            "available": true
+          },
+          "age": 31,
+          "birth_date": "1995-09-01",
+          "nhl_player_id": 8477492,
+          "nhl_team": "COL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 971,
+            "goals": 432,
+            "assists": 742,
+            "points": 1174,
+            "plusMinus": 234,
+            "pim": 440,
+            "powerPlayGoals": 117,
+            "powerPlayPoints": 365,
+            "shorthandedGoals": 2,
+            "gameWinningGoals": 77,
+            "shots": 3919,
+            "shootingPctg": 0.11019999999999999,
+            "avgToi": "20:40"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2013,
+            "team": "COL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 1,
+            "overall_pick": 1
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
             }
           }
         },
@@ -14014,6 +14014,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 36
+            }
+          }
+        },
+        {
+          "player_key": "477.p.8887",
+          "name": "Cole Sillinger",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 251,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 6,
+              "8": 0,
+              "11": 0,
+              "14": 44,
+              "31": 71,
+              "32": 16
+            },
+            "available": true
+          },
+          "age": 23,
+          "birth_date": "2003-05-16",
+          "nhl_player_id": 8482705,
+          "nhl_team": "CBJ",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 401,
+            "goals": 58,
+            "assists": 95,
+            "points": 153,
+            "plusMinus": -71,
+            "pim": 198,
+            "powerPlayGoals": 5,
+            "powerPlayPoints": 10,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 7,
+            "shots": 707,
+            "shootingPctg": 0.08199999999999999,
+            "avgToi": "15:05"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2021,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 12,
+            "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 34
             }
           }
         },
@@ -14462,62 +14518,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 34
-            }
-          }
-        },
-        {
-          "player_key": "477.p.5980",
-          "name": "Nathan MacKinnon",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 373,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 12,
-              "2": 20,
-              "8": 9,
-              "11": 0,
-              "14": 77,
-              "31": 12,
-              "32": 5
-            },
-            "available": true
-          },
-          "age": 31,
-          "birth_date": "1995-09-01",
-          "nhl_player_id": 8477492,
-          "nhl_team": "COL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 971,
-            "goals": 432,
-            "assists": 742,
-            "points": 1174,
-            "plusMinus": 234,
-            "pim": 440,
-            "powerPlayGoals": 117,
-            "powerPlayPoints": 365,
-            "shorthandedGoals": 2,
-            "gameWinningGoals": 77,
-            "shots": 3919,
-            "shootingPctg": 0.11019999999999999,
-            "avgToi": "20:40"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2013,
-            "team": "COL",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 1,
-            "overall_pick": 1
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 21
             }
           }
         },
@@ -24397,6 +24397,62 @@
           }
         },
         {
+          "player_key": "477.p.8294",
+          "name": "Alex Newhook",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 284,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 8,
+              "2": 9,
+              "8": 2,
+              "11": 0,
+              "14": 44,
+              "31": 42,
+              "32": 29
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-01-28",
+          "nhl_player_id": 8481618,
+          "nhl_team": "MTL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 375,
+            "goals": 78,
+            "assists": 90,
+            "points": 168,
+            "plusMinus": -9,
+            "pim": 104,
+            "powerPlayGoals": 9,
+            "powerPlayPoints": 25,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 15,
+            "shots": 545,
+            "shootingPctg": 0.1431,
+            "avgToi": "14:52"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "COL",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 16,
+            "overall_pick": 16
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
+        },
+        {
           "player_key": "477.p.6377",
           "name": "Kevin Fiala",
           "position": "LW",
@@ -24557,6 +24613,62 @@
             "round": 2,
             "pick_in_round": 12,
             "overall_pick": 43
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5573",
+          "name": "Ondrej Palat",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 226,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 5,
+              "2": 6,
+              "8": 0,
+              "11": 0,
+              "14": 41,
+              "31": 61,
+              "32": 18
+            },
+            "available": true
+          },
+          "age": 35,
+          "birth_date": "1991-03-28",
+          "nhl_player_id": 8476292,
+          "nhl_team": "NYI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 941,
+            "goals": 187,
+            "assists": 344,
+            "points": 531,
+            "plusMinus": 124,
+            "pim": 274,
+            "powerPlayGoals": 35,
+            "powerPlayPoints": 109,
+            "shorthandedGoals": 8,
+            "gameWinningGoals": 35,
+            "shots": 1597,
+            "shootingPctg": 0.11699999999999999,
+            "avgToi": "16:07"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2011,
+            "team": "TBL",
+            "team_id": null,
+            "round": 7,
+            "pick_in_round": 27,
+            "overall_pick": 208
           },
           "featured_stats": {
             "current_season": {
@@ -25065,118 +25177,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 35
-            }
-          }
-        },
-        {
-          "player_key": "477.p.5573",
-          "name": "Ondrej Palat",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 226,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 5,
-              "2": 6,
-              "8": 0,
-              "11": 0,
-              "14": 41,
-              "31": 61,
-              "32": 18
-            },
-            "available": true
-          },
-          "age": 35,
-          "birth_date": "1991-03-28",
-          "nhl_player_id": 8476292,
-          "nhl_team": "NYI",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 941,
-            "goals": 187,
-            "assists": 344,
-            "points": 531,
-            "plusMinus": 124,
-            "pim": 274,
-            "powerPlayGoals": 35,
-            "powerPlayPoints": 109,
-            "shorthandedGoals": 8,
-            "gameWinningGoals": 35,
-            "shots": 1597,
-            "shootingPctg": 0.11699999999999999,
-            "avgToi": "16:07"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2011,
-            "team": "TBL",
-            "team_id": null,
-            "round": 7,
-            "pick_in_round": 27,
-            "overall_pick": 208
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8294",
-          "name": "Alex Newhook",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 284,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 8,
-              "2": 9,
-              "8": 2,
-              "11": 0,
-              "14": 44,
-              "31": 42,
-              "32": 29
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-01-28",
-          "nhl_player_id": 8481618,
-          "nhl_team": "MTL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 375,
-            "goals": 78,
-            "assists": 90,
-            "points": 168,
-            "plusMinus": -9,
-            "pim": 104,
-            "powerPlayGoals": 9,
-            "powerPlayPoints": 25,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 15,
-            "shots": 545,
-            "shootingPctg": 0.1431,
-            "avgToi": "14:52"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2019,
-            "team": "COL",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 16,
-            "overall_pick": 16
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 37
             }
           }
         },
