@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-23T19:00:33.223Z",
+  "updated_at": "2026-12-23T19:30:34.331Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -100,15 +100,15 @@
     "richmond-union": {
       "team_name": "Richmond Union",
       "team_key": "477.l.4309.t.8",
-      "active": false,
+      "active": true,
       "gm": {
         "nick": "Noah",
-        "city": null,
+        "city": "Richmond",
         "country": "US",
-        "favorite_nhl_team": null,
+        "favorite_nhl_team": "Red Wings",
         "motto": null
       },
-      "keepers_submitted": false
+      "keepers_submitted": true
     },
     "new-orleans-soul": {
       "team_name": "New Orleans Soul",
@@ -1878,7 +1878,7 @@
         "position": "C,LW",
         "nhl_team": "BUF",
         "salary": 4,
-        "rating": 46,
+        "rating": 47,
         "fp_per_game": 6.5,
         "games_played": 36,
         "draft_pick": 17,
@@ -9544,7 +9544,7 @@
     "waiver_top10": 10,
     "waiver_pool": 310,
     "farm_teams": 20,
-    "active_teams": 11,
+    "active_teams": 12,
     "waiver_sources": {
       "available_pool": 310,
       "rostered_excluded": 0,
