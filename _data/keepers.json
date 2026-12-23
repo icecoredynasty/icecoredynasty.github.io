@@ -656,7 +656,93 @@
     },
     "rapid-city-triceratops": {},
     "reno-wildcards": {},
-    "richmond-union": {},
+    "richmond-union": {
+      "keepers": [
+        {
+          "player": "Anthony Cirelli",
+          "pos": "C",
+          "salary": 11
+        },
+        {
+          "player": "Pierre-Luc Dubois",
+          "pos": "C",
+          "salary": 10
+        },
+        {
+          "player": "Emmitt Finnie",
+          "pos": "C",
+          "salary": 7
+        },
+        {
+          "player": "Aliaksei Protas",
+          "pos": "LW",
+          "salary": 17
+        },
+        {
+          "player": "Denver Barkey",
+          "pos": "C",
+          "salary": 4
+        },
+        {
+          "player": "Beckett Sennecke",
+          "pos": "LW",
+          "salary": 54
+        },
+        {
+          "player": "Martin Pospisil",
+          "pos": "C",
+          "salary": 11
+        },
+        {
+          "player": "Jason Robertson",
+          "pos": "LW",
+          "salary": 97
+        },
+        {
+          "player": "Anton Silaev",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Quinn Hughes",
+          "pos": "D",
+          "salary": 106
+        },
+        {
+          "player": "Cale Makar",
+          "pos": "D",
+          "salary": 110
+        },
+        {
+          "player": "Igor Chernyshov",
+          "pos": "LW",
+          "salary": 25
+        },
+        {
+          "player": "Jacob Fowler",
+          "pos": "G",
+          "salary": 20
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Beckett Hamilton",
+          "pos": "C",
+          "salary": 1
+        },
+        {
+          "player": "Cole Eiserman",
+          "pos": "LW",
+          "salary": 1
+        },
+        {
+          "player": "Michael Hage",
+          "pos": "C",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-23T19:03:26.994Z"
+    },
     "roswell-greys": {
       "keepers": [
         {
