@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-23T02:30:47.152Z",
+  "updated_at": "2026-12-23T03:00:47.133Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -359,7 +359,7 @@
           "player_key": "477.p.33913",
           "name": "Ivar Stenberg",
           "position": "LW",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -11635,7 +11635,7 @@
           "player_key": "477.p.6549",
           "name": "Victor Olofsson",
           "position": "LW",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -25053,18 +25053,18 @@
           "nhl_team": "FLA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 592,
-            "goals": 62,
+            "gamesPlayed": 593,
+            "goals": 63,
             "assists": 166,
-            "points": 228,
-            "plusMinus": 160,
-            "pim": 230,
+            "points": 229,
+            "plusMinus": 159,
+            "pim": 232,
             "powerPlayGoals": 4,
             "powerPlayPoints": 19,
             "shorthandedGoals": 1,
             "gameWinningGoals": 9,
-            "shots": 1154,
-            "shootingPctg": 0.0537,
+            "shots": 1157,
+            "shootingPctg": 0.054400000000000004,
             "avgToi": "21:09"
           },
           "career_stats_available": true,
@@ -25078,7 +25078,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
