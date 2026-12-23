@@ -3,7 +3,7 @@ categories:
 - league
 date: 2026-12-23
 excerpt: "A Christmas message for every IceCore GM, a refreshed look at our team pages, a new dynasty player-recommendation tool and a clear guide to the technical bench slot."
-featured: false
+featured: true
 label: LEAGUE UPDATE
 league: League 1
 image: /assets/images/journal/christmas.jpg
