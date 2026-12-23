@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-23T14:56:03.904Z",
+  "updated_at": "2026-12-23T14:56:20.691Z",
   "weeks": [
     {
       "week": 1,
@@ -15422,11 +15422,11 @@
     },
     {
       "week": 3,
-      "status": "completed",
-      "yahoo_status": "postevent",
+      "status": "live",
+      "yahoo_status": "unknown",
       "first_collected": "2026-12-23T14:35:43.646Z",
-      "last_updated": "2026-12-23T14:56:03.904Z",
-      "finalized_at": "2026-12-23T14:56:03.904Z",
+      "last_updated": "2026-12-23T14:35:43.646Z",
+      "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
         "discovered_matchups": 10,
@@ -16211,7 +16211,7 @@
           },
           "winner": 12,
           "margin": 58,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=1&mid2=12",
           "parsing": {
             "skaters_team1": 23,
@@ -16938,7 +16938,7 @@
           },
           "winner": 2,
           "margin": 60,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=2&mid2=14",
           "parsing": {
             "skaters_team1": 24,
@@ -17687,7 +17687,7 @@
           },
           "winner": 3,
           "margin": 51,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=3&mid2=6",
           "parsing": {
             "skaters_team1": 22,
@@ -18550,7 +18550,7 @@
           },
           "winner": 4,
           "margin": 56,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=4&mid2=19",
           "parsing": {
             "skaters_team1": 30,
@@ -19333,7 +19333,7 @@
           },
           "winner": 5,
           "margin": 200,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=5&mid2=9",
           "parsing": {
             "skaters_team1": 24,
@@ -20155,7 +20155,7 @@
           },
           "winner": 16,
           "margin": 283,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=7&mid2=16",
           "parsing": {
             "skaters_team1": 26,
@@ -20915,7 +20915,7 @@
           },
           "winner": 8,
           "margin": 21,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=8&mid2=10",
           "parsing": {
             "skaters_team1": 19,
@@ -21661,7 +21661,7 @@
           },
           "winner": 11,
           "margin": 116,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=11&mid2=17",
           "parsing": {
             "skaters_team1": 22,
@@ -22444,7 +22444,7 @@
           },
           "winner": 20,
           "margin": 27,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=13&mid2=20",
           "parsing": {
             "skaters_team1": 24,
@@ -23171,7 +23171,7 @@
           },
           "winner": 15,
           "margin": 187,
-          "yahoo_status": "postevent",
+          "yahoo_status": null,
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=3&mid1=15&mid2=18",
           "parsing": {
             "skaters_team1": 23,
@@ -23185,11 +23185,11 @@
     },
     {
       "week": 4,
-      "status": "live",
-      "yahoo_status": "unknown",
+      "status": "completed",
+      "yahoo_status": "postevent",
       "first_collected": "2026-12-23T14:36:01.199Z",
-      "last_updated": "2026-12-23T14:36:01.199Z",
-      "finalized_at": null,
+      "last_updated": "2026-12-23T14:56:20.691Z",
+      "finalized_at": "2026-12-23T14:56:20.691Z",
       "summary": {
         "expected_matchups": 10,
         "discovered_matchups": 10,
@@ -23997,7 +23997,7 @@
           },
           "winner": 14,
           "margin": 37,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=1&mid2=14",
           "parsing": {
             "skaters_team1": 25,
@@ -24741,7 +24741,7 @@
           },
           "winner": 9,
           "margin": 23,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=2&mid2=9",
           "parsing": {
             "skaters_team1": 24,
@@ -25473,7 +25473,7 @@
           },
           "winner": 3,
           "margin": 94,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=3&mid2=17",
           "parsing": {
             "skaters_team1": 20,
@@ -26323,7 +26323,7 @@
           },
           "winner": 11,
           "margin": 48,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=4&mid2=11",
           "parsing": {
             "skaters_team1": 29,
@@ -27120,7 +27120,7 @@
           },
           "winner": 5,
           "margin": 86,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=5&mid2=10",
           "parsing": {
             "skaters_team1": 27,
@@ -27908,7 +27908,7 @@
           },
           "winner": 12,
           "margin": 13,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=6&mid2=12",
           "parsing": {
             "skaters_team1": 24,
@@ -28663,7 +28663,7 @@
           },
           "winner": 18,
           "margin": 69,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=7&mid2=18",
           "parsing": {
             "skaters_team1": 25,
@@ -29422,7 +29422,7 @@
           },
           "winner": 19,
           "margin": 12,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=8&mid2=19",
           "parsing": {
             "skaters_team1": 22,
@@ -30188,7 +30188,7 @@
           },
           "winner": 13,
           "margin": 60,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=13&mid2=15",
           "parsing": {
             "skaters_team1": 25,
@@ -31010,7 +31010,7 @@
           },
           "winner": 16,
           "margin": 228,
-          "yahoo_status": null,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=4&mid1=16&mid2=20",
           "parsing": {
             "skaters_team1": 25,
