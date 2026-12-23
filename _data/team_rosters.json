@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-23T14:00:48.819Z",
+  "updated_at": "2026-12-23T14:30:48.576Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -11114,62 +11114,6 @@
           }
         },
         {
-          "player_key": "477.p.8290",
-          "name": "Matt Boldy",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 592,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 17,
-              "2": 26,
-              "8": 13,
-              "11": 0,
-              "14": 140,
-              "31": 26,
-              "32": 28
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-04-05",
-          "nhl_player_id": 8481557,
-          "nhl_team": "MIN",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 399,
-            "goals": 161,
-            "assists": 211,
-            "points": 372,
-            "plusMinus": 66,
-            "pim": 203,
-            "powerPlayGoals": 42,
-            "powerPlayPoints": 125,
-            "shorthandedGoals": 4,
-            "gameWinningGoals": 30,
-            "shots": 1257,
-            "shootingPctg": 0.128,
-            "avgToi": "19:15"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2019,
-            "team": "MIN",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 12,
-            "overall_pick": 12
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 38
-            }
-          }
-        },
-        {
           "player_key": "477.p.6765",
           "name": "Brock Boeser",
           "position": "LW",
@@ -11222,6 +11166,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
+            }
+          }
+        },
+        {
+          "player_key": "477.p.8290",
+          "name": "Matt Boldy",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 592,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 17,
+              "2": 26,
+              "8": 13,
+              "11": 0,
+              "14": 140,
+              "31": 26,
+              "32": 28
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-04-05",
+          "nhl_player_id": 8481557,
+          "nhl_team": "MIN",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 399,
+            "goals": 161,
+            "assists": 211,
+            "points": 372,
+            "plusMinus": 66,
+            "pim": 203,
+            "powerPlayGoals": 42,
+            "powerPlayPoints": 125,
+            "shorthandedGoals": 4,
+            "gameWinningGoals": 30,
+            "shots": 1257,
+            "shootingPctg": 0.128,
+            "avgToi": "19:15"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "MIN",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 12,
+            "overall_pick": 12
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
             }
           }
         },
@@ -11334,6 +11334,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 11
+            }
+          }
+        },
+        {
+          "player_key": "477.p.30631",
+          "name": "Cole Knuble",
+          "position": "RW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 181,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 6,
+              "8": 1,
+              "11": 0,
+              "14": 30,
+              "31": 19,
+              "32": 13
+            },
+            "available": true
+          },
+          "age": 22,
+          "birth_date": "2004-07-01",
+          "nhl_player_id": 8483787,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 24,
+            "goals": 7,
+            "assists": 6,
+            "points": 13,
+            "plusMinus": -3,
+            "pim": 4,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 1,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 30,
+            "shootingPctg": 0.23329999999999998,
+            "avgToi": "12:06"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2023,
+            "team": "PHI",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 7,
+            "overall_pick": 103
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
             }
           }
         },
@@ -11614,62 +11670,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 35
-            }
-          }
-        },
-        {
-          "player_key": "477.p.30631",
-          "name": "Cole Knuble",
-          "position": "RW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 181,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 6,
-              "8": 1,
-              "11": 0,
-              "14": 30,
-              "31": 19,
-              "32": 13
-            },
-            "available": true
-          },
-          "age": 22,
-          "birth_date": "2004-07-01",
-          "nhl_player_id": 8483787,
-          "nhl_team": "PHI",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 24,
-            "goals": 7,
-            "assists": 6,
-            "points": 13,
-            "plusMinus": -3,
-            "pim": 4,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 1,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 0,
-            "shots": 30,
-            "shootingPctg": 0.23329999999999998,
-            "avgToi": "12:06"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2023,
-            "team": "PHI",
-            "team_id": null,
-            "round": 4,
-            "pick_in_round": 7,
-            "overall_pick": 103
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 24
             }
           }
         },
