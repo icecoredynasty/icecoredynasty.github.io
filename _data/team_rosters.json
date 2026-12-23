@@ -1,15 +1,15 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-23T09:00:50.322Z",
+  "updated_at": "2026-12-23T09:30:48.149Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
     "yahoo_roster_players": 521,
-    "players_matched_to_database": 517,
-    "players_not_in_database": 4,
-    "players_with_age": 516,
-    "players_with_career_stats": 455,
+    "players_matched_to_database": 521,
+    "players_not_in_database": 0,
+    "players_with_age": 520,
+    "players_with_career_stats": 459,
     "players_with_fantasy_stats": 521,
     "players_without_fantasy_stats": 0
   },
@@ -5290,15 +5290,36 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 34,
+          "birth_date": "1992-08-14",
+          "nhl_player_id": 8475809,
+          "nhl_team": "COL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 211,
+            "wins": 98,
+            "losses": 63,
+            "shutouts": 14,
+            "goalsAgainst": 534,
+            "goalsAgainstAvg": 2.700461,
+            "savePctg": 0.9082,
+            "shotsAgainst": 5817,
+            "timeOnIce": "11864:38"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2010,
+            "team": "NJD",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 24,
+            "overall_pick": 84
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 12
+            }
+          }
         },
         {
           "player_key": "477.p.6817",
@@ -11617,15 +11638,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 22,
+          "birth_date": "2004-07-01",
+          "nhl_player_id": 8483787,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 24,
+            "goals": 7,
+            "assists": 6,
+            "points": 13,
+            "plusMinus": -3,
+            "pim": 4,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 1,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 30,
+            "shootingPctg": 0.23329999999999998,
+            "avgToi": "12:06"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2023,
+            "team": "PHI",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 7,
+            "overall_pick": 103
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 24
+            }
+          }
         },
         {
           "player_key": "477.p.6549",
@@ -16454,15 +16500,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 30,
+          "birth_date": "1996-06-02",
+          "nhl_player_id": 8478133,
+          "nhl_team": "MTL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 455,
+            "goals": 56,
+            "assists": 107,
+            "points": 163,
+            "plusMinus": -11,
+            "pim": 145,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 1,
+            "shorthandedGoals": 8,
+            "gameWinningGoals": 11,
+            "shots": 515,
+            "shootingPctg": 0.10869999999999999,
+            "avgToi": "15:00"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2014,
+            "team": "MTL",
+            "team_id": null,
+            "round": 7,
+            "pick_in_round": 27,
+            "overall_pick": 207
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
+          }
         },
         {
           "player_key": "477.p.8668",
@@ -26510,15 +26581,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 32,
+          "birth_date": "1994-05-07",
+          "nhl_player_id": 8476981,
+          "nhl_team": "MTL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 716,
+            "goals": 168,
+            "assists": 117,
+            "points": 285,
+            "plusMinus": -39,
+            "pim": 675,
+            "powerPlayGoals": 11,
+            "powerPlayPoints": 22,
+            "shorthandedGoals": 7,
+            "gameWinningGoals": 27,
+            "shots": 1451,
+            "shootingPctg": 0.1157,
+            "avgToi": "15:28"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2012,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 4,
+            "overall_pick": 95
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 28
+            }
+          }
         },
         {
           "player_key": "477.p.5391",
