@@ -655,27 +655,21 @@ layout: default
 
 
 
-  {% assign franchise_story = site.data.team_stories.teams[page.slug] %}
-  {% assign jersey_path = franchise_story.jersey_image | default: "" | remove_first: "/" %}
-  {% assign jersey_exists = false %}
-  {% for static_file in site.static_files %}
-    {% if static_file.path == jersey_path or static_file.relative_path == franchise_story.jersey_image %}
-      {% assign jersey_exists = true %}
-      {% break %}
-    {% endif %}
-  {% endfor %}
-  {% if jersey_exists %}
-    <section class="team-jerseys">
-      <div class="team-section__heading">
-        <span class="team-section__label">Team Identity</span>
-        <h2>Official Team Jerseys</h2>
-      </div>
-      <img class="team-jerseys__image"
-           src="{{ franchise_story.jersey_image | relative_url }}"
-           alt="{{ franchise_story.jersey_image_alt | default: page.title | append: ' home and away jerseys' | escape }}"
-           loading="lazy" decoding="async">
-    </section>
-  {% endif %}
+{% assign franchise_story = site.data.team_stories.teams[page.slug] %}
+{% assign jersey_image = franchise_story.jersey_image | default: "" | strip %}
+
+{% if jersey_image != blank %}
+  <section class="team-jerseys">
+    <div class="team-section__heading">
+      <span class="team-section__label">Team Identity</span>
+      <h2>Official Team Jerseys</h2>
+    </div>
+    <img class="team-jerseys__image"
+         src="{{ jersey_image | relative_url }}"
+         alt="{{ franchise_story.jersey_image_alt | default: page.title | append: ' home and away jerseys' | escape }}"
+         loading="lazy" decoding="async">
+  </section>
+{% endif %}
 
 
 
