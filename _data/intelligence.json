@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-23T20:30:33.406Z",
+  "updated_at": "2026-12-23T21:00:34.806Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -90,10 +90,10 @@
       "active": true,
       "gm": {
         "nick": "Kam",
-        "city": null,
-        "country": "US",
-        "favorite_nhl_team": null,
-        "motto": null
+        "city": "Vermilion, AB",
+        "country": "Canada",
+        "favorite_nhl_team": "Edmonton/Utah",
+        "motto": "Pressure is a privilege."
       },
       "keepers_submitted": true
     },
