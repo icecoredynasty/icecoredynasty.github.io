@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-23T20:00:34.589Z",
+  "updated_at": "2026-12-23T20:30:33.406Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -87,7 +87,7 @@
     "cincinnati-rivermen": {
       "team_name": "Cincinnati Rivermen",
       "team_key": "477.l.4309.t.7",
-      "active": false,
+      "active": true,
       "gm": {
         "nick": "Kam",
         "city": null,
@@ -95,7 +95,7 @@
         "favorite_nhl_team": null,
         "motto": null
       },
-      "keepers_submitted": false
+      "keepers_submitted": true
     },
     "richmond-union": {
       "team_name": "Richmond Union",
@@ -1361,8 +1361,8 @@
         "nhl_team": "NSH",
         "salary": 2,
         "rating": 55,
-        "fp_per_game": 5.805555555555555,
-        "games_played": 36,
+        "fp_per_game": 5.648648648648648,
+        "games_played": 37,
         "draft_pick": 4,
         "draft_info": {
           "year": 2022,
@@ -1383,7 +1383,7 @@
           "sweater_number": 15
         },
         "nhl_career": {
-          "gamesPlayed": 205,
+          "gamesPlayed": 206,
           "goals": 42,
           "assists": 47,
           "points": 89,
@@ -1393,8 +1393,8 @@
           "powerPlayPoints": 20,
           "shorthandedGoals": 0,
           "gameWinningGoals": 9,
-          "shots": 250,
-          "shootingPctg": 0.168,
+          "shots": 251,
+          "shootingPctg": 0.1673,
           "avgToi": "13:45"
         },
         "nhl_career_available": true,
@@ -1421,7 +1421,7 @@
             "season": 20262027,
             "league": "NHL",
             "team": "Nashville Predators",
-            "games_played": 22,
+            "games_played": 23,
             "goals": 3,
             "assists": 4,
             "points": 7,
@@ -9544,7 +9544,7 @@
     "waiver_top10": 10,
     "waiver_pool": 310,
     "farm_teams": 20,
-    "active_teams": 12,
+    "active_teams": 13,
     "waiver_sources": {
       "available_pool": 310,
       "rostered_excluded": 0,
