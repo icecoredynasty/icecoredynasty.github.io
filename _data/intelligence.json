@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "worker_version": "0.2.0",
+  "worker_version": "0.3.1",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-23T10:35:45.975Z",
+  "updated_at": "2026-12-23T10:46:48.099Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -280,6 +280,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 12,
+        "draft_info": {
+          "year": 2025,
+          "team": "PHI",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 12,
+          "overall_pick": 12
+        },
         "age": 19,
         "birth_date": "2007-01-12",
         "bio": {
@@ -290,10 +298,65 @@
           "weight_pounds": 185,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "NCAA",
+            "team": "Univ. of Michigan",
+            "games_played": 15,
+            "goals": 5,
+            "assists": 2,
+            "points": 7,
+            "plus_minus": 3,
+            "pim": 22,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "OHL",
+            "team": "Windsor Spitfires",
+            "games_played": 55,
+            "goals": 25,
+            "assists": 33,
+            "points": 58,
+            "plus_minus": 26,
+            "pim": 67,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "OHL",
+            "team": "Windsor Spitfires",
+            "games_played": 13,
+            "goals": 7,
+            "assists": 3,
+            "points": 10,
+            "plus_minus": 5,
+            "pim": 17,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20212022,
@@ -481,62 +544,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "OHL",
-            "team": "Windsor Spitfires",
-            "games_played": 55,
-            "goals": 25,
-            "assists": 33,
-            "points": 58,
-            "plus_minus": 26,
-            "pim": 67,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "OHL",
-            "team": "Windsor Spitfires",
-            "games_played": 13,
-            "goals": 7,
-            "assists": 3,
-            "points": 10,
-            "plus_minus": 5,
-            "pim": 17,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "NCAA",
-            "team": "Univ. of Michigan",
-            "games_played": 15,
-            "goals": 5,
-            "assists": 2,
-            "points": 7,
-            "plus_minus": 3,
-            "pim": 22,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/ZlTdWu2A_469wU2R3W4XHg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10222025/33439.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 2,
@@ -549,6 +563,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 13,
+        "draft_info": {
+          "year": 2026,
+          "team": "NYI",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 13,
+          "overall_pick": 13
+        },
         "age": 18,
         "birth_date": "2008-06-11",
         "bio": {
@@ -559,10 +581,167 @@
           "weight_pounds": 200,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "SHL",
+            "team": "HV71",
+            "games_played": 19,
+            "goals": 0,
+            "assists": 4,
+            "points": 4,
+            "plus_minus": -9,
+            "pim": 4,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "U20 Nationell",
+            "team": "HV71 U20",
+            "games_played": 19,
+            "goals": 4,
+            "assists": 8,
+            "points": 12,
+            "plus_minus": -18,
+            "pim": 16,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "Hlinka Gretzky Cup",
+            "team": "Sweden U18",
+            "games_played": 5,
+            "goals": 2,
+            "assists": 4,
+            "points": 6,
+            "plus_minus": 3,
+            "pim": 8,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "U18 Region",
+            "team": "HV71 U18",
+            "games_played": 3,
+            "goals": 0,
+            "assists": 3,
+            "points": 3,
+            "plus_minus": null,
+            "pim": 2,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "SHL",
+            "team": "HV71",
+            "games_played": 27,
+            "goals": 0,
+            "assists": 3,
+            "points": 3,
+            "plus_minus": -8,
+            "pim": 4,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "WJAC-19",
+            "team": "Sweden U18",
+            "games_played": 3,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plus_minus": null,
+            "pim": 4,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "Svenska Cupen U20",
+            "team": "HV71 U20",
+            "games_played": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plus_minus": 1,
+            "pim": 0,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "U20 Nationell",
+            "team": "HV71 U20",
+            "games_played": 3,
+            "goals": 2,
+            "assists": 0,
+            "points": 2,
+            "plus_minus": 3,
+            "pim": 27,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "SHL",
+            "team": "HV71",
+            "games_played": 4,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plus_minus": -1,
+            "pim": 2,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20212022,
@@ -818,164 +997,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "U20 Nationell",
-            "team": "HV71 U20",
-            "games_played": 19,
-            "goals": 4,
-            "assists": 8,
-            "points": 12,
-            "plus_minus": -18,
-            "pim": 16,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "Hlinka Gretzky Cup",
-            "team": "Sweden U18",
-            "games_played": 5,
-            "goals": 2,
-            "assists": 4,
-            "points": 6,
-            "plus_minus": 3,
-            "pim": 8,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "U18 Region",
-            "team": "HV71 U18",
-            "games_played": 3,
-            "goals": 0,
-            "assists": 3,
-            "points": 3,
-            "plus_minus": null,
-            "pim": 2,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "SHL",
-            "team": "HV71",
-            "games_played": 27,
-            "goals": 0,
-            "assists": 3,
-            "points": 3,
-            "plus_minus": -8,
-            "pim": 4,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "WJAC-19",
-            "team": "Sweden U18",
-            "games_played": 3,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plus_minus": null,
-            "pim": 4,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "Svenska Cupen U20",
-            "team": "HV71 U20",
-            "games_played": 1,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plus_minus": 1,
-            "pim": 0,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "U20 Nationell",
-            "team": "HV71 U20",
-            "games_played": 3,
-            "goals": 2,
-            "assists": 0,
-            "points": 2,
-            "plus_minus": 3,
-            "pim": 27,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "SHL",
-            "team": "HV71",
-            "games_played": 4,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plus_minus": -1,
-            "pim": 2,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "SHL",
-            "team": "HV71",
-            "games_played": 19,
-            "goals": 0,
-            "assists": 4,
-            "points": 4,
-            "plus_minus": -9,
-            "pim": 4,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 3,
@@ -988,6 +1016,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 4,
+        "draft_info": {
+          "year": 2024,
+          "team": "CBJ",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 4,
+          "overall_pick": 4
+        },
         "age": 20,
         "birth_date": "2006-02-03",
         "bio": {
@@ -998,10 +1034,48 @@
           "weight_pounds": 209,
           "sweater_number": 28
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "NCAA",
+            "team": "Michigan State Univ.",
+            "games_played": 15,
+            "goals": 4,
+            "assists": 1,
+            "points": 5,
+            "plus_minus": 4,
+            "pim": 24,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "NCAA",
+            "team": "Michigan State Univ.",
+            "games_played": 31,
+            "goals": 3,
+            "assists": 7,
+            "points": 10,
+            "plus_minus": 1,
+            "pim": 94,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20192020,
@@ -1274,45 +1348,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "NCAA",
-            "team": "Michigan State Univ.",
-            "games_played": 31,
-            "goals": 3,
-            "assists": 7,
-            "points": 10,
-            "plus_minus": 1,
-            "pim": 94,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "NCAA",
-            "team": "Michigan State Univ.",
-            "games_played": 15,
-            "goals": 4,
-            "assists": 1,
-            "points": 5,
-            "plus_minus": 4,
-            "pim": 24,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/usokCaIfi81UWgYJoTDGbA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10312024/32767.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 4,
@@ -1325,6 +1367,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 26,
+        "draft_info": {
+          "year": 2026,
+          "team": "MTL",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 26,
+          "overall_pick": 26
+        },
         "age": 18,
         "birth_date": "2008-03-25",
         "bio": {
@@ -1335,10 +1385,116 @@
           "weight_pounds": 198,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "MHL",
+            "team": "Chaika Nizhny Novgorod",
+            "games_played": 20,
+            "goals": 9,
+            "assists": 5,
+            "points": 14,
+            "plus_minus": 9,
+            "pim": 47,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20262027,
+            "league": "KHL",
+            "team": "Torpedo Nizhny Novgorod",
+            "games_played": 3,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plus_minus": -1,
+            "pim": 7,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "MHL",
+            "team": "Chaika Nizhny Novgorod",
+            "games_played": 33,
+            "goals": 10,
+            "assists": 14,
+            "points": 24,
+            "plus_minus": 2,
+            "pim": 36,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "VHL",
+            "team": "Torpedo-Gorky NN",
+            "games_played": 15,
+            "goals": 1,
+            "assists": 4,
+            "points": 5,
+            "plus_minus": 0,
+            "pim": 11,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "KHL",
+            "team": "Torpedo Nizhny Novgorod",
+            "games_played": 13,
+            "goals": 2,
+            "assists": 1,
+            "points": 3,
+            "plus_minus": 7,
+            "pim": 8,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "MHL",
+            "team": "Chaika Nizhny Novgorod",
+            "games_played": 16,
+            "goals": 3,
+            "assists": 6,
+            "points": 9,
+            "plus_minus": 1,
+            "pim": 23,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20232024,
@@ -1492,113 +1648,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "MHL",
-            "team": "Chaika Nizhny Novgorod",
-            "games_played": 33,
-            "goals": 10,
-            "assists": 14,
-            "points": 24,
-            "plus_minus": 2,
-            "pim": 36,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "VHL",
-            "team": "Torpedo-Gorky NN",
-            "games_played": 15,
-            "goals": 1,
-            "assists": 4,
-            "points": 5,
-            "plus_minus": 0,
-            "pim": 11,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "KHL",
-            "team": "Torpedo Nizhny Novgorod",
-            "games_played": 13,
-            "goals": 2,
-            "assists": 1,
-            "points": 3,
-            "plus_minus": 7,
-            "pim": 8,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "MHL",
-            "team": "Chaika Nizhny Novgorod",
-            "games_played": 16,
-            "goals": 3,
-            "assists": 6,
-            "points": 9,
-            "plus_minus": 1,
-            "pim": 23,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "MHL",
-            "team": "Chaika Nizhny Novgorod",
-            "games_played": 20,
-            "goals": 9,
-            "assists": 5,
-            "points": 14,
-            "plus_minus": 9,
-            "pim": 47,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "KHL",
-            "team": "Torpedo Nizhny Novgorod",
-            "games_played": 3,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plus_minus": -1,
-            "pim": 7,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 5,
@@ -1611,6 +1667,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 25,
+        "draft_info": {
+          "year": 2026,
+          "team": "OTT",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 25,
+          "overall_pick": 25
+        },
         "age": 19,
         "birth_date": "2007-10-24",
         "bio": {
@@ -1621,10 +1685,82 @@
           "weight_pounds": 185,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "HockeyAllsvenskan",
+            "team": "Leksands IF",
+            "games_played": 15,
+            "goals": 6,
+            "assists": 4,
+            "points": 10,
+            "plus_minus": 10,
+            "pim": 8,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20262027,
+            "league": "U20 Nationell",
+            "team": "Leksands IF U20",
+            "games_played": 9,
+            "goals": 3,
+            "assists": 5,
+            "points": 8,
+            "plus_minus": 2,
+            "pim": 6,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "U20 Nationell",
+            "team": "Leksands IF U20",
+            "games_played": 9,
+            "goals": 9,
+            "assists": 7,
+            "points": 16,
+            "plus_minus": 10,
+            "pim": 33,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "SHL",
+            "team": "Leksands IF",
+            "games_played": 2,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plus_minus": 0,
+            "pim": 0,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20212022,
@@ -1880,79 +2016,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "U20 Nationell",
-            "team": "Leksands IF U20",
-            "games_played": 9,
-            "goals": 9,
-            "assists": 7,
-            "points": 16,
-            "plus_minus": 10,
-            "pim": 33,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "SHL",
-            "team": "Leksands IF",
-            "games_played": 2,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plus_minus": 0,
-            "pim": 0,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "HockeyAllsvenskan",
-            "team": "Leksands IF",
-            "games_played": 15,
-            "goals": 6,
-            "assists": 4,
-            "points": 10,
-            "plus_minus": 10,
-            "pim": 8,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "U20 Nationell",
-            "team": "Leksands IF U20",
-            "games_played": 9,
-            "goals": 3,
-            "assists": 5,
-            "points": 8,
-            "plus_minus": 2,
-            "pim": 6,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 6,
@@ -1965,6 +2035,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 27,
+        "draft_info": {
+          "year": 2026,
+          "team": "PHI",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 27,
+          "overall_pick": 27
+        },
         "age": 18,
         "birth_date": "2008-07-12",
         "bio": {
@@ -1975,10 +2053,65 @@
           "weight_pounds": 238,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "OHL",
+            "team": "London Knights",
+            "games_played": 14,
+            "goals": 2,
+            "assists": 2,
+            "points": 4,
+            "plus_minus": 0,
+            "pim": 34,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "OHL",
+            "team": "London Knights",
+            "games_played": 44,
+            "goals": 2,
+            "assists": 6,
+            "points": 8,
+            "plus_minus": 10,
+            "pim": 49,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "OHL",
+            "team": "London Knights",
+            "games_played": 5,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "plus_minus": -1,
+            "pim": 4,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20222023,
@@ -2047,62 +2180,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "OHL",
-            "team": "London Knights",
-            "games_played": 44,
-            "goals": 2,
-            "assists": 6,
-            "points": 8,
-            "plus_minus": 10,
-            "pim": 49,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "OHL",
-            "team": "London Knights",
-            "games_played": 5,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "plus_minus": -1,
-            "pim": 4,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "OHL",
-            "team": "London Knights",
-            "games_played": 14,
-            "goals": 2,
-            "assists": 2,
-            "points": 4,
-            "plus_minus": 0,
-            "pim": 34,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 7,
@@ -2115,6 +2199,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 20,
+        "draft_info": {
+          "year": 2025,
+          "team": "CBJ",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 20,
+          "overall_pick": 20
+        },
         "age": 19,
         "birth_date": "2007-01-22",
         "bio": {
@@ -2125,10 +2217,82 @@
           "weight_pounds": 207,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "KHL",
+            "team": "HK Sochi",
+            "games_played": 25,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "plus_minus": null,
+            "pim": null,
+            "wins": 6,
+            "losses": 17,
+            "ot": null,
+            "shutouts": 0,
+            "save_pct": 0.897,
+            "gaa": 3.24
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "MHL",
+            "team": "Krasnaya Armiya Moskva",
+            "games_played": 26,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "plus_minus": null,
+            "pim": null,
+            "wins": 13,
+            "losses": 8,
+            "ot": null,
+            "shutouts": 3,
+            "save_pct": 0.919,
+            "gaa": 2.59
+          },
+          {
+            "season": 20252026,
+            "league": "VHL",
+            "team": "Zvezda Moskva",
+            "games_played": 13,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "plus_minus": null,
+            "pim": null,
+            "wins": 4,
+            "losses": 8,
+            "ot": null,
+            "shutouts": 1,
+            "save_pct": 0.918,
+            "gaa": 2.13
+          },
+          {
+            "season": 20252026,
+            "league": "MHL",
+            "team": "Krasnaya Armiya Moskva",
+            "games_played": 7,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "plus_minus": null,
+            "pim": null,
+            "wins": 2,
+            "losses": 4,
+            "ot": null,
+            "shutouts": 0,
+            "save_pct": 0.923,
+            "gaa": 2.69
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20222023,
@@ -2299,79 +2463,13 @@
             "shutouts": 1,
             "save_pct": 0.929,
             "gaa": 2.36
-          },
-          {
-            "season": 20252026,
-            "league": "MHL",
-            "team": "Krasnaya Armiya Moskva",
-            "games_played": 26,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "plus_minus": null,
-            "pim": null,
-            "wins": 13,
-            "losses": 8,
-            "ot": null,
-            "shutouts": 3,
-            "save_pct": 0.919,
-            "gaa": 2.59
-          },
-          {
-            "season": 20252026,
-            "league": "VHL",
-            "team": "Zvezda Moskva",
-            "games_played": 13,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "plus_minus": null,
-            "pim": null,
-            "wins": 4,
-            "losses": 8,
-            "ot": null,
-            "shutouts": 1,
-            "save_pct": 0.918,
-            "gaa": 2.13
-          },
-          {
-            "season": 20252026,
-            "league": "MHL",
-            "team": "Krasnaya Armiya Moskva",
-            "games_played": 7,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "plus_minus": null,
-            "pim": null,
-            "wins": 2,
-            "losses": 4,
-            "ot": null,
-            "shutouts": 0,
-            "save_pct": 0.923,
-            "gaa": 2.69
-          },
-          {
-            "season": 20262027,
-            "league": "KHL",
-            "team": "HK Sochi",
-            "games_played": 25,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "plus_minus": null,
-            "pim": null,
-            "wins": 6,
-            "losses": 17,
-            "ot": null,
-            "shutouts": 0,
-            "save_pct": 0.897,
-            "gaa": 3.24
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 8,
@@ -2384,6 +2482,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 25,
+        "draft_info": {
+          "year": 2025,
+          "team": "CHI",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 25,
+          "overall_pick": 25
+        },
         "age": 19,
         "birth_date": "2007-04-06",
         "bio": {
@@ -2394,10 +2500,48 @@
           "weight_pounds": 187,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "NCAA",
+            "team": "Univ. of Massachusetts",
+            "games_played": 19,
+            "goals": 8,
+            "assists": 6,
+            "points": 14,
+            "plus_minus": -6,
+            "pim": 2,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "NCAA",
+            "team": "UMass",
+            "games_played": 34,
+            "goals": 13,
+            "assists": 18,
+            "points": 31,
+            "plus_minus": 1,
+            "pim": 8,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20182019,
@@ -2585,45 +2729,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "NCAA",
-            "team": "UMass",
-            "games_played": 34,
-            "goals": 13,
-            "assists": 18,
-            "points": 31,
-            "plus_minus": 1,
-            "pim": 8,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "NCAA",
-            "team": "Univ. of Massachusetts",
-            "games_played": 19,
-            "goals": 8,
-            "assists": 6,
-            "points": 14,
-            "plus_minus": -6,
-            "pim": 2,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 9,
@@ -2636,6 +2748,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 36,
+        "draft_info": {
+          "year": 2025,
+          "team": "SEA",
+          "team_id": null,
+          "round": 2,
+          "pick_in_round": 4,
+          "overall_pick": 36
+        },
         "age": 19,
         "birth_date": "2007-07-09",
         "bio": {
@@ -2646,10 +2766,65 @@
           "weight_pounds": 218,
           "sweater_number": 53
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "NCAA",
+            "team": "Univ. of Denver",
+            "games_played": 20,
+            "goals": 3,
+            "assists": 3,
+            "points": 6,
+            "plus_minus": 8,
+            "pim": 14,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "WHL",
+            "team": "Edmonton Oil Kings",
+            "games_played": 63,
+            "goals": 11,
+            "assists": 25,
+            "points": 36,
+            "plus_minus": 23,
+            "pim": 38,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "WHL",
+            "team": "Edmonton Oil Kings",
+            "games_played": 2,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "plus_minus": -1,
+            "pim": 4,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20202021,
@@ -2922,62 +3097,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "WHL",
-            "team": "Edmonton Oil Kings",
-            "games_played": 63,
-            "goals": 11,
-            "assists": 25,
-            "points": 36,
-            "plus_minus": 23,
-            "pim": 38,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "WHL",
-            "team": "Edmonton Oil Kings",
-            "games_played": 2,
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "plus_minus": -1,
-            "pim": 4,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "NCAA",
-            "team": "Univ. of Denver",
-            "games_played": 20,
-            "goals": 3,
-            "assists": 3,
-            "points": 6,
-            "plus_minus": 8,
-            "pim": 14,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       },
       {
         "rank": 10,
@@ -2990,6 +3116,14 @@
         "fp_per_game": null,
         "games_played": null,
         "draft_pick": 33,
+        "draft_info": {
+          "year": 2026,
+          "team": "VAN",
+          "team_id": null,
+          "round": 2,
+          "pick_in_round": 1,
+          "overall_pick": 33
+        },
         "age": 18,
         "birth_date": "2008-06-24",
         "bio": {
@@ -3000,10 +3134,116 @@
           "weight_pounds": 235,
           "sweater_number": null
         },
-        "career_stats": {},
-        "playoffs_stats": null,
-        "current_season_stats": null,
-        "last_season_stats": null,
+        "nhl_career": {},
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
+        "current_season_stats": [
+          {
+            "season": 20262027,
+            "league": "OHL",
+            "team": "Oshawa Generals",
+            "games_played": 29,
+            "goals": 8,
+            "assists": 20,
+            "points": 28,
+            "plus_minus": 2,
+            "pim": 19,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season_stats": [
+          {
+            "season": 20252026,
+            "league": "USA-S17",
+            "team": "Michigan District",
+            "games_played": 6,
+            "goals": 3,
+            "assists": 1,
+            "points": 4,
+            "plus_minus": null,
+            "pim": 2,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "OHL",
+            "team": "Oshawa Generals",
+            "games_played": 46,
+            "goals": 15,
+            "assists": 27,
+            "points": 42,
+            "plus_minus": -24,
+            "pim": 17,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "Hlinka Gretzky Cup",
+            "team": "USA U18",
+            "games_played": 5,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
+            "plus_minus": 1,
+            "pim": 6,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "WJC-18",
+            "team": "USA U18",
+            "games_played": 4,
+            "goals": 0,
+            "assists": 3,
+            "points": 3,
+            "plus_minus": 4,
+            "pim": 0,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          },
+          {
+            "season": 20252026,
+            "league": "NTDP",
+            "team": "U.S. National U18 Team",
+            "games_played": 6,
+            "goals": 1,
+            "assists": 3,
+            "points": 4,
+            "plus_minus": 4,
+            "pim": 0,
+            "wins": null,
+            "losses": null,
+            "ot": null,
+            "shutouts": null,
+            "save_pct": null,
+            "gaa": null
+          }
+        ],
+        "last_season": null,
         "season_history": [
           {
             "season": 20222023,
@@ -3123,113 +3363,13 @@
             "shutouts": null,
             "save_pct": null,
             "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "USA-S17",
-            "team": "Michigan District",
-            "games_played": 6,
-            "goals": 3,
-            "assists": 1,
-            "points": 4,
-            "plus_minus": null,
-            "pim": 2,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "OHL",
-            "team": "Oshawa Generals",
-            "games_played": 46,
-            "goals": 15,
-            "assists": 27,
-            "points": 42,
-            "plus_minus": -24,
-            "pim": 17,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "Hlinka Gretzky Cup",
-            "team": "USA U18",
-            "games_played": 5,
-            "goals": 1,
-            "assists": 2,
-            "points": 3,
-            "plus_minus": 1,
-            "pim": 6,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "WJC-18",
-            "team": "USA U18",
-            "games_played": 4,
-            "goals": 0,
-            "assists": 3,
-            "points": 3,
-            "plus_minus": 4,
-            "pim": 0,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20252026,
-            "league": "NTDP",
-            "team": "U.S. National U18 Team",
-            "games_played": 6,
-            "goals": 1,
-            "assists": 3,
-            "points": 4,
-            "plus_minus": 4,
-            "pim": 0,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
-          },
-          {
-            "season": 20262027,
-            "league": "OHL",
-            "team": "Oshawa Generals",
-            "games_played": 29,
-            "goals": 8,
-            "assists": 20,
-            "points": 28,
-            "plus_minus": 2,
-            "pim": 19,
-            "wins": null,
-            "losses": null,
-            "ot": null,
-            "shutouts": null,
-            "save_pct": null,
-            "gaa": null
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": null,
         "image_url": "https://s.yimg.com/iu/api/res/1.2/TcM85WhJ.fAOHWf2QKLjIw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMDA7Y3I9MTtjdz0xNTM7ZHg9NzQ7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/dh/ap/default/140828/silhouette@2x.png",
-        "availability": "A"
+        "availability": "NA",
+        "farm_team": null
       }
     ],
     "prospects": [
@@ -3241,6 +3381,14 @@
         "nhl_team": "DET",
         "rating": 82,
         "draft_pick": 21,
+        "draft_info": {
+          "year": 2024,
+          "team": "MTL",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 21,
+          "overall_pick": 21
+        },
         "age": 20,
         "birth_date": "2006-04-14",
         "bio": {
@@ -3251,8 +3399,9 @@
           "weight_pounds": 187,
           "sweater_number": null
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NCAA",
@@ -3284,6 +3433,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -3518,8 +3668,10 @@
             ]
           }
         ],
+        "yahoo_percent_owned": 3,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Richmond Union"
       },
       {
         "rank": 2,
@@ -3529,6 +3681,14 @@
         "nhl_team": "SJS",
         "rating": 74,
         "draft_pick": 30,
+        "draft_info": {
+          "year": 2025,
+          "team": "SJS",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 30,
+          "overall_pick": 30
+        },
         "age": 20,
         "birth_date": "2006-11-27",
         "bio": {
@@ -3539,8 +3699,9 @@
           "weight_pounds": 190,
           "sweater_number": null
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NCAA",
@@ -3583,6 +3744,7 @@
             "gaa": 2.71
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -3756,8 +3918,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Quebec City Citadels"
       },
       {
         "rank": 3,
@@ -3767,6 +3931,14 @@
         "nhl_team": "VAN",
         "rating": 72,
         "draft_pick": 3,
+        "draft_info": {
+          "year": 2026,
+          "team": "VAN",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 3,
+          "overall_pick": 3
+        },
         "age": 18,
         "birth_date": "2008-06-02",
         "bio": {
@@ -3777,8 +3949,9 @@
           "weight_pounds": 182,
           "sweater_number": null
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NCAA",
@@ -3832,6 +4005,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -4039,8 +4213,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Amarillo Downburst"
       },
       {
         "rank": 4,
@@ -4050,6 +4226,14 @@
         "nhl_team": "BUF",
         "rating": 72,
         "draft_pick": 4,
+        "draft_info": {
+          "year": 2026,
+          "team": "BUF",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 4,
+          "overall_pick": 4
+        },
         "age": 18,
         "birth_date": "2008-03-06",
         "bio": {
@@ -4060,8 +4244,9 @@
           "weight_pounds": 206,
           "sweater_number": null
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NCAA",
@@ -4126,6 +4311,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -4435,8 +4621,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Victoria Cedars"
       },
       {
         "rank": 5,
@@ -4446,6 +4634,14 @@
         "nhl_team": "NSH",
         "rating": 70,
         "draft_pick": 5,
+        "draft_info": {
+          "year": 2025,
+          "team": "NSH",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 5,
+          "overall_pick": 5
+        },
         "age": 19,
         "birth_date": "2007-03-16",
         "bio": {
@@ -4456,7 +4652,7 @@
           "weight_pounds": 185,
           "sweater_number": 44
         },
-        "career_stats": {
+        "nhl_career": {
           "gamesPlayed": 3,
           "goals": 0,
           "assists": 1,
@@ -4471,7 +4667,8 @@
           "shootingPctg": 0,
           "avgToi": "11:25"
         },
-        "playoffs_stats": null,
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "AHL",
@@ -4547,6 +4744,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -4890,8 +5088,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "New Orleans Soul"
       },
       {
         "rank": 6,
@@ -4901,6 +5101,14 @@
         "nhl_team": "UTA",
         "rating": 70,
         "draft_pick": 6,
+        "draft_info": {
+          "year": 2024,
+          "team": "UTA",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 6,
+          "overall_pick": 6
+        },
         "age": 20,
         "birth_date": "2006-08-04",
         "bio": {
@@ -4911,8 +5119,9 @@
           "weight_pounds": 182,
           "sweater_number": 77
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "AHL",
@@ -4966,6 +5175,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -5224,8 +5434,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 2,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Cleveland Forge"
       },
       {
         "rank": 7,
@@ -5235,6 +5447,14 @@
         "nhl_team": "UTA",
         "rating": 69,
         "draft_pick": 4,
+        "draft_info": {
+          "year": 2025,
+          "team": "UTA",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 4,
+          "overall_pick": 4
+        },
         "age": 19,
         "birth_date": "2007-04-11",
         "bio": {
@@ -5245,8 +5465,9 @@
           "weight_pounds": 178,
           "sweater_number": null
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "AHL",
@@ -5289,6 +5510,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -5632,8 +5854,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Kelowna Vintners"
       },
       {
         "rank": 8,
@@ -5643,6 +5867,14 @@
         "nhl_team": "SEA",
         "rating": 68,
         "draft_pick": 7,
+        "draft_info": {
+          "year": 2026,
+          "team": "SEA",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 7,
+          "overall_pick": 7
+        },
         "age": 18,
         "birth_date": "2007-12-30",
         "bio": {
@@ -5653,8 +5885,9 @@
           "weight_pounds": 195,
           "sweater_number": 25
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NCAA",
@@ -5719,6 +5952,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -5994,8 +6228,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "New Orleans Soul"
       },
       {
         "rank": 9,
@@ -6005,6 +6241,14 @@
         "nhl_team": "ANA",
         "rating": 67,
         "draft_pick": 15,
+        "draft_info": {
+          "year": 2026,
+          "team": "ANA",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 15,
+          "overall_pick": 15
+        },
         "age": 18,
         "birth_date": "2008-06-27",
         "bio": {
@@ -6015,7 +6259,7 @@
           "weight_pounds": 192,
           "sweater_number": 40
         },
-        "career_stats": {
+        "nhl_career": {
           "gamesPlayed": 4,
           "goals": 0,
           "assists": 0,
@@ -6029,7 +6273,8 @@
           "shots": 0,
           "avgToi": "13:03"
         },
-        "playoffs_stats": null,
+        "nhl_career_available": true,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NHL",
@@ -6110,6 +6355,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -6266,8 +6512,10 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 1,
         "image_url": null,
-        "availability": "NA"
+        "availability": "NA",
+        "farm_team": "Salem Ravens"
       },
       {
         "rank": 10,
@@ -6277,6 +6525,14 @@
         "nhl_team": "CBJ",
         "rating": 66,
         "draft_pick": 14,
+        "draft_info": {
+          "year": 2026,
+          "team": "CBJ",
+          "team_id": null,
+          "round": 1,
+          "pick_in_round": 14,
+          "overall_pick": 14
+        },
         "age": 18,
         "birth_date": "2008-08-13",
         "bio": {
@@ -6287,8 +6543,9 @@
           "weight_pounds": 193,
           "sweater_number": null
         },
-        "career_stats": null,
-        "playoffs_stats": null,
+        "nhl_career": null,
+        "nhl_career_available": false,
+        "nhl_playoffs_career": null,
         "current_season_stats": [
           {
             "league": "NCAA",
@@ -6331,6 +6588,7 @@
             "gaa": null
           }
         ],
+        "last_season": "2025-26",
         "season_history": [
           {
             "season": 20252026,
@@ -6487,188 +6745,28 @@
           }
         ],
         "awards": [],
+        "yahoo_percent_owned": 0,
         "image_url": null,
-        "availability": "NA"
-      }
-    ],
-    "farm_teams": [
-      {
-        "team_slug": "new-orleans-soul",
-        "team_name": "New Orleans Soul",
-        "farm_rating": 64,
-        "rated_player_count": 4,
-        "na_player_count": 5,
-        "rank": 1
-      },
-      {
-        "team_slug": "cleveland-forge",
-        "team_name": "Cleveland Forge",
-        "farm_rating": 62,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 2
-      },
-      {
-        "team_slug": "green-bay-alliance",
-        "team_name": "Green Bay Alliance",
-        "farm_rating": 62,
-        "rated_player_count": 2,
-        "na_player_count": 2,
-        "rank": 3
-      },
-      {
-        "team_slug": "salem-ravens",
-        "team_name": "Salem Ravens",
-        "farm_rating": 62,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 4
-      },
-      {
-        "team_slug": "charlotte-amalie-corsairs",
-        "team_name": "Charlotte Amalie Corsairs",
-        "farm_rating": 60,
-        "rated_player_count": 2,
-        "na_player_count": 2,
-        "rank": 5
-      },
-      {
-        "team_slug": "honolulu-guardians",
-        "team_name": "Honolulu Guardians",
-        "farm_rating": 60,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 6
-      },
-      {
-        "team_slug": "omaha-bison",
-        "team_name": "Omaha Bison",
-        "farm_rating": 59,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 7
-      },
-      {
-        "team_slug": "richmond-union",
-        "team_name": "Richmond Union",
-        "farm_rating": 59,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 8
-      },
-      {
-        "team_slug": "quebec-city-citadels",
-        "team_name": "Quebec City Citadels",
-        "farm_rating": 58,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 9
-      },
-      {
-        "team_slug": "halifax-privateers",
-        "team_name": "Halifax Privateers",
-        "farm_rating": 57,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 10
-      },
-      {
-        "team_slug": "key-west-rumrunners",
-        "team_name": "Key West Rumrunners",
-        "farm_rating": 56,
-        "rated_player_count": 2,
-        "na_player_count": 2,
-        "rank": 11
-      },
-      {
-        "team_slug": "victoria-cedars",
-        "team_name": "Victoria Cedars",
-        "farm_rating": 55,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 12
-      },
-      {
-        "team_slug": "amarillo-downburst",
-        "team_name": "Amarillo Downburst",
-        "farm_rating": 54,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 13
-      },
-      {
-        "team_slug": "saskatoon-prairie-drifters",
-        "team_name": "Saskatoon Prairie Drifters",
-        "farm_rating": 54,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 14
-      },
-      {
-        "team_slug": "hartford-arsenal",
-        "team_name": "Hartford Arsenal",
-        "farm_rating": 52,
-        "rated_player_count": 4,
-        "na_player_count": 5,
-        "rank": 15
-      },
-      {
-        "team_slug": "roswell-greys",
-        "team_name": "Roswell Greys",
-        "farm_rating": 48,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 16
-      },
-      {
-        "team_slug": "houston-signals",
-        "team_name": "Houston Signals",
-        "farm_rating": 47,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 17
-      },
-      {
-        "team_slug": "kelowna-vintners",
-        "team_name": "Kelowna Vintners",
-        "farm_rating": 43,
-        "rated_player_count": 4,
-        "na_player_count": 4,
-        "rank": 18
-      },
-      {
-        "team_slug": "cincinnati-rivermen",
-        "team_name": "Cincinnati Rivermen",
-        "farm_rating": 37,
-        "rated_player_count": 3,
-        "na_player_count": 3,
-        "rank": 19
-      },
-      {
-        "team_slug": "memphis-riffs",
-        "team_name": "Memphis Riffs",
-        "farm_rating": 31,
-        "rated_player_count": 5,
-        "na_player_count": 5,
-        "rank": 20
+        "availability": "NA",
+        "farm_team": "Honolulu Guardians"
       }
     ]
   },
   "stats": {
     "yahoo_teams": 20,
-    "waiver_candidates": 1043,
+    "waiver_candidates": 734,
     "waiver_top10": 10,
-    "waiver_pool": 1043,
+    "waiver_pool": 734,
     "farm_teams": 20,
     "active_teams": 11,
     "waiver_sources": {
-      "a_pool": 309,
       "na_pool": 734,
       "farm_excluded": 82,
-      "rostered_excluded": 521,
+      "active_rostered_excluded": 439,
       "fp_available": 0
     },
-    "yahoo_fp_players": 708,
-    "waiver_players_with_fp": 0
+    "yahoo_fp_players": 410,
+    "waiver_players_with_fp": 0,
+    "farm_prospects_available": 80
   }
 }
