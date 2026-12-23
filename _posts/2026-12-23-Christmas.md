@@ -14,8 +14,6 @@ title: "A Christmas Update — New Features & the Technical Slot"
 
 As Christmas approaches, it is time to take a breath, look back at what has been happening around IceCore and share a few updates before the holiday break.
 
-This update has four parts: a Christmas message to all our GMs, a refreshed TEAMS section, a new player-recommendation feature and, finally, a detailed Q&A about the technical bench slot. There have been quite a few questions about the last topic, so we want to make sure everyone understands how it is supposed to work.
-
 ## 1. A Christmas Message to All IceCore GMs
 
 First of all, Merry Christmas to every GM in IceCore Dynasty!
