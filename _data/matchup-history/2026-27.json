@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-23T15:37:56.726Z",
+  "updated_at": "2026-12-24T17:12:52.224Z",
   "weeks": [
     {
       "week": 1,
@@ -46676,7 +46676,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-23T15:37:56.726Z",
+      "last_updated": "2026-12-24T17:12:52.224Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -46684,7 +46684,7 @@
         "processed_matchups": 10,
         "successful_matchups": 10,
         "failed_matchups": 0,
-        "total_players": 527
+        "total_players": 529
       },
       "matchups": [
         {
@@ -47727,20 +47727,6 @@
               },
               {
                 "position": "--",
-                "name": "Brayden McNabb",
-                "fan_points": 16,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 1,
-                  "BLK": 7
-                }
-              },
-              {
-                "position": "--",
                 "name": "Josh Norris",
                 "fan_points": 3,
                 "stats": {
@@ -47751,6 +47737,20 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 1
+                }
+              },
+              {
+                "position": "--",
+                "name": "Brayden McNabb",
+                "fan_points": 16,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 1,
+                  "BLK": 7
                 }
               },
               {
@@ -48838,6 +48838,17 @@
                   "SV": null,
                   "SHO": null
                 }
+              },
+              {
+                "position": "G",
+                "name": "Jack Ivankovic",
+                "fan_points": 0,
+                "stats": {
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
+                }
               }
             ]
           },
@@ -48849,7 +48860,7 @@
             "skaters_team1": 23,
             "skaters_team2": 21,
             "goalies_team1": 2,
-            "goalies_team2": 3,
+            "goalies_team2": 4,
             "html_tables": 4
           }
         },
@@ -49698,6 +49709,20 @@
               },
               {
                 "position": "LW",
+                "name": "Matthew Tkachuk",
+                "fan_points": 23,
+                "stats": {
+                  "G": 1,
+                  "A": 1,
+                  "PPP": 1,
+                  "SHP": 0,
+                  "SOG": 5,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "LW",
                 "name": "Pavel Dorofeyev",
                 "fan_points": 22,
                 "stats": {
@@ -49721,20 +49746,6 @@
                   "SHP": 0,
                   "SOG": 3,
                   "HIT": 5,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Matthew Tkachuk",
-                "fan_points": 23,
-                "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -53766,6 +53777,17 @@
               },
               {
                 "position": "G",
+                "name": "Cameron Whitehead",
+                "fan_points": 0,
+                "stats": {
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
+                }
+              },
+              {
+                "position": "G",
                 "name": "Anton Forsberg",
                 "fan_points": 24,
                 "stats": {
@@ -54142,7 +54164,7 @@
           "parsing": {
             "skaters_team1": 21,
             "skaters_team2": 18,
-            "goalies_team1": 3,
+            "goalies_team1": 4,
             "goalies_team2": 9,
             "html_tables": 4
           }
