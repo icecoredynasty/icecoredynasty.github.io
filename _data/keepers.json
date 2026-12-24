@@ -308,7 +308,73 @@
       "saved_at": "2026-12-21T13:41:00.353Z"
     },
     "green-bay-alliance": {},
-    "halifax-privateers": {},
+    "halifax-privateers": {
+      "keepers": [
+        {
+          "player": "Tage Thompson",
+          "pos": "C",
+          "salary": 75
+        },
+        {
+          "player": "Cutter Gauthier",
+          "pos": "C",
+          "salary": 81
+        },
+        {
+          "player": "Will Smith",
+          "pos": "LW",
+          "salary": 54
+        },
+        {
+          "player": "Mats Zuccarello",
+          "pos": "RW",
+          "salary": 6
+        },
+        {
+          "player": "Martin Necas",
+          "pos": "RW",
+          "salary": 84
+        },
+        {
+          "player": "Colton Parayko",
+          "pos": "D",
+          "salary": 11
+        },
+        {
+          "player": "Victor Hedman",
+          "pos": "D",
+          "salary": 23
+        },
+        {
+          "player": "Dmitry Orlov",
+          "pos": "D",
+          "salary": 15
+        },
+        {
+          "player": "Elias Pettersson",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Ivan Demidov",
+          "pos": "RW",
+          "salary": 66
+        },
+        {
+          "player": "Jet Greaves",
+          "pos": "G",
+          "salary": 32
+        }
+      ],
+      "farm_keepers": [
+        {
+          "player": "Axel Sandin-Pellikka",
+          "pos": "D",
+          "salary": 1
+        }
+      ],
+      "saved_at": "2026-12-24T15:36:05.227Z"
+    },
     "hartford-arsenal": {},
     "honolulu-guardians": {
       "keepers": [
