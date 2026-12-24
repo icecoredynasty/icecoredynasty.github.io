@@ -1,14 +1,14 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-24T10:00:50.328Z",
+  "updated_at": "2026-12-24T10:30:47.968Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
     "yahoo_roster_players": 523,
-    "players_matched_to_database": 521,
-    "players_not_in_database": 2,
-    "players_with_age": 520,
+    "players_matched_to_database": 523,
+    "players_not_in_database": 0,
+    "players_with_age": 522,
     "players_with_career_stats": 459,
     "players_with_fantasy_stats": 523,
     "players_without_fantasy_stats": 0
@@ -9366,14 +9366,21 @@
             "stats_by_id": {},
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
+          "age": 19,
+          "birth_date": "2007-05-22",
+          "nhl_player_id": 8485399,
+          "nhl_team": "NSH",
+          "match_status": "matched",
           "career_stats": null,
           "career_stats_available": false,
-          "draft_info": null,
+          "draft_info": {
+            "year": 2025,
+            "team": "NSH",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 26,
+            "overall_pick": 58
+          },
           "featured_stats": null
         }
       ]
@@ -18941,14 +18948,21 @@
             "stats_by_id": {},
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
+          "age": 23,
+          "birth_date": "2003-06-13",
+          "nhl_player_id": 8483523,
+          "nhl_team": "VGK",
+          "match_status": "matched",
           "career_stats": null,
           "career_stats_available": false,
-          "draft_info": null,
+          "draft_info": {
+            "year": 2022,
+            "team": "VGK",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 31,
+            "overall_pick": 128
+          },
           "featured_stats": null
         }
       ]
