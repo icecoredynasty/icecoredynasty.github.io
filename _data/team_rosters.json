@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-24T08:30:52.400Z",
+  "updated_at": "2026-12-24T09:00:48.256Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 521,
+    "yahoo_roster_players": 523,
     "players_matched_to_database": 521,
-    "players_not_in_database": 0,
+    "players_not_in_database": 2,
     "players_with_age": 520,
     "players_with_career_stats": 459,
-    "players_with_fantasy_stats": 521,
+    "players_with_fantasy_stats": 523,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -8061,7 +8061,7 @@
     "cincinnati-rivermen": {
       "team_key": "477.l.4309.t.7",
       "team_name": "Cincinnati Rivermen",
-      "player_count": 24,
+      "player_count": 25,
       "players": [
         {
           "player_key": "477.p.3737",
@@ -9351,6 +9351,29 @@
             "pick_in_round": 25,
             "overall_pick": 89
           },
+          "featured_stats": null
+        },
+        {
+          "player_key": "477.p.33498",
+          "name": "Jack Ivankovic",
+          "position": "G",
+          "status": "NA",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 0,
+            "points_per_game": null,
+            "stats_by_id": {},
+            "available": true
+          },
+          "age": null,
+          "birth_date": null,
+          "nhl_player_id": null,
+          "nhl_team": null,
+          "match_status": "not_in_player_database",
+          "career_stats": null,
+          "career_stats_available": false,
+          "draft_info": null,
           "featured_stats": null
         }
       ]
@@ -13431,8 +13454,8 @@
             "shutouts": 27,
             "goalsAgainst": 1575,
             "goalsAgainstAvg": 2.72898,
-            "savePctg": 0.906317,
-            "shotsAgainst": 16812,
+            "savePctg": 0.906322,
+            "shotsAgainst": 16813,
             "timeOnIce": "34628:17"
           },
           "career_stats_available": true,
@@ -13638,18 +13661,18 @@
           "nhl_team": "TOR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 727,
-            "goals": 444,
-            "assists": 374,
-            "points": 818,
-            "plusMinus": 153,
+            "gamesPlayed": 728,
+            "goals": 445,
+            "assists": 375,
+            "points": 820,
+            "plusMinus": 152,
             "pim": 160,
             "powerPlayGoals": 115,
             "powerPlayPoints": 229,
             "shorthandedGoals": 2,
             "gameWinningGoals": 68,
-            "shots": 2879,
-            "shootingPctg": 0.1542,
+            "shots": 2884,
+            "shootingPctg": 0.1543,
             "avgToi": "19:59"
           },
           "career_stats_available": true,
@@ -13663,7 +13686,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 39
             }
           }
         },
@@ -13694,19 +13717,19 @@
           "nhl_team": "SEA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 366,
+            "gamesPlayed": 367,
             "goals": 95,
             "assists": 130,
             "points": 225,
-            "plusMinus": 2,
+            "plusMinus": 0,
             "pim": 67,
             "powerPlayGoals": 24,
             "powerPlayPoints": 52,
             "shorthandedGoals": 0,
             "gameWinningGoals": 10,
-            "shots": 662,
-            "shootingPctg": 0.1435,
-            "avgToi": "18:16"
+            "shots": 665,
+            "shootingPctg": 0.14279999999999998,
+            "avgToi": "18:17"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -13719,7 +13742,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
@@ -17751,7 +17774,7 @@
     "charlotte-amalie-corsairs": {
       "team_key": "477.l.4309.t.14",
       "team_name": "Charlotte Amalie Corsairs",
-      "player_count": 22,
+      "player_count": 23,
       "players": [
         {
           "player_key": "477.p.6777",
@@ -18904,6 +18927,29 @@
               "gamesPlayed": 11
             }
           }
+        },
+        {
+          "player_key": "477.p.30782",
+          "name": "Cameron Whitehead",
+          "position": "G",
+          "status": "NA",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 0,
+            "points_per_game": null,
+            "stats_by_id": {},
+            "available": true
+          },
+          "age": null,
+          "birth_date": null,
+          "nhl_player_id": null,
+          "nhl_team": null,
+          "match_status": "not_in_player_database",
+          "career_stats": null,
+          "career_stats_available": false,
+          "draft_info": null,
+          "featured_stats": null
         }
       ]
     },
@@ -20748,25 +20794,25 @@
           "nhl_team": "CGY",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 153,
+            "gamesPlayed": 154,
             "goals": 17,
             "assists": 24,
             "points": 41,
-            "plusMinus": -27,
+            "plusMinus": -30,
             "pim": 228,
             "powerPlayGoals": 2,
             "powerPlayPoints": 5,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 188,
-            "shootingPctg": 0.0904,
+            "shots": 192,
+            "shootingPctg": 0.0885,
             "avgToi": "10:45"
           },
           "career_stats_available": true,
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
