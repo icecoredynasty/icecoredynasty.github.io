@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-24T15:30:42.639Z",
+  "updated_at": "2026-12-24T16:00:35.090Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -152,7 +152,7 @@
     "halifax-privateers": {
       "team_name": "Halifax Privateers",
       "team_key": "477.l.4309.t.12",
-      "active": false,
+      "active": true,
       "gm": {
         "nick": "Jim",
         "city": "Nashville",
@@ -160,7 +160,7 @@
         "favorite_nhl_team": "Predators",
         "motto": null
       },
-      "keepers_submitted": false
+      "keepers_submitted": true
     },
     "honolulu-guardians": {
       "team_name": "Honolulu Guardians",
@@ -9709,7 +9709,7 @@
     "waiver_top10": 10,
     "waiver_pool": 310,
     "farm_teams": 20,
-    "active_teams": 13,
+    "active_teams": 14,
     "waiver_sources": {
       "available_pool": 310,
       "rostered_excluded": 0,
