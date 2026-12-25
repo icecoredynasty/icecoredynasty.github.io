@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-25T08:00:13.653Z",
+  "updated_at": "2026-12-25T09:00:17.071Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-25T08:00:13.653Z",
+      "last_updated": "2026-12-25T09:00:17.071Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94300,7 +94300,7 @@
         "processed_matchups": 10,
         "successful_matchups": 10,
         "failed_matchups": 0,
-        "total_players": 529
+        "total_players": 531
       },
       "matchups": [
         {
@@ -95343,20 +95343,6 @@
               },
               {
                 "position": "--",
-                "name": "Josh Norris",
-                "fan_points": 3,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "--",
                 "name": "Brayden McNabb",
                 "fan_points": 16,
                 "stats": {
@@ -95367,6 +95353,20 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 7
+                }
+              },
+              {
+                "position": "--",
+                "name": "Josh Norris",
+                "fan_points": 3,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 1
                 }
               },
               {
@@ -95398,20 +95398,6 @@
             "name": "Salem Ravens",
             "points": 150,
             "players": [
-              {
-                "position": "C",
-                "name": "Ryan Strome",
-                "fan_points": 0,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
               {
                 "position": "C",
                 "name": "Leo Carlsson",
@@ -95651,6 +95637,20 @@
                 }
               },
               {
+                "position": "BN",
+                "name": "Oliver Kapanen",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
                 "position": "IR+",
                 "name": "Evgeni Malkin",
                 "fan_points": 0,
@@ -95735,6 +95735,20 @@
                 }
               },
               {
+                "position": "--",
+                "name": "Ryan Strome",
+                "fan_points": 0,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
                 "position": "G",
                 "name": "Karel Vejmelka",
                 "fan_points": 0,
@@ -95764,7 +95778,7 @@
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=2&mid2=18",
           "parsing": {
             "skaters_team1": 24,
-            "skaters_team2": 24,
+            "skaters_team2": 25,
             "goalies_team1": 2,
             "goalies_team2": 2,
             "html_tables": 4
@@ -99943,20 +99957,6 @@
               },
               {
                 "position": "C",
-                "name": "Morgan Frost",
-                "fan_points": 13,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 1,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "C",
                 "name": "Cutter Gauthier",
                 "fan_points": 30,
                 "stats": {
@@ -100166,6 +100166,20 @@
                 }
               },
               {
+                "position": "BN",
+                "name": "Kirby Dach",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
                 "position": "IR+",
                 "name": "Boone Jenner",
                 "fan_points": 0,
@@ -100250,6 +100264,20 @@
                 }
               },
               {
+                "position": "--",
+                "name": "Morgan Frost",
+                "fan_points": 13,
+                "stats": {
+                  "G": 0,
+                  "A": 1,
+                  "PPP": 1,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 1,
+                  "BLK": 1
+                }
+              },
+              {
                 "position": "G",
                 "name": "Jeremy Swayman",
                 "fan_points": 4,
@@ -100279,7 +100307,7 @@
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=11&mid2=12",
           "parsing": {
             "skaters_team1": 26,
-            "skaters_team2": 24,
+            "skaters_team2": 25,
             "goalies_team1": 2,
             "goalies_team2": 2,
             "html_tables": 4
