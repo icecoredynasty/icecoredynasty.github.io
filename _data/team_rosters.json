@@ -1,15 +1,15 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-25T09:00:46.176Z",
+  "updated_at": "2026-12-25T09:30:47.131Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
     "yahoo_roster_players": 523,
-    "players_matched_to_database": 521,
-    "players_not_in_database": 2,
-    "players_with_age": 520,
-    "players_with_career_stats": 457,
+    "players_matched_to_database": 523,
+    "players_not_in_database": 0,
+    "players_with_age": 522,
+    "players_with_career_stats": 459,
     "players_with_fantasy_stats": 523,
     "players_without_fantasy_stats": 0
   },
@@ -15924,15 +15924,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 25,
+          "birth_date": "2001-01-21",
+          "nhl_player_id": 8481523,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 342,
+            "goals": 54,
+            "assists": 96,
+            "points": 150,
+            "plusMinus": -57,
+            "pim": 199,
+            "powerPlayGoals": 11,
+            "powerPlayPoints": 40,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 6,
+            "shots": 511,
+            "shootingPctg": 0.1056,
+            "avgToi": "15:56"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "CHI",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 3,
+            "overall_pick": 3
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
         },
         {
           "player_key": "477.p.5405",
@@ -23854,15 +23879,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 23,
+          "birth_date": "2003-07-29",
+          "nhl_player_id": 8482775,
+          "nhl_team": "MTL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 131,
+            "goals": 29,
+            "assists": 23,
+            "points": 52,
+            "plusMinus": 10,
+            "pim": 32,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 2,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 2,
+            "shots": 183,
+            "shootingPctg": 0.15839999999999999,
+            "avgToi": "13:14"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2021,
+            "team": "MTL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 32,
+            "overall_pick": 64
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 31
+            }
+          }
         },
         {
           "player_key": "477.p.3638",
