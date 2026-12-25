@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-25T02:30:49.167Z",
+  "updated_at": "2026-12-25T03:00:46.963Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -12112,15 +12112,15 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 234,
-            "wins": 100,
+            "gamesPlayed": 235,
+            "wins": 101,
             "losses": 80,
             "shutouts": 9,
-            "goalsAgainst": 658,
-            "goalsAgainstAvg": 3.008192,
-            "savePctg": 0.900739,
-            "shotsAgainst": 6629,
-            "timeOnIce": "13124:09"
+            "goalsAgainst": 660,
+            "goalsAgainstAvg": 3.003606,
+            "savePctg": 0.900841,
+            "shotsAgainst": 6656,
+            "timeOnIce": "13184:09"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -12133,7 +12133,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 15
+              "gamesPlayed": 16
             }
           }
         },
