@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-25T13:00:17.084Z",
+  "updated_at": "2026-12-25T13:50:16.765Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-25T13:00:17.084Z",
+      "last_updated": "2026-12-25T13:50:16.765Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -99970,6 +99970,20 @@
                 }
               },
               {
+                "position": "C",
+                "name": "Kirby Dach",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
                 "position": "LW",
                 "name": "Jake Guentzel",
                 "fan_points": 15,
@@ -100163,20 +100177,6 @@
                   "SOG": 1,
                   "HIT": 4,
                   "BLK": 1
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Kirby Dach",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
                 }
               },
               {
