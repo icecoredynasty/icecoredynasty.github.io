@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-25T23:00:53.238Z",
+  "updated_at": "2026-12-25T23:30:48.915Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -4181,7 +4181,7 @@
           "player_key": "477.p.7526",
           "name": "Gabriel Vilardi",
           "position": "C",
-          "status": null,
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -25454,7 +25454,7 @@
           "player_key": "477.p.8722",
           "name": "Nico Daws",
           "position": "G",
-          "status": "DTD",
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
