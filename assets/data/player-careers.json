@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T02:30:49.167Z",
+  "updated_at": "2026-12-25T03:00:46.963Z",
   "players": {
     "477.p.4786": {
       "player_key": "477.p.4786",
@@ -138652,15 +138652,15 @@
       "position": "G",
       "nhl_player_id": 8477968,
       "career_stats": {
-        "gamesPlayed": 234,
-        "wins": 100,
+        "gamesPlayed": 235,
+        "wins": 101,
         "losses": 80,
         "shutouts": 9,
-        "goalsAgainst": 658,
-        "goalsAgainstAvg": 3.008192,
-        "savePctg": 0.900739,
-        "shotsAgainst": 6629,
-        "timeOnIce": "13124:09"
+        "goalsAgainst": 660,
+        "goalsAgainstAvg": 3.003606,
+        "savePctg": 0.900841,
+        "shotsAgainst": 6656,
+        "timeOnIce": "13184:09"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -139322,39 +139322,39 @@
           "season": 20262027,
           "league": "NHL",
           "team": "San Jose Sharks",
-          "games_played": 15,
+          "games_played": 16,
           "goals": 0,
           "assists": 0,
           "points": null,
           "plus_minus": null,
           "pim": 2,
-          "wins": 8,
+          "wins": 9,
           "losses": 6,
           "ot": null,
           "shutouts": 0,
-          "save_pct": 0.883295,
-          "gaa": 3.504619
+          "save_pct": 0.885776,
+          "gaa": 3.407873
         }
       ],
       "featured_stats": {
         "season": 20262027,
         "current_season": {
-          "gamesPlayed": 15,
-          "goalsAgainstAvg": 3.504619,
+          "gamesPlayed": 16,
+          "goalsAgainstAvg": 3.407873,
           "losses": 6,
           "otLosses": 1,
-          "savePctg": 0.883295,
+          "savePctg": 0.885776,
           "shutouts": 0,
-          "wins": 8
+          "wins": 9
         },
         "career": {
-          "gamesPlayed": 234,
-          "goalsAgainstAvg": 3.008192,
+          "gamesPlayed": 235,
+          "goalsAgainstAvg": 3.003606,
           "losses": 80,
           "otLosses": 32,
-          "savePctg": 0.900739,
+          "savePctg": 0.900841,
           "shutouts": 9,
-          "wins": 100
+          "wins": 101
         }
       },
       "bio": {
