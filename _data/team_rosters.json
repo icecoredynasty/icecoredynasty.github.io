@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-25T05:30:46.285Z",
+  "updated_at": "2026-12-25T06:00:46.657Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -18139,19 +18139,19 @@
           "nhl_team": "NYI",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 5,
-            "goals": 2,
-            "assists": 1,
-            "points": 3,
+            "gamesPlayed": 6,
+            "goals": 3,
+            "assists": 2,
+            "points": 5,
             "plusMinus": 0,
             "pim": 0,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 2,
+            "powerPlayGoals": 2,
+            "powerPlayPoints": 4,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 9,
-            "shootingPctg": 0.22219999999999998,
-            "avgToi": "12:46"
+            "shots": 10,
+            "shootingPctg": 0.3,
+            "avgToi": "12:34"
           },
           "career_stats_available": true,
           "draft_info": {
