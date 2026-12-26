@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T13:00:21.296Z",
+  "updated_at": "2026-12-26T13:50:14.259Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T13:00:18.353Z",
+      "last_updated": "2026-12-26T13:50:14.259Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94970,17 +94970,6 @@
               },
               {
                 "position": "G",
-                "name": "Anthony Stolarz",
-                "fan_points": 0,
-                "stats": {
-                  "W": null,
-                  "GA": null,
-                  "SV": null,
-                  "SHO": null
-                }
-              },
-              {
-                "position": "G",
                 "name": "Michal Postava",
                 "fan_points": 17,
                 "stats": {
@@ -94993,6 +94982,17 @@
               {
                 "position": "G",
                 "name": "Pyotr Kochetkov",
+                "fan_points": 0,
+                "stats": {
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
+                }
+              },
+              {
+                "position": "G",
+                "name": "Anthony Stolarz",
                 "fan_points": 0,
                 "stats": {
                   "W": null,
@@ -98105,16 +98105,16 @@
               },
               {
                 "position": "LW",
-                "name": "Denver Barkey",
-                "fan_points": 5,
+                "name": "Marco Kasper",
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 3,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -98156,6 +98156,20 @@
                   "SHP": 0,
                   "SOG": 1,
                   "HIT": 7,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Matthew Wood",
+                "fan_points": 1,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -98217,30 +98231,16 @@
               },
               {
                 "position": "BN",
-                "name": "Matthew Wood",
-                "fan_points": 1,
+                "name": "Denver Barkey",
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 0,
+                  "SOG": 2,
+                  "HIT": 3,
                   "BLK": 0
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Marco Kasper",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
                 }
               },
               {
