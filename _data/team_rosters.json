@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T22:30:51.229Z",
+  "updated_at": "2026-12-26T23:00:46.919Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -20059,6 +20059,48 @@
           }
         },
         {
+          "player_key": "477.p.33712",
+          "name": "Michal Postava",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 142,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 5,
+              "22": 9,
+              "25": 131,
+              "27": 1
+            },
+            "available": true
+          },
+          "age": 24,
+          "birth_date": "2002-02-28",
+          "nhl_player_id": 8485545,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 7,
+            "wins": 5,
+            "losses": 0,
+            "shutouts": 1,
+            "goalsAgainst": 9,
+            "goalsAgainstAvg": 1.574341,
+            "savePctg": 0.935714,
+            "shotsAgainst": 140,
+            "timeOnIce": "343:00"
+          },
+          "career_stats_available": true,
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 7
+            }
+          }
+        },
+        {
           "player_key": "477.p.5734",
           "name": "Anthony Stolarz",
           "position": "G",
@@ -20104,48 +20146,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 19
-            }
-          }
-        },
-        {
-          "player_key": "477.p.33712",
-          "name": "Michal Postava",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 142,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 5,
-              "22": 9,
-              "25": 131,
-              "27": 1
-            },
-            "available": true
-          },
-          "age": 24,
-          "birth_date": "2002-02-28",
-          "nhl_player_id": 8485545,
-          "nhl_team": "DET",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 7,
-            "wins": 5,
-            "losses": 0,
-            "shutouts": 1,
-            "goalsAgainst": 9,
-            "goalsAgainstAvg": 1.574341,
-            "savePctg": 0.935714,
-            "shotsAgainst": 140,
-            "timeOnIce": "343:00"
-          },
-          "career_stats_available": true,
-          "draft_info": null,
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 7
             }
           }
         },
