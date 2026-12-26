@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T00:00:24.199Z",
+  "updated_at": "2026-12-26T00:50:17.804Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T00:00:24.199Z",
+      "last_updated": "2026-12-26T00:50:17.804Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -95118,6 +95118,20 @@
                 }
               },
               {
+                "position": "LW",
+                "name": "Bobby McMann",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
                 "position": "RW",
                 "name": "Claude Giroux",
                 "fan_points": 0,
@@ -95230,7 +95244,7 @@
                 }
               },
               {
-                "position": "BN",
+                "position": "D",
                 "name": "MacKenzie Weegar",
                 "fan_points": 8,
                 "stats": {
@@ -95246,20 +95260,6 @@
               {
                 "position": "BN",
                 "name": "Connor Murphy",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Bobby McMann",
                 "fan_points": 0,
                 "stats": {
                   "G": null,
