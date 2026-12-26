@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T08:30:50.146Z",
+  "updated_at": "2026-12-26T09:00:46.962Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 523,
-    "players_matched_to_database": 523,
+    "yahoo_roster_players": 524,
+    "players_matched_to_database": 524,
     "players_not_in_database": 0,
-    "players_with_age": 522,
-    "players_with_career_stats": 459,
-    "players_with_fantasy_stats": 523,
+    "players_with_age": 523,
+    "players_with_career_stats": 460,
+    "players_with_fantasy_stats": 524,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -9388,7 +9388,7 @@
     "richmond-union": {
       "team_key": "477.l.4309.t.8",
       "team_name": "Richmond Union",
-      "player_count": 27,
+      "player_count": 28,
       "players": [
         {
           "player_key": "477.p.33420",
@@ -10283,6 +10283,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 36
+            }
+          }
+        },
+        {
+          "player_key": "477.p.9276",
+          "name": "Marco Kasper",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 146,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 3,
+              "2": 5,
+              "8": 1,
+              "11": 0,
+              "14": 36,
+              "31": 28,
+              "32": 8
+            },
+            "available": true
+          },
+          "age": 22,
+          "birth_date": "2004-04-08",
+          "nhl_player_id": 8483464,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 179,
+            "goals": 31,
+            "assists": 33,
+            "points": 64,
+            "plusMinus": -22,
+            "pim": 76,
+            "powerPlayGoals": 4,
+            "powerPlayPoints": 7,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 5,
+            "shots": 313,
+            "shootingPctg": 0.099,
+            "avgToi": "14:32"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2022,
+            "team": "DET",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 8,
+            "overall_pick": 8
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 20
             }
           }
         },
@@ -11312,62 +11368,6 @@
           }
         },
         {
-          "player_key": "477.p.9303",
-          "name": "Jagger Firkus",
-          "position": "RW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 84,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 1,
-              "2": 5,
-              "8": 1,
-              "11": 0,
-              "14": 12,
-              "31": 8,
-              "32": 7
-            },
-            "available": true
-          },
-          "age": 22,
-          "birth_date": "2004-04-29",
-          "nhl_player_id": 8483442,
-          "nhl_team": "SEA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 12,
-            "goals": 1,
-            "assists": 5,
-            "points": 6,
-            "plusMinus": 6,
-            "pim": 2,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 1,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 0,
-            "shots": 12,
-            "shootingPctg": 0.0833,
-            "avgToi": "13:01"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2022,
-            "team": "SEA",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 3,
-            "overall_pick": 35
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 12
-            }
-          }
-        },
-        {
           "player_key": "477.p.30631",
           "name": "Cole Knuble",
           "position": "RW",
@@ -11696,6 +11696,62 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5946",
+          "name": "Erik Haula",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 326,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 6,
+              "2": 10,
+              "8": 3,
+              "11": 1,
+              "14": 58,
+              "31": 73,
+              "32": 28
+            },
+            "available": true
+          },
+          "age": 35,
+          "birth_date": "1991-03-23",
+          "nhl_player_id": 8475287,
+          "nhl_team": "LAK",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 875,
+            "goals": 173,
+            "assists": 218,
+            "points": 391,
+            "plusMinus": 30,
+            "pim": 469,
+            "powerPlayGoals": 30,
+            "powerPlayPoints": 68,
+            "shorthandedGoals": 9,
+            "gameWinningGoals": 25,
+            "shots": 1514,
+            "shootingPctg": 0.1142,
+            "avgToi": "15:02"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2009,
+            "team": "MIN",
+            "team_id": null,
+            "round": 7,
+            "pick_in_round": 2,
+            "overall_pick": 182
           },
           "featured_stats": {
             "current_season": {
