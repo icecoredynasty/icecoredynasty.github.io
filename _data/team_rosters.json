@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T20:30:47.033Z",
+  "updated_at": "2026-12-26T21:00:46.964Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 523,
-    "players_matched_to_database": 523,
+    "yahoo_roster_players": 522,
+    "players_matched_to_database": 522,
     "players_not_in_database": 0,
-    "players_with_age": 522,
-    "players_with_career_stats": 459,
-    "players_with_fantasy_stats": 523,
+    "players_with_age": 521,
+    "players_with_career_stats": 458,
+    "players_with_fantasy_stats": 522,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -2660,7 +2660,7 @@
           "player_key": "477.p.30546",
           "name": "Adam Fantilli",
           "position": "C",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -12247,7 +12247,7 @@
     "houston-signals": {
       "team_key": "477.l.4309.t.10",
       "team_name": "Houston Signals",
-      "player_count": 26,
+      "player_count": 25,
       "players": [
         {
           "player_key": "477.p.6758",
@@ -12799,55 +12799,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 38
-            }
-          }
-        },
-        {
-          "player_key": "477.p.32932",
-          "name": "Arttu Hyry",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 269,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 6,
-              "8": 0,
-              "11": 1,
-              "14": 61,
-              "31": 67,
-              "32": 16
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-04-06",
-          "nhl_player_id": 8484938,
-          "nhl_team": "DAL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 61,
-            "goals": 10,
-            "assists": 9,
-            "points": 19,
-            "plusMinus": 0,
-            "pim": 13,
-            "powerPlayGoals": 0,
-            "powerPlayPoints": 0,
-            "shorthandedGoals": 2,
-            "gameWinningGoals": 1,
-            "shots": 90,
-            "shootingPctg": 0.11109999999999999,
-            "avgToi": "13:21"
-          },
-          "career_stats_available": true,
-          "draft_info": null,
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
             }
           }
         },
@@ -13540,7 +13491,7 @@
           "player_key": "477.p.8291",
           "name": "Spencer Knight",
           "position": "G",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
