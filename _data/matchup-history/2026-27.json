@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T02:50:23.200Z",
+  "updated_at": "2026-12-26T03:00:14.688Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T02:50:23.200Z",
+      "last_updated": "2026-12-26T03:00:14.688Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -98160,20 +98160,6 @@
                 }
               },
               {
-                "position": "RW",
-                "name": "Jason Robertson",
-                "fan_points": 11,
-                "stats": {
-                  "G": 1,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 1,
-                  "BLK": 0
-                }
-              },
-              {
                 "position": "D",
                 "name": "Sean Durzi",
                 "fan_points": 11,
@@ -98241,6 +98227,20 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 3
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Jason Robertson",
+                "fan_points": 11,
+                "stats": {
+                  "G": 1,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
