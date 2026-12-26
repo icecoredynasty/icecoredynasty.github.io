@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T17:00:17.135Z",
+  "updated_at": "2026-12-26T17:50:14.450Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T17:00:17.135Z",
+      "last_updated": "2026-12-26T17:50:14.450Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -96977,16 +96977,16 @@
               },
               {
                 "position": "LW",
-                "name": "Trevor Moore",
-                "fan_points": 2,
+                "name": "Brandon Hagel",
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -97131,20 +97131,6 @@
               },
               {
                 "position": "IR+",
-                "name": "Brandon Hagel",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
-                }
-              },
-              {
-                "position": "IR+",
                 "name": "William Eklund",
                 "fan_points": 0,
                 "stats": {
@@ -97211,6 +97197,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "--",
+                "name": "Trevor Moore",
+                "fan_points": 2,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
