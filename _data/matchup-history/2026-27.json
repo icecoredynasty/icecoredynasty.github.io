@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T08:00:19.360Z",
+  "updated_at": "2026-12-26T08:50:18.380Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T08:00:19.360Z",
+      "last_updated": "2026-12-26T08:50:18.380Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94300,7 +94300,7 @@
         "processed_matchups": 10,
         "successful_matchups": 10,
         "failed_matchups": 0,
-        "total_players": 531
+        "total_players": 533
       },
       "matchups": [
         {
@@ -98230,6 +98230,20 @@
                 }
               },
               {
+                "position": "BN",
+                "name": "Marco Kasper",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
                 "position": "IR+",
                 "name": "Igor Chernyshov",
                 "fan_points": 0,
@@ -98723,7 +98737,7 @@
           "yahoo_status": "midevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=8&mid2=17",
           "parsing": {
-            "skaters_team1": 24,
+            "skaters_team1": 25,
             "skaters_team2": 20,
             "goalies_team1": 3,
             "goalies_team2": 5,
@@ -98879,20 +98893,6 @@
               },
               {
                 "position": "RW",
-                "name": "Jagger Firkus",
-                "fan_points": 1,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "RW",
                 "name": "Cole Knuble",
                 "fan_points": 0,
                 "stats": {
@@ -98964,6 +98964,20 @@
               {
                 "position": "D",
                 "name": "Artyom Levshunov",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "BN",
+                "name": "Erik Haula",
                 "fan_points": 0,
                 "stats": {
                   "G": null,
@@ -99085,6 +99099,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "--",
+                "name": "Jagger Firkus",
+                "fan_points": 1,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
@@ -99520,7 +99548,7 @@
           "yahoo_status": "midevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=9&mid2=20",
           "parsing": {
-            "skaters_team1": 25,
+            "skaters_team1": 26,
             "skaters_team2": 26,
             "goalies_team1": 3,
             "goalies_team2": 2,
