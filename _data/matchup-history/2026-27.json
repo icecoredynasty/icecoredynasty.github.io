@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T07:50:13.570Z",
+  "updated_at": "2026-12-26T08:00:19.360Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T07:50:13.570Z",
+      "last_updated": "2026-12-26T08:00:19.360Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94617,17 +94617,6 @@
               },
               {
                 "position": "G",
-                "name": "Ville Husso",
-                "fan_points": 25,
-                "stats": {
-                  "W": 1,
-                  "GA": 1,
-                  "SV": 23,
-                  "SHO": 0
-                }
-              },
-              {
-                "position": "G",
                 "name": "Jake Allen",
                 "fan_points": 0,
                 "stats": {
@@ -94635,6 +94624,17 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
+                }
+              },
+              {
+                "position": "G",
+                "name": "Ville Husso",
+                "fan_points": 25,
+                "stats": {
+                  "W": 1,
+                  "GA": 1,
+                  "SV": 23,
+                  "SHO": 0
                 }
               },
               {
@@ -94830,20 +94830,6 @@
               },
               {
                 "position": "D",
-                "name": "Adam Fox",
-                "fan_points": 0,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "D",
                 "name": "Ben Danford",
                 "fan_points": 12,
                 "stats": {
@@ -94913,7 +94899,7 @@
                 }
               },
               {
-                "position": "BN",
+                "position": "D",
                 "name": "Aaron Ekblad",
                 "fan_points": 12,
                 "stats": {
@@ -94924,6 +94910,20 @@
                   "SOG": 0,
                   "HIT": 2,
                   "BLK": 1
+                }
+              },
+              {
+                "position": "BN",
+                "name": "Adam Fox",
+                "fan_points": 0,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
@@ -95441,6 +95441,20 @@
                 }
               },
               {
+                "position": "C",
+                "name": "Oliver Kapanen",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
                 "position": "LW",
                 "name": "Filip Forsberg",
                 "fan_points": 6,
@@ -95634,20 +95648,6 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 0
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Oliver Kapanen",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
                 }
               },
               {
@@ -98021,20 +98021,6 @@
               },
               {
                 "position": "C",
-                "name": "Matthew Wood",
-                "fan_points": 1,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "C",
                 "name": "Anthony Cirelli",
                 "fan_points": 0,
                 "stats": {
@@ -98059,6 +98045,20 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
+                }
+              },
+              {
+                "position": "C",
+                "name": "Nick Suzuki",
+                "fan_points": 6,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 3
                 }
               },
               {
@@ -98217,29 +98217,15 @@
               },
               {
                 "position": "BN",
-                "name": "Nick Suzuki",
-                "fan_points": 6,
+                "name": "Matthew Wood",
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 0,
+                  "SOG": 1,
                   "HIT": 0,
-                  "BLK": 3
-                }
-              },
-              {
-                "position": "IR+",
-                "name": "Jason Robertson",
-                "fan_points": 11,
-                "stats": {
-                  "G": 1,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 1,
                   "BLK": 0
                 }
               },
@@ -98269,6 +98255,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Jason Robertson",
+                "fan_points": 11,
+                "stats": {
+                  "G": 1,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
