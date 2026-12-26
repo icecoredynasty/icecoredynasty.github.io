@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T17:30:46.711Z",
+  "updated_at": "2026-12-26T18:00:50.153Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 524,
-    "players_matched_to_database": 524,
+    "yahoo_roster_players": 523,
+    "players_matched_to_database": 523,
     "players_not_in_database": 0,
-    "players_with_age": 523,
-    "players_with_career_stats": 460,
-    "players_with_fantasy_stats": 524,
+    "players_with_age": 522,
+    "players_with_career_stats": 459,
+    "players_with_fantasy_stats": 523,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -10458,7 +10458,7 @@
           "player_key": "477.p.7554",
           "name": "Jason Robertson",
           "position": "LW",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -12247,7 +12247,7 @@
     "houston-signals": {
       "team_key": "477.l.4309.t.10",
       "team_name": "Houston Signals",
-      "player_count": 27,
+      "player_count": 26,
       "players": [
         {
           "player_key": "477.p.6758",
@@ -12635,51 +12635,58 @@
           }
         },
         {
-          "player_key": "477.p.7321",
-          "name": "Trevor Moore",
+          "player_key": "477.p.7264",
+          "name": "Brandon Hagel",
           "position": "LW",
           "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 214,
+            "fan_points": 335,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 7,
-              "2": 4,
-              "8": 1,
-              "11": 1,
-              "14": 68,
-              "31": 21,
+              "1": 13,
+              "2": 12,
+              "8": 4,
+              "11": 0,
+              "14": 84,
+              "31": 13,
               "32": 15
             },
             "available": true
           },
-          "age": 31,
-          "birth_date": "1995-03-31",
-          "nhl_player_id": 8479675,
-          "nhl_team": "LAK",
+          "age": 28,
+          "birth_date": "1998-08-27",
+          "nhl_player_id": 8479542,
+          "nhl_team": "TBL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 518,
-            "goals": 114,
-            "assists": 144,
-            "points": 258,
-            "plusMinus": 34,
-            "pim": 114,
-            "powerPlayGoals": 7,
-            "powerPlayPoints": 23,
-            "shorthandedGoals": 13,
-            "gameWinningGoals": 12,
-            "shots": 1163,
-            "shootingPctg": 0.098,
-            "avgToi": "15:48"
+            "gamesPlayed": 468,
+            "goals": 174,
+            "assists": 222,
+            "points": 396,
+            "plusMinus": 66,
+            "pim": 297,
+            "powerPlayGoals": 19,
+            "powerPlayPoints": 56,
+            "shorthandedGoals": 6,
+            "gameWinningGoals": 23,
+            "shots": 1108,
+            "shootingPctg": 0.157,
+            "avgToi": "18:28"
           },
           "career_stats_available": true,
-          "draft_info": null,
+          "draft_info": {
+            "year": 2016,
+            "team": "BUF",
+            "team_id": null,
+            "round": 6,
+            "pick_in_round": 8,
+            "overall_pick": 159
+          },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 33
+              "gamesPlayed": 22
             }
           }
         },
@@ -13226,62 +13233,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 31
-            }
-          }
-        },
-        {
-          "player_key": "477.p.7264",
-          "name": "Brandon Hagel",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 335,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 13,
-              "2": 12,
-              "8": 4,
-              "11": 0,
-              "14": 84,
-              "31": 13,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 28,
-          "birth_date": "1998-08-27",
-          "nhl_player_id": 8479542,
-          "nhl_team": "TBL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 468,
-            "goals": 174,
-            "assists": 222,
-            "points": 396,
-            "plusMinus": 66,
-            "pim": 297,
-            "powerPlayGoals": 19,
-            "powerPlayPoints": 56,
-            "shorthandedGoals": 6,
-            "gameWinningGoals": 23,
-            "shots": 1108,
-            "shootingPctg": 0.157,
-            "avgToi": "18:28"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2016,
-            "team": "BUF",
-            "team_id": null,
-            "round": 6,
-            "pick_in_round": 8,
-            "overall_pick": 159
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 22
             }
           }
         },
