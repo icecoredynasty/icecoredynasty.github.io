@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T20:00:17.544Z",
+  "updated_at": "2026-12-26T20:50:15.823Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T20:00:17.544Z",
+      "last_updated": "2026-12-26T20:50:15.823Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -97019,20 +97019,6 @@
               },
               {
                 "position": "RW",
-                "name": "Arttu Hyry",
-                "fan_points": 3,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 2,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "RW",
                 "name": "Danila Yurov",
                 "fan_points": 3,
                 "stats": {
@@ -97197,6 +97183,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "--",
+                "name": "Arttu Hyry",
+                "fan_points": 3,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 2,
+                  "BLK": 0
                 }
               },
               {
