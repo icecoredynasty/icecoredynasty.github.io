@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T15:30:50.654Z",
+  "updated_at": "2026-12-26T16:00:46.371Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -11200,6 +11200,62 @@
           }
         },
         {
+          "player_key": "477.p.5946",
+          "name": "Erik Haula",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 326,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 6,
+              "2": 10,
+              "8": 3,
+              "11": 1,
+              "14": 58,
+              "31": 73,
+              "32": 28
+            },
+            "available": true
+          },
+          "age": 35,
+          "birth_date": "1991-03-23",
+          "nhl_player_id": 8475287,
+          "nhl_team": "LAK",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 875,
+            "goals": 173,
+            "assists": 218,
+            "points": 391,
+            "plusMinus": 30,
+            "pim": 469,
+            "powerPlayGoals": 30,
+            "powerPlayPoints": 68,
+            "shorthandedGoals": 9,
+            "gameWinningGoals": 25,
+            "shots": 1514,
+            "shootingPctg": 0.1142,
+            "avgToi": "15:02"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2009,
+            "team": "MIN",
+            "team_id": null,
+            "round": 7,
+            "pick_in_round": 2,
+            "overall_pick": 182
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 35
+            }
+          }
+        },
+        {
           "player_key": "477.p.6765",
           "name": "Brock Boeser",
           "position": "LW",
@@ -11696,62 +11752,6 @@
             "round": 1,
             "pick_in_round": 2,
             "overall_pick": 2
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 35
-            }
-          }
-        },
-        {
-          "player_key": "477.p.5946",
-          "name": "Erik Haula",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 326,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 6,
-              "2": 10,
-              "8": 3,
-              "11": 1,
-              "14": 58,
-              "31": 73,
-              "32": 28
-            },
-            "available": true
-          },
-          "age": 35,
-          "birth_date": "1991-03-23",
-          "nhl_player_id": 8475287,
-          "nhl_team": "LAK",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 875,
-            "goals": 173,
-            "assists": 218,
-            "points": 391,
-            "plusMinus": 30,
-            "pim": 469,
-            "powerPlayGoals": 30,
-            "powerPlayPoints": 68,
-            "shorthandedGoals": 9,
-            "gameWinningGoals": 25,
-            "shots": 1514,
-            "shootingPctg": 0.1142,
-            "avgToi": "15:02"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2009,
-            "team": "MIN",
-            "team_id": null,
-            "round": 7,
-            "pick_in_round": 2,
-            "overall_pick": 182
           },
           "featured_stats": {
             "current_season": {
@@ -14205,7 +14205,7 @@
           "player_key": "477.p.7143",
           "name": "Jordan Kyrou",
           "position": "RW",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
