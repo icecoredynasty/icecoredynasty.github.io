@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T21:00:17.613Z",
+  "updated_at": "2026-12-26T21:50:17.918Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T21:00:17.613Z",
+      "last_updated": "2026-12-26T21:50:17.918Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94970,17 +94970,6 @@
               },
               {
                 "position": "G",
-                "name": "Michal Postava",
-                "fan_points": 17,
-                "stats": {
-                  "W": 1,
-                  "GA": 3,
-                  "SV": 21,
-                  "SHO": 0
-                }
-              },
-              {
-                "position": "G",
                 "name": "Pyotr Kochetkov",
                 "fan_points": 0,
                 "stats": {
@@ -94999,6 +94988,17 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
+                }
+              },
+              {
+                "position": "G",
+                "name": "Michal Postava",
+                "fan_points": 17,
+                "stats": {
+                  "W": 1,
+                  "GA": 3,
+                  "SV": 21,
+                  "SHO": 0
                 }
               },
               {
