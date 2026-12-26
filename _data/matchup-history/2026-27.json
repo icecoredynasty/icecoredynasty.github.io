@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-26T22:00:18.705Z",
+  "updated_at": "2026-12-26T22:50:14.922Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-26T22:00:18.705Z",
+      "last_updated": "2026-12-26T22:50:14.922Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94981,17 +94981,6 @@
               },
               {
                 "position": "G",
-                "name": "Anthony Stolarz",
-                "fan_points": 0,
-                "stats": {
-                  "W": null,
-                  "GA": null,
-                  "SV": null,
-                  "SHO": null
-                }
-              },
-              {
-                "position": "G",
                 "name": "Michal Postava",
                 "fan_points": 17,
                 "stats": {
@@ -94999,6 +94988,17 @@
                   "GA": 3,
                   "SV": 21,
                   "SHO": 0
+                }
+              },
+              {
+                "position": "G",
+                "name": "Anthony Stolarz",
+                "fan_points": 0,
+                "stats": {
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -96544,20 +96544,6 @@
                 }
               },
               {
-                "position": "C",
-                "name": "Gabriel Vilardi",
-                "fan_points": 13,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 0,
-                  "BLK": 2
-                }
-              },
-              {
                 "position": "LW",
                 "name": "Pavel Zacha",
                 "fan_points": 11,
@@ -96750,6 +96736,20 @@
                   "SHP": 0,
                   "SOG": 0,
                   "HIT": 1,
+                  "BLK": 2
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Gabriel Vilardi",
+                "fan_points": 13,
+                "stats": {
+                  "G": 0,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
                   "BLK": 2
                 }
               },
