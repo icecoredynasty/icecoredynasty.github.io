@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T02:30:49.842Z",
+  "updated_at": "2026-12-26T03:00:46.794Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -10007,62 +10007,6 @@
           }
         },
         {
-          "player_key": "477.p.7554",
-          "name": "Jason Robertson",
-          "position": "LW",
-          "status": "DTD",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 571,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 19,
-              "2": 26,
-              "8": 14,
-              "11": 0,
-              "14": 124,
-              "31": 33,
-              "32": 13
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-07-22",
-          "nhl_player_id": 8480027,
-          "nhl_team": "DAL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 492,
-            "goals": 232,
-            "assists": 303,
-            "points": 535,
-            "plusMinus": 132,
-            "pim": 142,
-            "powerPlayGoals": 64,
-            "powerPlayPoints": 171,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 43,
-            "shots": 1524,
-            "shootingPctg": 0.1522,
-            "avgToi": "18:30"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "DAL",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 8,
-            "overall_pick": 39
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
-            }
-          }
-        },
-        {
           "player_key": "477.p.7950",
           "name": "Sean Durzi",
           "position": "D",
@@ -10339,6 +10283,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 32
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7554",
+          "name": "Jason Robertson",
+          "position": "LW",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 571,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 19,
+              "2": 26,
+              "8": 14,
+              "11": 0,
+              "14": 124,
+              "31": 33,
+              "32": 13
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-07-22",
+          "nhl_player_id": 8480027,
+          "nhl_team": "DAL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 492,
+            "goals": 232,
+            "assists": 303,
+            "points": 535,
+            "plusMinus": 132,
+            "pim": 142,
+            "powerPlayGoals": 64,
+            "powerPlayPoints": 171,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 43,
+            "shots": 1524,
+            "shootingPctg": 0.1522,
+            "avgToi": "18:30"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "DAL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 8,
+            "overall_pick": 39
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
             }
           }
         },
