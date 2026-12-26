@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-26T18:30:52.439Z",
+  "updated_at": "2026-12-26T19:00:54.410Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -26799,7 +26799,7 @@
           "player_key": "477.p.4240",
           "name": "Patrick Kane",
           "position": "RW",
-          "status": "IR",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
