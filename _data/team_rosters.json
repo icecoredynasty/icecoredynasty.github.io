@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-25T23:30:48.915Z",
+  "updated_at": "2026-12-26T00:00:46.804Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1715,6 +1715,55 @@
           }
         },
         {
+          "player_key": "477.p.9251",
+          "name": "Bobby McMann",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 282,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 5,
+              "2": 7,
+              "8": 4,
+              "11": 0,
+              "14": 80,
+              "31": 70,
+              "32": 14
+            },
+            "available": true
+          },
+          "age": 30,
+          "birth_date": "1996-06-15",
+          "nhl_player_id": 8482259,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 250,
+            "goals": 69,
+            "assists": 48,
+            "points": 117,
+            "plusMinus": 13,
+            "pim": 129,
+            "powerPlayGoals": 11,
+            "powerPlayPoints": 17,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 8,
+            "shots": 568,
+            "shootingPctg": 0.12140000000000001,
+            "avgToi": "14:22"
+          },
+          "career_stats_available": true,
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 32
+            }
+          }
+        },
+        {
           "player_key": "477.p.4002",
           "name": "Claude Giroux",
           "position": "C",
@@ -2271,55 +2320,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
-            }
-          }
-        },
-        {
-          "player_key": "477.p.9251",
-          "name": "Bobby McMann",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 282,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 5,
-              "2": 7,
-              "8": 4,
-              "11": 0,
-              "14": 80,
-              "31": 70,
-              "32": 14
-            },
-            "available": true
-          },
-          "age": 30,
-          "birth_date": "1996-06-15",
-          "nhl_player_id": 8482259,
-          "nhl_team": "SEA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 250,
-            "goals": 69,
-            "assists": 48,
-            "points": 117,
-            "plusMinus": 13,
-            "pim": 129,
-            "powerPlayGoals": 11,
-            "powerPlayPoints": 17,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 8,
-            "shots": 568,
-            "shootingPctg": 0.12140000000000001,
-            "avgToi": "14:22"
-          },
-          "career_stats_available": true,
-          "draft_info": null,
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 32
             }
           }
         },
@@ -22941,7 +22941,7 @@
             },
             "available": true
           },
-          "age": 21,
+          "age": 22,
           "birth_date": "2004-12-26",
           "nhl_player_id": 8484153,
           "nhl_team": "ANA",
