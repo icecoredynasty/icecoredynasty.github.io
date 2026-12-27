@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T14:12:42.377Z",
+  "updated_at": "2026-12-27T14:50:18.216Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T14:12:39.473Z",
+      "last_updated": "2026-12-27T14:50:18.216Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94617,17 +94617,6 @@
               },
               {
                 "position": "G",
-                "name": "Sergei Murashov",
-                "fan_points": 5,
-                "stats": {
-                  "W": 0,
-                  "GA": 4,
-                  "SV": 17,
-                  "SHO": 0
-                }
-              },
-              {
-                "position": "G",
                 "name": "Dennis Hildeby",
                 "fan_points": 0,
                 "stats": {
@@ -94635,6 +94624,17 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
+                }
+              },
+              {
+                "position": "G",
+                "name": "Sergei Murashov",
+                "fan_points": 5,
+                "stats": {
+                  "W": 0,
+                  "GA": 4,
+                  "SV": 17,
+                  "SHO": 0
                 }
               },
               {
