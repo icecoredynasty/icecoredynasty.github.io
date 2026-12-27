@@ -2,7 +2,7 @@
   "version": 1,
   "worker_version": "1.9.2",
   "source": "Yahoo Fantasy NA roster status + IceCore player_age.json",
-  "updated_at": "2026-12-27T16:00:28.800Z",
+  "updated_at": "2026-12-27T16:30:29.474Z",
   "trigger": "manual",
   "season": "2026-27",
   "season_code": 20262027,
@@ -967,7 +967,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 8,
             "wins": 3,
@@ -1513,7 +1513,7 @@
           },
           "yahoo_percent_owned": 2,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -2863,7 +2863,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 20,
             "goals": 1,
@@ -3700,12 +3700,12 @@
             {
               "league": "KHL",
               "team": "Lokomotiv Yaroslavl",
-              "games_played": 36,
+              "games_played": 37,
               "goals": 11,
               "assists": 13,
               "points": 24,
-              "plus_minus": 8,
-              "pim": 26,
+              "plus_minus": 7,
+              "pim": 28,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -4056,7 +4056,7 @@
             "sweater_number": 79
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 57,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -9134,7 +9134,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 18,
             "goals": 3,
@@ -10925,7 +10925,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -12569,7 +12569,7 @@
           },
           "yahoo_percent_owned": 3,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -12882,7 +12882,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 3,
             "goals": 0,
@@ -13353,7 +13353,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -13747,7 +13747,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -14830,11 +14830,11 @@
             {
               "league": "Liiga",
               "team": "Tappara",
-              "games_played": 25,
+              "games_played": 26,
               "goals": 5,
-              "assists": 12,
-              "points": 17,
-              "plus_minus": -4,
+              "assists": 13,
+              "points": 18,
+              "plus_minus": -3,
               "pim": 10,
               "wins": null,
               "losses": null,
@@ -15169,7 +15169,7 @@
             "sweater_number": 41
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 25,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -15548,7 +15548,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 65,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -16380,6 +16380,22 @@
               "shutouts": null,
               "save_pct": null,
               "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Finland U20",
+              "games_played": 1,
+              "goals": 3,
+              "assists": 1,
+              "points": 4,
+              "plus_minus": 2,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
             }
           ],
           "last_season_stats": [
@@ -16734,7 +16750,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 60,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -16769,7 +16785,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -16783,6 +16799,22 @@
               "points": 18,
               "plus_minus": 8,
               "pim": 12,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 1,
+              "goals": 1,
+              "assists": 1,
+              "points": 2,
+              "plus_minus": 3,
+              "pim": 2,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -17042,8 +17074,8 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
-          "farm_rating": 72,
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
+          "farm_rating": 73,
           "rating_data_points": 4,
           "rating_status": "rated"
         },
@@ -17506,7 +17538,7 @@
             "sweater_number": 15
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 46,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -18868,7 +18900,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -18882,6 +18914,22 @@
               "points": 10,
               "plus_minus": 1,
               "pim": 4,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 0,
+              "pim": 0,
               "wins": null,
               "losses": null,
               "ot": null,
@@ -19243,7 +19291,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 64,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -19278,7 +19326,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -19583,7 +19631,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 75,
             "goals": 7,
@@ -20303,7 +20351,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 87,
             "goals": 16,
@@ -24197,7 +24245,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -27190,7 +27238,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 45,
             "goals": 3,
@@ -28428,7 +28476,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -28834,7 +28882,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 100,
             "goals": 18,
@@ -29639,7 +29687,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -31199,7 +31247,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 4,
             "goals": 0,
@@ -31487,7 +31535,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": {
             "gamesPlayed": 23,
             "goals": 3,
@@ -31988,6 +32036,22 @@
               "shutouts": null,
               "save_pct": null,
               "gaa": null
+            },
+            {
+              "league": "WJC-20",
+              "team": "Canada U20",
+              "games_played": 1,
+              "goals": 0,
+              "assists": 1,
+              "points": 1,
+              "plus_minus": 0,
+              "pim": 0,
+              "wins": null,
+              "losses": null,
+              "ot": null,
+              "shutouts": null,
+              "save_pct": null,
+              "gaa": null
             }
           ],
           "last_season_stats": [
@@ -32343,7 +32407,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 57,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -32699,7 +32763,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T14:40:19.145Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 65,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -32734,7 +32798,7 @@
           },
           "yahoo_percent_owned": 1,
           "yahoo_percent_owned_source": "yahoo",
-          "yahoo_percent_owned_updated_at": "2026-12-27T16:00:28.800Z",
+          "yahoo_percent_owned_updated_at": "2026-12-27T16:30:29.474Z",
           "nhl_career": null,
           "nhl_career_available": false,
           "nhl_playoffs_career": null,
@@ -32962,7 +33026,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T15:40:13.512Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 74,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -33188,7 +33252,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T15:40:13.512Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 54,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -33425,7 +33489,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T15:40:13.512Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 48,
           "rating_data_points": 4,
           "rating_status": "rated"
@@ -33459,18 +33523,18 @@
             {
               "league": "MHL",
               "team": "MHK Spartak Moskva",
-              "games_played": 16,
+              "games_played": 17,
               "goals": null,
               "assists": null,
               "points": null,
               "plus_minus": null,
               "pim": null,
               "wins": 8,
-              "losses": 7,
+              "losses": 8,
               "ot": null,
               "shutouts": 1,
-              "save_pct": 0.942,
-              "gaa": 2.01
+              "save_pct": 0.938,
+              "gaa": 2.18
             },
             {
               "league": "MHL",
@@ -33700,7 +33764,7 @@
             "sweater_number": null
           },
           "awards": [],
-          "data_updated_at": "2026-12-26T15:40:13.512Z",
+          "data_updated_at": "2026-12-27T16:00:14.670Z",
           "farm_rating": 57,
           "rating_data_points": 4,
           "rating_status": "rated"
