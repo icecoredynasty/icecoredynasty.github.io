@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T15:00:14.554Z",
+  "updated_at": "2026-12-27T15:20:19.393Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T15:00:14.554Z",
+      "last_updated": "2026-12-27T15:20:19.393Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -95611,8 +95611,8 @@
             "name": "Salem Ravens",
             "points": 295,
             "games_played": 30,
-            "games_available": 40,
-            "games_remaining": 10,
+            "games_available": 42,
+            "games_remaining": 12,
             "players": [
               {
                 "position": "C",
@@ -95650,22 +95650,6 @@
               },
               {
                 "position": "C",
-                "name": "Jack McBain",
-                "fan_points": 14,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 6,
-                  "BLK": 2
-                },
-                "player_id": 7961,
-                "nhl_team": "UTA"
-              },
-              {
-                "position": "C",
                 "name": "Oliver Kapanen",
                 "fan_points": 14,
                 "stats": {
@@ -95680,6 +95664,23 @@
                 "player_id": 30796,
                 "nhl_team": "MTL",
                 "game_status": "7:00 pm vs DAL"
+              },
+              {
+                "position": "C",
+                "name": "Noah Cates",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                },
+                "player_id": 7652,
+                "nhl_team": "PHI",
+                "game_status": "3:00 pm @ CHI"
               },
               {
                 "position": "LW",
@@ -95730,6 +95731,22 @@
                 "player_id": 4976,
                 "nhl_team": "NYR",
                 "game_status": "5:00 pm @ STL"
+              },
+              {
+                "position": "LW",
+                "name": "Jack McBain",
+                "fan_points": 14,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 4,
+                  "HIT": 6,
+                  "BLK": 2
+                },
+                "player_id": 7961,
+                "nhl_team": "UTA"
               },
               {
                 "position": "RW",
@@ -95881,24 +95898,7 @@
                 "nhl_team": "MIN"
               },
               {
-                "position": "BN",
-                "name": "Noah Cates",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
-                },
-                "player_id": 7652,
-                "nhl_team": "PHI",
-                "game_status": "3:00 pm @ CHI"
-              },
-              {
-                "position": "BN",
+                "position": "D",
                 "name": "Cam Fowler",
                 "fan_points": 0,
                 "stats": {
@@ -102467,7 +102467,7 @@
                 },
                 "player_id": 30111,
                 "nhl_team": "EDM",
-                "game_status": "6:00 pm @ CBJ"
+                "game_status": "&#xe032;"
               },
               {
                 "position": "G",
@@ -102481,7 +102481,7 @@
                 },
                 "player_id": 6024,
                 "nhl_team": "EDM",
-                "game_status": "6:00 pm @ CBJ"
+                "game_status": "&#xe292;"
               }
             ]
           },
