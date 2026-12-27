@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:30:55.081Z",
+  "updated_at": "2026-12-27T03:00:46.349Z",
   "players": {
     "477.p.4786": {
       "player_key": "477.p.4786",
@@ -237651,12 +237651,12 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Tampa Bay Lightning",
-          "games_played": 15,
+          "games_played": 16,
           "goals": 4,
           "assists": 1,
           "points": 5,
           "plus_minus": 2,
-          "pim": 0,
+          "pim": 5,
           "wins": null,
           "losses": null,
           "ot": null,
@@ -237687,18 +237687,18 @@
         "current_season": {
           "assists": 1,
           "gameWinningGoals": 2,
-          "gamesPlayed": 15,
+          "gamesPlayed": 16,
           "goals": 4,
           "otGoals": 0,
-          "pim": 0,
+          "pim": 5,
           "plusMinus": 2,
           "points": 5,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
-          "shootingPctg": 0.210526,
+          "shootingPctg": 0.2,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 19
+          "shots": 20
         },
         "career": {
           "assists": 1,
