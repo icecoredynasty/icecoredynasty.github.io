@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T18:30:46.715Z",
+  "updated_at": "2026-12-27T19:00:48.023Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -326,7 +326,7 @@
           "nhl_team": "TOR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 37,
+            "gamesPlayed": 38,
             "goals": 9,
             "assists": 12,
             "points": 21,
@@ -336,9 +336,9 @@
             "powerPlayPoints": 8,
             "shorthandedGoals": 0,
             "gameWinningGoals": 3,
-            "shots": 53,
-            "shootingPctg": 0.1698,
-            "avgToi": "14:32"
+            "shots": 54,
+            "shootingPctg": 0.1666,
+            "avgToi": "14:29"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -351,7 +351,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -8286,7 +8286,7 @@
           "player_key": "477.p.6381",
           "name": "Dylan Larkin",
           "position": "C",
-          "status": "O",
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -17408,11 +17408,11 @@
           "nhl_team": "CAR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 475,
+            "gamesPlayed": 476,
             "goals": 46,
-            "assists": 134,
-            "points": 180,
-            "plusMinus": 75,
+            "assists": 136,
+            "points": 182,
+            "plusMinus": 76,
             "pim": 232,
             "powerPlayGoals": 2,
             "powerPlayPoints": 11,
@@ -17433,7 +17433,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
@@ -19740,19 +19740,19 @@
           "nhl_team": "BOS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 227,
+            "gamesPlayed": 228,
             "goals": 20,
             "assists": 67,
             "points": 87,
-            "plusMinus": -28,
+            "plusMinus": -29,
             "pim": 56,
             "powerPlayGoals": 4,
             "powerPlayPoints": 27,
             "shorthandedGoals": 0,
             "gameWinningGoals": 3,
-            "shots": 247,
-            "shootingPctg": 0.0809,
-            "avgToi": "17:58"
+            "shots": 248,
+            "shootingPctg": 0.0806,
+            "avgToi": "17:59"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -19765,7 +19765,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
@@ -19796,25 +19796,25 @@
           "nhl_team": "BOS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 75,
-            "goals": 5,
-            "assists": 11,
-            "points": 16,
-            "plusMinus": 28,
+            "gamesPlayed": 76,
+            "goals": 6,
+            "assists": 12,
+            "points": 18,
+            "plusMinus": 30,
             "pim": 61,
             "powerPlayGoals": 0,
             "powerPlayPoints": 1,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 61,
-            "shootingPctg": 0.0819,
-            "avgToi": "16:54"
+            "shots": 63,
+            "shootingPctg": 0.09519999999999999,
+            "avgToi": "16:57"
           },
           "career_stats_available": true,
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 14
+              "gamesPlayed": 15
             }
           }
         },
