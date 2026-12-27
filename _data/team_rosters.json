@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T13:30:52.101Z",
+  "updated_at": "2026-12-27T14:30:50.836Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1141,55 +1141,6 @@
           }
         },
         {
-          "player_key": "477.p.30866",
-          "name": "Sergei Murashov",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 298,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 6,
-              "22": 50,
-              "25": 418,
-              "27": 0
-            },
-            "available": true
-          },
-          "age": 22,
-          "birth_date": "2004-04-01",
-          "nhl_player_id": 8483703,
-          "nhl_team": "PIT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 21,
-            "wins": 7,
-            "losses": 9,
-            "shutouts": 1,
-            "goalsAgainst": 62,
-            "goalsAgainstAvg": 2.983277,
-            "savePctg": 0.893836,
-            "shotsAgainst": 584,
-            "timeOnIce": "1246:57"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2022,
-            "team": "PIT",
-            "team_id": null,
-            "round": 4,
-            "pick_in_round": 21,
-            "overall_pick": 118
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 16
-            }
-          }
-        },
-        {
           "player_key": "477.p.9389",
           "name": "Dennis Hildeby",
           "position": "G",
@@ -1235,6 +1186,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 11
+            }
+          }
+        },
+        {
+          "player_key": "477.p.30866",
+          "name": "Sergei Murashov",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 298,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 6,
+              "22": 50,
+              "25": 418,
+              "27": 0
+            },
+            "available": true
+          },
+          "age": 22,
+          "birth_date": "2004-04-01",
+          "nhl_player_id": 8483703,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 21,
+            "wins": 7,
+            "losses": 9,
+            "shutouts": 1,
+            "goalsAgainst": 62,
+            "goalsAgainstAvg": 2.983277,
+            "savePctg": 0.893836,
+            "shotsAgainst": 584,
+            "timeOnIce": "1246:57"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2022,
+            "team": "PIT",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 21,
+            "overall_pick": 118
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
             }
           }
         },
@@ -1291,7 +1291,7 @@
           "player_key": "477.p.7569",
           "name": "Ukko-Pekka Luukkonen",
           "position": "G",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -2716,7 +2716,7 @@
           "player_key": "477.p.30546",
           "name": "Adam Fantilli",
           "position": "C",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -5072,7 +5072,7 @@
           "player_key": "477.p.9296",
           "name": "Jiri Kulich",
           "position": "C",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -10397,7 +10397,7 @@
           "player_key": "477.p.33420",
           "name": "Michael Misa",
           "position": "C",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -11870,7 +11870,7 @@
           "player_key": "477.p.6549",
           "name": "Victor Olofsson",
           "position": "LW",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -14804,7 +14804,7 @@
           "player_key": "477.p.7143",
           "name": "Jordan Kyrou",
           "position": "RW",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -16170,7 +16170,7 @@
           "player_key": "477.p.32790",
           "name": "Ivan Demidov",
           "position": "RW",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18547,7 +18547,7 @@
           "player_key": "477.p.6795",
           "name": "Rasmus Andersson",
           "position": "D",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18850,7 +18850,7 @@
           "player_key": "477.p.6480",
           "name": "Viktor Arvidsson",
           "position": "LW",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -21326,7 +21326,7 @@
           "player_key": "477.p.32773",
           "name": "Zayne Parekh",
           "position": "D",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -24106,7 +24106,7 @@
           "player_key": "477.p.3638",
           "name": "Evgeni Malkin",
           "position": "C",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -24409,15 +24409,15 @@
           "nhl_team": "UTA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 289,
+            "gamesPlayed": 290,
             "wins": 122,
-            "losses": 126,
+            "losses": 127,
             "shutouts": 12,
-            "goalsAgainst": 842,
-            "goalsAgainstAvg": 3.082439,
-            "savePctg": 0.898126,
-            "shotsAgainst": 8216,
-            "timeOnIce": "16389:37"
+            "goalsAgainst": 845,
+            "goalsAgainstAvg": 3.08246,
+            "savePctg": 0.898108,
+            "shotsAgainst": 8244,
+            "timeOnIce": "16447:53"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -24430,7 +24430,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 27
+              "gamesPlayed": 28
             }
           }
         },
@@ -24458,15 +24458,15 @@
           "nhl_team": "WPG",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 250,
-            "wins": 133,
+            "gamesPlayed": 251,
+            "wins": 134,
             "losses": 79,
             "shutouts": 9,
-            "goalsAgainst": 672,
-            "goalsAgainstAvg": 2.801426,
-            "savePctg": 0.901294,
-            "shotsAgainst": 6798,
-            "timeOnIce": "14392:39"
+            "goalsAgainst": 674,
+            "goalsAgainstAvg": 2.79814,
+            "savePctg": 0.901464,
+            "shotsAgainst": 6830,
+            "timeOnIce": "14452:27"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -24479,7 +24479,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 26
+              "gamesPlayed": 27
             }
           }
         }
@@ -24573,7 +24573,7 @@
           "nhl_team": "MIN",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 653,
+            "gamesPlayed": 654,
             "goals": 169,
             "assists": 213,
             "points": 382,
@@ -24583,8 +24583,8 @@
             "powerPlayPoints": 100,
             "shorthandedGoals": 3,
             "gameWinningGoals": 26,
-            "shots": 1663,
-            "shootingPctg": 0.1016,
+            "shots": 1667,
+            "shootingPctg": 0.1013,
             "avgToi": "17:21"
           },
           "career_stats_available": true,
@@ -24598,7 +24598,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
@@ -27235,7 +27235,7 @@
           "player_key": "477.p.6447",
           "name": "Ilya Sorokin",
           "position": "G",
-          "status": "O",
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
