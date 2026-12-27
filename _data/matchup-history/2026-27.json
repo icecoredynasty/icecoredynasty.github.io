@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T11:00:19.929Z",
+  "updated_at": "2026-12-27T11:50:16.780Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T11:00:16.571Z",
+      "last_updated": "2026-12-27T11:50:16.780Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -100416,23 +100416,23 @@
               },
               {
                 "position": "G",
-                "name": "Jeremy Swayman",
-                "fan_points": 4,
-                "stats": {
-                  "W": 0,
-                  "GA": 5,
-                  "SV": 19,
-                  "SHO": 0
-                }
-              },
-              {
-                "position": "G",
                 "name": "Jet Greaves",
                 "fan_points": 25,
                 "stats": {
                   "W": 1,
                   "GA": 8,
                   "SV": 44,
+                  "SHO": 0
+                }
+              },
+              {
+                "position": "G",
+                "name": "Jeremy Swayman",
+                "fan_points": 4,
+                "stats": {
+                  "W": 0,
+                  "GA": 5,
+                  "SV": 19,
                   "SHO": 0
                 }
               }
