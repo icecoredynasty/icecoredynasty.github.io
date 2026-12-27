@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T09:50:12.906Z",
+  "updated_at": "2026-12-27T10:00:18.039Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T09:50:12.906Z",
+      "last_updated": "2026-12-27T10:00:18.039Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -96682,20 +96682,6 @@
               },
               {
                 "position": "RW",
-                "name": "Lucas Raymond",
-                "fan_points": 25,
-                "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 2,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "RW",
                 "name": "Valeri Nichushkin",
                 "fan_points": 34,
                 "stats": {
@@ -96720,6 +96706,20 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 3
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Chris Kreider",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -96808,16 +96808,16 @@
               },
               {
                 "position": "BN",
-                "name": "Chris Kreider",
-                "fan_points": 0,
+                "name": "Lucas Raymond",
+                "fan_points": 25,
                 "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
+                  "G": 1,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 7,
+                  "HIT": 2,
+                  "BLK": 0
                 }
               },
               {
