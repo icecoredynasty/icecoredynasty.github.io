@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T05:50:14.693Z",
+  "updated_at": "2026-12-27T06:00:14.643Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T05:50:14.693Z",
+      "last_updated": "2026-12-27T06:00:14.643Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -100736,7 +100736,7 @@
           "team2": {
             "id": 16,
             "name": "Memphis Riffs",
-            "points": 157,
+            "points": 155,
             "players": [
               {
                 "position": "C",
@@ -100951,7 +100951,7 @@
               {
                 "position": "D",
                 "name": "Luca Cagnoni",
-                "fan_points": 14,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 1,
@@ -100959,7 +100959,7 @@
                   "SHP": 0,
                   "SOG": 2,
                   "HIT": 0,
-                  "BLK": 2
+                  "BLK": 1
                 }
               },
               {
@@ -101113,7 +101113,7 @@
             ]
           },
           "winner": 13,
-          "margin": 144,
+          "margin": 146,
           "yahoo_status": "midevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=13&mid2=16",
           "parsing": {
@@ -101129,7 +101129,7 @@
           "team1": {
             "id": 14,
             "name": "Charlotte Amalie Corsairs",
-            "points": 365,
+            "points": 373,
             "players": [
               {
                 "position": "C",
@@ -101218,10 +101218,10 @@
               {
                 "position": "LW",
                 "name": "Quinn Finley",
-                "fan_points": 27,
+                "fan_points": 35,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 2,
                   "PPP": 2,
                   "SHP": 0,
                   "SOG": 1,
@@ -101830,7 +101830,7 @@
             ]
           },
           "winner": 14,
-          "margin": 76,
+          "margin": 84,
           "yahoo_status": "midevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=14&mid2=19",
           "parsing": {
