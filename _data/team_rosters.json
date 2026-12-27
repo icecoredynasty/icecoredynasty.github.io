@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T13:00:46.362Z",
+  "updated_at": "2026-12-27T13:30:52.101Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -13849,6 +13849,62 @@
           }
         },
         {
+          "player_key": "477.p.8878",
+          "name": "Matty Beniers",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 383,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 13,
+              "2": 16,
+              "8": 5,
+              "11": 0,
+              "14": 70,
+              "31": 17,
+              "32": 27
+            },
+            "available": true
+          },
+          "age": 24,
+          "birth_date": "2002-11-05",
+          "nhl_player_id": 8482665,
+          "nhl_team": "SEA",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 367,
+            "goals": 95,
+            "assists": 130,
+            "points": 225,
+            "plusMinus": 0,
+            "pim": 67,
+            "powerPlayGoals": 24,
+            "powerPlayPoints": 52,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 10,
+            "shots": 665,
+            "shootingPctg": 0.14279999999999998,
+            "avgToi": "18:17"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2021,
+            "team": "SEA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 2,
+            "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
+        },
+        {
           "player_key": "477.p.4974",
           "name": "Jaden Schwartz",
           "position": "C",
@@ -14073,62 +14129,6 @@
           }
         },
         {
-          "player_key": "477.p.8301",
-          "name": "Simon Holmstrom",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 333,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 13,
-              "2": 13,
-              "8": 4,
-              "11": 2,
-              "14": 69,
-              "31": 10,
-              "32": 14
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-05-24",
-          "nhl_player_id": 8481601,
-          "nhl_team": "NYI",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 316,
-            "goals": 72,
-            "assists": 73,
-            "points": 145,
-            "plusMinus": 13,
-            "pim": 46,
-            "powerPlayGoals": 4,
-            "powerPlayPoints": 13,
-            "shorthandedGoals": 8,
-            "gameWinningGoals": 17,
-            "shots": 373,
-            "shootingPctg": 0.193,
-            "avgToi": "15:15"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2019,
-            "team": "NYI",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 23,
-            "overall_pick": 23
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 37
-            }
-          }
-        },
-        {
           "player_key": "477.p.8887",
           "name": "Cole Sillinger",
           "position": "C",
@@ -14293,6 +14293,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 36
+            }
+          }
+        },
+        {
+          "player_key": "477.p.8301",
+          "name": "Simon Holmstrom",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 333,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 13,
+              "2": 13,
+              "8": 4,
+              "11": 2,
+              "14": 69,
+              "31": 10,
+              "32": 14
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-05-24",
+          "nhl_player_id": 8481601,
+          "nhl_team": "NYI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 316,
+            "goals": 72,
+            "assists": 73,
+            "points": 145,
+            "plusMinus": 13,
+            "pim": 46,
+            "powerPlayGoals": 4,
+            "powerPlayPoints": 13,
+            "shorthandedGoals": 8,
+            "gameWinningGoals": 17,
+            "shots": 373,
+            "shootingPctg": 0.193,
+            "avgToi": "15:15"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "NYI",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 23,
+            "overall_pick": 23
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
             }
           }
         },
@@ -14629,62 +14685,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 31
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8878",
-          "name": "Matty Beniers",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 383,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 13,
-              "2": 16,
-              "8": 5,
-              "11": 0,
-              "14": 70,
-              "31": 17,
-              "32": 27
-            },
-            "available": true
-          },
-          "age": 24,
-          "birth_date": "2002-11-05",
-          "nhl_player_id": 8482665,
-          "nhl_team": "SEA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 367,
-            "goals": 95,
-            "assists": 130,
-            "points": 225,
-            "plusMinus": 0,
-            "pim": 67,
-            "powerPlayGoals": 24,
-            "powerPlayPoints": 52,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 10,
-            "shots": 665,
-            "shootingPctg": 0.14279999999999998,
-            "avgToi": "18:17"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2021,
-            "team": "SEA",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 2,
-            "overall_pick": 2
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
             }
           }
         },
