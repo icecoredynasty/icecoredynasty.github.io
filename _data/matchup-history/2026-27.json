@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T13:00:13.937Z",
+  "updated_at": "2026-12-27T13:50:16.528Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T13:00:13.937Z",
+      "last_updated": "2026-12-27T13:50:16.528Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -99701,6 +99701,20 @@
               },
               {
                 "position": "C",
+                "name": "Matty Beniers",
+                "fan_points": 9,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 3,
+                  "HIT": 0,
+                  "BLK": 3
+                }
+              },
+              {
+                "position": "LW",
                 "name": "Jaden Schwartz",
                 "fan_points": 0,
                 "stats": {
@@ -99756,20 +99770,6 @@
                 }
               },
               {
-                "position": "LW",
-                "name": "Simon Holmstrom",
-                "fan_points": 34,
-                "stats": {
-                  "G": 2,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 1,
-                  "BLK": 0
-                }
-              },
-              {
                 "position": "RW",
                 "name": "Cole Sillinger",
                 "fan_points": 27,
@@ -99809,6 +99809,20 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 2
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Simon Holmstrom",
+                "fan_points": 34,
+                "stats": {
+                  "G": 2,
+                  "A": 1,
+                  "PPP": 1,
+                  "SHP": 0,
+                  "SOG": 7,
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
@@ -99893,20 +99907,6 @@
                   "SOG": 6,
                   "HIT": 0,
                   "BLK": 0
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Matty Beniers",
-                "fan_points": 9,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 0,
-                  "BLK": 3
                 }
               },
               {
