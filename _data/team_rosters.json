@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T15:00:49.734Z",
+  "updated_at": "2026-12-27T15:31:04.280Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -10565,7 +10565,7 @@
           "player_key": "477.p.7554",
           "name": "Jason Robertson",
           "position": "LW",
-          "status": "O",
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -23214,62 +23214,6 @@
           }
         },
         {
-          "player_key": "477.p.7961",
-          "name": "Jack McBain",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 354,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 4,
-              "2": 10,
-              "8": 0,
-              "11": 2,
-              "14": 36,
-              "31": 152,
-              "32": 22
-            },
-            "available": true
-          },
-          "age": 26,
-          "birth_date": "2000-01-06",
-          "nhl_player_id": 8480855,
-          "nhl_team": "UTA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 355,
-            "goals": 48,
-            "assists": 73,
-            "points": 121,
-            "plusMinus": 14,
-            "pim": 319,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 3,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 6,
-            "shots": 383,
-            "shootingPctg": 0.1253,
-            "avgToi": "13:30"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2018,
-            "team": "MIN",
-            "team_id": null,
-            "round": 3,
-            "pick_in_round": 1,
-            "overall_pick": 63
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 39
-            }
-          }
-        },
-        {
           "player_key": "477.p.30796",
           "name": "Oliver Kapanen",
           "position": "C",
@@ -23322,6 +23266,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 31
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7652",
+          "name": "Noah Cates",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 264,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 9,
+              "8": 1,
+              "11": 0,
+              "14": 45,
+              "31": 43,
+              "32": 23
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-02-05",
+          "nhl_player_id": 8480220,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 356,
+            "goals": 65,
+            "assists": 100,
+            "points": 165,
+            "plusMinus": 29,
+            "pim": 89,
+            "powerPlayGoals": 8,
+            "powerPlayPoints": 22,
+            "shorthandedGoals": 2,
+            "gameWinningGoals": 15,
+            "shots": 495,
+            "shootingPctg": 0.1313,
+            "avgToi": "15:43"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "PHI",
+            "team_id": null,
+            "round": 5,
+            "pick_in_round": 13,
+            "overall_pick": 137
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
             }
           }
         },
@@ -23490,6 +23490,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 9
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7961",
+          "name": "Jack McBain",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 354,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 4,
+              "2": 10,
+              "8": 0,
+              "11": 2,
+              "14": 36,
+              "31": 152,
+              "32": 22
+            },
+            "available": true
+          },
+          "age": 26,
+          "birth_date": "2000-01-06",
+          "nhl_player_id": 8480855,
+          "nhl_team": "UTA",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 355,
+            "goals": 48,
+            "assists": 73,
+            "points": 121,
+            "plusMinus": 14,
+            "pim": 319,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 3,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 6,
+            "shots": 383,
+            "shootingPctg": 0.1253,
+            "avgToi": "13:30"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2018,
+            "team": "MIN",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 1,
+            "overall_pick": 63
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
             }
           }
         },
@@ -23987,62 +24043,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 38
-            }
-          }
-        },
-        {
-          "player_key": "477.p.7652",
-          "name": "Noah Cates",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 264,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 9,
-              "8": 1,
-              "11": 0,
-              "14": 45,
-              "31": 43,
-              "32": 23
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-02-05",
-          "nhl_player_id": 8480220,
-          "nhl_team": "PHI",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 356,
-            "goals": 65,
-            "assists": 100,
-            "points": 165,
-            "plusMinus": 29,
-            "pim": 89,
-            "powerPlayGoals": 8,
-            "powerPlayPoints": 22,
-            "shorthandedGoals": 2,
-            "gameWinningGoals": 15,
-            "shots": 495,
-            "shootingPctg": 0.1313,
-            "avgToi": "15:43"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "PHI",
-            "team_id": null,
-            "round": 5,
-            "pick_in_round": 13,
-            "overall_pick": 137
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 39
             }
           }
         },
