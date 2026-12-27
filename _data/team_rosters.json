@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T02:30:55.081Z",
+  "updated_at": "2026-12-27T03:00:46.349Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -11763,7 +11763,7 @@
           "player_key": "477.p.6549",
           "name": "Victor Olofsson",
           "position": "LW",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18130,7 +18130,7 @@
           "player_key": "477.p.7534",
           "name": "Josh Norris",
           "position": "C",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18466,7 +18466,7 @@
           "player_key": "477.p.6795",
           "name": "Rasmus Andersson",
           "position": "D",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -20406,7 +20406,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 15
+              "gamesPlayed": 16
             }
           }
         },
