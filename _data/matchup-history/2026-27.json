@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T18:05:34.982Z",
+  "updated_at": "2026-12-27T18:09:27.085Z",
   "weeks": [
     {
       "week": 1,
@@ -90956,7 +90956,7 @@
       "status": "completed",
       "yahoo_status": "postevent",
       "first_collected": "2026-12-24T23:00:18.379Z",
-      "last_updated": "2026-12-24T23:00:18.379Z",
+      "last_updated": "2026-12-27T18:09:27.085Z",
       "finalized_at": "2026-12-24T23:00:18.379Z",
       "summary": {
         "expected_matchups": 10,
@@ -90973,6 +90973,9 @@
             "id": 1,
             "name": "Cleveland Forge",
             "points": 678,
+            "games_played": 64,
+            "games_available": 64,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -90986,7 +90989,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 4786,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -91000,7 +91005,9 @@
                   "SOG": 2,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 8700,
+                "nhl_team": "TB"
               },
               {
                 "position": "C",
@@ -91014,7 +91021,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 6083,
+                "nhl_team": "DET"
               },
               {
                 "position": "C",
@@ -91028,7 +91037,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 7535,
+                "nhl_team": "STL"
               },
               {
                 "position": "LW",
@@ -91042,7 +91053,9 @@
                   "SOG": 8,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 32765,
+                "nhl_team": "VGK"
               },
               {
                 "position": "LW",
@@ -91056,7 +91069,9 @@
                   "SOG": 6,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 30583,
+                "nhl_team": "CHI"
               },
               {
                 "position": "LW",
@@ -91070,7 +91085,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 33811,
+                "nhl_team": "TOR"
               },
               {
                 "position": "LW",
@@ -91084,7 +91101,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 33913,
+                "nhl_team": "SJ"
               },
               {
                 "position": "RW",
@@ -91098,7 +91117,9 @@
                   "SOG": 11,
                   "HIT": 13,
                   "BLK": 0
-                }
+                },
+                "player_id": 32791,
+                "nhl_team": "DET"
               },
               {
                 "position": "RW",
@@ -91112,7 +91133,9 @@
                   "SOG": 11,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 30155,
+                "nhl_team": "CAR"
               },
               {
                 "position": "RW",
@@ -91126,7 +91149,9 @@
                   "SOG": 4,
                   "HIT": 7,
                   "BLK": 6
-                }
+                },
+                "player_id": 33430,
+                "nhl_team": "NYI"
               },
               {
                 "position": "RW",
@@ -91140,7 +91165,9 @@
                   "SOG": 15,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 5425,
+                "nhl_team": "TB"
               },
               {
                 "position": "D",
@@ -91154,7 +91181,9 @@
                   "SOG": 8,
                   "HIT": 4,
                   "BLK": 3
-                }
+                },
+                "player_id": 32898,
+                "nhl_team": "WSH"
               },
               {
                 "position": "D",
@@ -91168,7 +91197,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 4
-                }
+                },
+                "player_id": 9270,
+                "nhl_team": "CGY"
               },
               {
                 "position": "D",
@@ -91182,7 +91213,9 @@
                   "SOG": 4,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 30905,
+                "nhl_team": "CAR"
               },
               {
                 "position": "D",
@@ -91196,7 +91229,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 31910,
+                "nhl_team": "CHI"
               },
               {
                 "position": "D",
@@ -91210,7 +91245,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 8
-                }
+                },
+                "player_id": 5992,
+                "nhl_team": "WPG"
               },
               {
                 "position": "IR+",
@@ -91224,7 +91261,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32775,
+                "nhl_team": "SEA"
               },
               {
                 "position": "NA",
@@ -91238,7 +91277,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32772,
+                "nhl_team": "UTA"
               },
               {
                 "position": "NA",
@@ -91252,7 +91293,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33834,
+                "nhl_team": "NSH"
               },
               {
                 "position": "NA",
@@ -91266,7 +91309,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33820,
+                "nhl_team": "UTA"
               },
               {
                 "position": "NA",
@@ -91280,7 +91325,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33458,
+                "nhl_team": "CGY"
               },
               {
                 "position": "--",
@@ -91294,7 +91341,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 5053,
+                "nhl_team": "PIT"
               },
               {
                 "position": "--",
@@ -91308,7 +91357,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 7582,
+                "nhl_team": "BOS"
               },
               {
                 "position": "--",
@@ -91322,7 +91373,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 9296,
+                "nhl_team": "BUF"
               },
               {
                 "position": "--",
@@ -91336,7 +91389,9 @@
                   "SOG": 3,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 7516,
+                "nhl_team": "NJ"
               },
               {
                 "position": "G",
@@ -91347,7 +91402,9 @@
                   "GA": 2,
                   "SV": 27,
                   "SHO": 0
-                }
+                },
+                "player_id": 4589,
+                "nhl_team": "NJ"
               },
               {
                 "position": "G",
@@ -91358,7 +91415,9 @@
                   "GA": 5,
                   "SV": 54,
                   "SHO": 0
-                }
+                },
+                "player_id": 7569,
+                "nhl_team": "BUF"
               },
               {
                 "position": "G",
@@ -91369,7 +91428,9 @@
                   "GA": 3,
                   "SV": 42,
                   "SHO": 0
-                }
+                },
+                "player_id": 30866,
+                "nhl_team": "PIT"
               },
               {
                 "position": "G",
@@ -91380,7 +91441,9 @@
                   "GA": 5,
                   "SV": 32,
                   "SHO": 0
-                }
+                },
+                "player_id": 5336,
+                "nhl_team": "LA"
               },
               {
                 "position": "G",
@@ -91391,7 +91454,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 31771,
+                "nhl_team": "SEA"
               },
               {
                 "position": "G",
@@ -91402,7 +91467,9 @@
                   "GA": 3,
                   "SV": 29,
                   "SHO": 0
-                }
+                },
+                "player_id": 4003,
+                "nhl_team": "NYI"
               }
             ]
           },
@@ -91410,6 +91477,9 @@
             "id": 7,
             "name": "Cincinnati Rivermen",
             "points": 683,
+            "games_played": 71,
+            "games_available": 71,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -91423,7 +91493,9 @@
                   "SOG": 10,
                   "HIT": 4,
                   "BLK": 3
-                }
+                },
+                "player_id": 3737,
+                "nhl_team": "PIT"
               },
               {
                 "position": "C",
@@ -91437,7 +91509,9 @@
                   "SOG": 9,
                   "HIT": 0,
                   "BLK": 5
-                }
+                },
+                "player_id": 6448,
+                "nhl_team": "TB"
               },
               {
                 "position": "C",
@@ -91451,7 +91525,9 @@
                   "SOG": 6,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 6381,
+                "nhl_team": "MTL"
               },
               {
                 "position": "C",
@@ -91465,7 +91541,9 @@
                   "SOG": 6,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 8670,
+                "nhl_team": "NSH"
               },
               {
                 "position": "LW",
@@ -91479,7 +91557,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 7115,
+                "nhl_team": "UTA"
               },
               {
                 "position": "LW",
@@ -91493,7 +91573,9 @@
                   "SOG": 9,
                   "HIT": 10,
                   "BLK": 2
-                }
+                },
+                "player_id": 8643,
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -91507,7 +91589,9 @@
                   "SOG": 4,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 6390,
+                "nhl_team": "SEA"
               },
               {
                 "position": "RW",
@@ -91521,7 +91605,9 @@
                   "SOG": 3,
                   "HIT": 4,
                   "BLK": 3
-                }
+                },
+                "player_id": 31592,
+                "nhl_team": "VAN"
               },
               {
                 "position": "RW",
@@ -91535,7 +91621,9 @@
                   "SOG": 10,
                   "HIT": 18,
                   "BLK": 2
-                }
+                },
+                "player_id": 5431,
+                "nhl_team": "UTA"
               },
               {
                 "position": "RW",
@@ -91549,7 +91637,9 @@
                   "SOG": 9,
                   "HIT": 0,
                   "BLK": 3
-                }
+                },
+                "player_id": 6386,
+                "nhl_team": "UTA"
               },
               {
                 "position": "RW",
@@ -91563,7 +91653,9 @@
                   "SOG": 1,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 9277,
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -91577,7 +91669,9 @@
                   "SOG": 12,
                   "HIT": 2,
                   "BLK": 6
-                }
+                },
+                "player_id": 8296,
+                "nhl_team": "DAL"
               },
               {
                 "position": "D",
@@ -91591,7 +91685,9 @@
                   "SOG": 6,
                   "HIT": 6,
                   "BLK": 4
-                }
+                },
+                "player_id": 6901,
+                "nhl_team": "NYR"
               },
               {
                 "position": "D",
@@ -91605,7 +91701,9 @@
                   "SOG": 5,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 5769,
+                "nhl_team": "CAR"
               },
               {
                 "position": "D",
@@ -91619,7 +91717,9 @@
                   "SOG": 6,
                   "HIT": 4,
                   "BLK": 5
-                }
+                },
+                "player_id": 8522,
+                "nhl_team": "TB"
               },
               {
                 "position": "D",
@@ -91633,7 +91733,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 5
-                }
+                },
+                "player_id": 30551,
+                "nhl_team": "UTA"
               },
               {
                 "position": "D",
@@ -91647,7 +91749,9 @@
                   "SOG": 2,
                   "HIT": 7,
                   "BLK": 5
-                }
+                },
+                "player_id": 30124,
+                "nhl_team": "OTT"
               },
               {
                 "position": "--",
@@ -91661,7 +91765,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 6038,
+                "nhl_team": "CHI"
               },
               {
                 "position": "IR+",
@@ -91675,7 +91781,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 6756,
+                "nhl_team": "VAN"
               },
               {
                 "position": "NA",
@@ -91689,7 +91797,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30570,
+                "nhl_team": "CAR"
               },
               {
                 "position": "NA",
@@ -91703,7 +91813,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30172,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -91717,7 +91829,9 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 4974,
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -91731,7 +91845,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 5020,
+                "nhl_team": "SJ"
               },
               {
                 "position": "G",
@@ -91742,7 +91858,9 @@
                   "GA": 7,
                   "SV": 52,
                   "SHO": 0
-                }
+                },
+                "player_id": 8741,
+                "nhl_team": "NYR"
               },
               {
                 "position": "G",
@@ -91753,7 +91871,9 @@
                   "GA": 1,
                   "SV": 27,
                   "SHO": 0
-                }
+                },
+                "player_id": 9238,
+                "nhl_team": "CAR"
               },
               {
                 "position": "G",
@@ -91764,7 +91884,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 33994,
+                "nhl_team": "LA"
               },
               {
                 "position": "G",
@@ -91775,7 +91897,9 @@
                   "GA": 1,
                   "SV": 20,
                   "SHO": 0
-                }
+                },
+                "player_id": 30862,
+                "nhl_team": "MTL"
               }
             ]
           },
@@ -91788,6 +91912,9 @@
             "skaters_team2": 23,
             "goalies_team1": 6,
             "goalies_team2": 4,
+            "player_ids_team1": 32,
+            "player_ids_team2": 27,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -91797,6 +91924,9 @@
             "id": 2,
             "name": "Key West Rumrunners",
             "points": 612,
+            "games_played": 68,
+            "games_available": 68,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -91810,7 +91940,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 8922,
+                "nhl_team": "CAR"
               },
               {
                 "position": "C",
@@ -91824,7 +91956,9 @@
                   "SOG": 5,
                   "HIT": 7,
                   "BLK": 2
-                }
+                },
+                "player_id": 7224,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -91838,7 +91972,9 @@
                   "SOG": 4,
                   "HIT": 5,
                   "BLK": 3
-                }
+                },
+                "player_id": 7534,
+                "nhl_team": "BUF"
               },
               {
                 "position": "LW",
@@ -91852,7 +91988,9 @@
                   "SOG": 6,
                   "HIT": 9,
                   "BLK": 1
-                }
+                },
+                "player_id": 7854,
+                "nhl_team": "SJ"
               },
               {
                 "position": "LW",
@@ -91866,7 +92004,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 5999,
+                "nhl_team": "NJ"
               },
               {
                 "position": "LW",
@@ -91880,7 +92020,9 @@
                   "SOG": 1,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 7066,
+                "nhl_team": "SJ"
               },
               {
                 "position": "RW",
@@ -91894,7 +92036,9 @@
                   "SOG": 5,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 4002,
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -91908,7 +92052,9 @@
                   "SOG": 9,
                   "HIT": 6,
                   "BLK": 2
-                }
+                },
+                "player_id": 6388,
+                "nhl_team": "EDM"
               },
               {
                 "position": "RW",
@@ -91922,7 +92068,9 @@
                   "SOG": 18,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 6395,
+                "nhl_team": "LA"
               },
               {
                 "position": "--",
@@ -91936,7 +92084,9 @@
                   "SOG": 4,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 7947,
+                "nhl_team": "TOR"
               },
               {
                 "position": "D",
@@ -91950,7 +92100,9 @@
                   "SOG": 16,
                   "HIT": 0,
                   "BLK": 9
-                }
+                },
+                "player_id": 30221,
+                "nhl_team": "NJ"
               },
               {
                 "position": "--",
@@ -91964,7 +92116,9 @@
                   "SOG": 1,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 5227,
+                "nhl_team": "VGK"
               },
               {
                 "position": "BN",
@@ -91978,7 +92132,9 @@
                   "SOG": 4,
                   "HIT": 12,
                   "BLK": 6
-                }
+                },
+                "player_id": 6184,
+                "nhl_team": "UTA"
               },
               {
                 "position": "BN",
@@ -91992,7 +92148,9 @@
                   "SOG": 2,
                   "HIT": 7,
                   "BLK": 7
-                }
+                },
+                "player_id": 5381,
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -92006,7 +92164,9 @@
                   "SOG": 5,
                   "HIT": 2,
                   "BLK": 10
-                }
+                },
+                "player_id": 8646,
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
@@ -92020,7 +92180,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32768,
+                "nhl_team": "OTT"
               },
               {
                 "position": "D",
@@ -92034,7 +92196,9 @@
                   "SOG": 11,
                   "HIT": 3,
                   "BLK": 4
-                }
+                },
+                "player_id": 30075,
+                "nhl_team": "MIN"
               },
               {
                 "position": "D",
@@ -92048,7 +92212,9 @@
                   "SOG": 12,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 6750,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "IR+",
@@ -92062,7 +92228,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 6797,
+                "nhl_team": "MIN"
               },
               {
                 "position": "IR+",
@@ -92076,7 +92244,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 5984,
+                "nhl_team": "BOS"
               },
               {
                 "position": "IR+",
@@ -92090,7 +92260,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 5525,
+                "nhl_team": "COL"
               },
               {
                 "position": "NA",
@@ -92104,7 +92276,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33857,
+                "nhl_team": "OTT"
               },
               {
                 "position": "NA",
@@ -92118,7 +92292,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33833,
+                "nhl_team": "CHI"
               },
               {
                 "position": "--",
@@ -92132,7 +92308,9 @@
                   "SOG": 3,
                   "HIT": 8,
                   "BLK": 0
-                }
+                },
+                "player_id": 8012,
+                "nhl_team": "VAN"
               },
               {
                 "position": "--",
@@ -92146,7 +92324,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 8668,
+                "nhl_team": "OTT"
               },
               {
                 "position": "G",
@@ -92157,7 +92337,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 6784,
+                "nhl_team": "COL"
               },
               {
                 "position": "G",
@@ -92168,7 +92350,9 @@
                   "GA": 6,
                   "SV": 52,
                   "SHO": 0
-                }
+                },
+                "player_id": 5853,
+                "nhl_team": "OTT"
               }
             ]
           },
@@ -92176,6 +92360,9 @@
             "id": 13,
             "name": "Honolulu Guardians",
             "points": 711,
+            "games_played": 67,
+            "games_available": 67,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -92189,7 +92376,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 33441,
+                "nhl_team": "PIT"
               },
               {
                 "position": "C",
@@ -92203,7 +92392,9 @@
                   "SOG": 5,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 5981,
+                "nhl_team": "FLA"
               },
               {
                 "position": "LW",
@@ -92217,7 +92408,9 @@
                   "SOG": 2,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 8668,
+                "nhl_team": "OTT"
               },
               {
                 "position": "IR+",
@@ -92231,7 +92424,9 @@
                   "SOG": 1,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 7520,
+                "nhl_team": "VAN"
               },
               {
                 "position": "C",
@@ -92245,7 +92440,9 @@
                   "SOG": 4,
                   "HIT": 0,
                   "BLK": 3
-                }
+                },
+                "player_id": 4969,
+                "nhl_team": "ANA"
               },
               {
                 "position": "LW",
@@ -92259,7 +92456,9 @@
                   "SOG": 12,
                   "HIT": 13,
                   "BLK": 3
-                }
+                },
+                "player_id": 8699,
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -92273,7 +92472,9 @@
                   "SOG": 9,
                   "HIT": 9,
                   "BLK": 1
-                }
+                },
+                "player_id": 7636,
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -92287,7 +92488,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 5712,
+                "nhl_team": "NSH"
               },
               {
                 "position": "RW",
@@ -92301,7 +92504,9 @@
                   "SOG": 11,
                   "HIT": 12,
                   "BLK": 2
-                }
+                },
+                "player_id": 30139,
+                "nhl_team": "LA"
               },
               {
                 "position": "RW",
@@ -92315,7 +92520,9 @@
                   "SOG": 2,
                   "HIT": 9,
                   "BLK": 0
-                }
+                },
+                "player_id": 5696,
+                "nhl_team": "WSH"
               },
               {
                 "position": "RW",
@@ -92329,7 +92536,9 @@
                   "SOG": 9,
                   "HIT": 6,
                   "BLK": 1
-                }
+                },
+                "player_id": 8682,
+                "nhl_team": "NJ"
               },
               {
                 "position": "RW",
@@ -92343,7 +92552,9 @@
                   "SOG": 4,
                   "HIT": 4,
                   "BLK": 0
-                }
+                },
+                "player_id": 8942,
+                "nhl_team": "SEA"
               },
               {
                 "position": "D",
@@ -92357,7 +92568,9 @@
                   "SOG": 8,
                   "HIT": 10,
                   "BLK": 6
-                }
+                },
+                "player_id": 7122,
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -92371,7 +92584,9 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 6
-                }
+                },
+                "player_id": 31617,
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -92385,7 +92600,9 @@
                   "SOG": 3,
                   "HIT": 4,
                   "BLK": 2
-                }
+                },
+                "player_id": 5689,
+                "nhl_team": "SJ"
               },
               {
                 "position": "D",
@@ -92399,7 +92616,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 9
-                }
+                },
+                "player_id": 6798,
+                "nhl_team": "SEA"
               },
               {
                 "position": "D",
@@ -92413,7 +92632,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 5
-                }
+                },
+                "player_id": 7920,
+                "nhl_team": "CAR"
               },
               {
                 "position": "D",
@@ -92427,7 +92648,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 4064,
+                "nhl_team": "PIT"
               },
               {
                 "position": "IR+",
@@ -92441,7 +92664,9 @@
                   "SOG": 9,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 7525,
+                "nhl_team": "PHI"
               },
               {
                 "position": "--",
@@ -92455,7 +92680,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 8661,
+                "nhl_team": "PIT"
               },
               {
                 "position": "IR+",
@@ -92469,7 +92696,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 7930,
+                "nhl_team": "BUF"
               },
               {
                 "position": "NA",
@@ -92483,7 +92712,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33823,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -92497,7 +92728,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33434,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -92511,7 +92744,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33921,
+                "nhl_team": "NJ"
               },
               {
                 "position": "NA",
@@ -92525,7 +92760,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32830,
+                "nhl_team": "PHI"
               },
               {
                 "position": "--",
@@ -92539,7 +92776,9 @@
                   "SOG": 4,
                   "HIT": 6,
                   "BLK": 2
-                }
+                },
+                "player_id": 9251,
+                "nhl_team": "SEA"
               },
               {
                 "position": "--",
@@ -92553,7 +92792,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 9323,
+                "nhl_team": "WPG"
               },
               {
                 "position": "--",
@@ -92567,7 +92808,9 @@
                   "SOG": 3,
                   "HIT": 5,
                   "BLK": 2
-                }
+                },
+                "player_id": 5986,
+                "nhl_team": "SJ"
               },
               {
                 "position": "--",
@@ -92581,7 +92824,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 3637,
+                "nhl_team": "WSH"
               },
               {
                 "position": "G",
@@ -92592,7 +92837,9 @@
                   "GA": 6,
                   "SV": 88,
                   "SHO": 0
-                }
+                },
+                "player_id": 8004,
+                "nhl_team": "STL"
               },
               {
                 "position": "G",
@@ -92603,7 +92850,9 @@
                   "GA": 11,
                   "SV": 93,
                   "SHO": 0
-                }
+                },
+                "player_id": 5085,
+                "nhl_team": "SEA"
               },
               {
                 "position": "G",
@@ -92614,7 +92863,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 32860,
+                "nhl_team": "SEA"
               }
             ]
           },
@@ -92627,6 +92878,9 @@
             "skaters_team2": 29,
             "goalies_team1": 2,
             "goalies_team2": 3,
+            "player_ids_team1": 27,
+            "player_ids_team2": 32,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -92636,6 +92890,9 @@
             "id": 3,
             "name": "Green Bay Alliance",
             "points": 577,
+            "games_played": 66,
+            "games_available": 66,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -92649,7 +92906,9 @@
                   "SOG": 9,
                   "HIT": 11,
                   "BLK": 2
-                }
+                },
+                "player_id": 30546,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "C",
@@ -92663,7 +92922,9 @@
                   "SOG": 12,
                   "HIT": 9,
                   "BLK": 3
-                }
+                },
+                "player_id": 8652,
+                "nhl_team": "FLA"
               },
               {
                 "position": "RW",
@@ -92677,7 +92938,9 @@
                   "SOG": 10,
                   "HIT": 4,
                   "BLK": 0
-                }
+                },
+                "player_id": 4687,
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -92691,7 +92954,9 @@
                   "SOG": 8,
                   "HIT": 8,
                   "BLK": 1
-                }
+                },
+                "player_id": 8654,
+                "nhl_team": "STL"
               },
               {
                 "position": "LW",
@@ -92705,7 +92970,9 @@
                   "SOG": 3,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 5928,
+                "nhl_team": "UTA"
               },
               {
                 "position": "LW",
@@ -92719,7 +92986,9 @@
                   "SOG": 3,
                   "HIT": 8,
                   "BLK": 2
-                }
+                },
+                "player_id": 5441,
+                "nhl_team": "MIN"
               },
               {
                 "position": "LW",
@@ -92733,7 +93002,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 8303,
+                "nhl_team": "STL"
               },
               {
                 "position": "RW",
@@ -92747,7 +93018,9 @@
                   "SOG": 6,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 8650,
+                "nhl_team": "WPG"
               },
               {
                 "position": "RW",
@@ -92761,7 +93034,9 @@
                   "SOG": 7,
                   "HIT": 10,
                   "BLK": 4
-                }
+                },
+                "player_id": 8666,
+                "nhl_team": "STL"
               },
               {
                 "position": "RW",
@@ -92775,7 +93050,9 @@
                   "SOG": 8,
                   "HIT": 4,
                   "BLK": 1
-                }
+                },
+                "player_id": 30849,
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -92789,7 +93066,9 @@
                   "SOG": 16,
                   "HIT": 5,
                   "BLK": 4
-                }
+                },
+                "player_id": 4503,
+                "nhl_team": "TB"
               },
               {
                 "position": "D",
@@ -92803,7 +93082,9 @@
                   "SOG": 7,
                   "HIT": 7,
                   "BLK": 7
-                }
+                },
+                "player_id": 5983,
+                "nhl_team": "FLA"
               },
               {
                 "position": "D",
@@ -92817,7 +93098,9 @@
                   "SOG": 6,
                   "HIT": 0,
                   "BLK": 5
-                }
+                },
+                "player_id": 6005,
+                "nhl_team": "VGK"
               },
               {
                 "position": "D",
@@ -92831,7 +93114,9 @@
                   "SOG": 7,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 8286,
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -92845,7 +93130,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 5
-                }
+                },
+                "player_id": 8906,
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -92859,7 +93146,9 @@
                   "SOG": 6,
                   "HIT": 10,
                   "BLK": 7
-                }
+                },
+                "player_id": 6113,
+                "nhl_team": "BOS"
               },
               {
                 "position": "IR+",
@@ -92873,7 +93162,9 @@
                   "SOG": 8,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 6752,
+                "nhl_team": "DAL"
               },
               {
                 "position": "IR+",
@@ -92887,7 +93178,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30544,
+                "nhl_team": "CHI"
               },
               {
                 "position": "IR+",
@@ -92901,7 +93194,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33914,
+                "nhl_team": "NYR"
               },
               {
                 "position": "NA",
@@ -92915,7 +93210,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32792,
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -92929,7 +93226,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33831,
+                "nhl_team": "STL"
               },
               {
                 "position": "--",
@@ -92943,7 +93242,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 4962,
+                "nhl_team": "DAL"
               },
               {
                 "position": "G",
@@ -92954,7 +93255,9 @@
                   "GA": 7,
                   "SV": 74,
                   "SHO": 0
-                }
+                },
+                "player_id": 5820,
+                "nhl_team": "NJ"
               },
               {
                 "position": "G",
@@ -92965,7 +93268,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 4901,
+                "nhl_team": "TOR"
               },
               {
                 "position": "G",
@@ -92976,7 +93281,9 @@
                   "GA": 3,
                   "SV": 20,
                   "SHO": 0
-                }
+                },
+                "player_id": 8371,
+                "nhl_team": "BUF"
               },
               {
                 "position": "G",
@@ -92987,7 +93294,9 @@
                   "GA": 3,
                   "SV": 16,
                   "SHO": 0
-                }
+                },
+                "player_id": 8033,
+                "nhl_team": "FLA"
               }
             ]
           },
@@ -92995,6 +93304,9 @@
             "id": 16,
             "name": "Memphis Riffs",
             "points": 836,
+            "games_played": 72,
+            "games_available": 72,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -93008,7 +93320,9 @@
                   "SOG": 12,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 6743,
+                "nhl_team": "EDM"
               },
               {
                 "position": "C",
@@ -93022,7 +93336,9 @@
                   "SOG": 13,
                   "HIT": 4,
                   "BLK": 3
-                }
+                },
+                "player_id": 6369,
+                "nhl_team": "EDM"
               },
               {
                 "position": "C",
@@ -93036,7 +93352,9 @@
                   "SOG": 8,
                   "HIT": 8,
                   "BLK": 0
-                }
+                },
+                "player_id": 6791,
+                "nhl_team": "DAL"
               },
               {
                 "position": "C",
@@ -93050,7 +93368,9 @@
                   "SOG": 4,
                   "HIT": 5,
                   "BLK": 2
-                }
+                },
+                "player_id": 32832,
+                "nhl_team": "TB"
               },
               {
                 "position": "--",
@@ -93064,7 +93384,9 @@
                   "SOG": 4,
                   "HIT": 9,
                   "BLK": 2
-                }
+                },
+                "player_id": 9276,
+                "nhl_team": "DET"
               },
               {
                 "position": "LW",
@@ -93078,7 +93400,9 @@
                   "SOG": 11,
                   "HIT": 10,
                   "BLK": 2
-                }
+                },
+                "player_id": 8288,
+                "nhl_team": "EDM"
               },
               {
                 "position": "LW",
@@ -93092,7 +93416,9 @@
                   "SOG": 8,
                   "HIT": 1,
                   "BLK": 4
-                }
+                },
+                "player_id": 32829,
+                "nhl_team": "CGY"
               },
               {
                 "position": "LW",
@@ -93106,7 +93432,9 @@
                   "SOG": 5,
                   "HIT": 14,
                   "BLK": 2
-                }
+                },
+                "player_id": 8438,
+                "nhl_team": "NSH"
               },
               {
                 "position": "RW",
@@ -93120,7 +93448,9 @@
                   "SOG": 9,
                   "HIT": 6,
                   "BLK": 3
-                }
+                },
+                "player_id": 34096,
+                "nhl_team": "COL"
               },
               {
                 "position": "RW",
@@ -93134,7 +93464,9 @@
                   "SOG": 12,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 4498,
+                "nhl_team": "SEA"
               },
               {
                 "position": "RW",
@@ -93148,7 +93480,9 @@
                   "SOG": 5,
                   "HIT": 12,
                   "BLK": 1
-                }
+                },
+                "player_id": 9258,
+                "nhl_team": "CGY"
               },
               {
                 "position": "LW",
@@ -93162,7 +93496,9 @@
                   "SOG": 12,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 8674,
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -93176,7 +93512,9 @@
                   "SOG": 13,
                   "HIT": 4,
                   "BLK": 4
-                }
+                },
+                "player_id": 7908,
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -93190,7 +93528,9 @@
                   "SOG": 4,
                   "HIT": 6,
                   "BLK": 0
-                }
+                },
+                "player_id": 6794,
+                "nhl_team": "VGK"
               },
               {
                 "position": "--",
@@ -93204,7 +93544,9 @@
                   "SOG": 9,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 7518,
+                "nhl_team": "DAL"
               },
               {
                 "position": "D",
@@ -93218,7 +93560,9 @@
                   "SOG": 11,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 4930,
+                "nhl_team": "NSH"
               },
               {
                 "position": "D",
@@ -93232,7 +93576,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 30662,
+                "nhl_team": "SJ"
               },
               {
                 "position": "D",
@@ -93246,7 +93592,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 5
-                }
+                },
+                "player_id": 32773,
+                "nhl_team": "CGY"
               },
               {
                 "position": "IR+",
@@ -93260,7 +93608,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 5096,
+                "nhl_team": "EDM"
               },
               {
                 "position": "NA",
@@ -93274,7 +93624,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33880,
+                "nhl_team": "TB"
               },
               {
                 "position": "NA",
@@ -93288,7 +93640,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 31530,
+                "nhl_team": "EDM"
               },
               {
                 "position": "NA",
@@ -93302,7 +93656,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 31755,
+                "nhl_team": "PHI"
               },
               {
                 "position": "NA",
@@ -93316,7 +93672,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32625,
+                "nhl_team": "EDM"
               },
               {
                 "position": "--",
@@ -93330,7 +93688,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 6863,
+                "nhl_team": "EDM"
               },
               {
                 "position": "--",
@@ -93344,7 +93704,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 5993,
+                "nhl_team": "SJ"
               },
               {
                 "position": "G",
@@ -93355,7 +93717,9 @@
                   "GA": 7,
                   "SV": 71,
                   "SHO": 0
-                }
+                },
+                "player_id": 30111,
+                "nhl_team": "EDM"
               },
               {
                 "position": "G",
@@ -93366,7 +93730,9 @@
                   "GA": 2,
                   "SV": 18,
                   "SHO": 0
-                }
+                },
+                "player_id": 6024,
+                "nhl_team": "EDM"
               }
             ]
           },
@@ -93379,6 +93745,9 @@
             "skaters_team2": 25,
             "goalies_team1": 4,
             "goalies_team2": 2,
+            "player_ids_team1": 26,
+            "player_ids_team2": 27,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -93388,6 +93757,9 @@
             "id": 4,
             "name": "Hartford Arsenal",
             "points": 483,
+            "games_played": 65,
+            "games_available": 65,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -93401,7 +93773,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 5697,
+                "nhl_team": "VGK"
               },
               {
                 "position": "C",
@@ -93415,7 +93789,9 @@
                   "SOG": 10,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 8642,
+                "nhl_team": "LA"
               },
               {
                 "position": "IR+",
@@ -93429,7 +93805,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 9296,
+                "nhl_team": "BUF"
               },
               {
                 "position": "C",
@@ -93443,7 +93821,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 4988,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "--",
@@ -93457,7 +93837,9 @@
                   "SOG": 9,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 8301,
+                "nhl_team": "NYI"
               },
               {
                 "position": "LW",
@@ -93471,7 +93853,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 6748,
+                "nhl_team": "BOS"
               },
               {
                 "position": "LW",
@@ -93485,7 +93869,9 @@
                   "SOG": 3,
                   "HIT": 4,
                   "BLK": 2
-                }
+                },
+                "player_id": 7900,
+                "nhl_team": "CAR"
               },
               {
                 "position": "LW",
@@ -93499,7 +93885,9 @@
                   "SOG": 4,
                   "HIT": 6,
                   "BLK": 1
-                }
+                },
+                "player_id": 6035,
+                "nhl_team": "COL"
               },
               {
                 "position": "C",
@@ -93513,7 +93901,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 7526,
+                "nhl_team": "WPG"
               },
               {
                 "position": "LW",
@@ -93527,7 +93917,9 @@
                   "SOG": 4,
                   "HIT": 8,
                   "BLK": 1
-                }
+                },
+                "player_id": 6766,
+                "nhl_team": "PHI"
               },
               {
                 "position": "RW",
@@ -93541,7 +93933,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 30227,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "RW",
@@ -93555,7 +93949,9 @@
                   "SOG": 8,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 8644,
+                "nhl_team": "DET"
               },
               {
                 "position": "D",
@@ -93569,7 +93965,9 @@
                   "SOG": 1,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 7944,
+                "nhl_team": "WSH"
               },
               {
                 "position": "D",
@@ -93583,7 +93981,9 @@
                   "SOG": 8,
                   "HIT": 5,
                   "BLK": 2
-                }
+                },
+                "player_id": 32869,
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -93597,7 +93997,9 @@
                   "SOG": 3,
                   "HIT": 11,
                   "BLK": 4
-                }
+                },
+                "player_id": 7927,
+                "nhl_team": "WSH"
               },
               {
                 "position": "D",
@@ -93611,7 +94013,9 @@
                   "SOG": 5,
                   "HIT": 8,
                   "BLK": 4
-                }
+                },
+                "player_id": 6785,
+                "nhl_team": "TB"
               },
               {
                 "position": "D",
@@ -93625,7 +94029,9 @@
                   "SOG": 4,
                   "HIT": 11,
                   "BLK": 3
-                }
+                },
+                "player_id": 6936,
+                "nhl_team": "WSH"
               },
               {
                 "position": "D",
@@ -93639,7 +94045,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 6
-                }
+                },
+                "player_id": 5703,
+                "nhl_team": "MTL"
               },
               {
                 "position": "RW",
@@ -93653,7 +94061,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 5
-                }
+                },
+                "player_id": 5053,
+                "nhl_team": "PIT"
               },
               {
                 "position": "NA",
@@ -93667,7 +94077,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32899,
+                "nhl_team": "DET"
               },
               {
                 "position": "NA",
@@ -93681,7 +94093,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32888,
+                "nhl_team": "BOS"
               },
               {
                 "position": "NA",
@@ -93695,7 +94109,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33821,
+                "nhl_team": "DET"
               },
               {
                 "position": "NA",
@@ -93709,7 +94125,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32890,
+                "nhl_team": "SEA"
               },
               {
                 "position": "NA",
@@ -93723,7 +94141,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32803,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -93737,7 +94157,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 6744,
+                "nhl_team": "VGK"
               },
               {
                 "position": "--",
@@ -93751,7 +94173,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 6055,
+                "nhl_team": "STL"
               },
               {
                 "position": "--",
@@ -93765,7 +94189,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 5712,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -93779,7 +94205,9 @@
                   "SOG": 4,
                   "HIT": 8,
                   "BLK": 3
-                }
+                },
+                "player_id": 33280,
+                "nhl_team": "DAL"
               },
               {
                 "position": "--",
@@ -93793,7 +94221,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 4786,
+                "nhl_team": "NSH"
               },
               {
                 "position": "G",
@@ -93804,7 +94234,9 @@
                   "GA": 8,
                   "SV": 38,
                   "SHO": 0
-                }
+                },
+                "player_id": 6078,
+                "nhl_team": "NSH"
               }
             ]
           },
@@ -93812,6 +94244,9 @@
             "id": 19,
             "name": "Quebec City Citadels",
             "points": 655,
+            "games_played": 68,
+            "games_available": 68,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -93825,7 +94260,9 @@
                   "SOG": 9,
                   "HIT": 5,
                   "BLK": 2
-                }
+                },
+                "player_id": 5376,
+                "nhl_team": "NYR"
               },
               {
                 "position": "C",
@@ -93839,7 +94276,9 @@
                   "SOG": 7,
                   "HIT": 5,
                   "BLK": 1
-                }
+                },
+                "player_id": 6762,
+                "nhl_team": "MIN"
               },
               {
                 "position": "C",
@@ -93853,7 +94292,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 9312,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "--",
@@ -93867,7 +94308,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 5840,
+                "nhl_team": "NSH"
               },
               {
                 "position": "LW",
@@ -93881,7 +94324,9 @@
                   "SOG": 10,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 6377,
+                "nhl_team": "LA"
               },
               {
                 "position": "LW",
@@ -93895,7 +94340,9 @@
                   "SOG": 4,
                   "HIT": 4,
                   "BLK": 3
-                }
+                },
+                "player_id": 8663,
+                "nhl_team": "PHI"
               },
               {
                 "position": "LW",
@@ -93909,7 +94356,9 @@
                   "SOG": 13,
                   "HIT": 11,
                   "BLK": 4
-                }
+                },
+                "player_id": 8683,
+                "nhl_team": "NYI"
               },
               {
                 "position": "RW",
@@ -93923,7 +94372,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 6384,
+                "nhl_team": "WSH"
               },
               {
                 "position": "RW",
@@ -93937,7 +94388,9 @@
                   "SOG": 10,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 8648,
+                "nhl_team": "BUF"
               },
               {
                 "position": "RW",
@@ -93951,7 +94404,9 @@
                   "SOG": 8,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 5846,
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -93965,7 +94420,9 @@
                   "SOG": 3,
                   "HIT": 1,
                   "BLK": 7
-                }
+                },
+                "player_id": 7910,
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -93979,7 +94436,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 8
-                }
+                },
+                "player_id": 6383,
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
@@ -93993,7 +94452,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 8
-                }
+                },
+                "player_id": 30154,
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -94007,7 +94468,9 @@
                   "SOG": 12,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 7899,
+                "nhl_team": "BUF"
               },
               {
                 "position": "D",
@@ -94021,7 +94484,9 @@
                   "SOG": 2,
                   "HIT": 3,
                   "BLK": 6
-                }
+                },
+                "player_id": 5733,
+                "nhl_team": "TOR"
               },
               {
                 "position": "IR+",
@@ -94035,7 +94500,9 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 5988,
+                "nhl_team": "NYI"
               },
               {
                 "position": "--",
@@ -94049,7 +94516,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 8321,
+                "nhl_team": "CHI"
               },
               {
                 "position": "G",
@@ -94060,7 +94529,9 @@
                   "GA": 1,
                   "SV": 11,
                   "SHO": 0
-                }
+                },
+                "player_id": 8722,
+                "nhl_team": "WPG"
               },
               {
                 "position": "G",
@@ -94071,7 +94542,9 @@
                   "GA": 7,
                   "SV": 56,
                   "SHO": 0
-                }
+                },
+                "player_id": 32854,
+                "nhl_team": "COL"
               },
               {
                 "position": "G",
@@ -94082,7 +94555,9 @@
                   "GA": 6,
                   "SV": 51,
                   "SHO": 0
-                }
+                },
+                "player_id": 8433,
+                "nhl_team": "PIT"
               },
               {
                 "position": "G",
@@ -94093,7 +94568,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 4854,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "G",
@@ -94104,7 +94581,9 @@
                   "GA": 5,
                   "SV": 60,
                   "SHO": 0
-                }
+                },
+                "player_id": 8651,
+                "nhl_team": "SJ"
               },
               {
                 "position": "G",
@@ -94115,7 +94594,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 34003,
+                "nhl_team": "BOS"
               },
               {
                 "position": "G",
@@ -94126,7 +94607,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 32838,
+                "nhl_team": "NJ"
               },
               {
                 "position": "G",
@@ -94137,7 +94620,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 33499,
+                "nhl_team": "SJ"
               },
               {
                 "position": "G",
@@ -94148,7 +94633,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 33956,
+                "nhl_team": "CGY"
               }
             ]
           },
@@ -94161,6 +94648,9 @@
             "skaters_team2": 17,
             "goalies_team1": 1,
             "goalies_team2": 9,
+            "player_ids_team1": 30,
+            "player_ids_team2": 26,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -94170,6 +94660,9 @@
             "id": 5,
             "name": "Roswell Greys",
             "points": 601,
+            "games_played": 66,
+            "games_available": 66,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -94183,7 +94676,9 @@
                   "SOG": 5,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 6370,
+                "nhl_team": "FLA"
               },
               {
                 "position": "--",
@@ -94197,7 +94692,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 3
-                }
+                },
+                "player_id": 7540,
+                "nhl_team": "ANA"
               },
               {
                 "position": "C",
@@ -94211,7 +94708,9 @@
                   "SOG": 22,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 6009,
+                "nhl_team": "MIN"
               },
               {
                 "position": "C",
@@ -94225,7 +94724,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 6368,
+                "nhl_team": "FLA"
               },
               {
                 "position": "LW",
@@ -94239,7 +94740,9 @@
                   "SOG": 7,
                   "HIT": 13,
                   "BLK": 2
-                }
+                },
+                "player_id": 6753,
+                "nhl_team": "UTA"
               },
               {
                 "position": "RW",
@@ -94253,7 +94756,9 @@
                   "SOG": 9,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 30885,
+                "nhl_team": "NJ"
               },
               {
                 "position": "LW",
@@ -94267,7 +94772,9 @@
                   "SOG": 9,
                   "HIT": 15,
                   "BLK": 2
-                }
+                },
+                "player_id": 7902,
+                "nhl_team": "FLA"
               },
               {
                 "position": "LW",
@@ -94281,7 +94788,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 8357,
+                "nhl_team": "NYR"
               },
               {
                 "position": "RW",
@@ -94295,7 +94804,9 @@
                   "SOG": 13,
                   "HIT": 20,
                   "BLK": 1
-                }
+                },
+                "player_id": 9006,
+                "nhl_team": "SEA"
               },
               {
                 "position": "--",
@@ -94309,7 +94820,9 @@
                   "SOG": 1,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 7399,
+                "nhl_team": "EDM"
               },
               {
                 "position": "LW",
@@ -94323,7 +94836,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 7114,
+                "nhl_team": "FLA"
               },
               {
                 "position": "RW",
@@ -94337,7 +94852,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 30145,
+                "nhl_team": "CGY"
               },
               {
                 "position": "D",
@@ -94351,7 +94868,9 @@
                   "SOG": 10,
                   "HIT": 0,
                   "BLK": 8
-                }
+                },
+                "player_id": 8884,
+                "nhl_team": "LA"
               },
               {
                 "position": "D",
@@ -94365,7 +94884,9 @@
                   "SOG": 13,
                   "HIT": 3,
                   "BLK": 8
-                }
+                },
+                "player_id": 6476,
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -94379,7 +94900,9 @@
                   "SOG": 5,
                   "HIT": 6,
                   "BLK": 5
-                }
+                },
+                "player_id": 8910,
+                "nhl_team": "SEA"
               },
               {
                 "position": "D",
@@ -94393,7 +94916,9 @@
                   "SOG": 2,
                   "HIT": 10,
                   "BLK": 3
-                }
+                },
+                "player_id": 8659,
+                "nhl_team": "BUF"
               },
               {
                 "position": "D",
@@ -94407,7 +94932,9 @@
                   "SOG": 3,
                   "HIT": 7,
                   "BLK": 4
-                }
+                },
+                "player_id": 4472,
+                "nhl_team": "LA"
               },
               {
                 "position": "RW",
@@ -94421,7 +94948,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30522,
+                "nhl_team": "SEA"
               },
               {
                 "position": "IR+",
@@ -94435,7 +94964,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 7135,
+                "nhl_team": "VGK"
               },
               {
                 "position": "IR+",
@@ -94449,7 +94980,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 4683,
+                "nhl_team": "DAL"
               },
               {
                 "position": "NA",
@@ -94463,7 +94996,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33838,
+                "nhl_team": "PIT"
               },
               {
                 "position": "NA",
@@ -94477,7 +95012,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33842,
+                "nhl_team": "PIT"
               },
               {
                 "position": "NA",
@@ -94491,7 +95028,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32940,
+                "nhl_team": "TB"
               },
               {
                 "position": "NA",
@@ -94505,7 +95044,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30599,
+                "nhl_team": "CGY"
               },
               {
                 "position": "--",
@@ -94519,7 +95060,9 @@
                   "SOG": 8,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 7527,
+                "nhl_team": "COL"
               },
               {
                 "position": "--",
@@ -94533,7 +95076,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 5227,
+                "nhl_team": "VGK"
               },
               {
                 "position": "G",
@@ -94544,7 +95089,9 @@
                   "GA": 3,
                   "SV": 15,
                   "SHO": 0
-                }
+                },
+                "player_id": 6818,
+                "nhl_team": "VGK"
               },
               {
                 "position": "G",
@@ -94555,7 +95102,9 @@
                   "GA": 5,
                   "SV": 45,
                   "SHO": 0
-                }
+                },
+                "player_id": 8709,
+                "nhl_team": "VAN"
               },
               {
                 "position": "G",
@@ -94566,7 +95115,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 6486,
+                "nhl_team": "NYR"
               }
             ]
           },
@@ -94574,6 +95125,9 @@
             "id": 17,
             "name": "Victoria Cedars",
             "points": 567,
+            "games_played": 62,
+            "games_available": 62,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -94587,7 +95141,9 @@
                   "SOG": 8,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 4681,
+                "nhl_team": "TOR"
               },
               {
                 "position": "C",
@@ -94601,7 +95157,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 30559,
+                "nhl_team": "CHI"
               },
               {
                 "position": "C",
@@ -94615,7 +95173,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 32682,
+                "nhl_team": "STL"
               },
               {
                 "position": "C",
@@ -94629,7 +95189,9 @@
                   "SOG": 1,
                   "HIT": 4,
                   "BLK": 0
-                }
+                },
+                "player_id": 33280,
+                "nhl_team": "DAL"
               },
               {
                 "position": "LW",
@@ -94643,7 +95205,9 @@
                   "SOG": 11,
                   "HIT": 6,
                   "BLK": 2
-                }
+                },
+                "player_id": 4685,
+                "nhl_team": "NYI"
               },
               {
                 "position": "LW",
@@ -94657,7 +95221,9 @@
                   "SOG": 10,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 6759,
+                "nhl_team": "WPG"
               },
               {
                 "position": "LW",
@@ -94671,7 +95237,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 31111,
+                "nhl_team": "WSH"
               },
               {
                 "position": "LW",
@@ -94685,7 +95253,9 @@
                   "SOG": 6,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 30548,
+                "nhl_team": "PHI"
               },
               {
                 "position": "RW",
@@ -94699,7 +95269,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 31653,
+                "nhl_team": "PIT"
               },
               {
                 "position": "RW",
@@ -94713,7 +95285,9 @@
                   "SOG": 19,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 30109,
+                "nhl_team": "BUF"
               },
               {
                 "position": "RW",
@@ -94727,7 +95301,9 @@
                   "SOG": 3,
                   "HIT": 5,
                   "BLK": 1
-                }
+                },
+                "player_id": 33425,
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
@@ -94741,7 +95317,9 @@
                   "SOG": 12,
                   "HIT": 6,
                   "BLK": 15
-                }
+                },
+                "player_id": 8284,
+                "nhl_team": "DET"
               },
               {
                 "position": "D",
@@ -94755,7 +95333,9 @@
                   "SOG": 7,
                   "HIT": 6,
                   "BLK": 7
-                }
+                },
+                "player_id": 7751,
+                "nhl_team": "CAR"
               },
               {
                 "position": "D",
@@ -94769,7 +95349,9 @@
                   "SOG": 10,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 5329,
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -94783,7 +95365,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 5
-                }
+                },
+                "player_id": 8909,
+                "nhl_team": "BUF"
               },
               {
                 "position": "D",
@@ -94797,7 +95381,9 @@
                   "SOG": 4,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 9280,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -94811,7 +95397,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30555,
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -94825,7 +95413,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30685,
+                "nhl_team": "SJ"
               },
               {
                 "position": "NA",
@@ -94839,7 +95429,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33813,
+                "nhl_team": "CGY"
               },
               {
                 "position": "NA",
@@ -94853,7 +95445,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33817,
+                "nhl_team": "BUF"
               },
               {
                 "position": "--",
@@ -94867,7 +95461,9 @@
                   "SOG": 6,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 4988,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "--",
@@ -94881,7 +95477,9 @@
                   "SOG": 2,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 8887,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "G",
@@ -94892,7 +95490,9 @@
                   "GA": 3,
                   "SV": 20,
                   "SHO": 0
-                }
+                },
+                "player_id": 7983,
+                "nhl_team": "ANA"
               },
               {
                 "position": "G",
@@ -94903,7 +95503,9 @@
                   "GA": 3,
                   "SV": 26,
                   "SHO": 0
-                }
+                },
+                "player_id": 32835,
+                "nhl_team": "LA"
               },
               {
                 "position": "G",
@@ -94914,7 +95516,9 @@
                   "GA": 9,
                   "SV": 79,
                   "SHO": 0
-                }
+                },
+                "player_id": 8489,
+                "nhl_team": "CGY"
               },
               {
                 "position": "G",
@@ -94925,7 +95529,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 7579,
+                "nhl_team": "BOS"
               },
               {
                 "position": "G",
@@ -94936,7 +95542,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 6405,
+                "nhl_team": "VAN"
               }
             ]
           },
@@ -94949,6 +95557,9 @@
             "skaters_team2": 22,
             "goalies_team1": 3,
             "goalies_team2": 5,
+            "player_ids_team1": 29,
+            "player_ids_team2": 27,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -94958,6 +95569,9 @@
             "id": 6,
             "name": "Omaha Bison",
             "points": 724,
+            "games_played": 67,
+            "games_available": 67,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -94971,7 +95585,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 6745,
+                "nhl_team": "WSH"
               },
               {
                 "position": "C",
@@ -94985,7 +95601,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 6374,
+                "nhl_team": "TOR"
               },
               {
                 "position": "--",
@@ -94999,7 +95617,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 7516,
+                "nhl_team": "NJ"
               },
               {
                 "position": "C",
@@ -95013,7 +95633,9 @@
                   "SOG": 7,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 30024,
+                "nhl_team": "CHI"
               },
               {
                 "position": "LW",
@@ -95027,7 +95649,9 @@
                   "SOG": 2,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 32933,
+                "nhl_team": "WSH"
               },
               {
                 "position": "LW",
@@ -95041,7 +95665,9 @@
                   "SOG": 9,
                   "HIT": 12,
                   "BLK": 3
-                }
+                },
+                "player_id": 30549,
+                "nhl_team": "BUF"
               },
               {
                 "position": "LW",
@@ -95055,7 +95681,9 @@
                   "SOG": 3,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 8892,
+                "nhl_team": "MTL"
               },
               {
                 "position": "--",
@@ -95069,7 +95697,9 @@
                   "SOG": 1,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 6726,
+                "nhl_team": "NJ"
               },
               {
                 "position": "C",
@@ -95083,7 +95713,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 6767,
+                "nhl_team": "TOR"
               },
               {
                 "position": "RW",
@@ -95097,7 +95729,9 @@
                   "SOG": 9,
                   "HIT": 13,
                   "BLK": 1
-                }
+                },
+                "player_id": 8287,
+                "nhl_team": "PHI"
               },
               {
                 "position": "RW",
@@ -95111,7 +95745,9 @@
                   "SOG": 8,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 8885,
+                "nhl_team": "UTA"
               },
               {
                 "position": "RW",
@@ -95125,7 +95761,9 @@
                   "SOG": 11,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 7582,
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -95139,7 +95777,9 @@
                   "SOG": 3,
                   "HIT": 1,
                   "BLK": 5
-                }
+                },
+                "player_id": 31751,
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -95153,7 +95793,9 @@
                   "SOG": 11,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 5010,
+                "nhl_team": "DET"
               },
               {
                 "position": "D",
@@ -95167,7 +95809,9 @@
                   "SOG": 8,
                   "HIT": 0,
                   "BLK": 5
-                }
+                },
+                "player_id": 8877,
+                "nhl_team": "BUF"
               },
               {
                 "position": "D",
@@ -95181,7 +95825,9 @@
                   "SOG": 16,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 33423,
+                "nhl_team": "NYI"
               },
               {
                 "position": "D",
@@ -95195,7 +95841,9 @@
                   "SOG": 7,
                   "HIT": 4,
                   "BLK": 6
-                }
+                },
+                "player_id": 7558,
+                "nhl_team": "WPG"
               },
               {
                 "position": "RW",
@@ -95209,7 +95857,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 5364,
+                "nhl_team": "CGY"
               },
               {
                 "position": "NA",
@@ -95223,7 +95873,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33460,
+                "nhl_team": "NSH"
               },
               {
                 "position": "NA",
@@ -95237,7 +95889,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33846,
+                "nhl_team": "NSH"
               },
               {
                 "position": "NA",
@@ -95251,7 +95905,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33417,
+                "nhl_team": "BUF"
               },
               {
                 "position": "NA",
@@ -95265,7 +95921,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33419,
+                "nhl_team": "DET"
               },
               {
                 "position": "--",
@@ -95279,7 +95937,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 5747,
+                "nhl_team": "CAR"
               },
               {
                 "position": "--",
@@ -95293,7 +95953,9 @@
                   "SOG": 1,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 8295,
+                "nhl_team": "BUF"
               },
               {
                 "position": "--",
@@ -95307,7 +95969,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 6
-                }
+                },
+                "player_id": 5365,
+                "nhl_team": "SEA"
               },
               {
                 "position": "G",
@@ -95318,7 +95982,9 @@
                   "GA": 3,
                   "SV": 27,
                   "SHO": 0
-                }
+                },
+                "player_id": 7156,
+                "nhl_team": "VGK"
               },
               {
                 "position": "G",
@@ -95329,7 +95995,9 @@
                   "GA": 7,
                   "SV": 82,
                   "SHO": 0
-                }
+                },
+                "player_id": 7170,
+                "nhl_team": "PHI"
               }
             ]
           },
@@ -95337,6 +96005,9 @@
             "id": 20,
             "name": "Saskatoon Prairie Drifters",
             "points": 575,
+            "games_played": 68,
+            "games_available": 68,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -95350,7 +96021,9 @@
                   "SOG": 8,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 8279,
+                "nhl_team": "NJ"
               },
               {
                 "position": "C",
@@ -95364,7 +96037,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 4
-                }
+                },
+                "player_id": 7523,
+                "nhl_team": "BOS"
               },
               {
                 "position": "C",
@@ -95378,7 +96053,9 @@
                   "SOG": 10,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 4990,
+                "nhl_team": "COL"
               },
               {
                 "position": "C",
@@ -95392,7 +96069,9 @@
                   "SOG": 7,
                   "HIT": 7,
                   "BLK": 3
-                }
+                },
+                "player_id": 7689,
+                "nhl_team": "WPG"
               },
               {
                 "position": "LW",
@@ -95406,7 +96085,9 @@
                   "SOG": 5,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 4961,
+                "nhl_team": "CAR"
               },
               {
                 "position": "LW",
@@ -95420,7 +96101,9 @@
                   "SOG": 5,
                   "HIT": 8,
                   "BLK": 2
-                }
+                },
+                "player_id": 6037,
+                "nhl_team": "CAR"
               },
               {
                 "position": "LW",
@@ -95434,7 +96117,9 @@
                   "SOG": 8,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 6375,
+                "nhl_team": "CAR"
               },
               {
                 "position": "LW",
@@ -95448,7 +96133,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 7267,
+                "nhl_team": "NJ"
               },
               {
                 "position": "RW",
@@ -95462,7 +96149,9 @@
                   "SOG": 3,
                   "HIT": 5,
                   "BLK": 1
-                }
+                },
+                "player_id": 31129,
+                "nhl_team": "ANA"
               },
               {
                 "position": "IR+",
@@ -95476,7 +96165,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 5391,
+                "nhl_team": "PIT"
               },
               {
                 "position": "RW",
@@ -95490,7 +96181,9 @@
                   "SOG": 0,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 7537,
+                "nhl_team": "UTA"
               },
               {
                 "position": "RW",
@@ -95504,7 +96197,9 @@
                   "SOG": 3,
                   "HIT": 4,
                   "BLK": 0
-                }
+                },
+                "player_id": 6862,
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -95518,7 +96213,9 @@
                   "SOG": 8,
                   "HIT": 6,
                   "BLK": 5
-                }
+                },
+                "player_id": 7498,
+                "nhl_team": "WPG"
               },
               {
                 "position": "D",
@@ -95532,7 +96229,9 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 7
-                }
+                },
+                "player_id": 6760,
+                "nhl_team": "OTT"
               },
               {
                 "position": "D",
@@ -95546,7 +96245,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 6
-                }
+                },
+                "player_id": 7161,
+                "nhl_team": "VAN"
               },
               {
                 "position": "D",
@@ -95560,7 +96261,9 @@
                   "SOG": 6,
                   "HIT": 8,
                   "BLK": 5
-                }
+                },
+                "player_id": 8319,
+                "nhl_team": "PIT"
               },
               {
                 "position": "D",
@@ -95574,7 +96277,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 6
-                }
+                },
+                "player_id": 30840,
+                "nhl_team": "DET"
               },
               {
                 "position": "D",
@@ -95588,7 +96293,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 6747,
+                "nhl_team": "VGK"
               },
               {
                 "position": "IR+",
@@ -95602,7 +96309,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 7124,
+                "nhl_team": "WSH"
               },
               {
                 "position": "IR+",
@@ -95616,7 +96325,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 4240,
+                "nhl_team": "CHI"
               },
               {
                 "position": "NA",
@@ -95630,7 +96341,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33916,
+                "nhl_team": "LA"
               },
               {
                 "position": "NA",
@@ -95644,7 +96357,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33822,
+                "nhl_team": "VAN"
               },
               {
                 "position": "NA",
@@ -95658,7 +96373,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33819,
+                "nhl_team": "BUF"
               },
               {
                 "position": "NA",
@@ -95672,7 +96389,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33917,
+                "nhl_team": "VGK"
               },
               {
                 "position": "NA",
@@ -95686,7 +96405,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33922,
+                "nhl_team": "FLA"
               },
               {
                 "position": "RW",
@@ -95700,7 +96421,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 5785,
+                "nhl_team": "MTL"
               },
               {
                 "position": "--",
@@ -95714,7 +96437,9 @@
                   "SOG": 0,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 5434,
+                "nhl_team": "WPG"
               },
               {
                 "position": "G",
@@ -95725,7 +96450,9 @@
                   "GA": 7,
                   "SV": 92,
                   "SHO": 0
-                }
+                },
+                "player_id": 6447,
+                "nhl_team": "NYI"
               },
               {
                 "position": "G",
@@ -95736,7 +96463,9 @@
                   "GA": 4,
                   "SV": 58,
                   "SHO": 0
-                }
+                },
+                "player_id": 9389,
+                "nhl_team": "TB"
               },
               {
                 "position": "G",
@@ -95747,7 +96476,9 @@
                   "GA": 2,
                   "SV": 4,
                   "SHO": 0
-                }
+                },
+                "player_id": 5699,
+                "nhl_team": "TB"
               }
             ]
           },
@@ -95760,6 +96491,9 @@
             "skaters_team2": 27,
             "goalies_team1": 2,
             "goalies_team2": 3,
+            "player_ids_team1": 27,
+            "player_ids_team2": 30,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -95769,6 +96503,9 @@
             "id": 8,
             "name": "Richmond Union",
             "points": 747,
+            "games_played": 67,
+            "games_available": 67,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "BN",
@@ -95782,7 +96519,9 @@
                   "SOG": 5,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 7528,
+                "nhl_team": "MTL"
               },
               {
                 "position": "C",
@@ -95796,7 +96535,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 33420,
+                "nhl_team": "SJ"
               },
               {
                 "position": "C",
@@ -95810,7 +96551,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 30565,
+                "nhl_team": "SEA"
               },
               {
                 "position": "C",
@@ -95824,7 +96567,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 6814,
+                "nhl_team": "TB"
               },
               {
                 "position": "LW",
@@ -95838,7 +96583,9 @@
                   "SOG": 7,
                   "HIT": 6,
                   "BLK": 5
-                }
+                },
+                "player_id": 30680,
+                "nhl_team": "DET"
               },
               {
                 "position": "LW",
@@ -95852,7 +96599,9 @@
                   "SOG": 5,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 4351,
+                "nhl_team": "FLA"
               },
               {
                 "position": "LW",
@@ -95866,7 +96615,9 @@
                   "SOG": 8,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 8369,
+                "nhl_team": "WSH"
               },
               {
                 "position": "LW",
@@ -95880,7 +96631,9 @@
                   "SOG": 5,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 30611,
+                "nhl_team": "PHI"
               },
               {
                 "position": "RW",
@@ -95894,7 +96647,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 8658,
+                "nhl_team": "WPG"
               },
               {
                 "position": "RW",
@@ -95908,7 +96663,9 @@
                   "SOG": 15,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 32779,
+                "nhl_team": "ANA"
               },
               {
                 "position": "RW",
@@ -95922,7 +96679,9 @@
                   "SOG": 6,
                   "HIT": 14,
                   "BLK": 2
-                }
+                },
+                "player_id": 8002,
+                "nhl_team": "CGY"
               },
               {
                 "position": "RW",
@@ -95936,7 +96695,9 @@
                   "SOG": 19,
                   "HIT": 6,
                   "BLK": 3
-                }
+                },
+                "player_id": 7554,
+                "nhl_team": "DAL"
               },
               {
                 "position": "D",
@@ -95950,7 +96711,9 @@
                   "SOG": 2,
                   "HIT": 4,
                   "BLK": 6
-                }
+                },
+                "player_id": 7950,
+                "nhl_team": "NYR"
               },
               {
                 "position": "D",
@@ -95964,7 +96727,9 @@
                   "SOG": 4,
                   "HIT": 12,
                   "BLK": 5
-                }
+                },
+                "player_id": 32793,
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -95978,7 +96743,9 @@
                   "SOG": 11,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 7905,
+                "nhl_team": "MIN"
               },
               {
                 "position": "D",
@@ -95992,7 +96759,9 @@
                   "SOG": 17,
                   "HIT": 0,
                   "BLK": 9
-                }
+                },
+                "player_id": 7519,
+                "nhl_team": "COL"
               },
               {
                 "position": "C",
@@ -96006,7 +96775,9 @@
                   "SOG": 1,
                   "HIT": 4,
                   "BLK": 0
-                }
+                },
+                "player_id": 7111,
+                "nhl_team": "WSH"
               },
               {
                 "position": "IR+",
@@ -96020,7 +96791,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32794,
+                "nhl_team": "SJ"
               },
               {
                 "position": "IR+",
@@ -96034,7 +96807,9 @@
                   "SOG": 6,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 6834,
+                "nhl_team": "BOS"
               },
               {
                 "position": "NA",
@@ -96048,7 +96823,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33449,
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -96062,7 +96839,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32884,
+                "nhl_team": "PHI"
               },
               {
                 "position": "NA",
@@ -96076,7 +96855,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33887,
+                "nhl_team": "COL"
               },
               {
                 "position": "NA",
@@ -96090,7 +96871,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32769,
+                "nhl_team": "NYI"
               },
               {
                 "position": "NA",
@@ -96104,7 +96887,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32777,
+                "nhl_team": "MTL"
               },
               {
                 "position": "--",
@@ -96118,7 +96903,9 @@
                   "SOG": 0,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 7618,
+                "nhl_team": "LA"
               },
               {
                 "position": "G",
@@ -96129,7 +96916,9 @@
                   "GA": 3,
                   "SV": 42,
                   "SHO": 0
-                }
+                },
+                "player_id": 30201,
+                "nhl_team": "MTL"
               },
               {
                 "position": "G",
@@ -96140,7 +96929,9 @@
                   "GA": 3,
                   "SV": 9,
                   "SHO": 0
-                }
+                },
+                "player_id": 8794,
+                "nhl_team": "CGY"
               },
               {
                 "position": "G",
@@ -96151,7 +96942,9 @@
                   "GA": 2,
                   "SV": 20,
                   "SHO": 0
-                }
+                },
+                "player_id": 7163,
+                "nhl_team": "MIN"
               }
             ]
           },
@@ -96159,6 +96952,9 @@
             "id": 12,
             "name": "Halifax Privateers",
             "points": 503,
+            "games_played": 64,
+            "games_available": 64,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -96172,7 +96968,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 6827,
+                "nhl_team": "PIT"
               },
               {
                 "position": "C",
@@ -96186,7 +96984,9 @@
                   "SOG": 9,
                   "HIT": 4,
                   "BLK": 2
-                }
+                },
+                "player_id": 7134,
+                "nhl_team": "BUF"
               },
               {
                 "position": "C",
@@ -96200,7 +97000,9 @@
                   "SOG": 5,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 7542,
+                "nhl_team": "CGY"
               },
               {
                 "position": "C",
@@ -96214,7 +97016,9 @@
                   "SOG": 16,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 31759,
+                "nhl_team": "ANA"
               },
               {
                 "position": "LW",
@@ -96228,7 +97032,9 @@
                   "SOG": 11,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 6057,
+                "nhl_team": "TB"
               },
               {
                 "position": "LW",
@@ -96242,7 +97048,9 @@
                   "SOG": 9,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 7912,
+                "nhl_team": "CGY"
               },
               {
                 "position": "LW",
@@ -96256,7 +97064,9 @@
                   "SOG": 6,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 30547,
+                "nhl_team": "SJ"
               },
               {
                 "position": "LW",
@@ -96270,7 +97080,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 5747,
+                "nhl_team": "CAR"
               },
               {
                 "position": "RW",
@@ -96284,7 +97096,9 @@
                   "SOG": 3,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 32811,
+                "nhl_team": "SJ"
               },
               {
                 "position": "RW",
@@ -96298,7 +97112,9 @@
                   "SOG": 7,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 4921,
+                "nhl_team": "LA"
               },
               {
                 "position": "RW",
@@ -96312,7 +97128,9 @@
                   "SOG": 4,
                   "HIT": 4,
                   "BLK": 1
-                }
+                },
+                "player_id": 33674,
+                "nhl_team": "MIN"
               },
               {
                 "position": "RW",
@@ -96326,7 +97144,9 @@
                   "SOG": 1,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 7527,
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -96340,7 +97160,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 31161,
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -96354,7 +97176,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 6
-                }
+                },
+                "player_id": 5777,
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -96368,7 +97192,9 @@
                   "SOG": 4,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 4682,
+                "nhl_team": "TB"
               },
               {
                 "position": "D",
@@ -96382,7 +97208,9 @@
                   "SOG": 4,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 5254,
+                "nhl_team": "SJ"
               },
               {
                 "position": "D",
@@ -96396,7 +97224,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 30554,
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -96410,7 +97240,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 32762,
+                "nhl_team": "VAN"
               },
               {
                 "position": "IR+",
@@ -96424,7 +97256,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 3
-                }
+                },
+                "player_id": 5405,
+                "nhl_team": "WSH"
               },
               {
                 "position": "IR+",
@@ -96438,7 +97272,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32790,
+                "nhl_team": "MTL"
               },
               {
                 "position": "NA",
@@ -96452,7 +97288,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32770,
+                "nhl_team": "NYR"
               },
               {
                 "position": "NA",
@@ -96466,7 +97304,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33426,
+                "nhl_team": "MTL"
               },
               {
                 "position": "NA",
@@ -96480,7 +97320,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30561,
+                "nhl_team": "DET"
               },
               {
                 "position": "NA",
@@ -96494,7 +97336,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30569,
+                "nhl_team": "NYI"
               },
               {
                 "position": "G",
@@ -96505,7 +97349,9 @@
                   "GA": 11,
                   "SV": 63,
                   "SHO": 0
-                }
+                },
+                "player_id": 7626,
+                "nhl_team": "BOS"
               },
               {
                 "position": "G",
@@ -96516,7 +97362,9 @@
                   "GA": 9,
                   "SV": 41,
                   "SHO": 0
-                }
+                },
+                "player_id": 9118,
+                "nhl_team": "CBJ"
               }
             ]
           },
@@ -96529,6 +97377,9 @@
             "skaters_team2": 24,
             "goalies_team1": 3,
             "goalies_team2": 2,
+            "player_ids_team1": 28,
+            "player_ids_team2": 26,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -96538,6 +97389,9 @@
             "id": 9,
             "name": "New Orleans Soul",
             "points": 524,
+            "games_played": 62,
+            "games_available": 62,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -96551,7 +97405,9 @@
                   "SOG": 10,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 30832,
+                "nhl_team": "UTA"
               },
               {
                 "position": "C",
@@ -96565,7 +97421,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 33428,
+                "nhl_team": "CHI"
               },
               {
                 "position": "C",
@@ -96579,7 +97437,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 8879,
+                "nhl_team": "STL"
               },
               {
                 "position": "C",
@@ -96593,7 +97453,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 33424,
+                "nhl_team": "BOS"
               },
               {
                 "position": "LW",
@@ -96607,7 +97469,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 8653,
+                "nhl_team": "CAR"
               },
               {
                 "position": "LW",
@@ -96621,7 +97485,9 @@
                   "SOG": 11,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 7147,
+                "nhl_team": "DET"
               },
               {
                 "position": "LW",
@@ -96635,7 +97501,9 @@
                   "SOG": 3,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 30574,
+                "nhl_team": "NYR"
               },
               {
                 "position": "RW",
@@ -96649,7 +97517,9 @@
                   "SOG": 11,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 8290,
+                "nhl_team": "MIN"
               },
               {
                 "position": "LW",
@@ -96663,7 +97533,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 6765,
+                "nhl_team": "VAN"
               },
               {
                 "position": "RW",
@@ -96677,7 +97549,9 @@
                   "SOG": 5,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 8280,
+                "nhl_team": "SEA"
               },
               {
                 "position": "RW",
@@ -96691,7 +97565,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 2
-                }
+                },
+                "player_id": 9303,
+                "nhl_team": "SEA"
               },
               {
                 "position": "D",
@@ -96705,7 +97581,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 8645,
+                "nhl_team": "OTT"
               },
               {
                 "position": "D",
@@ -96719,7 +97597,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 8
-                }
+                },
+                "player_id": 5370,
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -96733,7 +97613,9 @@
                   "SOG": 2,
                   "HIT": 6,
                   "BLK": 5
-                }
+                },
+                "player_id": 32771,
+                "nhl_team": "SJ"
               },
               {
                 "position": "D",
@@ -96747,7 +97629,9 @@
                   "SOG": 7,
                   "HIT": 4,
                   "BLK": 6
-                }
+                },
+                "player_id": 8882,
+                "nhl_team": "DET"
               },
               {
                 "position": "D",
@@ -96761,7 +97645,9 @@
                   "SOG": 3,
                   "HIT": 6,
                   "BLK": 2
-                }
+                },
+                "player_id": 32764,
+                "nhl_team": "CHI"
               },
               {
                 "position": "NA",
@@ -96775,7 +97661,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33421,
+                "nhl_team": "SEA"
               },
               {
                 "position": "IR+",
@@ -96789,7 +97677,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 6549,
+                "nhl_team": "VGK"
               },
               {
                 "position": "IR+",
@@ -96803,7 +97693,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32766,
+                "nhl_team": "VAN"
               },
               {
                 "position": "IR+",
@@ -96817,7 +97709,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 9284,
+                "nhl_team": "BUF"
               },
               {
                 "position": "--",
@@ -96831,7 +97725,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32767,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -96845,7 +97741,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33433,
+                "nhl_team": "NSH"
               },
               {
                 "position": "NA",
@@ -96859,7 +97757,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33814,
+                "nhl_team": "SEA"
               },
               {
                 "position": "NA",
@@ -96873,7 +97773,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33818,
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -96887,7 +97789,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33422,
+                "nhl_team": "NYI"
               },
               {
                 "position": "--",
@@ -96901,7 +97805,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 32592,
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -96915,7 +97821,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 30631,
+                "nhl_team": "PHI"
               },
               {
                 "position": "G",
@@ -96926,7 +97834,9 @@
                   "GA": 6,
                   "SV": 28,
                   "SHO": 0
-                }
+                },
+                "player_id": 8895,
+                "nhl_team": "MIN"
               },
               {
                 "position": "G",
@@ -96937,7 +97847,9 @@
                   "GA": 3,
                   "SV": 24,
                   "SHO": 0
-                }
+                },
+                "player_id": 8890,
+                "nhl_team": "UTA"
               }
             ]
           },
@@ -96945,6 +97857,9 @@
             "id": 15,
             "name": "Kelowna Vintners",
             "points": 597,
+            "games_played": 62,
+            "games_available": 62,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -96958,7 +97873,9 @@
                   "SOG": 9,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 32763,
+                "nhl_team": "SJ"
               },
               {
                 "position": "C",
@@ -96972,7 +97889,9 @@
                   "SOG": 3,
                   "HIT": 10,
                   "BLK": 3
-                }
+                },
+                "player_id": 9306,
+                "nhl_team": "BOS"
               },
               {
                 "position": "C",
@@ -96986,7 +97905,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 5421,
+                "nhl_team": "VGK"
               },
               {
                 "position": "LW",
@@ -97000,7 +97921,9 @@
                   "SOG": 4,
                   "HIT": 7,
                   "BLK": 2
-                }
+                },
+                "player_id": 30184,
+                "nhl_team": "TOR"
               },
               {
                 "position": "LW",
@@ -97014,7 +97937,9 @@
                   "SOG": 6,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 5363,
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -97028,7 +97953,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 9287,
+                "nhl_team": "VAN"
               },
               {
                 "position": "LW",
@@ -97042,7 +97969,9 @@
                   "SOG": 3,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 6402,
+                "nhl_team": "VGK"
               },
               {
                 "position": "RW",
@@ -97056,7 +97985,9 @@
                   "SOG": 10,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 6746,
+                "nhl_team": "VGK"
               },
               {
                 "position": "RW",
@@ -97070,7 +98001,9 @@
                   "SOG": 7,
                   "HIT": 0,
                   "BLK": 3
-                }
+                },
+                "player_id": 8881,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "RW",
@@ -97084,7 +98017,9 @@
                   "SOG": 6,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 6751,
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -97098,7 +98033,9 @@
                   "SOG": 5,
                   "HIT": 1,
                   "BLK": 5
-                }
+                },
+                "player_id": 7174,
+                "nhl_team": "NYR"
               },
               {
                 "position": "BN",
@@ -97112,7 +98049,9 @@
                   "SOG": 5,
                   "HIT": 4,
                   "BLK": 3
-                }
+                },
+                "player_id": 6367,
+                "nhl_team": "FLA"
               },
               {
                 "position": "D",
@@ -97126,7 +98065,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 4
-                }
+                },
+                "player_id": 32825,
+                "nhl_team": "TOR"
               },
               {
                 "position": "D",
@@ -97140,7 +98081,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 30163,
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -97154,7 +98097,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 8194,
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -97168,7 +98113,9 @@
                   "SOG": 8,
                   "HIT": 5,
                   "BLK": 3
-                }
+                },
+                "player_id": 5708,
+                "nhl_team": "NSH"
               },
               {
                 "position": "D",
@@ -97182,7 +98129,9 @@
                   "SOG": 3,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 5232,
+                "nhl_team": "MIN"
               },
               {
                 "position": "NA",
@@ -97196,7 +98145,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33416,
+                "nhl_team": "UTA"
               },
               {
                 "position": "NA",
@@ -97210,7 +98161,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 9022,
+                "nhl_team": "CAR"
               },
               {
                 "position": "NA",
@@ -97224,7 +98177,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 9345,
+                "nhl_team": "WPG"
               },
               {
                 "position": "--",
@@ -97238,7 +98193,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 9278,
+                "nhl_team": "ANA"
               },
               {
                 "position": "--",
@@ -97252,7 +98209,9 @@
                   "SOG": 4,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 8069,
+                "nhl_team": "CGY"
               },
               {
                 "position": "--",
@@ -97266,7 +98225,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 5946,
+                "nhl_team": "LA"
               },
               {
                 "position": "--",
@@ -97280,7 +98241,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 6643,
+                "nhl_team": "TOR"
               },
               {
                 "position": "G",
@@ -97291,7 +98254,9 @@
                   "GA": 2,
                   "SV": 45,
                   "SHO": 0
-                }
+                },
+                "player_id": 33712,
+                "nhl_team": "DET"
               },
               {
                 "position": "G",
@@ -97302,7 +98267,9 @@
                   "GA": 9,
                   "SV": 87,
                   "SHO": 0
-                }
+                },
+                "player_id": 5734,
+                "nhl_team": "TOR"
               },
               {
                 "position": "G",
@@ -97313,7 +98280,9 @@
                   "GA": 5,
                   "SV": 47,
                   "SHO": 0
-                }
+                },
+                "player_id": 8314,
+                "nhl_team": "CAR"
               },
               {
                 "position": "G",
@@ -97324,7 +98293,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 30595,
+                "nhl_team": "ANA"
               }
             ]
           },
@@ -97337,6 +98308,9 @@
             "skaters_team2": 24,
             "goalies_team1": 2,
             "goalies_team2": 4,
+            "player_ids_team1": 29,
+            "player_ids_team2": 28,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -97346,6 +98320,9 @@
             "id": 10,
             "name": "Houston Signals",
             "points": 579,
+            "games_played": 66,
+            "games_available": 66,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -97359,7 +98336,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 6758,
+                "nhl_team": "NYI"
               },
               {
                 "position": "C",
@@ -97373,7 +98352,9 @@
                   "SOG": 10,
                   "HIT": 2,
                   "BLK": 4
-                }
+                },
+                "player_id": 8310,
+                "nhl_team": "OTT"
               },
               {
                 "position": "C",
@@ -97387,7 +98368,9 @@
                   "SOG": 5,
                   "HIT": 6,
                   "BLK": 2
-                }
+                },
+                "player_id": 6004,
+                "nhl_team": "MIN"
               },
               {
                 "position": "C",
@@ -97401,7 +98384,9 @@
                   "SOG": 4,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 33915,
+                "nhl_team": "WPG"
               },
               {
                 "position": "LW",
@@ -97415,7 +98400,9 @@
                   "SOG": 14,
                   "HIT": 3,
                   "BLK": 6
-                }
+                },
+                "player_id": 8641,
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -97429,7 +98416,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 30550,
+                "nhl_team": "WSH"
               },
               {
                 "position": "LW",
@@ -97443,7 +98432,9 @@
                   "SOG": 7,
                   "HIT": 5,
                   "BLK": 1
-                }
+                },
+                "player_id": 9207,
+                "nhl_team": "NYR"
               },
               {
                 "position": "RW",
@@ -97457,7 +98448,9 @@
                   "SOG": 6,
                   "HIT": 3,
                   "BLK": 0
-                }
+                },
+                "player_id": 8293,
+                "nhl_team": "MTL"
               },
               {
                 "position": "RW",
@@ -97471,7 +98464,9 @@
                   "SOG": 6,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 8285,
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -97485,7 +98480,9 @@
                   "SOG": 6,
                   "HIT": 11,
                   "BLK": 1
-                }
+                },
+                "player_id": 32932,
+                "nhl_team": "DAL"
               },
               {
                 "position": "RW",
@@ -97499,7 +98496,9 @@
                   "SOG": 10,
                   "HIT": 4,
                   "BLK": 1
-                }
+                },
+                "player_id": 30742,
+                "nhl_team": "MIN"
               },
               {
                 "position": "D",
@@ -97513,7 +98512,9 @@
                   "SOG": 7,
                   "HIT": 6,
                   "BLK": 9
-                }
+                },
+                "player_id": 6424,
+                "nhl_team": "SEA"
               },
               {
                 "position": "D",
@@ -97527,7 +98528,9 @@
                   "SOG": 7,
                   "HIT": 3,
                   "BLK": 3
-                }
+                },
+                "player_id": 5765,
+                "nhl_team": "DAL"
               },
               {
                 "position": "D",
@@ -97541,7 +98544,9 @@
                   "SOG": 3,
                   "HIT": 16,
                   "BLK": 4
-                }
+                },
+                "player_id": 9154,
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -97555,7 +98560,9 @@
                   "SOG": 6,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 6749,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "D",
@@ -97569,7 +98576,9 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 1
-                }
+                },
+                "player_id": 5986,
+                "nhl_team": "SJ"
               },
               {
                 "position": "D",
@@ -97583,7 +98592,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 7117,
+                "nhl_team": "UTA"
               },
               {
                 "position": "IR+",
@@ -97597,7 +98608,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 7264,
+                "nhl_team": "TB"
               },
               {
                 "position": "IR+",
@@ -97611,7 +98624,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 8883,
+                "nhl_team": "OTT"
               },
               {
                 "position": "NA",
@@ -97625,7 +98640,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 32780,
+                "nhl_team": "BOS"
               },
               {
                 "position": "NA",
@@ -97639,7 +98656,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33912,
+                "nhl_team": "WSH"
               },
               {
                 "position": "NA",
@@ -97653,7 +98672,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30467,
+                "nhl_team": "TB"
               },
               {
                 "position": "NA",
@@ -97667,7 +98688,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30348,
+                "nhl_team": "CHI"
               },
               {
                 "position": "--",
@@ -97681,7 +98704,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 8376,
+                "nhl_team": "NYI"
               },
               {
                 "position": "--",
@@ -97695,7 +98720,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 5
-                }
+                },
+                "player_id": 5810,
+                "nhl_team": "CAR"
               },
               {
                 "position": "--",
@@ -97709,7 +98736,9 @@
                   "SOG": 4,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 7920,
+                "nhl_team": "CAR"
               },
               {
                 "position": "G",
@@ -97720,7 +98749,9 @@
                   "GA": 5,
                   "SV": 62,
                   "SHO": 0
-                }
+                },
+                "player_id": 4947,
+                "nhl_team": "FLA"
               },
               {
                 "position": "G",
@@ -97731,7 +98762,9 @@
                   "GA": null,
                   "SV": null,
                   "SHO": null
-                }
+                },
+                "player_id": 8291,
+                "nhl_team": "CHI"
               },
               {
                 "position": "G",
@@ -97742,7 +98775,9 @@
                   "GA": 4,
                   "SV": 30,
                   "SHO": 0
-                }
+                },
+                "player_id": 30862,
+                "nhl_team": "MTL"
               }
             ]
           },
@@ -97750,6 +98785,9 @@
             "id": 14,
             "name": "Charlotte Amalie Corsairs",
             "points": 632,
+            "games_played": 71,
+            "games_available": 71,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -97763,7 +98801,9 @@
                   "SOG": 7,
                   "HIT": 7,
                   "BLK": 1
-                }
+                },
+                "player_id": 6777,
+                "nhl_team": "CAR"
               },
               {
                 "position": "C",
@@ -97777,7 +98817,9 @@
                   "SOG": 6,
                   "HIT": 0,
                   "BLK": 4
-                }
+                },
+                "player_id": 5368,
+                "nhl_team": "WPG"
               },
               {
                 "position": "C",
@@ -97791,7 +98833,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 6744,
+                "nhl_team": "VGK"
               },
               {
                 "position": "C",
@@ -97805,7 +98849,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 6
-                }
+                },
+                "player_id": 6427,
+                "nhl_team": "PHI"
               },
               {
                 "position": "LW",
@@ -97819,7 +98865,9 @@
                   "SOG": 11,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 6728,
+                "nhl_team": "LA"
               },
               {
                 "position": "LW",
@@ -97833,7 +98881,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 5362,
+                "nhl_team": "EDM"
               },
               {
                 "position": "RW",
@@ -97847,7 +98897,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 6055,
+                "nhl_team": "STL"
               },
               {
                 "position": "--",
@@ -97861,7 +98913,9 @@
                   "SOG": 9,
                   "HIT": 6,
                   "BLK": 0
-                }
+                },
+                "player_id": 9251,
+                "nhl_team": "SEA"
               },
               {
                 "position": "RW",
@@ -97875,7 +98929,9 @@
                   "SOG": 15,
                   "HIT": 4,
                   "BLK": 2
-                }
+                },
+                "player_id": 5367,
+                "nhl_team": "NYR"
               },
               {
                 "position": "RW",
@@ -97889,7 +98945,9 @@
                   "SOG": 8,
                   "HIT": 6,
                   "BLK": 6
-                }
+                },
+                "player_id": 9269,
+                "nhl_team": "MTL"
               },
               {
                 "position": "RW",
@@ -97903,7 +98961,9 @@
                   "SOG": 7,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 6480,
+                "nhl_team": "DET"
               },
               {
                 "position": "D",
@@ -97917,7 +98977,9 @@
                   "SOG": 8,
                   "HIT": 5,
                   "BLK": 5
-                }
+                },
+                "player_id": 5987,
+                "nhl_team": "PHI"
               },
               {
                 "position": "--",
@@ -97931,7 +98993,9 @@
                   "SOG": 2,
                   "HIT": 6,
                   "BLK": 7
-                }
+                },
+                "player_id": 7142,
+                "nhl_team": "UTA"
               },
               {
                 "position": "D",
@@ -97945,7 +99009,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 4
-                }
+                },
+                "player_id": 6795,
+                "nhl_team": "VGK"
               },
               {
                 "position": "D",
@@ -97959,7 +99025,9 @@
                   "SOG": 4,
                   "HIT": 4,
                   "BLK": 6
-                }
+                },
+                "player_id": 6799,
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -97973,7 +99041,9 @@
                   "SOG": 6,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 6643,
+                "nhl_team": "TOR"
               },
               {
                 "position": "D",
@@ -97987,7 +99057,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 9278,
+                "nhl_team": "ANA"
               },
               {
                 "position": "NA",
@@ -98001,7 +99073,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33459,
+                "nhl_team": "PIT"
               },
               {
                 "position": "NA",
@@ -98015,7 +99089,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33827,
+                "nhl_team": "COL"
               },
               {
                 "position": "--",
@@ -98029,7 +99105,9 @@
                   "SOG": 1,
                   "HIT": 2,
                   "BLK": 3
-                }
+                },
+                "player_id": 4064,
+                "nhl_team": "PIT"
               },
               {
                 "position": "--",
@@ -98043,7 +99121,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 7900,
+                "nhl_team": "CAR"
               },
               {
                 "position": "--",
@@ -98057,7 +99137,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 7903,
+                "nhl_team": "UTA"
               },
               {
                 "position": "--",
@@ -98071,7 +99153,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 30163,
+                "nhl_team": "BOS"
               },
               {
                 "position": "--",
@@ -98085,7 +99169,9 @@
                   "SOG": 9,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 6035,
+                "nhl_team": "COL"
               },
               {
                 "position": "--",
@@ -98099,7 +99185,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 6402,
+                "nhl_team": "VGK"
               },
               {
                 "position": "G",
@@ -98110,7 +99198,9 @@
                   "GA": 7,
                   "SV": 45,
                   "SHO": 0
-                }
+                },
+                "player_id": 5057,
+                "nhl_team": "COL"
               },
               {
                 "position": "G",
@@ -98121,7 +99211,9 @@
                   "GA": 6,
                   "SV": 37,
                   "SHO": 0
-                }
+                },
+                "player_id": 5753,
+                "nhl_team": "NYR"
               },
               {
                 "position": "G",
@@ -98132,7 +99224,9 @@
                   "GA": 5,
                   "SV": 26,
                   "SHO": 0
-                }
+                },
+                "player_id": 5553,
+                "nhl_team": "LA"
               },
               {
                 "position": "G",
@@ -98143,7 +99237,9 @@
                   "GA": 4,
                   "SV": 12,
                   "SHO": 0
-                }
+                },
+                "player_id": 4854,
+                "nhl_team": "CBJ"
               }
             ]
           },
@@ -98156,6 +99252,9 @@
             "skaters_team2": 25,
             "goalies_team1": 3,
             "goalies_team2": 4,
+            "player_ids_team1": 29,
+            "player_ids_team2": 29,
+            "games_played_found": true,
             "html_tables": 4
           }
         },
@@ -98165,6 +99264,9 @@
             "id": 11,
             "name": "Amarillo Downburst",
             "points": 701,
+            "games_played": 67,
+            "games_available": 67,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -98178,7 +99280,9 @@
                   "SOG": 9,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 8878,
+                "nhl_team": "SEA"
               },
               {
                 "position": "C",
@@ -98192,7 +99296,9 @@
                   "SOG": 8,
                   "HIT": 6,
                   "BLK": 1
-                }
+                },
+                "player_id": 32788,
+                "nhl_team": "BUF"
               },
               {
                 "position": "C",
@@ -98206,7 +99312,9 @@
                   "SOG": 7,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 7109,
+                "nhl_team": "TOR"
               },
               {
                 "position": "C",
@@ -98220,7 +99328,9 @@
                   "SOG": 6,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 5980,
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -98234,7 +99344,9 @@
                   "SOG": 8,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 6062,
+                "nhl_team": "FLA"
               },
               {
                 "position": "LW",
@@ -98248,7 +99360,9 @@
                   "SOG": 7,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 8649,
+                "nhl_team": "VAN"
               },
               {
                 "position": "LW",
@@ -98262,7 +99376,9 @@
                   "SOG": 4,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 6877,
+                "nhl_team": "MIN"
               },
               {
                 "position": "--",
@@ -98276,7 +99392,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 4974,
+                "nhl_team": "COL"
               },
               {
                 "position": "RW",
@@ -98290,7 +99408,9 @@
                   "SOG": 8,
                   "HIT": 9,
                   "BLK": 2
-                }
+                },
+                "player_id": 4519,
+                "nhl_team": "DAL"
               },
               {
                 "position": "RW",
@@ -98304,7 +99424,9 @@
                   "SOG": 7,
                   "HIT": 2,
                   "BLK": 0
-                }
+                },
+                "player_id": 8312,
+                "nhl_team": "MIN"
               },
               {
                 "position": "RW",
@@ -98318,7 +99440,9 @@
                   "SOG": 4,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 7143,
+                "nhl_team": "WSH"
               },
               {
                 "position": "--",
@@ -98332,7 +99456,9 @@
                   "SOG": 8,
                   "HIT": 3,
                   "BLK": 2
-                }
+                },
+                "player_id": 5989,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "D",
@@ -98346,7 +99472,9 @@
                   "SOG": 4,
                   "HIT": 4,
                   "BLK": 4
-                }
+                },
+                "player_id": 5496,
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
@@ -98360,7 +99488,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 5
-                }
+                },
+                "player_id": 5749,
+                "nhl_team": "CBJ"
               },
               {
                 "position": "D",
@@ -98374,7 +99504,9 @@
                   "SOG": 9,
                   "HIT": 2,
                   "BLK": 4
-                }
+                },
+                "player_id": 4491,
+                "nhl_team": "PIT"
               },
               {
                 "position": "D",
@@ -98388,7 +99520,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 4
-                }
+                },
+                "player_id": 8665,
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -98402,7 +99536,9 @@
                   "SOG": 1,
                   "HIT": 1,
                   "BLK": 4
-                }
+                },
+                "player_id": 5685,
+                "nhl_team": "TOR"
               },
               {
                 "position": "--",
@@ -98416,7 +99552,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 5152,
+                "nhl_team": "VGK"
               },
               {
                 "position": "IR+",
@@ -98430,7 +99568,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 8282,
+                "nhl_team": "CHI"
               },
               {
                 "position": "NA",
@@ -98444,7 +99584,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33812,
+                "nhl_team": "SJ"
               },
               {
                 "position": "NA",
@@ -98458,7 +99600,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33816,
+                "nhl_team": "VAN"
               },
               {
                 "position": "NA",
@@ -98472,7 +99616,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30406,
+                "nhl_team": "CAR"
               },
               {
                 "position": "NA",
@@ -98486,7 +99632,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 30558,
+                "nhl_team": "MIN"
               },
               {
                 "position": "NA",
@@ -98500,7 +99648,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33431,
+                "nhl_team": "DET"
               },
               {
                 "position": "--",
@@ -98514,7 +99664,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 9272,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -98528,7 +99680,9 @@
                   "SOG": 1,
                   "HIT": 5,
                   "BLK": 1
-                }
+                },
+                "player_id": 8294,
+                "nhl_team": "MTL"
               },
               {
                 "position": "--",
@@ -98542,7 +99696,9 @@
                   "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 6407,
+                "nhl_team": "NYR"
               },
               {
                 "position": "--",
@@ -98556,7 +99712,9 @@
                   "SOG": 5,
                   "HIT": 11,
                   "BLK": 2
-                }
+                },
+                "player_id": 3980,
+                "nhl_team": "CAR"
               },
               {
                 "position": "G",
@@ -98567,7 +99725,9 @@
                   "GA": 7,
                   "SV": 62,
                   "SHO": 0
-                }
+                },
+                "player_id": 8155,
+                "nhl_team": "WSH"
               },
               {
                 "position": "G",
@@ -98578,7 +99738,9 @@
                   "GA": 6,
                   "SV": 43,
                   "SHO": 0
-                }
+                },
+                "player_id": 7541,
+                "nhl_team": "DAL"
               }
             ]
           },
@@ -98586,6 +99748,9 @@
             "id": 18,
             "name": "Salem Ravens",
             "points": 654,
+            "games_played": 69,
+            "games_available": 69,
+            "games_remaining": 0,
             "players": [
               {
                 "position": "C",
@@ -98599,7 +99764,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 2
-                }
+                },
+                "player_id": 5366,
+                "nhl_team": "CGY"
               },
               {
                 "position": "C",
@@ -98613,7 +99780,9 @@
                   "SOG": 9,
                   "HIT": 1,
                   "BLK": 0
-                }
+                },
+                "player_id": 30545,
+                "nhl_team": "ANA"
               },
               {
                 "position": "C",
@@ -98627,7 +99796,9 @@
                   "SOG": 3,
                   "HIT": 13,
                   "BLK": 3
-                }
+                },
+                "player_id": 8937,
+                "nhl_team": "EDM"
               },
               {
                 "position": "C",
@@ -98641,7 +99812,9 @@
                   "SOG": 2,
                   "HIT": 15,
                   "BLK": 1
-                }
+                },
+                "player_id": 7961,
+                "nhl_team": "UTA"
               },
               {
                 "position": "LW",
@@ -98655,7 +99828,9 @@
                   "SOG": 12,
                   "HIT": 4,
                   "BLK": 4
-                }
+                },
+                "player_id": 5691,
+                "nhl_team": "NSH"
               },
               {
                 "position": "LW",
@@ -98669,7 +99844,9 @@
                   "SOG": 2,
                   "HIT": 12,
                   "BLK": 1
-                }
+                },
+                "player_id": 7578,
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -98683,7 +99860,9 @@
                   "SOG": 4,
                   "HIT": 3,
                   "BLK": 1
-                }
+                },
+                "player_id": 4976,
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -98697,7 +99876,9 @@
                   "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 8262,
+                "nhl_team": "TB"
               },
               {
                 "position": "RW",
@@ -98711,7 +99892,9 @@
                   "SOG": 10,
                   "HIT": 4,
                   "BLK": 0
-                }
+                },
+                "player_id": 8898,
+                "nhl_team": "DAL"
               },
               {
                 "position": "RW",
@@ -98725,7 +99908,9 @@
                   "SOG": 4,
                   "HIT": 6,
                   "BLK": 0
-                }
+                },
+                "player_id": 6458,
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -98739,7 +99924,9 @@
                   "SOG": 3,
                   "HIT": 1,
                   "BLK": 1
-                }
+                },
+                "player_id": 4471,
+                "nhl_team": "NSH"
               },
               {
                 "position": "RW",
@@ -98753,7 +99940,9 @@
                   "SOG": 7,
                   "HIT": 5,
                   "BLK": 0
-                }
+                },
+                "player_id": 6391,
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -98767,7 +99956,9 @@
                   "SOG": 4,
                   "HIT": 1,
                   "BLK": 3
-                }
+                },
+                "player_id": 9321,
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -98781,7 +99972,9 @@
                   "SOG": 3,
                   "HIT": 0,
                   "BLK": 9
-                }
+                },
+                "player_id": 7547,
+                "nhl_team": "BUF"
               },
               {
                 "position": "D",
@@ -98795,7 +99988,9 @@
                   "SOG": 2,
                   "HIT": 1,
                   "BLK": 7
-                }
+                },
+                "player_id": 7851,
+                "nhl_team": "CGY"
               },
               {
                 "position": "D",
@@ -98809,7 +100004,9 @@
                   "SOG": 7,
                   "HIT": 6,
                   "BLK": 5
-                }
+                },
+                "player_id": 7126,
+                "nhl_team": "NYI"
               },
               {
                 "position": "D",
@@ -98823,7 +100020,9 @@
                   "SOG": 4,
                   "HIT": 10,
                   "BLK": 2
-                }
+                },
+                "player_id": 7564,
+                "nhl_team": "WPG"
               },
               {
                 "position": "D",
@@ -98837,7 +100036,9 @@
                   "SOG": 0,
                   "HIT": 1,
                   "BLK": 2
-                }
+                },
+                "player_id": 5371,
+                "nhl_team": "MIN"
               },
               {
                 "position": "IR+",
@@ -98851,7 +100052,9 @@
                   "SOG": 5,
                   "HIT": 0,
                   "BLK": 1
-                }
+                },
+                "player_id": 3638,
+                "nhl_team": "PIT"
               },
               {
                 "position": "NA",
@@ -98865,7 +100068,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33418,
+                "nhl_team": "ANA"
               },
               {
                 "position": "NA",
@@ -98879,7 +100084,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33840,
+                "nhl_team": "CHI"
               },
               {
                 "position": "NA",
@@ -98893,7 +100100,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33824,
+                "nhl_team": "SJ"
               },
               {
                 "position": "NA",
@@ -98907,7 +100116,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33443,
+                "nhl_team": "VAN"
               },
               {
                 "position": "NA",
@@ -98921,7 +100132,9 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
-                }
+                },
+                "player_id": 33830,
+                "nhl_team": "ANA"
               },
               {
                 "position": "--",
@@ -98935,7 +100148,9 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
-                }
+                },
+                "player_id": 8739,
+                "nhl_team": "NSH"
               },
               {
                 "position": "--",
@@ -98949,7 +100164,9 @@
                   "SOG": 2,
                   "HIT": 5,
                   "BLK": 2
-                }
+                },
+                "player_id": 30616,
+                "nhl_team": "CGY"
               },
               {
                 "position": "G",
@@ -98960,7 +100177,9 @@
                   "GA": 5,
                   "SV": 73,
                   "SHO": 1
-                }
+                },
+                "player_id": 6887,
+                "nhl_team": "UTA"
               },
               {
                 "position": "G",
@@ -98971,7 +100190,9 @@
                   "GA": 6,
                   "SV": 86,
                   "SHO": 0
-                }
+                },
+                "player_id": 7593,
+                "nhl_team": "WPG"
               }
             ]
           },
@@ -98984,6 +100205,9 @@
             "skaters_team2": 26,
             "goalies_team1": 2,
             "goalies_team2": 2,
+            "player_ids_team1": 30,
+            "player_ids_team2": 28,
+            "games_played_found": true,
             "html_tables": 4
           }
         }
