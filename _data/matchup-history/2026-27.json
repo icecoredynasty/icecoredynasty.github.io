@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T10:00:18.039Z",
+  "updated_at": "2026-12-27T11:00:19.929Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T10:00:18.039Z",
+      "last_updated": "2026-12-27T11:00:16.571Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -99687,21 +99687,21 @@
               },
               {
                 "position": "C",
-                "name": "Matty Beniers",
-                "fan_points": 9,
+                "name": "Nathan MacKinnon",
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 0,
-                  "BLK": 3
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "C",
-                "name": "Nathan MacKinnon",
+                "name": "Jaden Schwartz",
                 "fan_points": 0,
                 "stats": {
                   "G": null,
@@ -99897,16 +99897,16 @@
               },
               {
                 "position": "BN",
-                "name": "Jaden Schwartz",
-                "fan_points": 0,
+                "name": "Matty Beniers",
+                "fan_points": 9,
                 "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 3,
+                  "HIT": 0,
+                  "BLK": 3
                 }
               },
               {
