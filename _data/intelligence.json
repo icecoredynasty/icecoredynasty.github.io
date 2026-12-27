@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-27T06:00:34.056Z",
+  "updated_at": "2026-12-27T06:30:33.299Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -9607,21 +9607,21 @@
   },
   "stats": {
     "yahoo_teams": 20,
-    "waiver_candidates": 313,
+    "waiver_candidates": 312,
     "waiver_top10": 10,
-    "waiver_pool": 313,
+    "waiver_pool": 312,
     "farm_teams": 20,
     "active_teams": 14,
     "waiver_sources": {
-      "available_pool": 313,
+      "available_pool": 312,
       "rostered_excluded": 0,
       "farm_excluded": 84,
       "under_5_gp": 23,
       "minimum_gp_for_production": 5,
-      "fp_available": 290
+      "fp_available": 289
     },
-    "yahoo_fp_players": 313,
-    "waiver_players_with_fp": 290,
+    "yahoo_fp_players": 312,
+    "waiver_players_with_fp": 289,
     "farm_prospects_available": 730,
     "prospect_sources": {
       "na_pool": 730,
