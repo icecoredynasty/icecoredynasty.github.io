@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T22:30:48.910Z",
+  "updated_at": "2026-12-27T23:00:50.012Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -102,11 +102,11 @@
           "nhl_team": "DET",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 816,
+            "gamesPlayed": 817,
             "goals": 131,
             "assists": 232,
             "points": 363,
-            "plusMinus": 74,
+            "plusMinus": 73,
             "pim": 185,
             "powerPlayGoals": 14,
             "powerPlayPoints": 45,
@@ -127,7 +127,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -1419,18 +1419,18 @@
           "nhl_team": "CAR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 218,
-            "goals": 54,
+            "gamesPlayed": 219,
+            "goals": 55,
             "assists": 72,
-            "points": 126,
+            "points": 127,
             "plusMinus": 46,
             "pim": 49,
-            "powerPlayGoals": 8,
-            "powerPlayPoints": 22,
+            "powerPlayGoals": 9,
+            "powerPlayPoints": 23,
             "shorthandedGoals": 1,
             "gameWinningGoals": 8,
-            "shots": 513,
-            "shootingPctg": 0.1052,
+            "shots": 516,
+            "shootingPctg": 0.1065,
             "avgToi": "15:25"
           },
           "career_stats_available": true,
@@ -1444,7 +1444,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
@@ -1475,18 +1475,18 @@
           "nhl_team": "NSH",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 441,
-            "goals": 98,
+            "gamesPlayed": 442,
+            "goals": 99,
             "assists": 91,
-            "points": 189,
+            "points": 190,
             "plusMinus": -5,
             "pim": 196,
             "powerPlayGoals": 13,
             "powerPlayPoints": 26,
             "shorthandedGoals": 0,
             "gameWinningGoals": 21,
-            "shots": 849,
-            "shootingPctg": 0.11539999999999999,
+            "shots": 852,
+            "shootingPctg": 0.1161,
             "avgToi": "12:56"
           },
           "career_stats_available": true,
@@ -1500,7 +1500,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -1643,7 +1643,7 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 408,
+            "gamesPlayed": 409,
             "goals": 104,
             "assists": 148,
             "points": 252,
@@ -1661,7 +1661,7 @@
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 39
             }
           }
         },
@@ -7844,7 +7844,7 @@
           "player_key": "477.p.7618",
           "name": "Mikey Anderson",
           "position": "D",
-          "status": null,
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -9119,7 +9119,7 @@
           "player_key": "477.p.6381",
           "name": "Dylan Larkin",
           "position": "C",
-          "status": "IR",
+          "status": "IR-LT",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18899,19 +18899,19 @@
           "nhl_team": "BUF",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 319,
+            "gamesPlayed": 320,
             "goals": 113,
             "assists": 95,
             "points": 208,
             "plusMinus": -22,
-            "pim": 145,
+            "pim": 147,
             "powerPlayGoals": 35,
             "powerPlayPoints": 70,
             "shorthandedGoals": 3,
             "gameWinningGoals": 22,
-            "shots": 608,
-            "shootingPctg": 0.1858,
-            "avgToi": "17:06"
+            "shots": 609,
+            "shootingPctg": 0.1855,
+            "avgToi": "17:05"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -18924,7 +18924,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
@@ -25890,19 +25890,19 @@
           "nhl_team": "NJD",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 467,
+            "gamesPlayed": 468,
             "goals": 186,
             "assists": 293,
             "points": 479,
-            "plusMinus": -14,
+            "plusMinus": -13,
             "pim": 76,
             "powerPlayGoals": 41,
             "powerPlayPoints": 156,
             "shorthandedGoals": 2,
             "gameWinningGoals": 33,
-            "shots": 1633,
-            "shootingPctg": 0.1139,
-            "avgToi": "19:47"
+            "shots": 1634,
+            "shootingPctg": 0.11380000000000001,
+            "avgToi": "19:46"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -25915,7 +25915,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 39
             }
           }
         },
@@ -26114,19 +26114,19 @@
           "nhl_team": "CAR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 1016,
+            "gamesPlayed": 1017,
             "goals": 307,
-            "assists": 499,
-            "points": 806,
+            "assists": 501,
+            "points": 808,
             "plusMinus": -29,
             "pim": 549,
             "powerPlayGoals": 86,
-            "powerPlayPoints": 216,
+            "powerPlayPoints": 217,
             "shorthandedGoals": 1,
             "gameWinningGoals": 52,
-            "shots": 2963,
-            "shootingPctg": 0.1036,
-            "avgToi": "17:49"
+            "shots": 2964,
+            "shootingPctg": 0.1035,
+            "avgToi": "17:48"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -26139,7 +26139,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 27
+              "gamesPlayed": 28
             }
           }
         },
@@ -26891,18 +26891,18 @@
           "nhl_team": "UTA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 402,
+            "gamesPlayed": 403,
             "goals": 76,
             "assists": 98,
             "points": 174,
             "plusMinus": 32,
-            "pim": 148,
+            "pim": 150,
             "powerPlayGoals": 9,
             "powerPlayPoints": 24,
             "shorthandedGoals": 2,
             "gameWinningGoals": 11,
-            "shots": 535,
-            "shootingPctg": 0.142,
+            "shots": 537,
+            "shootingPctg": 0.14150000000000001,
             "avgToi": "14:53"
           },
           "career_stats_available": true,
@@ -26916,7 +26916,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 28
+              "gamesPlayed": 29
             }
           }
         },
@@ -27235,7 +27235,7 @@
           "player_key": "477.p.6447",
           "name": "Ilya Sorokin",
           "position": "G",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
