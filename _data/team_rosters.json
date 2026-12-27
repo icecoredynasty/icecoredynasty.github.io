@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T18:00:50.319Z",
+  "updated_at": "2026-12-27T18:30:46.715Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -5432,7 +5432,7 @@
           "player_key": "477.p.6817",
           "name": "Dan Vladar",
           "position": "G",
-          "status": "IR",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18906,7 +18906,7 @@
           "player_key": "477.p.7534",
           "name": "Josh Norris",
           "position": "C",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
