@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T12:00:14.556Z",
+  "updated_at": "2026-12-27T12:50:14.083Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T12:00:14.556Z",
+      "last_updated": "2026-12-27T12:50:14.083Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -95077,20 +95077,6 @@
               },
               {
                 "position": "LW",
-                "name": "Kiefer Sherwood",
-                "fan_points": 39,
-                "stats": {
-                  "G": 2,
-                  "A": 0,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 14,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "LW",
                 "name": "Anthony Mantha",
                 "fan_points": 3,
                 "stats": {
@@ -95120,6 +95106,20 @@
               {
                 "position": "LW",
                 "name": "Bobby McMann",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "LW",
+                "name": "Tyler Bertuzzi",
                 "fan_points": 0,
                 "stats": {
                   "G": null,
@@ -95171,6 +95171,20 @@
                   "SOG": 9,
                   "HIT": 2,
                   "BLK": 0
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Kiefer Sherwood",
+                "fan_points": 39,
+                "stats": {
+                  "G": 2,
+                  "A": 0,
+                  "PPP": 1,
+                  "SHP": 0,
+                  "SOG": 5,
+                  "HIT": 14,
+                  "BLK": 1
                 }
               },
               {
@@ -95269,20 +95283,6 @@
                   "SOG": 3,
                   "HIT": 2,
                   "BLK": 1
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Tyler Bertuzzi",
-                "fan_points": 0,
-                "stats": {
-                  "G": null,
-                  "A": null,
-                  "PPP": null,
-                  "SHP": null,
-                  "SOG": null,
-                  "HIT": null,
-                  "BLK": null
                 }
               },
               {
