@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T21:30:50.762Z",
+  "updated_at": "2026-12-27T22:00:57.091Z",
   "players": {
     "477.p.4786": {
       "player_key": "477.p.4786",
@@ -31226,15 +31226,15 @@
       "position": "G",
       "nhl_player_id": 8476341,
       "career_stats": {
-        "gamesPlayed": 241,
-        "wins": 94,
+        "gamesPlayed": 242,
+        "wins": 95,
         "losses": 101,
-        "shutouts": 11,
+        "shutouts": 12,
         "goalsAgainst": 636,
-        "goalsAgainstAvg": 2.94277,
-        "savePctg": 0.905047,
-        "shotsAgainst": 6677,
-        "timeOnIce": "12967:22"
+        "goalsAgainstAvg": 2.929216,
+        "savePctg": 0.905486,
+        "shotsAgainst": 6708,
+        "timeOnIce": "13027:22"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -31913,39 +31913,39 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Los Angeles Kings",
-          "games_played": 15,
+          "games_played": 16,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "points": null,
           "plus_minus": null,
           "pim": 0,
-          "wins": 4,
+          "wins": 5,
           "losses": 8,
           "ot": null,
-          "shutouts": 0,
-          "save_pct": 0.903141,
-          "gaa": 2.692224
+          "shutouts": 1,
+          "save_pct": 0.910412,
+          "gaa": 2.514105
         }
       ],
       "featured_stats": {
         "season": 20262027,
         "current_season": {
-          "gamesPlayed": 15,
-          "goalsAgainstAvg": 2.692224,
+          "gamesPlayed": 16,
+          "goalsAgainstAvg": 2.514105,
           "losses": 8,
           "otLosses": 2,
-          "savePctg": 0.903141,
-          "shutouts": 0,
-          "wins": 4
+          "savePctg": 0.910412,
+          "shutouts": 1,
+          "wins": 5
         },
         "career": {
-          "gamesPlayed": 241,
-          "goalsAgainstAvg": 2.94277,
+          "gamesPlayed": 242,
+          "goalsAgainstAvg": 2.929216,
           "losses": 101,
           "otLosses": 21,
-          "savePctg": 0.905047,
-          "shutouts": 11,
-          "wins": 94
+          "savePctg": 0.905486,
+          "shutouts": 12,
+          "wins": 95
         }
       },
       "bio": {
@@ -186285,7 +186285,7 @@
       "position": "D",
       "nhl_player_id": 8483678,
       "career_stats": {
-        "gamesPlayed": 136,
+        "gamesPlayed": 137,
         "goals": 8,
         "assists": 11,
         "points": 19,
@@ -186295,9 +186295,9 @@
         "powerPlayPoints": 0,
         "shorthandedGoals": 2,
         "gameWinningGoals": 1,
-        "shots": 102,
-        "shootingPctg": 0.0784,
-        "avgToi": "15:37"
+        "shots": 103,
+        "shootingPctg": 0.0776,
+        "avgToi": "15:38"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -186840,7 +186840,7 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Vancouver Canucks",
-          "games_played": 38,
+          "games_played": 39,
           "goals": 4,
           "assists": 2,
           "points": 6,
@@ -186859,7 +186859,7 @@
         "current_season": {
           "assists": 2,
           "gameWinningGoals": 1,
-          "gamesPlayed": 38,
+          "gamesPlayed": 39,
           "goals": 4,
           "otGoals": 0,
           "pim": 33,
@@ -186867,15 +186867,15 @@
           "points": 6,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
-          "shootingPctg": 0.108108,
+          "shootingPctg": 0.105263,
           "shorthandedGoals": 2,
           "shorthandedPoints": 2,
-          "shots": 37
+          "shots": 38
         },
         "career": {
           "assists": 11,
           "gameWinningGoals": 1,
-          "gamesPlayed": 136,
+          "gamesPlayed": 137,
           "goals": 8,
           "otGoals": 0,
           "pim": 89,
@@ -186883,10 +186883,10 @@
           "points": 19,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
-          "shootingPctg": 0.0784,
+          "shootingPctg": 0.0776,
           "shorthandedGoals": 2,
           "shorthandedPoints": 2,
-          "shots": 102
+          "shots": 103
         }
       },
       "bio": {
@@ -207452,18 +207452,18 @@
       "position": "C",
       "nhl_player_id": 8478427,
       "career_stats": {
-        "gamesPlayed": 792,
+        "gamesPlayed": 793,
         "goals": 329,
-        "assists": 430,
-        "points": 759,
+        "assists": 431,
+        "points": 760,
         "plusMinus": 149,
         "pim": 362,
         "powerPlayGoals": 82,
-        "powerPlayPoints": 233,
+        "powerPlayPoints": 234,
         "shorthandedGoals": 23,
         "gameWinningGoals": 73,
-        "shots": 2168,
-        "shootingPctg": 0.1517,
+        "shots": 2171,
+        "shootingPctg": 0.1515,
         "avgToi": "19:09"
       },
       "career_stats_available": true,
@@ -208262,10 +208262,10 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Carolina Hurricanes",
-          "games_played": 36,
+          "games_played": 37,
           "goals": 19,
-          "assists": 29,
-          "points": 48,
+          "assists": 30,
+          "points": 49,
           "plus_minus": 17,
           "pim": 20,
           "wins": null,
@@ -208279,36 +208279,36 @@
       "featured_stats": {
         "season": 20262027,
         "current_season": {
-          "assists": 29,
+          "assists": 30,
           "gameWinningGoals": 5,
-          "gamesPlayed": 36,
+          "gamesPlayed": 37,
           "goals": 19,
           "otGoals": 1,
           "pim": 20,
           "plusMinus": 17,
-          "points": 48,
+          "points": 49,
           "powerPlayGoals": 7,
-          "powerPlayPoints": 16,
-          "shootingPctg": 0.19,
+          "powerPlayPoints": 17,
+          "shootingPctg": 0.184466,
           "shorthandedGoals": 1,
           "shorthandedPoints": 4,
-          "shots": 100
+          "shots": 103
         },
         "career": {
-          "assists": 430,
+          "assists": 431,
           "gameWinningGoals": 73,
-          "gamesPlayed": 792,
+          "gamesPlayed": 793,
           "goals": 329,
           "otGoals": 19,
           "pim": 362,
           "plusMinus": 149,
-          "points": 759,
+          "points": 760,
           "powerPlayGoals": 82,
-          "powerPlayPoints": 233,
-          "shootingPctg": 0.1517,
+          "powerPlayPoints": 234,
+          "shootingPctg": 0.1515,
           "shorthandedGoals": 23,
           "shorthandedPoints": 41,
-          "shots": 2168
+          "shots": 2171
         }
       },
       "bio": {
@@ -286822,19 +286822,19 @@
       "position": "C",
       "nhl_player_id": 8483432,
       "career_stats": {
-        "gamesPlayed": 57,
-        "goals": 9,
-        "assists": 13,
-        "points": 22,
-        "plusMinus": 3,
+        "gamesPlayed": 58,
+        "goals": 10,
+        "assists": 14,
+        "points": 24,
+        "plusMinus": 5,
         "pim": 4,
         "powerPlayGoals": 1,
         "powerPlayPoints": 2,
         "shorthandedGoals": 0,
         "gameWinningGoals": 0,
-        "shots": 51,
-        "shootingPctg": 0.1764,
-        "avgToi": "11:52"
+        "shots": 54,
+        "shootingPctg": 0.18510000000000001,
+        "avgToi": "11:57"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -287241,11 +287241,11 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Columbus Blue Jackets",
-          "games_played": 27,
-          "goals": 6,
-          "assists": 6,
-          "points": 12,
-          "plus_minus": 2,
+          "games_played": 28,
+          "goals": 7,
+          "assists": 7,
+          "points": 14,
+          "plus_minus": 4,
           "pim": 0,
           "wins": null,
           "losses": null,
@@ -287258,36 +287258,36 @@
       "featured_stats": {
         "season": 20262027,
         "current_season": {
-          "assists": 6,
+          "assists": 7,
           "gameWinningGoals": 0,
-          "gamesPlayed": 27,
-          "goals": 6,
+          "gamesPlayed": 28,
+          "goals": 7,
           "otGoals": 0,
           "pim": 0,
-          "plusMinus": 2,
-          "points": 12,
+          "plusMinus": 4,
+          "points": 14,
           "powerPlayGoals": 1,
           "powerPlayPoints": 1,
-          "shootingPctg": 0.3,
+          "shootingPctg": 0.304348,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 20
+          "shots": 23
         },
         "career": {
-          "assists": 13,
+          "assists": 14,
           "gameWinningGoals": 0,
-          "gamesPlayed": 57,
-          "goals": 9,
+          "gamesPlayed": 58,
+          "goals": 10,
           "otGoals": 0,
           "pim": 4,
-          "plusMinus": 3,
-          "points": 22,
+          "plusMinus": 5,
+          "points": 24,
           "powerPlayGoals": 1,
           "powerPlayPoints": 2,
-          "shootingPctg": 0.1764,
+          "shootingPctg": 0.18510000000000001,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 51
+          "shots": 54
         }
       },
       "bio": {
@@ -312784,7 +312784,7 @@
       "position": "D",
       "nhl_player_id": 8482171,
       "career_stats": {
-        "gamesPlayed": 23,
+        "gamesPlayed": 24,
         "goals": 2,
         "assists": 6,
         "points": 8,
@@ -312794,9 +312794,9 @@
         "powerPlayPoints": 0,
         "shorthandedGoals": 0,
         "gameWinningGoals": 0,
-        "shots": 24,
-        "shootingPctg": 0.0833,
-        "avgToi": "15:22"
+        "shots": 25,
+        "shootingPctg": 0.08,
+        "avgToi": "15:08"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -313424,7 +313424,7 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Detroit Red Wings",
-          "games_played": 23,
+          "games_played": 24,
           "goals": 2,
           "assists": 6,
           "points": 8,
@@ -313443,7 +313443,7 @@
         "current_season": {
           "assists": 6,
           "gameWinningGoals": 0,
-          "gamesPlayed": 23,
+          "gamesPlayed": 24,
           "goals": 2,
           "otGoals": 0,
           "pim": 2,
@@ -313451,15 +313451,15 @@
           "points": 8,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
-          "shootingPctg": 0.083333,
+          "shootingPctg": 0.08,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 24
+          "shots": 25
         },
         "career": {
           "assists": 6,
           "gameWinningGoals": 0,
-          "gamesPlayed": 23,
+          "gamesPlayed": 24,
           "goals": 2,
           "otGoals": 0,
           "pim": 2,
@@ -313467,10 +313467,10 @@
           "points": 8,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
-          "shootingPctg": 0.0833,
+          "shootingPctg": 0.08,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 24
+          "shots": 25
         }
       },
       "bio": {
@@ -318132,15 +318132,15 @@
       "position": "G",
       "nhl_player_id": 8476883,
       "career_stats": {
-        "gamesPlayed": 624,
+        "gamesPlayed": 625,
         "wins": 383,
-        "losses": 186,
+        "losses": 187,
         "shutouts": 42,
-        "goalsAgainst": 1528,
-        "goalsAgainstAvg": 2.494656,
-        "savePctg": 0.916223,
-        "shotsAgainst": 18203,
-        "timeOnIce": "36750:32"
+        "goalsAgainst": 1532,
+        "goalsAgainstAvg": 2.497111,
+        "savePctg": 0.916196,
+        "shotsAgainst": 18245,
+        "timeOnIce": "36810:32"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -318819,37 +318819,37 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Tampa Bay Lightning",
-          "games_played": 26,
+          "games_played": 27,
           "goals": 0,
           "assists": 1,
           "points": null,
           "plus_minus": null,
           "pim": 0,
           "wins": 13,
-          "losses": 8,
+          "losses": 9,
           "ot": null,
           "shutouts": 0,
-          "save_pct": 0.900489,
-          "gaa": 2.394974
+          "save_pct": 0.900763,
+          "gaa": 2.45561
         }
       ],
       "featured_stats": {
         "season": 20262027,
         "current_season": {
-          "gamesPlayed": 26,
-          "goalsAgainstAvg": 2.394974,
-          "losses": 8,
+          "gamesPlayed": 27,
+          "goalsAgainstAvg": 2.45561,
+          "losses": 9,
           "otLosses": 4,
-          "savePctg": 0.900489,
+          "savePctg": 0.900763,
           "shutouts": 0,
           "wins": 13
         },
         "career": {
-          "gamesPlayed": 624,
-          "goalsAgainstAvg": 2.494656,
-          "losses": 186,
+          "gamesPlayed": 625,
+          "goalsAgainstAvg": 2.497111,
+          "losses": 187,
           "otLosses": 43,
-          "savePctg": 0.916223,
+          "savePctg": 0.916196,
           "shutouts": 42,
           "wins": 383
         }
