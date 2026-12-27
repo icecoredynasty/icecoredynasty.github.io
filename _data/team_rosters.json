@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T07:00:46.959Z",
+  "updated_at": "2026-12-27T07:30:46.964Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -2795,17 +2795,17 @@
           "nhl_team": "CBJ",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 927,
+            "gamesPlayed": 928,
             "goals": 278,
             "assists": 364,
             "points": 642,
-            "plusMinus": -37,
+            "plusMinus": -38,
             "pim": 221,
             "powerPlayGoals": 85,
             "powerPlayPoints": 195,
             "shorthandedGoals": 6,
             "gameWinningGoals": 57,
-            "shots": 2040,
+            "shots": 2041,
             "shootingPctg": 0.1362,
             "avgToi": "17:48"
           },
@@ -2820,7 +2820,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 31
+              "gamesPlayed": 32
             }
           }
         },
@@ -12168,15 +12168,15 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 235,
-            "wins": 101,
+            "gamesPlayed": 236,
+            "wins": 102,
             "losses": 80,
             "shutouts": 9,
-            "goalsAgainst": 660,
-            "goalsAgainstAvg": 3.003606,
-            "savePctg": 0.900841,
-            "shotsAgainst": 6656,
-            "timeOnIce": "13184:09"
+            "goalsAgainst": 663,
+            "goalsAgainstAvg": 3.002454,
+            "savePctg": 0.900793,
+            "shotsAgainst": 6683,
+            "timeOnIce": "13249:09"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -12189,7 +12189,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 16
+              "gamesPlayed": 17
             }
           }
         },
