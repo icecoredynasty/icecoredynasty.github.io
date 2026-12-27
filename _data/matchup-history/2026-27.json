@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T07:50:17.140Z",
+  "updated_at": "2026-12-27T08:00:18.320Z",
   "weeks": [
     {
       "week": 1,
@@ -94292,7 +94292,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T07:50:17.140Z",
+      "last_updated": "2026-12-27T08:00:15.646Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -94313,13 +94313,13 @@
               {
                 "position": "C",
                 "name": "Ryan O'Reilly",
-                "fan_points": 16,
+                "fan_points": 13,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -94355,14 +94355,14 @@
               {
                 "position": "LW",
                 "name": "Trevor Connelly",
-                "fan_points": 24,
+                "fan_points": 11,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
+                  "SOG": 0,
+                  "HIT": 1,
                   "BLK": 1
                 }
               },
@@ -94371,25 +94371,25 @@
                 "name": "Roman Kantserov",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "LW",
                 "name": "Gavin McKenna",
-                "fan_points": 2,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -94397,81 +94397,81 @@
               {
                 "position": "LW",
                 "name": "Ivar Stenberg",
-                "fan_points": 14,
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "M. Brandsegg-Nygård",
-                "fan_points": 22,
+                "fan_points": 16,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 12,
+                  "SOG": 1,
+                  "HIT": 7,
                   "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Jackson Blake",
-                "fan_points": 22,
+                "fan_points": 10,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 0,
                   "HIT": 0,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Victor Eklund",
-                "fan_points": 18,
+                "fan_points": 14,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 5,
+                  "HIT": 1,
                   "BLK": 1
                 }
               },
               {
                 "position": "RW",
                 "name": "Nikita Kucherov",
-                "fan_points": 24,
+                "fan_points": 11,
                 "stats": {
                   "G": 0,
-                  "A": 2,
-                  "PPP": 1,
+                  "A": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 2,
+                  "SOG": 3,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Cole Hutson",
-                "fan_points": 17,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
-                  "A": 1,
-                  "PPP": 1,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
                   "SOG": 5,
                   "HIT": 2,
@@ -94481,43 +94481,29 @@
               {
                 "position": "D",
                 "name": "Simon Nemec",
-                "fan_points": 36,
+                "fan_points": 6,
                 "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 1,
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 2,
                   "HIT": 0,
-                  "BLK": 7
+                  "BLK": 2
                 }
               },
               {
                 "position": "D",
                 "name": "Alexander Nikishin",
-                "fan_points": 7,
+                "fan_points": 6,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
-                  "HIT": 3,
+                  "HIT": 2,
                   "BLK": 2
-                }
-              },
-              {
-                "position": "D",
-                "name": "Josh Morrissey",
-                "fan_points": 28,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 0,
-                  "BLK": 5
                 }
               },
               {
@@ -94525,13 +94511,27 @@
                 "name": "Sam Rinzel",
                 "fan_points": 0,
                 "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "D",
+                "name": "Josh Morrissey",
+                "fan_points": 18,
+                "stats": {
                   "G": 0,
-                  "A": 0,
-                  "PPP": 0,
+                  "A": 1,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 0,
+                  "SOG": 6,
                   "HIT": 0,
-                  "BLK": 0
+                  "BLK": 1
                 }
               },
               {
@@ -94606,24 +94606,13 @@
               },
               {
                 "position": "G",
-                "name": "Sergei Murashov",
-                "fan_points": 5,
-                "stats": {
-                  "W": 0,
-                  "GA": 4,
-                  "SV": 17,
-                  "SHO": 0
-                }
-              },
-              {
-                "position": "G",
                 "name": "Jake Allen",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -94634,6 +94623,17 @@
                   "W": 1,
                   "GA": 1,
                   "SV": 23,
+                  "SHO": 0
+                }
+              },
+              {
+                "position": "G",
+                "name": "Sergei Murashov",
+                "fan_points": 5,
+                "stats": {
+                  "W": 0,
+                  "GA": 4,
+                  "SV": 17,
                   "SHO": 0
                 }
               },
@@ -94691,57 +94691,57 @@
               {
                 "position": "C",
                 "name": "Macklin Celebrini",
-                "fan_points": 38,
+                "fan_points": 22,
                 "stats": {
                   "G": 1,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 2,
                   "HIT": 0,
-                  "BLK": 3
+                  "BLK": 1
                 }
               },
               {
                 "position": "C",
                 "name": "Fraser Minten",
-                "fan_points": 23,
+                "fan_points": 7,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 6,
-                  "BLK": 3
+                  "SOG": 2,
+                  "HIT": 3,
+                  "BLK": 1
                 }
               },
               {
                 "position": "C",
                 "name": "William Karlsson",
-                "fan_points": 28,
-                "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 9,
-                  "HIT": 1,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Easton Cowan",
-                "fan_points": 17,
+                "fan_points": 15,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 6,
+                  "HIT": 1,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "LW",
+                "name": "Easton Cowan",
+                "fan_points": 12,
+                "stats": {
+                  "G": 0,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
                   "HIT": 3,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
@@ -94749,67 +94749,67 @@
                 "name": "Gabriel Landeskog",
                 "fan_points": 0,
                 "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "LW",
+                "name": "Liam Ohgren",
+                "fan_points": 19,
+                "stats": {
                   "G": 0,
-                  "A": 0,
-                  "PPP": 0,
+                  "A": 2,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 0,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
-                "name": "Liam Ohgren",
-                "fan_points": 24,
-                "stats": {
-                  "G": 0,
-                  "A": 2,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 1,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "LW",
                 "name": "Ivan Barbashev",
-                "fan_points": 30,
+                "fan_points": 17,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 4,
+                  "SOG": 3,
+                  "HIT": 2,
                   "BLK": 2
                 }
               },
               {
                 "position": "RW",
                 "name": "Mitch Marner",
-                "fan_points": 54,
+                "fan_points": 40,
                 "stats": {
                   "G": 2,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 11,
+                  "SOG": 7,
                   "HIT": 5,
-                  "BLK": 2
+                  "BLK": 1
                 }
               },
               {
                 "position": "RW",
                 "name": "Kent Johnson",
-                "fan_points": 38,
+                "fan_points": 18,
                 "stats": {
-                  "G": 3,
+                  "G": 1,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -94817,7 +94817,7 @@
               {
                 "position": "RW",
                 "name": "Timo Meier",
-                "fan_points": 6,
+                "fan_points": 4,
                 "stats": {
                   "G": 0,
                   "A": 0,
@@ -94825,87 +94825,73 @@
                   "SHP": 0,
                   "SOG": 2,
                   "HIT": 2,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "D",
-                "name": "Ben Danford",
-                "fan_points": 12,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 1,
-                  "BLK": 4
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Mason Lohrei",
-                "fan_points": 8,
+                "fan_points": 4,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 2
+                }
+              },
+              {
+                "position": "D",
+                "name": "Jonathan Aspirot",
+                "fan_points": 9,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 1,
+                  "HIT": 2,
                   "BLK": 3
                 }
               },
               {
                 "position": "D",
-                "name": "Jonathan Aspirot",
-                "fan_points": 34,
-                "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 5,
-                  "BLK": 5
-                }
-              },
-              {
-                "position": "D",
                 "name": "Brady Skjei",
-                "fan_points": 22,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 6,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "D",
-                "name": "Jared Spurgeon",
                 "fan_points": 6,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 1,
-                  "BLK": 2
+                  "SOG": 2,
+                  "HIT": 4,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "D",
+                "name": "Jared Spurgeon",
+                "fan_points": 2,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 1
                 }
               },
               {
                 "position": "D",
                 "name": "Aaron Ekblad",
-                "fan_points": 22,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
-                  "A": 2,
-                  "PPP": 1,
+                  "A": 1,
+                  "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
                   "HIT": 2,
@@ -94913,7 +94899,7 @@
                 }
               },
               {
-                "position": "BN",
+                "position": "D",
                 "name": "Adam Fox",
                 "fan_points": 0,
                 "stats": {
@@ -94924,6 +94910,20 @@
                   "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
+                }
+              },
+              {
+                "position": "BN",
+                "name": "Ben Danford",
+                "fan_points": 12,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 3,
+                  "HIT": 1,
+                  "BLK": 4
                 }
               },
               {
@@ -94970,29 +94970,29 @@
               },
               {
                 "position": "G",
-                "name": "Pyotr Kochetkov",
-                "fan_points": 14,
+                "name": "Anthony Stolarz",
+                "fan_points": 0,
                 "stats": {
-                  "W": 1,
-                  "GA": 2,
-                  "SV": 15,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
                 "position": "G",
                 "name": "Michal Postava",
-                "fan_points": 47,
+                "fan_points": 17,
                 "stats": {
                   "W": 1,
-                  "GA": 5,
-                  "SV": 57,
+                  "GA": 3,
+                  "SV": 21,
                   "SHO": 0
                 }
               },
               {
                 "position": "G",
-                "name": "Anthony Stolarz",
+                "name": "Pyotr Kochetkov",
                 "fan_points": 0,
                 "stats": {
                   "W": null,
@@ -95036,27 +95036,27 @@
               {
                 "position": "C",
                 "name": "Logan Stankoven",
-                "fan_points": 18,
+                "fan_points": 3,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
-                  "PPP": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 1,
                   "HIT": 0,
-                  "BLK": 2
+                  "BLK": 1
                 }
               },
               {
                 "position": "C",
                 "name": "Ross Colton",
-                "fan_points": 20,
+                "fan_points": 9,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 3,
                   "HIT": 2,
                   "BLK": 2
                 }
@@ -95078,27 +95078,27 @@
               {
                 "position": "LW",
                 "name": "Kiefer Sherwood",
-                "fan_points": 39,
+                "fan_points": 30,
                 "stats": {
                   "G": 2,
                   "A": 0,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 14,
+                  "SOG": 3,
+                  "HIT": 7,
                   "BLK": 1
                 }
               },
               {
                 "position": "LW",
                 "name": "Anthony Mantha",
-                "fan_points": 3,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 0,
                   "HIT": 1,
                   "BLK": 0
                 }
@@ -95122,13 +95122,13 @@
                 "name": "Bobby McMann",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -95136,13 +95136,13 @@
                 "name": "Claude Giroux",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -95150,26 +95150,26 @@
                 "name": "Kasperi Kapanen",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "Adrian Kempe",
-                "fan_points": 73,
+                "fan_points": 48,
                 "stats": {
-                  "G": 5,
+                  "G": 3,
                   "A": 2,
-                  "PPP": 3,
+                  "PPP": 2,
                   "SHP": 0,
-                  "SOG": 9,
-                  "HIT": 2,
+                  "SOG": 4,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -95192,73 +95192,59 @@
                 "name": "Carter Yakemchuk",
                 "fan_points": 0,
                 "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "D",
+                "name": "Zach Werenski",
+                "fan_points": 26,
+                "stats": {
                   "G": 0,
-                  "A": 0,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 0,
+                  "SOG": 8,
+                  "HIT": 2,
+                  "BLK": 4
+                }
+              },
+              {
+                "position": "D",
+                "name": "Luke Hughes",
+                "fan_points": 9,
+                "stats": {
+                  "G": 0,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "D",
-                "name": "Zach Werenski",
-                "fan_points": 43,
-                "stats": {
-                  "G": 0,
-                  "A": 2,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 11,
-                  "HIT": 2,
-                  "BLK": 7
-                }
-              },
-              {
-                "position": "D",
-                "name": "Luke Hughes",
-                "fan_points": 12,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "D",
-                "name": "Brock Faber",
-                "fan_points": 15,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 2,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "D",
                 "name": "MacKenzie Weegar",
-                "fan_points": 17,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 6,
-                  "BLK": 2
+                  "SOG": 4,
+                  "HIT": 4,
+                  "BLK": 0
                 }
               },
               {
-                "position": "BN",
+                "position": "D",
                 "name": "Connor Murphy",
                 "fan_points": 0,
                 "stats": {
@@ -95269,6 +95255,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "BN",
+                "name": "Brock Faber",
+                "fan_points": 6,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 2,
+                  "BLK": 1
                 }
               },
               {
@@ -95374,21 +95374,21 @@
                 "name": "Linus Ullmark",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
                 "position": "G",
                 "name": "Anton Forsberg",
-                "fan_points": 49,
+                "fan_points": 0,
                 "stats": {
-                  "W": 1,
-                  "GA": 0,
-                  "SV": 31,
-                  "SHO": 1
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               }
             ]
@@ -95417,54 +95417,54 @@
                 "name": "Colton Dach",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "C",
                 "name": "Jack McBain",
-                "fan_points": 14,
+                "fan_points": 7,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 4,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "C",
+                "name": "Oliver Kapanen",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "LW",
+                "name": "Filip Forsberg",
+                "fan_points": 6,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 4,
-                  "HIT": 6,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "C",
-                "name": "Oliver Kapanen",
-                "fan_points": 14,
-                "stats": {
-                  "G": 1,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Filip Forsberg",
-                "fan_points": 20,
-                "stats": {
-                  "G": 1,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 5,
+                  "HIT": 2,
                   "BLK": 0
                 }
               },
@@ -95473,13 +95473,13 @@
                 "name": "Fabian Zetterlund",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -95499,15 +95499,15 @@
               {
                 "position": "LW",
                 "name": "Ilya Mikheyev",
-                "fan_points": 7,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 2,
-                  "HIT": 1,
-                  "BLK": 2
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
@@ -95529,40 +95529,40 @@
                 "name": "Michael Amadio",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "Steven Stamkos",
-                "fan_points": 13,
+                "fan_points": 4,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 2,
                   "HIT": 2,
-                  "BLK": 2
+                  "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "David Pastrnak",
-                "fan_points": 36,
+                "fan_points": 14,
                 "stats": {
                   "G": 0,
-                  "A": 3,
-                  "PPP": 2,
+                  "A": 1,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 4,
+                  "SOG": 1,
+                  "HIT": 3,
                   "BLK": 0
                 }
               },
@@ -95583,70 +95583,70 @@
               {
                 "position": "D",
                 "name": "Conor Timmins",
-                "fan_points": 18,
+                "fan_points": 14,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 1,
-                  "BLK": 4
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 3
                 }
               },
               {
                 "position": "D",
                 "name": "Zach Whitecloud",
-                "fan_points": 12,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
-                  "HIT": 4,
-                  "BLK": 4
+                  "HIT": 2,
+                  "BLK": 3
                 }
               },
               {
                 "position": "D",
                 "name": "Logan Stanley",
-                "fan_points": 13,
+                "fan_points": 10,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 1,
+                  "SOG": 0,
                   "HIT": 0,
-                  "BLK": 2
+                  "BLK": 1
                 }
               },
               {
                 "position": "D",
                 "name": "Mario Ferraro",
-                "fan_points": 27,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 4,
-                  "BLK": 5
-                }
-              },
-              {
-                "position": "D",
-                "name": "Jonas Brodin",
-                "fan_points": 6,
+                "fan_points": 13,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 5,
                   "HIT": 2,
+                  "BLK": 3
+                }
+              },
+              {
+                "position": "D",
+                "name": "Jonas Brodin",
+                "fan_points": 2,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
@@ -95751,22 +95751,22 @@
               {
                 "position": "G",
                 "name": "Karel Vejmelka",
-                "fan_points": 16,
+                "fan_points": 0,
                 "stats": {
                   "W": 0,
-                  "GA": 7,
-                  "SV": 37,
+                  "GA": 4,
+                  "SV": 12,
                   "SHO": 0
                 }
               },
               {
                 "position": "G",
                 "name": "Stuart Skinner",
-                "fan_points": 57,
+                "fan_points": 28,
                 "stats": {
-                  "W": 2,
-                  "GA": 4,
-                  "SV": 59,
+                  "W": 1,
+                  "GA": 2,
+                  "SV": 29,
                   "SHO": 0
                 }
               }
@@ -95808,27 +95808,27 @@
               {
                 "position": "C",
                 "name": "Anton Lundell",
-                "fan_points": 7,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 2,
+                  "SOG": 2,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Sean Monahan",
-                "fan_points": 16,
+                "fan_points": 15,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 5,
                   "HIT": 2,
                   "BLK": 0
                 }
@@ -95864,29 +95864,29 @@
               {
                 "position": "LW",
                 "name": "Anders Lee",
-                "fan_points": 6,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 2,
+                  "SOG": 3,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Blake Coleman",
-                "fan_points": 17,
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 5,
-                  "BLK": 4
+                  "SOG": 1,
+                  "HIT": 2,
+                  "BLK": 1
                 }
               },
               {
@@ -95906,13 +95906,13 @@
               {
                 "position": "RW",
                 "name": "Cole Perfetti",
-                "fan_points": 23,
+                "fan_points": 10,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -95950,55 +95950,55 @@
                 "name": "Nazem Kadri",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "D",
                 "name": "John Carlson",
-                "fan_points": 31,
+                "fan_points": 12,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 1,
-                  "PPP": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 2,
                   "HIT": 0,
-                  "BLK": 3
+                  "BLK": 1
                 }
               },
               {
                 "position": "D",
                 "name": "Seth Jones",
-                "fan_points": 39,
+                "fan_points": 18,
                 "stats": {
                   "G": 0,
-                  "A": 2,
-                  "PPP": 2,
+                  "A": 1,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 8,
+                  "SOG": 3,
                   "HIT": 1,
-                  "BLK": 5
+                  "BLK": 2
                 }
               },
               {
                 "position": "D",
                 "name": "Shea Theodore",
-                "fan_points": 39,
+                "fan_points": 18,
                 "stats": {
-                  "G": 1,
-                  "A": 1,
+                  "G": 0,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 4,
                   "HIT": 0,
-                  "BLK": 8
+                  "BLK": 7
                 }
               },
               {
@@ -96032,15 +96032,15 @@
               {
                 "position": "D",
                 "name": "Connor Clifton",
-                "fan_points": 25,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 13,
-                  "BLK": 5
+                  "SOG": 1,
+                  "HIT": 5,
+                  "BLK": 1
                 }
               },
               {
@@ -96116,11 +96116,11 @@
               {
                 "position": "G",
                 "name": "Connor Hellebuyck",
-                "fan_points": 15,
+                "fan_points": 8,
                 "stats": {
                   "W": 0,
-                  "GA": 8,
-                  "SV": 39,
+                  "GA": 3,
+                  "SV": 17,
                   "SHO": 0
                 }
               },
@@ -96145,6 +96145,62 @@
               {
                 "position": "C",
                 "name": "Sidney Crosby",
+                "fan_points": 2,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 1,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "C",
+                "name": "Brayden Point",
+                "fan_points": 4,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 4,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "C",
+                "name": "Dylan Larkin",
+                "fan_points": 23,
+                "stats": {
+                  "G": 1,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 4,
+                  "HIT": 1,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "C",
+                "name": "Mavrik Bourque",
+                "fan_points": 1,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 1,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "LW",
+                "name": "Clayton Keller",
                 "fan_points": 3,
                 "stats": {
                   "G": 0,
@@ -96157,73 +96213,17 @@
                 }
               },
               {
-                "position": "C",
-                "name": "Brayden Point",
-                "fan_points": 6,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "C",
-                "name": "Dylan Larkin",
-                "fan_points": 34,
-                "stats": {
-                  "G": 1,
-                  "A": 2,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 1,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "C",
-                "name": "Mavrik Bourque",
-                "fan_points": 15,
-                "stats": {
-                  "G": 1,
-                  "A": 0,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 2,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Clayton Keller",
-                "fan_points": 4,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 1,
-                  "BLK": 0
-                }
-              },
-              {
                 "position": "LW",
                 "name": "Tim Stützle",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -96243,13 +96243,13 @@
               {
                 "position": "LW",
                 "name": "Tyler Toffoli",
-                "fan_points": 13,
+                "fan_points": 2,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -96257,28 +96257,28 @@
               {
                 "position": "RW",
                 "name": "Jonathan Lekkerimäki",
-                "fan_points": 17,
+                "fan_points": 13,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 1,
+                  "SOG": 3,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Vincent Trocheck",
-                "fan_points": 10,
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 8,
+                  "SOG": 1,
+                  "HIT": 4,
                   "BLK": 0
                 }
               },
@@ -96301,13 +96301,13 @@
                 "name": "Matt Savoie",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -96341,43 +96341,43 @@
               {
                 "position": "D",
                 "name": "Shayne Gostisbehere",
-                "fan_points": 25,
+                "fan_points": 1,
                 "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 1,
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
+                  "SOG": 1,
                   "HIT": 0,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Charle-Edouard D'Astous",
-                "fan_points": 9,
+                "fan_points": 4,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 2,
-                  "HIT": 3,
-                  "BLK": 2
+                  "HIT": 2,
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Dmitri Simashev",
-                "fan_points": 14,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 1,
-                  "BLK": 4
+                  "SOG": 2,
+                  "HIT": 0,
+                  "BLK": 3
                 }
               },
               {
@@ -96385,13 +96385,13 @@
                 "name": "Tyler Kleven",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -96441,10 +96441,10 @@
                 "name": "Dylan Garand",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -96504,29 +96504,29 @@
               {
                 "position": "C",
                 "name": "Tomas Hertl",
-                "fan_points": 28,
+                "fan_points": 17,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 6,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Quinton Byfield",
-                "fan_points": 24,
+                "fan_points": 11,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 2,
-                  "BLK": 1
+                  "SOG": 2,
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
@@ -96546,13 +96546,13 @@
               {
                 "position": "LW",
                 "name": "Pavel Zacha",
-                "fan_points": 31,
+                "fan_points": 11,
                 "stats": {
-                  "G": 3,
+                  "G": 1,
                   "A": 0,
-                  "PPP": 2,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -96560,13 +96560,13 @@
               {
                 "position": "LW",
                 "name": "Andrei Svechnikov",
-                "fan_points": 23,
+                "fan_points": 11,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
-                  "PPP": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 13,
+                  "SOG": 11,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -96576,13 +96576,13 @@
                 "name": "Artturi Lehkonen",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -96602,27 +96602,27 @@
               {
                 "position": "RW",
                 "name": "Matthew Knies",
-                "fan_points": 49,
-                "stats": {
-                  "G": 1,
-                  "A": 4,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 1,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Lucas Raymond",
-                "fan_points": 25,
+                "fan_points": 22,
                 "stats": {
                   "G": 1,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 3,
+                  "HIT": 1,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Lucas Raymond",
+                "fan_points": 24,
+                "stats": {
+                  "G": 1,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 6,
                   "HIT": 2,
                   "BLK": 0
                 }
@@ -96630,43 +96630,43 @@
               {
                 "position": "RW",
                 "name": "Valeri Nichushkin",
-                "fan_points": 34,
+                "fan_points": 20,
                 "stats": {
                   "G": 0,
-                  "A": 3,
+                  "A": 2,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 2,
-                  "BLK": 2
+                  "SOG": 3,
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Bryan Rust",
-                "fan_points": 11,
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
+                  "SOG": 3,
                   "HIT": 0,
-                  "BLK": 3
+                  "BLK": 1
                 }
               },
               {
                 "position": "D",
                 "name": "Martin Fehervary",
-                "fan_points": 18,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
-                  "HIT": 4,
-                  "BLK": 3
+                  "HIT": 2,
+                  "BLK": 1
                 }
               },
               {
@@ -96686,70 +96686,56 @@
               {
                 "position": "D",
                 "name": "Rasmus Sandin",
-                "fan_points": 38,
-                "stats": {
-                  "G": 2,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 2,
-                  "BLK": 5
-                }
-              },
-              {
-                "position": "D",
-                "name": "Erik Cernak",
-                "fan_points": 4,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 1,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "D",
-                "name": "Matt Roy",
-                "fan_points": 8,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 2,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "D",
-                "name": "Mike Matheson",
-                "fan_points": 8,
+                "fan_points": 11,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
-                  "HIT": 2,
-                  "BLK": 3
+                  "HIT": 1,
+                  "BLK": 5
                 }
               },
               {
-                "position": "IR+",
-                "name": "Gabriel Vilardi",
-                "fan_points": 13,
+                "position": "D",
+                "name": "Erik Cernak",
+                "fan_points": 0,
                 "stats": {
                   "G": 0,
-                  "A": 1,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "D",
+                "name": "Matt Roy",
+                "fan_points": 3,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
                   "HIT": 0,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "D",
+                "name": "Mike Matheson",
+                "fan_points": 5,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 1,
                   "BLK": 2
                 }
               },
@@ -96765,6 +96751,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Gabriel Vilardi",
+                "fan_points": 13,
+                "stats": {
+                  "G": 0,
+                  "A": 1,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 2
                 }
               },
               {
@@ -96840,11 +96840,11 @@
               {
                 "position": "G",
                 "name": "Juuse Saros",
-                "fan_points": 50,
+                "fan_points": 31,
                 "stats": {
-                  "W": 1,
-                  "GA": 3,
-                  "SV": 54,
+                  "W": 0,
+                  "GA": 2,
+                  "SV": 37,
                   "SHO": 0
                 }
               },
@@ -96853,10 +96853,10 @@
                 "name": "Scott Wedgewood",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -96880,15 +96880,15 @@
               {
                 "position": "C",
                 "name": "Mathew Barzal",
-                "fan_points": 23,
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
-                  "A": 1,
-                  "PPP": 1,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 1,
-                  "BLK": 4
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 2
                 }
               },
               {
@@ -96896,19 +96896,19 @@
                 "name": "Shane Pinto",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "C",
                 "name": "Michael McCarron",
-                "fan_points": 13,
+                "fan_points": 11,
                 "stats": {
                   "G": 0,
                   "A": 0,
@@ -96916,19 +96916,19 @@
                   "SHP": 0,
                   "SOG": 3,
                   "HIT": 4,
-                  "BLK": 3
+                  "BLK": 2
                 }
               },
               {
                 "position": "C",
                 "name": "Viggo Bjorck",
-                "fan_points": 3,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -96950,15 +96950,15 @@
               {
                 "position": "LW",
                 "name": "Ryan Leonard",
-                "fan_points": 27,
+                "fan_points": 20,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 2,
-                  "BLK": 5
+                  "SOG": 5,
+                  "HIT": 1,
+                  "BLK": 3
                 }
               },
               {
@@ -96980,26 +96980,26 @@
                 "name": "Brandon Hagel",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "Cole Caufield",
-                "fan_points": 12,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 2,
+                  "SOG": 1,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
@@ -97008,25 +97008,25 @@
                 "name": "Dylan Cozens",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "Danila Yurov",
-                "fan_points": 5,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -97062,27 +97062,27 @@
               {
                 "position": "D",
                 "name": "Arber Xhekaj",
-                "fan_points": 9,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 7,
+                  "SOG": 0,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Ivan Provorov",
-                "fan_points": 39,
+                "fan_points": 35,
                 "stats": {
                   "G": 1,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 10,
+                  "SOG": 6,
                   "HIT": 1,
                   "BLK": 5
                 }
@@ -97090,29 +97090,29 @@
               {
                 "position": "D",
                 "name": "Darnell Nurse",
-                "fan_points": 33,
+                "fan_points": 22,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 5,
+                  "SOG": 1,
+                  "HIT": 3,
                   "BLK": 5
                 }
               },
               {
                 "position": "D",
                 "name": "Mikhail Sergachev",
-                "fan_points": 7,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 2,
                   "HIT": 1,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
@@ -97216,23 +97216,23 @@
               {
                 "position": "G",
                 "name": "Jacob Markstrom",
-                "fan_points": 20,
+                "fan_points": 3,
                 "stats": {
-                  "W": 1,
-                  "GA": 7,
-                  "SV": 36,
+                  "W": 0,
+                  "GA": 6,
+                  "SV": 21,
                   "SHO": 0
                 }
               },
               {
                 "position": "G",
                 "name": "Jakub Dobes",
-                "fan_points": 29,
+                "fan_points": 0,
                 "stats": {
-                  "W": 1,
-                  "GA": 2,
-                  "SV": 30,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -97270,84 +97270,84 @@
               {
                 "position": "C",
                 "name": "Ryan Hartman",
-                "fan_points": 7,
+                "fan_points": 4,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 4,
+                  "SOG": 2,
+                  "HIT": 2,
                   "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Jean-Gabriel Pageau",
-                "fan_points": 8,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
-                  "HIT": 4,
-                  "BLK": 2
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Sam Bennett",
-                "fan_points": 32,
+                "fan_points": 27,
                 "stats": {
                   "G": 0,
                   "A": 2,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 6,
+                  "SOG": 6,
+                  "HIT": 3,
                   "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Sam Reinhart",
-                "fan_points": 28,
+                "fan_points": 11,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 0,
-                  "PPP": 2,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 3,
+                  "SOG": 1,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Brady Tkachuk",
-                "fan_points": 35,
+                "fan_points": 15,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 1,
-                  "PPP": 2,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 9,
-                  "HIT": 6,
+                  "SOG": 2,
+                  "HIT": 3,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Matthew Tkachuk",
-                "fan_points": 56,
+                "fan_points": 23,
                 "stats": {
                   "G": 1,
-                  "A": 4,
-                  "PPP": 3,
+                  "A": 1,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 9,
-                  "HIT": 1,
+                  "SOG": 5,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -97368,27 +97368,27 @@
               {
                 "position": "LW",
                 "name": "Lawson Crouse",
-                "fan_points": 14,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 9,
+                  "SOG": 3,
+                  "HIT": 5,
                   "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Arseny Gritsyuk",
-                "fan_points": 13,
+                "fan_points": 1,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -97410,13 +97410,13 @@
               {
                 "position": "RW",
                 "name": "Matt Coronato",
-                "fan_points": 29,
+                "fan_points": 16,
                 "stats": {
                   "G": 0,
-                  "A": 2,
-                  "PPP": 1,
+                  "A": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 4,
                   "HIT": 0,
                   "BLK": 2
                 }
@@ -97426,27 +97426,27 @@
                 "name": "Mackie Samoskevich",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "D",
                 "name": "Brandt Clarke",
-                "fan_points": 24,
+                "fan_points": 15,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 3,
                   "HIT": 0,
-                  "BLK": 5
+                  "BLK": 1
                 }
               },
               {
@@ -97454,13 +97454,13 @@
                 "name": "Devon Toews",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -97480,29 +97480,29 @@
               {
                 "position": "D",
                 "name": "Braden Schneider",
-                "fan_points": 21,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 5,
-                  "BLK": 6
+                  "SOG": 1,
+                  "HIT": 3,
+                  "BLK": 4
                 }
               },
               {
                 "position": "D",
                 "name": "Drew Doughty",
-                "fan_points": 20,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
-                  "HIT": 2,
-                  "BLK": 5
+                  "HIT": 0,
+                  "BLK": 2
                 }
               },
               {
@@ -97606,22 +97606,22 @@
               {
                 "position": "G",
                 "name": "Adin Hill",
-                "fan_points": 47,
+                "fan_points": 36,
                 "stats": {
                   "W": 1,
-                  "GA": 4,
-                  "SV": 54,
+                  "GA": 1,
+                  "SV": 34,
                   "SHO": 0
                 }
               },
               {
                 "position": "G",
                 "name": "Leevi Meriläinen",
-                "fan_points": 51,
+                "fan_points": 33,
                 "stats": {
                   "W": 1,
-                  "GA": 3,
-                  "SV": 55,
+                  "GA": 1,
+                  "SV": 31,
                   "SHO": 0
                 }
               },
@@ -97646,13 +97646,13 @@
               {
                 "position": "C",
                 "name": "Dylan Strome",
-                "fan_points": 23,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 3,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -97660,15 +97660,15 @@
               {
                 "position": "C",
                 "name": "William Nylander",
-                "fan_points": 35,
+                "fan_points": 16,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 9,
+                  "SOG": 4,
                   "HIT": 2,
-                  "BLK": 4
+                  "BLK": 1
                 }
               },
               {
@@ -97676,53 +97676,53 @@
                 "name": "Frank Nazar",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "C",
                 "name": "Jack Roslovic",
-                "fan_points": 18,
+                "fan_points": 15,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 4,
+                  "SOG": 3,
+                  "HIT": 2,
                   "BLK": 1
                 }
               },
               {
                 "position": "LW",
                 "name": "Ilya Protas",
-                "fan_points": 25,
+                "fan_points": 10,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 3,
+                  "SOG": 1,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Zach Benson",
-                "fan_points": 18,
+                "fan_points": 9,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -97730,28 +97730,28 @@
               {
                 "position": "LW",
                 "name": "Zachary Bolduc",
-                "fan_points": 21,
+                "fan_points": 10,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 3,
+                  "SOG": 1,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Kirill Marchenko",
-                "fan_points": 14,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 1,
+                  "SOG": 2,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -97772,13 +97772,13 @@
               {
                 "position": "RW",
                 "name": "Dylan Guenther",
-                "fan_points": 19,
+                "fan_points": 15,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 9,
+                  "SOG": 5,
                   "HIT": 2,
                   "BLK": 0
                 }
@@ -97786,41 +97786,41 @@
               {
                 "position": "RW",
                 "name": "Morgan Geekie",
-                "fan_points": 16,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 0,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Jonathan Huberdeau",
-                "fan_points": 4,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 0,
-                  "BLK": 1
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Jonathan Huberdeau",
+                "fan_points": 0,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Lane Hutson",
-                "fan_points": 37,
+                "fan_points": 19,
                 "stats": {
                   "G": 0,
-                  "A": 4,
+                  "A": 2,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -97828,15 +97828,15 @@
               {
                 "position": "D",
                 "name": "Justin Faulk",
-                "fan_points": 13,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 2,
-                  "BLK": 5
+                  "HIT": 0,
+                  "BLK": 3
                 }
               },
               {
@@ -97856,43 +97856,43 @@
               {
                 "position": "D",
                 "name": "Matthew Schaefer",
-                "fan_points": 43,
+                "fan_points": 27,
                 "stats": {
                   "G": 2,
-                  "A": 1,
-                  "PPP": 2,
+                  "A": 0,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 10,
+                  "SOG": 7,
+                  "HIT": 0,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "D",
+                "name": "Dylan Samberg",
+                "fan_points": 7,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
                   "HIT": 1,
                   "BLK": 2
                 }
               },
               {
                 "position": "D",
-                "name": "Dylan Samberg",
-                "fan_points": 22,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 2,
-                  "BLK": 4
-                }
-              },
-              {
-                "position": "D",
                 "name": "Mikey Anderson",
-                "fan_points": 11,
+                "fan_points": 6,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 2,
-                  "BLK": 4
+                  "HIT": 1,
+                  "BLK": 2
                 }
               },
               {
@@ -98007,7 +98007,7 @@
             "players": [
               {
                 "position": "C",
-                "name": "Michael Misa",
+                "name": "Anthony Cirelli",
                 "fan_points": 0,
                 "stats": {
                   "G": 0,
@@ -98021,7 +98021,49 @@
               },
               {
                 "position": "C",
-                "name": "Anthony Cirelli",
+                "name": "Pierre-Luc Dubois",
+                "fan_points": 2,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "C",
+                "name": "Nick Suzuki",
+                "fan_points": 6,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 3
+                }
+              },
+              {
+                "position": "C",
+                "name": "Denver Barkey",
+                "fan_points": 5,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 3,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "LW",
+                "name": "Emmitt Finnie",
                 "fan_points": 4,
                 "stats": {
                   "G": 0,
@@ -98034,99 +98076,57 @@
                 }
               },
               {
-                "position": "C",
-                "name": "Pierre-Luc Dubois",
-                "fan_points": 24,
-                "stats": {
-                  "G": 0,
-                  "A": 2,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 1,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "C",
-                "name": "Nick Suzuki",
-                "fan_points": 34,
-                "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
-                  "BLK": 6
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Emmitt Finnie",
-                "fan_points": 5,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
                 "position": "LW",
                 "name": "Brad Marchand",
-                "fan_points": 27,
+                "fan_points": 11,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 1,
-                  "PPP": 2,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 1,
-                  "BLK": 1
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Aliaksei Protas",
-                "fan_points": 17,
+                "fan_points": 4,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 1,
+                  "SOG": 4,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Marco Kasper",
-                "fan_points": 5,
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 0,
-                  "BLK": 2
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "Dawson Mercer",
-                "fan_points": 14,
+                "fan_points": 4,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -98148,15 +98148,15 @@
               {
                 "position": "RW",
                 "name": "Martin Pospisil",
-                "fan_points": 17,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 12,
-                  "BLK": 1
+                  "SOG": 1,
+                  "HIT": 7,
+                  "BLK": 0
                 }
               },
               {
@@ -98190,34 +98190,48 @@
               {
                 "position": "D",
                 "name": "Anton Silaev",
-                "fan_points": 24,
+                "fan_points": 13,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 8,
-                  "BLK": 2
+                  "SOG": 1,
+                  "HIT": 4,
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Quinn Hughes",
-                "fan_points": 29,
+                "fan_points": 11,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 9,
+                  "SOG": 3,
                   "HIT": 0,
-                  "BLK": 2
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Cale Makar",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "BN",
+                "name": "Michael Misa",
                 "fan_points": 0,
                 "stats": {
                   "G": 0,
@@ -98226,20 +98240,6 @@
                   "SHP": 0,
                   "SOG": 0,
                   "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "BN",
-                "name": "Denver Barkey",
-                "fan_points": 5,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 3,
                   "BLK": 0
                 }
               },
@@ -98371,10 +98371,10 @@
                 "name": "Devin Cooley",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -98398,14 +98398,14 @@
               {
                 "position": "C",
                 "name": "John Tavares",
-                "fan_points": 21,
+                "fan_points": 19,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 4,
+                  "SOG": 4,
+                  "HIT": 3,
                   "BLK": 2
                 }
               },
@@ -98414,13 +98414,13 @@
                 "name": "Oliver Moore",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -98454,27 +98454,27 @@
               {
                 "position": "LW",
                 "name": "Brayden Schenn",
-                "fan_points": 16,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
+                  "SOG": 1,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Kyle Connor",
-                "fan_points": 33,
+                "fan_points": 16,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 1,
-                  "SHP": 1,
-                  "SOG": 8,
+                  "SHP": 0,
+                  "SOG": 4,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -98482,14 +98482,14 @@
               {
                 "position": "LW",
                 "name": "Ivan Miroshnichenko",
-                "fan_points": 15,
+                "fan_points": 10,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 4,
+                  "SOG": 1,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
@@ -98498,40 +98498,40 @@
                 "name": "Matvei Michkov",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "RW",
                 "name": "Rutger McGroarty",
-                "fan_points": 29,
+                "fan_points": 15,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 0,
-                  "PPP": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 2,
+                  "SOG": 3,
+                  "HIT": 0,
                   "BLK": 2
                 }
               },
               {
                 "position": "RW",
                 "name": "Josh Doan",
-                "fan_points": 53,
+                "fan_points": 22,
                 "stats": {
-                  "G": 3,
-                  "A": 2,
+                  "G": 1,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 3,
+                  "SOG": 3,
+                  "HIT": 1,
                   "BLK": 1
                 }
               },
@@ -98552,7 +98552,7 @@
               {
                 "position": "D",
                 "name": "Moritz Seider",
-                "fan_points": 29,
+                "fan_points": 17,
                 "stats": {
                   "G": 0,
                   "A": 1,
@@ -98560,21 +98560,21 @@
                   "SHP": 0,
                   "SOG": 1,
                   "HIT": 2,
-                  "BLK": 9
+                  "BLK": 3
                 }
               },
               {
                 "position": "D",
                 "name": "Sean Walker",
-                "fan_points": 16,
+                "fan_points": 10,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 5,
-                  "BLK": 4
+                  "SOG": 2,
+                  "HIT": 2,
+                  "BLK": 3
                 }
               },
               {
@@ -98582,39 +98582,39 @@
                 "name": "Mattias Ekholm",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "D",
                 "name": "Olen Zellweger",
-                "fan_points": 33,
+                "fan_points": 12,
                 "stats": {
                   "G": 1,
-                  "A": 2,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 2,
                   "HIT": 0,
-                  "BLK": 3
+                  "BLK": 1
                 }
               },
               {
                 "position": "D",
                 "name": "Denton Mateychuk",
-                "fan_points": 23,
+                "fan_points": 22,
                 "stats": {
                   "G": 0,
                   "A": 2,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 2,
                   "HIT": 2,
                   "BLK": 1
                 }
@@ -98680,10 +98680,10 @@
                 "name": "Lukas Dostal",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -98691,10 +98691,10 @@
                 "name": "Carter George",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -98754,13 +98754,13 @@
               {
                 "position": "C",
                 "name": "Logan Cooley",
-                "fan_points": 15,
+                "fan_points": 14,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 3,
                   "BLK": 1
                 }
@@ -98770,13 +98770,13 @@
                 "name": "Anton Frondell",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -98796,43 +98796,43 @@
               {
                 "position": "C",
                 "name": "James Hagens",
-                "fan_points": 12,
+                "fan_points": 1,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 2,
+                  "SOG": 0,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Seth Jarvis",
-                "fan_points": 42,
+                "fan_points": 17,
                 "stats": {
-                  "G": 2,
-                  "A": 1,
+                  "G": 1,
+                  "A": 0,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 2,
-                  "BLK": 3
+                  "SOG": 3,
+                  "HIT": 0,
+                  "BLK": 2
                 }
               },
               {
                 "position": "LW",
                 "name": "Alex DeBrincat",
-                "fan_points": 35,
+                "fan_points": 19,
                 "stats": {
                   "G": 1,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 8,
+                  "SOG": 2,
                   "HIT": 1,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
@@ -98852,42 +98852,42 @@
               {
                 "position": "LW",
                 "name": "Erik Haula",
-                "fan_points": 6,
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Brock Boeser",
+                "fan_points": 9,
+                "stats": {
+                  "G": 1,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Matt Boldy",
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 3,
-                  "HIT": 1,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Brock Boeser",
-                "fan_points": 22,
-                "stats": {
-                  "G": 2,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
                   "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Matt Boldy",
-                "fan_points": 24,
-                "stats": {
-                  "G": 1,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 4,
                   "BLK": 2
                 }
               },
@@ -98910,13 +98910,13 @@
                 "name": "Cole Knuble",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -98924,55 +98924,55 @@
                 "name": "Jake Sanderson",
                 "fan_points": 0,
                 "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "D",
+                "name": "Dougie Hamilton",
+                "fan_points": 4,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 3,
+                  "HIT": 1,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "D",
+                "name": "Sam Dickinson",
+                "fan_points": 8,
+                "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 0,
                   "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "D",
-                "name": "Dougie Hamilton",
-                "fan_points": 12,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 1,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "D",
-                "name": "Sam Dickinson",
-                "fan_points": 13,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 1,
-                  "BLK": 6
+                  "BLK": 4
                 }
               },
               {
                 "position": "D",
                 "name": "Simon Edvinsson",
-                "fan_points": 33,
+                "fan_points": 24,
                 "stats": {
                   "G": 0,
                   "A": 2,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 2,
-                  "HIT": 3,
-                  "BLK": 6
+                  "HIT": 2,
+                  "BLK": 2
                 }
               },
               {
@@ -98980,13 +98980,13 @@
                 "name": "Artyom Levshunov",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -99118,22 +99118,22 @@
               {
                 "position": "G",
                 "name": "Jesper Wallstedt",
-                "fan_points": 17,
+                "fan_points": 0,
                 "stats": {
                   "W": 0,
-                  "GA": 7,
-                  "SV": 38,
+                  "GA": 4,
+                  "SV": 12,
                   "SHO": 0
                 }
               },
               {
                 "position": "G",
                 "name": "Alex Nedeljkovic",
-                "fan_points": 44,
+                "fan_points": 24,
                 "stats": {
-                  "W": 2,
-                  "GA": 5,
-                  "SV": 49,
+                  "W": 1,
+                  "GA": 2,
+                  "SV": 25,
                   "SHO": 0
                 }
               },
@@ -99158,13 +99158,13 @@
               {
                 "position": "C",
                 "name": "Jack Hughes",
-                "fan_points": 17,
+                "fan_points": 16,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
+                  "SOG": 6,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -99172,14 +99172,14 @@
               {
                 "position": "C",
                 "name": "Casey Mittelstadt",
-                "fan_points": 11,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 1,
+                  "SOG": 1,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -99188,82 +99188,82 @@
                 "name": "Brock Nelson",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "C",
                 "name": "Morgan Barron",
-                "fan_points": 38,
+                "fan_points": 19,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 0,
                   "PPP": 0,
-                  "SHP": 1,
-                  "SOG": 9,
-                  "HIT": 6,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Taylor Hall",
-                "fan_points": 22,
-                "stats": {
-                  "G": 0,
-                  "A": 2,
-                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 1,
+                  "SOG": 8,
                   "HIT": 3,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
-                "name": "William Carrier",
-                "fan_points": 10,
+                "name": "Taylor Hall",
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 8,
+                  "SOG": 0,
+                  "HIT": 2,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "LW",
+                "name": "William Carrier",
+                "fan_points": 5,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 4,
                   "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Nikolaj Ehlers",
-                "fan_points": 27,
+                "fan_points": 4,
                 "stats": {
-                  "G": 1,
-                  "A": 1,
-                  "PPP": 1,
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 0,
                   "HIT": 0,
-                  "BLK": 3
+                  "BLK": 2
                 }
               },
               {
                 "position": "LW",
                 "name": "Jesper Bratt",
-                "fan_points": 21,
+                "fan_points": 9,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 1,
+                  "SOG": 1,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
@@ -99284,76 +99284,6 @@
               {
                 "position": "RW",
                 "name": "Kailer Yamamoto",
-                "fan_points": 4,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Mathieu Joseph",
-                "fan_points": 0,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Josh Anderson",
-                "fan_points": 2,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 1,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "D",
-                "name": "Neal Pionk",
-                "fan_points": 24,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 1,
-                  "SOG": 3,
-                  "HIT": 4,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "D",
-                "name": "Thomas Chabot",
-                "fan_points": 0,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "D",
-                "name": "Filip Hronek",
                 "fan_points": 2,
                 "stats": {
                   "G": 0,
@@ -99366,9 +99296,79 @@
                 }
               },
               {
+                "position": "RW",
+                "name": "Mathieu Joseph",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Josh Anderson",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "D",
+                "name": "Neal Pionk",
+                "fan_points": 4,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 0,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "D",
+                "name": "Thomas Chabot",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "D",
+                "name": "Filip Hronek",
+                "fan_points": 0,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
                 "position": "D",
                 "name": "Kaedan Korczak",
-                "fan_points": 5,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
@@ -99376,19 +99376,19 @@
                   "SHP": 0,
                   "SOG": 1,
                   "HIT": 2,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "William Wallinder",
-                "fan_points": 13,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -99396,13 +99396,13 @@
               {
                 "position": "D",
                 "name": "Noah Hanifin",
-                "fan_points": 11,
+                "fan_points": 10,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
+                  "SOG": 4,
                   "HIT": 0,
                   "BLK": 3
                 }
@@ -99524,20 +99524,20 @@
                 "name": "Ilya Sorokin",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
                 "position": "G",
                 "name": "Andrei Vasilevskiy",
-                "fan_points": 54,
+                "fan_points": 28,
                 "stats": {
                   "W": 0,
-                  "GA": 5,
-                  "SV": 69,
+                  "GA": 1,
+                  "SV": 31,
                   "SHO": 0
                 }
               }
@@ -99565,13 +99565,13 @@
               {
                 "position": "C",
                 "name": "Konsta Helenius",
-                "fan_points": 1,
+                "fan_points": 0,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 1,
+                  "SOG": 0,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -99579,15 +99579,15 @@
               {
                 "position": "C",
                 "name": "Auston Matthews",
-                "fan_points": 39,
+                "fan_points": 25,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 12,
+                  "SOG": 8,
                   "HIT": 1,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
@@ -99609,25 +99609,25 @@
                 "name": "Nathan MacKinnon",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "LW",
                 "name": "Carter Verhaeghe",
-                "fan_points": 38,
+                "fan_points": 14,
                 "stats": {
-                  "G": 2,
-                  "A": 1,
-                  "PPP": 2,
+                  "G": 1,
+                  "A": 0,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 10,
+                  "SOG": 4,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -99635,10 +99635,10 @@
               {
                 "position": "LW",
                 "name": "Marco Rossi",
-                "fan_points": 31,
+                "fan_points": 23,
                 "stats": {
                   "G": 1,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 1,
                   "SHP": 0,
                   "SOG": 2,
@@ -99649,57 +99649,57 @@
               {
                 "position": "LW",
                 "name": "Kirill Kaprizov",
-                "fan_points": 22,
+                "fan_points": 11,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 2,
+                  "SOG": 1,
+                  "HIT": 0,
                   "BLK": 1
                 }
               },
               {
                 "position": "LW",
                 "name": "Simon Holmstrom",
-                "fan_points": 34,
+                "fan_points": 20,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 1,
-                  "PPP": 1,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 7,
-                  "HIT": 1,
+                  "SOG": 4,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Cole Sillinger",
-                "fan_points": 27,
+                "fan_points": 14,
                 "stats": {
                   "G": 1,
-                  "A": 1,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 6,
+                  "SOG": 2,
+                  "HIT": 4,
                   "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Bobby Brink",
-                "fan_points": 8,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 4,
-                  "BLK": 1
+                  "SOG": 1,
+                  "HIT": 2,
+                  "BLK": 0
                 }
               },
               {
@@ -99721,41 +99721,41 @@
                 "name": "Nick Seeler",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "D",
                 "name": "Damon Severson",
-                "fan_points": 42,
+                "fan_points": 31,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 2,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 5,
                   "HIT": 0,
-                  "BLK": 5
+                  "BLK": 4
                 }
               },
               {
                 "position": "D",
                 "name": "Erik Karlsson",
-                "fan_points": 14,
+                "fan_points": 9,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 0,
-                  "BLK": 2
+                  "BLK": 0
                 }
               },
               {
@@ -99775,14 +99775,14 @@
               {
                 "position": "D",
                 "name": "Morgan Rielly",
-                "fan_points": 17,
+                "fan_points": 16,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 2,
-                  "HIT": 3,
+                  "HIT": 2,
                   "BLK": 2
                 }
               },
@@ -99796,20 +99796,6 @@
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 6,
-                  "HIT": 0,
-                  "BLK": 0
-                }
-              },
-              {
-                "position": "IR+",
-                "name": "Jordan Kyrou",
-                "fan_points": 2,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -99840,6 +99826,20 @@
                   "SOG": null,
                   "HIT": null,
                   "BLK": null
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Jordan Kyrou",
+                "fan_points": 2,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
@@ -99929,11 +99929,11 @@
               {
                 "position": "G",
                 "name": "Logan Thompson",
-                "fan_points": 59,
+                "fan_points": 42,
                 "stats": {
-                  "W": 2,
-                  "GA": 4,
-                  "SV": 48,
+                  "W": 1,
+                  "GA": 0,
+                  "SV": 24,
                   "SHO": 1
                 }
               },
@@ -99958,13 +99958,13 @@
               {
                 "position": "C",
                 "name": "Tommy Novak",
-                "fan_points": 3,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -99972,15 +99972,15 @@
               {
                 "position": "C",
                 "name": "Tage Thompson",
-                "fan_points": 47,
+                "fan_points": 5,
                 "stats": {
-                  "G": 2,
-                  "A": 2,
+                  "G": 0,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 11,
+                  "SOG": 5,
                   "HIT": 0,
-                  "BLK": 2
+                  "BLK": 0
                 }
               },
               {
@@ -100000,28 +100000,28 @@
               {
                 "position": "C",
                 "name": "Kirby Dach",
-                "fan_points": 13,
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 3,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "LW",
                 "name": "Jake Guentzel",
-                "fan_points": 28,
+                "fan_points": 15,
                 "stats": {
                   "G": 1,
-                  "A": 1,
-                  "PPP": 1,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 1,
+                  "SOG": 3,
+                  "HIT": 0,
                   "BLK": 2
                 }
               },
@@ -100042,28 +100042,28 @@
               {
                 "position": "LW",
                 "name": "Will Smith",
-                "fan_points": 34,
+                "fan_points": 22,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 4,
                   "HIT": 0,
-                  "BLK": 1
+                  "BLK": 0
                 }
               },
               {
                 "position": "LW",
                 "name": "Jordan Martinook",
-                "fan_points": 24,
+                "fan_points": 6,
                 "stats": {
-                  "G": 1,
-                  "A": 1,
+                  "G": 0,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
+                  "SOG": 2,
+                  "HIT": 2,
                   "BLK": 1
                 }
               },
@@ -100084,27 +100084,27 @@
               {
                 "position": "RW",
                 "name": "Mats Zuccarello",
-                "fan_points": 24,
+                "fan_points": 17,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 2,
-                  "BLK": 5
+                  "SOG": 2,
+                  "HIT": 1,
+                  "BLK": 3
                 }
               },
               {
                 "position": "RW",
                 "name": "Maxim Shabanov",
-                "fan_points": 4,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 2,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -100114,13 +100114,13 @@
                 "name": "Martin Necas",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100128,13 +100128,13 @@
                 "name": "Sam Malinski",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100168,14 +100168,14 @@
               {
                 "position": "D",
                 "name": "Dmitry Orlov",
-                "fan_points": 25,
+                "fan_points": 23,
                 "stats": {
                   "G": 0,
                   "A": 2,
                   "PPP": 2,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 2,
+                  "HIT": 0,
                   "BLK": 1
                 }
               },
@@ -100196,13 +100196,13 @@
               {
                 "position": "D",
                 "name": "Elias Pettersson",
-                "fan_points": 16,
+                "fan_points": 15,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 4,
                   "BLK": 1
                 }
@@ -100319,11 +100319,11 @@
               {
                 "position": "G",
                 "name": "Jet Greaves",
-                "fan_points": 25,
+                "fan_points": 13,
                 "stats": {
                   "W": 1,
-                  "GA": 8,
-                  "SV": 44,
+                  "GA": 3,
+                  "SV": 17,
                   "SHO": 0
                 }
               }
@@ -100351,13 +100351,13 @@
               {
                 "position": "C",
                 "name": "Ben Kindel",
-                "fan_points": 8,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 5,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -100365,13 +100365,13 @@
               {
                 "position": "C",
                 "name": "Aleksander Barkov",
-                "fan_points": 28,
+                "fan_points": 15,
                 "stats": {
                   "G": 1,
-                  "A": 1,
-                  "PPP": 2,
+                  "A": 0,
+                  "PPP": 1,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 3,
                   "HIT": 0,
                   "BLK": 1
                 }
@@ -100393,15 +100393,15 @@
               {
                 "position": "C",
                 "name": "Jake Evans",
-                "fan_points": 8,
+                "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 5,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100409,13 +100409,13 @@
                 "name": "Ridly Greig",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100437,25 +100437,25 @@
                 "name": "Drake Batherson",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "LW",
                 "name": "Jonathan Marchessault",
-                "fan_points": 6,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 0,
                   "HIT": 2,
                   "BLK": 0
                 }
@@ -100463,43 +100463,43 @@
               {
                 "position": "RW",
                 "name": "Alex Laferriere",
-                "fan_points": 66,
+                "fan_points": 43,
                 "stats": {
                   "G": 1,
-                  "A": 4,
-                  "PPP": 3,
+                  "A": 3,
+                  "PPP": 2,
                   "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 10,
-                  "BLK": 1
+                  "SOG": 3,
+                  "HIT": 4,
+                  "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Tom Wilson",
-                "fan_points": 6,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 3,
-                  "BLK": 1
+                  "HIT": 2,
+                  "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Luke Evangelista",
-                "fan_points": 8,
+                "fan_points": 3,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 2,
-                  "BLK": 2
+                  "BLK": 0
                 }
               },
               {
@@ -100519,15 +100519,15 @@
               {
                 "position": "D",
                 "name": "Charlie McAvoy",
-                "fan_points": 25,
+                "fan_points": 18,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 4,
+                  "SOG": 1,
                   "HIT": 1,
-                  "BLK": 5
+                  "BLK": 3
                 }
               },
               {
@@ -100547,15 +100547,15 @@
               {
                 "position": "D",
                 "name": "Jacob Trouba",
-                "fan_points": 40,
+                "fan_points": 23,
                 "stats": {
-                  "G": 2,
+                  "G": 1,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 5,
-                  "BLK": 3
+                  "SOG": 2,
+                  "HIT": 3,
+                  "BLK": 0
                 }
               },
               {
@@ -100575,29 +100575,29 @@
               {
                 "position": "D",
                 "name": "K'Andre Miller",
-                "fan_points": 22,
+                "fan_points": 4,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 4,
-                  "HIT": 2,
+                  "HIT": 0,
                   "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Kris Letang",
-                "fan_points": 18,
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
-                  "A": 1,
-                  "PPP": 1,
+                  "A": 0,
+                  "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
-                  "BLK": 1
+                  "SOG": 0,
+                  "HIT": 2,
+                  "BLK": 0
                 }
               },
               {
@@ -100743,13 +100743,13 @@
                 "name": "Connor McDavid",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100757,13 +100757,13 @@
                 "name": "Leon Draisaitl",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100783,14 +100783,14 @@
               {
                 "position": "C",
                 "name": "Sam O'Reilly",
-                "fan_points": 9,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 4,
+                  "SOG": 4,
+                  "HIT": 3,
                   "BLK": 0
                 }
               },
@@ -100799,23 +100799,23 @@
                 "name": "Vasily Podkolzin",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "LW",
                 "name": "Matvei Gridin",
-                "fan_points": 25,
+                "fan_points": 15,
                 "stats": {
                   "G": 1,
-                  "A": 1,
-                  "PPP": 2,
+                  "A": 0,
+                  "PPP": 1,
                   "SHP": 0,
                   "SOG": 3,
                   "HIT": 0,
@@ -100825,29 +100825,29 @@
               {
                 "position": "LW",
                 "name": "Adam Edstrom",
-                "fan_points": 14,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 7,
-                  "BLK": 2
+                  "SOG": 2,
+                  "HIT": 3,
+                  "BLK": 1
                 }
               },
               {
                 "position": "LW",
                 "name": "JJ Peterka",
-                "fan_points": 21,
+                "fan_points": 12,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 3,
-                  "BLK": 2
+                  "SOG": 2,
+                  "HIT": 0,
+                  "BLK": 1
                 }
               },
               {
@@ -100855,13 +100855,13 @@
                 "name": "T.J. Hughes",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -100881,21 +100881,21 @@
               {
                 "position": "RW",
                 "name": "Adam Klapka",
-                "fan_points": 16,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 11,
+                  "SOG": 4,
+                  "HIT": 3,
                   "BLK": 0
                 }
               },
               {
                 "position": "RW",
                 "name": "Mark Stone",
-                "fan_points": 7,
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
                   "A": 0,
@@ -100903,7 +100903,7 @@
                   "SHP": 0,
                   "SOG": 0,
                   "HIT": 1,
-                  "BLK": 3
+                  "BLK": 2
                 }
               },
               {
@@ -100911,60 +100911,18 @@
                 "name": "Evan Bouchard",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "D",
                 "name": "Jeremy Lauzon",
-                "fan_points": 11,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 6,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "D",
-                "name": "Roman Josi",
-                "fan_points": 16,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 9,
-                  "HIT": 1,
-                  "BLK": 3
-                }
-              },
-              {
-                "position": "D",
-                "name": "Luca Cagnoni",
-                "fan_points": 12,
-                "stats": {
-                  "G": 0,
-                  "A": 1,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 0,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "D",
-                "name": "Alexandre Carrier",
                 "fan_points": 9,
                 "stats": {
                   "G": 0,
@@ -100972,14 +100930,42 @@
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 0,
-                  "BLK": 4
+                  "HIT": 4,
+                  "BLK": 2
                 }
               },
               {
                 "position": "D",
-                "name": "Zayne Parekh",
-                "fan_points": 0,
+                "name": "Roman Josi",
+                "fan_points": 7,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 4,
+                  "HIT": 1,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "D",
+                "name": "Luca Cagnoni",
+                "fan_points": 1,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 1,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "D",
+                "name": "Alexandre Carrier",
+                "fan_points": 4,
                 "stats": {
                   "G": 0,
                   "A": 0,
@@ -100987,7 +100973,21 @@
                   "SHP": 0,
                   "SOG": 0,
                   "HIT": 0,
-                  "BLK": 0
+                  "BLK": 2
+                }
+              },
+              {
+                "position": "D",
+                "name": "Zayne Parekh",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -101093,10 +101093,10 @@
                 "name": "Devon Levi",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -101104,10 +101104,10 @@
                 "name": "Tristan Jarry",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               }
             ]
@@ -101134,41 +101134,41 @@
               {
                 "position": "C",
                 "name": "Sebastian Aho",
-                "fan_points": 35,
-                "stats": {
-                  "G": 0,
-                  "A": 2,
-                  "PPP": 2,
-                  "SHP": 0,
-                  "SOG": 9,
-                  "HIT": 4,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "C",
-                "name": "Mark Scheifele",
-                "fan_points": 17,
+                "fan_points": 16,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 1,
                   "SHP": 0,
-                  "SOG": 4,
-                  "HIT": 1,
-                  "BLK": 1
+                  "SOG": 6,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "C",
+                "name": "Mark Scheifele",
+                "fan_points": 13,
+                "stats": {
+                  "G": 0,
+                  "A": 1,
+                  "PPP": 1,
+                  "SHP": 0,
+                  "SOG": 3,
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Jack Eichel",
-                "fan_points": 28,
+                "fan_points": 16,
                 "stats": {
-                  "G": 1,
+                  "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 8,
+                  "SOG": 4,
                   "HIT": 0,
                   "BLK": 2
                 }
@@ -101190,11 +101190,11 @@
               {
                 "position": "LW",
                 "name": "Artemi Panarin",
-                "fan_points": 55,
+                "fan_points": 37,
                 "stats": {
                   "G": 1,
-                  "A": 5,
-                  "PPP": 3,
+                  "A": 3,
+                  "PPP": 2,
                   "SHP": 0,
                   "SOG": 1,
                   "HIT": 0,
@@ -101206,41 +101206,27 @@
                 "name": "Ryan Nugent-Hopkins",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
                 "position": "LW",
                 "name": "Quinn Finley",
-                "fan_points": 27,
+                "fan_points": 21,
                 "stats": {
                   "G": 1,
                   "A": 1,
                   "PPP": 2,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 2,
-                  "BLK": 2
-                }
-              },
-              {
-                "position": "LW",
-                "name": "Josh Norris",
-                "fan_points": 5,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 2,
-                  "BLK": 1
+                  "HIT": 0,
+                  "BLK": 0
                 }
               },
               {
@@ -101274,29 +101260,15 @@
               {
                 "position": "RW",
                 "name": "Juraj Slafkovský",
-                "fan_points": 8,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
-                  "BLK": 1
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Viktor Arvidsson",
-                "fan_points": 2,
+                "fan_points": 5,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 1,
-                  "HIT": 1,
-                  "BLK": 0
+                  "HIT": 2,
+                  "BLK": 1
                 }
               },
               {
@@ -101330,29 +101302,29 @@
               {
                 "position": "D",
                 "name": "Jonas Siegenthaler",
-                "fan_points": 10,
+                "fan_points": 8,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 5,
+                  "SOG": 2,
+                  "HIT": 4,
                   "BLK": 1
                 }
               },
               {
                 "position": "D",
                 "name": "Darren Raddysh",
-                "fan_points": 31,
+                "fan_points": 26,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 8,
+                  "SOG": 5,
                   "HIT": 9,
-                  "BLK": 3
+                  "BLK": 2
                 }
               },
               {
@@ -101372,15 +101344,43 @@
               {
                 "position": "D",
                 "name": "Brayden McNabb",
-                "fan_points": 8,
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Viktor Arvidsson",
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 2,
-                  "BLK": 2
+                  "SOG": 1,
+                  "HIT": 1,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "IR+",
+                "name": "Josh Norris",
+                "fan_points": 0,
+                "stats": {
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -101428,11 +101428,11 @@
               {
                 "position": "G",
                 "name": "Semyon Varlamov",
-                "fan_points": 19,
+                "fan_points": 16,
                 "stats": {
                   "W": 1,
-                  "GA": 6,
-                  "SV": 32,
+                  "GA": 2,
+                  "SV": 17,
                   "SHO": 0
                 }
               },
@@ -101441,10 +101441,10 @@
                 "name": "Joonas Korpisalo",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
@@ -101493,41 +101493,41 @@
               {
                 "position": "C",
                 "name": "Joel Eriksson Ek",
-                "fan_points": 20,
+                "fan_points": 13,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 8,
-                  "HIT": 4,
+                  "SOG": 4,
+                  "HIT": 1,
                   "BLK": 0
                 }
               },
               {
                 "position": "C",
                 "name": "Luca Del Bel Belluz",
-                "fan_points": 35,
+                "fan_points": 15,
                 "stats": {
-                  "G": 1,
-                  "A": 2,
+                  "G": 0,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 2,
+                  "SOG": 0,
+                  "HIT": 1,
                   "BLK": 3
                 }
               },
               {
                 "position": "C",
                 "name": "Alex Newhook",
-                "fan_points": 2,
+                "fan_points": 1,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 1,
                   "HIT": 0,
                   "BLK": 0
                 }
@@ -101535,15 +101535,15 @@
               {
                 "position": "LW",
                 "name": "Kevin Fiala",
-                "fan_points": 21,
+                "fan_points": 0,
                 "stats": {
-                  "G": 2,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 5,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 }
               },
               {
@@ -101563,84 +101563,84 @@
               {
                 "position": "LW",
                 "name": "Emil Heineman",
-                "fan_points": 12,
+                "fan_points": 7,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 1,
-                  "HIT": 9,
+                  "SOG": 0,
+                  "HIT": 5,
                   "BLK": 1
                 }
               },
               {
                 "position": "LW",
                 "name": "Ondrej Palat",
-                "fan_points": 22,
+                "fan_points": 12,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
-                  "HIT": 3,
-                  "BLK": 4
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Alex Tuch",
-                "fan_points": 49,
-                "stats": {
-                  "G": 3,
-                  "A": 1,
-                  "PPP": 1,
-                  "SHP": 0,
-                  "SOG": 6,
-                  "HIT": 1,
-                  "BLK": 4
-                }
-              },
-              {
-                "position": "RW",
-                "name": "Jack Quinn",
-                "fan_points": 5,
-                "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 1,
+                  "SOG": 0,
                   "HIT": 2,
                   "BLK": 1
                 }
               },
               {
                 "position": "RW",
-                "name": "Connor Brown",
-                "fan_points": 4,
+                "name": "Alex Tuch",
+                "fan_points": 9,
                 "stats": {
                   "G": 0,
-                  "A": 0,
+                  "A": 1,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 3,
+                  "SOG": 0,
                   "HIT": 1,
                   "BLK": 0
                 }
               },
               {
-                "position": "D",
-                "name": "Noah Dobson",
-                "fan_points": 5,
+                "position": "RW",
+                "name": "Jack Quinn",
+                "fan_points": 3,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 0,
+                  "HIT": 1,
+                  "BLK": 1
+                }
+              },
+              {
+                "position": "RW",
+                "name": "Connor Brown",
+                "fan_points": 2,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 2,
-                  "HIT": 1,
+                  "HIT": 0,
+                  "BLK": 0
+                }
+              },
+              {
+                "position": "D",
+                "name": "Noah Dobson",
+                "fan_points": 4,
+                "stats": {
+                  "G": 0,
+                  "A": 0,
+                  "PPP": 0,
+                  "SHP": 0,
+                  "SOG": 2,
+                  "HIT": 0,
                   "BLK": 1
                 }
               },
@@ -101675,43 +101675,43 @@
               {
                 "position": "D",
                 "name": "Rasmus Dahlin",
-                "fan_points": 36,
+                "fan_points": 18,
                 "stats": {
                   "G": 0,
-                  "A": 3,
+                  "A": 2,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
-                  "HIT": 4,
-                  "BLK": 3
+                  "SOG": 1,
+                  "HIT": 1,
+                  "BLK": 0
                 }
               },
               {
                 "position": "D",
                 "name": "Jake McCabe",
-                "fan_points": 29,
+                "fan_points": 23,
                 "stats": {
                   "G": 0,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 2,
-                  "HIT": 5,
-                  "BLK": 7
+                  "HIT": 3,
+                  "BLK": 5
                 }
               },
               {
                 "position": "D",
                 "name": "Gustav Forsling",
-                "fan_points": 24,
+                "fan_points": 11,
                 "stats": {
                   "G": 1,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 6,
+                  "SOG": 3,
                   "HIT": 0,
-                  "BLK": 5
+                  "BLK": 0
                 }
               },
               {
@@ -101741,18 +101741,18 @@
               },
               {
                 "position": "G",
-                "name": "Arturs Silovs",
-                "fan_points": -2,
+                "name": "Ilya Nabokov",
+                "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 8,
-                  "SV": 22,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 }
               },
               {
                 "position": "G",
-                "name": "Ilya Nabokov",
+                "name": "Arturs Silovs",
                 "fan_points": 0,
                 "stats": {
                   "W": null,
