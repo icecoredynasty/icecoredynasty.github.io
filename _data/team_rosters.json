@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-27T11:00:46.607Z",
+  "updated_at": "2026-12-27T11:30:50.412Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -16395,6 +16395,48 @@
           }
         },
         {
+          "player_key": "477.p.9118",
+          "name": "Jet Greaves",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 335,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 7,
+              "22": 62,
+              "25": 473,
+              "27": 1
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-03-30",
+          "nhl_player_id": 8482982,
+          "nhl_team": "CBJ",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 95,
+            "wins": 43,
+            "losses": 39,
+            "shutouts": 5,
+            "goalsAgainst": 253,
+            "goalsAgainstAvg": 2.741306,
+            "savePctg": 0.908234,
+            "shotsAgainst": 2757,
+            "timeOnIce": "5537:30"
+          },
+          "career_stats_available": true,
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 19
+            }
+          }
+        },
+        {
           "player_key": "477.p.7626",
           "name": "Jeremy Swayman",
           "position": "G",
@@ -16440,48 +16482,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 27
-            }
-          }
-        },
-        {
-          "player_key": "477.p.9118",
-          "name": "Jet Greaves",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 335,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 7,
-              "22": 62,
-              "25": 473,
-              "27": 1
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-03-30",
-          "nhl_player_id": 8482982,
-          "nhl_team": "CBJ",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 95,
-            "wins": 43,
-            "losses": 39,
-            "shutouts": 5,
-            "goalsAgainst": 253,
-            "goalsAgainstAvg": 2.741306,
-            "savePctg": 0.908234,
-            "shotsAgainst": 2757,
-            "timeOnIce": "5537:30"
-          },
-          "career_stats_available": true,
-          "draft_info": null,
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 19
             }
           }
         }
