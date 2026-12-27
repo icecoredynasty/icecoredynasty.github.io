@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-27T16:20:21.157Z",
+  "updated_at": "2026-12-27T16:40:21.221Z",
   "weeks": [
     {
       "week": 1,
@@ -95424,7 +95424,7 @@
       "status": "live",
       "yahoo_status": "in_progress",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-27T16:20:21.157Z",
+      "last_updated": "2026-12-27T16:40:21.221Z",
       "finalized_at": null,
       "summary": {
         "expected_matchups": 10,
@@ -97693,8 +97693,8 @@
             "name": "Cincinnati Rivermen",
             "points": 200,
             "games_played": 30,
-            "games_available": 37,
-            "games_remaining": 7,
+            "games_available": 36,
+            "games_remaining": 6,
             "players": [
               {
                 "position": "C",
@@ -103639,8 +103639,8 @@
             "name": "Charlotte Amalie Corsairs",
             "points": 365,
             "games_played": 35,
-            "games_available": 46,
-            "games_remaining": 11,
+            "games_available": 45,
+            "games_remaining": 10,
             "players": [
               {
                 "position": "C",
