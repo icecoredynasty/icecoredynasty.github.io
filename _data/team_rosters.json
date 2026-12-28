@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-28T16:00:49.208Z",
+  "updated_at": "2026-12-28T16:30:47.308Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1200,7 +1200,7 @@
           "player_key": "477.p.7569",
           "name": "Ukko-Pekka Luukkonen",
           "position": "G",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -4967,7 +4967,7 @@
           "player_key": "477.p.6936",
           "name": "Matt Roy",
           "position": "D",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -12696,7 +12696,7 @@
           "player_key": "477.p.7264",
           "name": "Brandon Hagel",
           "position": "LW",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -14755,7 +14755,7 @@
           "player_key": "477.p.7143",
           "name": "Jordan Kyrou",
           "position": "RW",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -20686,7 +20686,7 @@
           "player_key": "477.p.32832",
           "name": "Sam O'Reilly",
           "position": "C",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
