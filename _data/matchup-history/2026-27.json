@@ -4,7 +4,7 @@
   "season": "2026-27",
   "schema_version": 1,
   "created_at": null,
-  "updated_at": "2026-12-28T06:00:48.010Z",
+  "updated_at": "2026-12-28T21:31:44.330Z",
   "weeks": [
     {
       "week": 1,
@@ -108665,11 +108665,11 @@
     },
     {
       "week": 13,
-      "status": "live",
-      "yahoo_status": "in_progress",
+      "status": "completed",
+      "yahoo_status": "postevent",
       "first_collected": "2026-12-23T15:37:56.726Z",
-      "last_updated": "2026-12-28T06:00:48.010Z",
-      "finalized_at": null,
+      "last_updated": "2026-12-28T21:31:44.330Z",
+      "finalized_at": "2026-12-28T21:31:44.330Z",
       "summary": {
         "expected_matchups": 10,
         "discovered_matchups": 10,
@@ -108735,8 +108735,7 @@
                   "BLK": 4
                 },
                 "player_id": 7535,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "LW",
@@ -108768,8 +108767,7 @@
                   "BLK": 0
                 },
                 "player_id": 30583,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "LW",
@@ -108849,8 +108847,7 @@
                   "BLK": 1
                 },
                 "player_id": 33430,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "RW",
@@ -108930,11 +108927,10 @@
                   "BLK": 0
                 },
                 "player_id": 31910,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Josh Morrissey",
                 "fan_points": 28,
                 "stats": {
@@ -109040,18 +109036,17 @@
                   "SHO": 0
                 },
                 "player_id": 6462,
-                "nhl_team": "ANA",
-                "game_status": "&#xe032;"
+                "nhl_team": "ANA"
               },
               {
                 "position": "G",
                 "name": "Dennis Hildeby",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 9389,
                 "nhl_team": "TB"
@@ -109119,15 +109114,14 @@
                   "SHO": 0
                 },
                 "player_id": 5454,
-                "nhl_team": "STL",
-                "game_status": "&#xe292;"
+                "nhl_team": "STL"
               }
             ]
           },
           "team2": {
             "id": 15,
             "name": "Kelowna Vintners",
-            "points": 475,
+            "points": 477,
             "games_played": 50,
             "games_available": 50,
             "games_remaining": 0,
@@ -109162,8 +109156,7 @@
                   "BLK": 5
                 },
                 "player_id": 9306,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "C",
@@ -109211,8 +109204,7 @@
                   "BLK": 0
                 },
                 "player_id": 5363,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -109276,8 +109268,7 @@
                   "BLK": 0
                 },
                 "player_id": 8881,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "RW",
@@ -109293,8 +109284,7 @@
                   "BLK": 1
                 },
                 "player_id": 6751,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -109310,8 +109300,7 @@
                   "BLK": 4
                 },
                 "player_id": 30163,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -109327,8 +109316,7 @@
                   "BLK": 7
                 },
                 "player_id": 8194,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -109392,13 +109380,12 @@
                   "BLK": 0
                 },
                 "player_id": 7174,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "BN",
                 "name": "Ben Danford",
-                "fan_points": 12,
+                "fan_points": 14,
                 "stats": {
                   "G": 0,
                   "A": 0,
@@ -109406,7 +109393,7 @@
                   "SHP": 0,
                   "SOG": 3,
                   "HIT": 1,
-                  "BLK": 4
+                  "BLK": 5
                 },
                 "player_id": 32825,
                 "nhl_team": "TOR"
@@ -109464,10 +109451,10 @@
                 "name": "Anthony Stolarz",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 5734,
                 "nhl_team": "TOR"
@@ -109509,14 +109496,13 @@
                   "SHO": null
                 },
                 "player_id": 30595,
-                "nhl_team": "ANA",
-                "game_status": "&#xe292;"
+                "nhl_team": "ANA"
               }
             ]
           },
           "winner": 15,
-          "margin": 96,
-          "yahoo_status": "midevent",
+          "margin": 98,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=1&mid2=15",
           "parsing": {
             "skaters_team1": 21,
@@ -109534,7 +109520,7 @@
           "team1": {
             "id": 2,
             "name": "Key West Rumrunners",
-            "points": 376,
+            "points": 384,
             "games_played": 39,
             "games_available": 39,
             "games_remaining": 0,
@@ -109585,8 +109571,7 @@
                   "BLK": 0
                 },
                 "player_id": 7516,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "LW",
@@ -109602,8 +109587,7 @@
                   "BLK": 2
                 },
                 "player_id": 5999,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "LW",
@@ -109626,13 +109610,13 @@
                 "name": "Bobby McMann",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 },
                 "player_id": 9251,
                 "nhl_team": "SEA"
@@ -109651,8 +109635,7 @@
                   "BLK": 0
                 },
                 "player_id": 6038,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "RW",
@@ -109668,8 +109651,7 @@
                   "BLK": 0
                 },
                 "player_id": 4002,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -109685,8 +109667,7 @@
                   "BLK": 0
                 },
                 "player_id": 6388,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "RW",
@@ -109734,33 +109715,31 @@
                   "BLK": 1
                 },
                 "player_id": 8646,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
                 "name": "Carter Yakemchuk",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 },
                 "player_id": 32768,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "D",
                 "name": "Zach Werenski",
-                "fan_points": 49,
+                "fan_points": 57,
                 "stats": {
                   "G": 0,
-                  "A": 2,
+                  "A": 3,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 15,
@@ -109768,8 +109747,7 @@
                   "BLK": 8
                 },
                 "player_id": 6750,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "D",
@@ -109785,8 +109763,7 @@
                   "BLK": 1
                 },
                 "player_id": 30221,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -109818,8 +109795,7 @@
                   "BLK": 1
                 },
                 "player_id": 5381,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "BN",
@@ -109867,8 +109843,7 @@
                   "BLK": null
                 },
                 "player_id": 5984,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "IR+",
@@ -109884,8 +109859,7 @@
                   "BLK": null
                 },
                 "player_id": 5525,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "NA",
@@ -109901,8 +109875,7 @@
                   "BLK": null
                 },
                 "player_id": 33857,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "NA",
@@ -109918,8 +109891,7 @@
                   "BLK": null
                 },
                 "player_id": 33833,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "--",
@@ -109964,8 +109936,7 @@
                   "SHO": 0
                 },
                 "player_id": 5853,
-                "nhl_team": "OTT",
-                "game_status": "&#xe032;"
+                "nhl_team": "OTT"
               },
               {
                 "position": "G",
@@ -110004,8 +109975,7 @@
                   "BLK": 0
                 },
                 "player_id": 30545,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "C",
@@ -110021,8 +109991,7 @@
                   "BLK": 1
                 },
                 "player_id": 8937,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "C",
@@ -110038,8 +110007,7 @@
                   "BLK": 2
                 },
                 "player_id": 30796,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "C",
@@ -110055,8 +110023,7 @@
                   "BLK": 2
                 },
                 "player_id": 7652,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "LW",
@@ -110088,8 +110055,7 @@
                   "BLK": 1
                 },
                 "player_id": 7578,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -110105,8 +110071,7 @@
                   "BLK": 0
                 },
                 "player_id": 4976,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -110138,8 +110103,7 @@
                   "BLK": 1
                 },
                 "player_id": 8898,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "RW",
@@ -110155,8 +110119,7 @@
                   "BLK": 0
                 },
                 "player_id": 6458,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -110188,8 +110151,7 @@
                   "BLK": 1
                 },
                 "player_id": 6391,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "D",
@@ -110205,8 +110167,7 @@
                   "BLK": 1
                 },
                 "player_id": 9321,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -110238,8 +110199,7 @@
                   "BLK": 5
                 },
                 "player_id": 7126,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "D",
@@ -110287,8 +110247,7 @@
                   "BLK": 1
                 },
                 "player_id": 4972,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "IR+",
@@ -110320,8 +110279,7 @@
                   "BLK": null
                 },
                 "player_id": 33418,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "NA",
@@ -110337,8 +110295,7 @@
                   "BLK": null
                 },
                 "player_id": 33840,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "NA",
@@ -110386,8 +110343,7 @@
                   "BLK": null
                 },
                 "player_id": 33830,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "--",
@@ -110466,8 +110422,8 @@
             ]
           },
           "winner": 18,
-          "margin": 42,
-          "yahoo_status": "midevent",
+          "margin": 34,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=2&mid2=18",
           "parsing": {
             "skaters_team1": 25,
@@ -110504,8 +110460,7 @@
                   "BLK": 0
                 },
                 "player_id": 30546,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "C",
@@ -110537,8 +110492,7 @@
                   "BLK": 0
                 },
                 "player_id": 5985,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "LW",
@@ -110554,8 +110508,7 @@
                   "BLK": 2
                 },
                 "player_id": 8654,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "LW",
@@ -110603,8 +110556,7 @@
                   "BLK": 2
                 },
                 "player_id": 8303,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "RW",
@@ -110636,8 +110588,7 @@
                   "BLK": 3
                 },
                 "player_id": 8666,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "RW",
@@ -110653,8 +110604,7 @@
                   "BLK": 3
                 },
                 "player_id": 30849,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "RW",
@@ -110670,8 +110620,7 @@
                   "BLK": 0
                 },
                 "player_id": 4687,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -110735,8 +110684,7 @@
                   "BLK": 1
                 },
                 "player_id": 8286,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -110752,21 +110700,20 @@
                   "BLK": 2
                 },
                 "player_id": 8906,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
                 "name": "Jaccob Slavin",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 },
                 "player_id": 5810,
                 "nhl_team": "CAR"
@@ -110785,8 +110732,7 @@
                   "BLK": null
                 },
                 "player_id": 6752,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "IR+",
@@ -110802,8 +110748,7 @@
                   "BLK": null
                 },
                 "player_id": 30544,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "IR+",
@@ -110819,8 +110764,7 @@
                   "BLK": null
                 },
                 "player_id": 33914,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "NA",
@@ -110836,8 +110780,7 @@
                   "BLK": null
                 },
                 "player_id": 32792,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -110853,8 +110796,7 @@
                   "BLK": null
                 },
                 "player_id": 33831,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "--",
@@ -110870,8 +110812,7 @@
                   "BLK": 2
                 },
                 "player_id": 7829,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "--",
@@ -110887,8 +110828,7 @@
                   "BLK": 5
                 },
                 "player_id": 6113,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "G",
@@ -110901,8 +110841,7 @@
                   "SHO": 0
                 },
                 "player_id": 5820,
-                "nhl_team": "NJ",
-                "game_status": "&#xe292;"
+                "nhl_team": "NJ"
               },
               {
                 "position": "G",
@@ -110973,7 +110912,7 @@
                 "nhl_team": "TB"
               },
               {
-                "position": "C",
+                "position": "IR+",
                 "name": "Mavrik Bourque",
                 "fan_points": 15,
                 "stats": {
@@ -111018,8 +110957,7 @@
                   "BLK": 2
                 },
                 "player_id": 8643,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -111038,7 +110976,7 @@
                 "nhl_team": "SEA"
               },
               {
-                "position": "LW",
+                "position": "--",
                 "name": "Tyler Toffoli",
                 "fan_points": 13,
                 "stats": {
@@ -111102,7 +111040,7 @@
                 "nhl_team": "UTA"
               },
               {
-                "position": "RW",
+                "position": "C",
                 "name": "Matt Savoie",
                 "fan_points": 14,
                 "stats": {
@@ -111115,8 +111053,7 @@
                   "BLK": 2
                 },
                 "player_id": 9277,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -111132,8 +111069,7 @@
                   "BLK": 1
                 },
                 "player_id": 8296,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "D",
@@ -111149,8 +111085,7 @@
                   "BLK": 5
                 },
                 "player_id": 6901,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "D",
@@ -111169,7 +111104,7 @@
                 "nhl_team": "CAR"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Charle-Edouard D'Astous",
                 "fan_points": 9,
                 "stats": {
@@ -111214,8 +111149,7 @@
                   "BLK": 2
                 },
                 "player_id": 30124,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "IR+",
@@ -111231,8 +111165,7 @@
                   "BLK": 2
                 },
                 "player_id": 6381,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "IR+",
@@ -111287,14 +111220,13 @@
                 "name": "Dylan Garand",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 8741,
-                "nhl_team": "NYR",
-                "game_status": "&#xe292;"
+                "nhl_team": "NYR"
               },
               {
                 "position": "G",
@@ -111339,7 +111271,7 @@
           },
           "winner": 3,
           "margin": 247,
-          "yahoo_status": "midevent",
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=3&mid2=7",
           "parsing": {
             "skaters_team1": 24,
@@ -111395,7 +111327,7 @@
                 "nhl_team": "LA"
               },
               {
-                "position": "C",
+                "position": "BN",
                 "name": "Charlie Coyle",
                 "fan_points": 40,
                 "stats": {
@@ -111408,11 +111340,10 @@
                   "BLK": 1
                 },
                 "player_id": 4988,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
-                "position": "LW",
+                "position": "C",
                 "name": "Pavel Zacha",
                 "fan_points": 45,
                 "stats": {
@@ -111425,8 +111356,7 @@
                   "BLK": 1
                 },
                 "player_id": 6748,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "LW",
@@ -111458,8 +111388,7 @@
                   "BLK": 1
                 },
                 "player_id": 6035,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -111475,11 +111404,10 @@
                   "BLK": 0
                 },
                 "player_id": 6766,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
-                "position": "RW",
+                "position": "LW",
                 "name": "Matthew Knies",
                 "fan_points": 73,
                 "stats": {
@@ -111492,8 +111420,7 @@
                   "BLK": 3
                 },
                 "player_id": 30227,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "RW",
@@ -111509,8 +111436,7 @@
                   "BLK": 2
                 },
                 "player_id": 5989,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "RW",
@@ -111542,8 +111468,7 @@
                   "BLK": 0
                 },
                 "player_id": 4699,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -111575,8 +111500,7 @@
                   "BLK": 1
                 },
                 "player_id": 32869,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -111611,7 +111535,7 @@
                 "nhl_team": "TB"
               },
               {
-                "position": "D",
+                "position": "IR+",
                 "name": "Matt Roy",
                 "fan_points": 8,
                 "stats": {
@@ -111640,11 +111564,10 @@
                   "BLK": 4
                 },
                 "player_id": 5703,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
-                "position": "BN",
+                "position": "RW",
                 "name": "Lucas Raymond",
                 "fan_points": 25,
                 "stats": {
@@ -111660,7 +111583,7 @@
                 "nhl_team": "DET"
               },
               {
-                "position": "IR+",
+                "position": "C",
                 "name": "Jiri Kulich",
                 "fan_points": 0,
                 "stats": {
@@ -111721,8 +111644,7 @@
                   "BLK": null
                 },
                 "player_id": 32888,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "NA",
@@ -111796,8 +111718,7 @@
                   "SHO": 0
                 },
                 "player_id": 5057,
-                "nhl_team": "COL",
-                "game_status": "&#xe032;"
+                "nhl_team": "COL"
               },
               {
                 "position": "G",
@@ -111810,15 +111731,14 @@
                   "SHO": null
                 },
                 "player_id": 6817,
-                "nhl_team": "PHI",
-                "game_status": "&#xe292;"
+                "nhl_team": "PHI"
               }
             ]
           },
           "team2": {
             "id": 10,
             "name": "Houston Signals",
-            "points": 362,
+            "points": 363,
             "games_played": 43,
             "games_available": 43,
             "games_remaining": 0,
@@ -111837,8 +111757,7 @@
                   "BLK": 4
                 },
                 "player_id": 6758,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "C",
@@ -111854,11 +111773,10 @@
                   "BLK": 2
                 },
                 "player_id": 8310,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
-                "position": "C",
+                "position": "--",
                 "name": "Michael McCarron",
                 "fan_points": 13,
                 "stats": {
@@ -111903,8 +111821,7 @@
                   "BLK": 0
                 },
                 "player_id": 8641,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -111936,8 +111853,7 @@
                   "BLK": 1
                 },
                 "player_id": 9207,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -111956,7 +111872,7 @@
                 "nhl_team": "TB"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Cole Caufield",
                 "fan_points": 26,
                 "stats": {
@@ -111969,8 +111885,7 @@
                   "BLK": 0
                 },
                 "player_id": 8293,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "RW",
@@ -111986,8 +111901,7 @@
                   "BLK": 1
                 },
                 "player_id": 8285,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "RW",
@@ -112035,8 +111949,7 @@
                   "BLK": 5
                 },
                 "player_id": 5765,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "D",
@@ -112052,8 +111965,7 @@
                   "BLK": 0
                 },
                 "player_id": 9154,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -112069,8 +111981,7 @@
                   "BLK": 6
                 },
                 "player_id": 6749,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "D",
@@ -112089,7 +112000,7 @@
                 "nhl_team": "SJ"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Mikhail Sergachev",
                 "fan_points": 7,
                 "stats": {
@@ -112118,8 +112029,7 @@
                   "BLK": null
                 },
                 "player_id": 8883,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "NA",
@@ -112135,8 +112045,7 @@
                   "BLK": null
                 },
                 "player_id": 32780,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "NA",
@@ -112184,8 +112093,7 @@
                   "BLK": null
                 },
                 "player_id": 30348,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "NA",
@@ -112201,8 +112109,7 @@
                   "BLK": null
                 },
                 "player_id": 33888,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "--",
@@ -112234,8 +112141,7 @@
                   "BLK": 0
                 },
                 "player_id": 32932,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "G",
@@ -112248,8 +112154,7 @@
                   "SHO": 0
                 },
                 "player_id": 30862,
-                "nhl_team": "MTL",
-                "game_status": "&#xe292;"
+                "nhl_team": "MTL"
               },
               {
                 "position": "G",
@@ -112262,17 +112167,16 @@
                   "SHO": 0
                 },
                 "player_id": 8291,
-                "nhl_team": "CHI",
-                "game_status": "&#xe032;"
+                "nhl_team": "CHI"
               },
               {
                 "position": "G",
                 "name": "Jacob Markstrom",
-                "fan_points": 20,
+                "fan_points": 21,
                 "stats": {
                   "W": 1,
                   "GA": 7,
-                  "SV": 36,
+                  "SV": 37,
                   "SHO": 0
                 },
                 "player_id": 4947,
@@ -112281,8 +112185,8 @@
             ]
           },
           "winner": 4,
-          "margin": 154,
-          "yahoo_status": "midevent",
+          "margin": 153,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=4&mid2=10",
           "parsing": {
             "skaters_team1": 25,
@@ -112335,20 +112239,19 @@
                   "BLK": 4
                 },
                 "player_id": 5462,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "C",
                 "name": "Sam Bennett",
-                "fan_points": 32,
+                "fan_points": 31,
                 "stats": {
                   "G": 0,
                   "A": 2,
                   "PPP": 1,
                   "SHP": 0,
                   "SOG": 8,
-                  "HIT": 6,
+                  "HIT": 5,
                   "BLK": 0
                 },
                 "player_id": 6370,
@@ -112389,14 +112292,14 @@
               {
                 "position": "LW",
                 "name": "Matthew Tkachuk",
-                "fan_points": 56,
+                "fan_points": 57,
                 "stats": {
                   "G": 1,
                   "A": 4,
                   "PPP": 3,
                   "SHP": 0,
                   "SOG": 9,
-                  "HIT": 1,
+                  "HIT": 2,
                   "BLK": 0
                 },
                 "player_id": 7114,
@@ -112416,8 +112319,7 @@
                   "BLK": 2
                 },
                 "player_id": 8357,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -112449,8 +112351,7 @@
                   "BLK": 0
                 },
                 "player_id": 30885,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "RW",
@@ -112489,13 +112390,13 @@
                 "name": "Mackie Samoskevich",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 },
                 "player_id": 30522,
                 "nhl_team": "SEA"
@@ -112530,8 +112431,7 @@
                   "BLK": 2
                 },
                 "player_id": 6476,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -112595,8 +112495,7 @@
                   "BLK": 0
                 },
                 "player_id": 31800,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "IR+",
@@ -112628,8 +112527,7 @@
                   "BLK": null
                 },
                 "player_id": 4683,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "NA",
@@ -112732,15 +112630,14 @@
                   "SHO": null
                 },
                 "player_id": 6486,
-                "nhl_team": "NYR",
-                "game_status": "&#xe292;"
+                "nhl_team": "NYR"
               }
             ]
           },
           "team2": {
             "id": 6,
             "name": "Omaha Bison",
-            "points": 448,
+            "points": 449,
             "games_played": 47,
             "games_available": 47,
             "games_remaining": 0,
@@ -112791,8 +112688,7 @@
                   "BLK": 0
                 },
                 "player_id": 30024,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "C",
@@ -112845,19 +112741,18 @@
               {
                 "position": "LW",
                 "name": "Zachary Bolduc",
-                "fan_points": 42,
+                "fan_points": 43,
                 "stats": {
                   "G": 3,
                   "A": 1,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 5,
-                  "HIT": 5,
+                  "HIT": 6,
                   "BLK": 0
                 },
                 "player_id": 8892,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "LW",
@@ -112889,8 +112784,7 @@
                   "BLK": 0
                 },
                 "player_id": 8287,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "RW",
@@ -112922,8 +112816,7 @@
                   "BLK": 5
                 },
                 "player_id": 7582,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "RW",
@@ -112955,8 +112848,7 @@
                   "BLK": 1
                 },
                 "player_id": 31751,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -113004,8 +112896,7 @@
                   "BLK": 2
                 },
                 "player_id": 33423,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "D",
@@ -113024,7 +112915,7 @@
                 "nhl_team": "WPG"
               },
               {
-                "position": "D",
+                "position": "IR+",
                 "name": "Mikey Anderson",
                 "fan_points": 11,
                 "stats": {
@@ -113127,8 +113018,7 @@
                   "SHO": 0
                 },
                 "player_id": 7170,
-                "nhl_team": "PHI",
-                "game_status": "&#xe032;"
+                "nhl_team": "PHI"
               },
               {
                 "position": "G",
@@ -113141,14 +113031,13 @@
                   "SHO": null
                 },
                 "player_id": 6784,
-                "nhl_team": "COL",
-                "game_status": "&#xe292;"
+                "nhl_team": "COL"
               }
             ]
           },
           "winner": 5,
-          "margin": 49,
-          "yahoo_status": "midevent",
+          "margin": 48,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=5&mid2=6",
           "parsing": {
             "skaters_team1": 24,
@@ -113204,7 +113093,7 @@
                 "nhl_team": "WSH"
               },
               {
-                "position": "C",
+                "position": "BN",
                 "name": "Nick Suzuki",
                 "fan_points": 38,
                 "stats": {
@@ -113217,8 +113106,7 @@
                   "BLK": 8
                 },
                 "player_id": 7528,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "C",
@@ -113234,8 +113122,7 @@
                   "BLK": 0
                 },
                 "player_id": 30611,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "LW",
@@ -113331,8 +113218,7 @@
                   "BLK": 1
                 },
                 "player_id": 32779,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "RW",
@@ -113380,8 +113266,7 @@
                   "BLK": 1
                 },
                 "player_id": 7950,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "D",
@@ -113397,8 +113282,7 @@
                   "BLK": 3
                 },
                 "player_id": 32793,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -113430,11 +113314,10 @@
                   "BLK": 3
                 },
                 "player_id": 7519,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
-                "position": "BN",
+                "position": "C",
                 "name": "Michael Misa",
                 "fan_points": 0,
                 "stats": {
@@ -113479,8 +113362,7 @@
                   "BLK": null
                 },
                 "player_id": 6834,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "IR+",
@@ -113496,8 +113378,7 @@
                   "BLK": 0
                 },
                 "player_id": 7554,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "NA",
@@ -113513,8 +113394,7 @@
                   "BLK": null
                 },
                 "player_id": 33449,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -113530,8 +113410,7 @@
                   "BLK": null
                 },
                 "player_id": 32884,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "NA",
@@ -113547,8 +113426,7 @@
                   "BLK": null
                 },
                 "player_id": 33887,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "NA",
@@ -113564,8 +113442,7 @@
                   "BLK": null
                 },
                 "player_id": 32769,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "NA",
@@ -113581,8 +113458,7 @@
                   "BLK": null
                 },
                 "player_id": 32777,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "G",
@@ -113595,18 +113471,17 @@
                   "SHO": 0
                 },
                 "player_id": 30201,
-                "nhl_team": "MTL",
-                "game_status": "&#xe032;"
+                "nhl_team": "MTL"
               },
               {
                 "position": "G",
                 "name": "Devin Cooley",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 8794,
                 "nhl_team": "CGY"
@@ -113629,7 +113504,7 @@
           "team2": {
             "id": 17,
             "name": "Victoria Cedars",
-            "points": 370,
+            "points": 371,
             "games_played": 39,
             "games_available": 39,
             "games_remaining": 0,
@@ -113664,25 +113539,23 @@
                   "BLK": 0
                 },
                 "player_id": 30559,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "C",
                 "name": "Aleksanteri Kaskimaki",
-                "fan_points": 30,
+                "fan_points": 31,
                 "stats": {
                   "G": 1,
                   "A": 2,
                   "PPP": 0,
                   "SHP": 0,
-                  "SOG": 2,
+                  "SOG": 3,
                   "HIT": 2,
                   "BLK": 1
                 },
                 "player_id": 32682,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "C",
@@ -113698,8 +113571,7 @@
                   "BLK": 1
                 },
                 "player_id": 33280,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "LW",
@@ -113715,8 +113587,7 @@
                   "BLK": 0
                 },
                 "player_id": 4685,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "LW",
@@ -113764,8 +113635,7 @@
                   "BLK": 1
                 },
                 "player_id": 30548,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "RW",
@@ -113813,8 +113683,7 @@
                   "BLK": 1
                 },
                 "player_id": 33425,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
@@ -113862,8 +113731,7 @@
                   "BLK": 1
                 },
                 "player_id": 5329,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -113895,8 +113763,7 @@
                   "BLK": 4
                 },
                 "player_id": 9280,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -113912,8 +113779,7 @@
                   "BLK": null
                 },
                 "player_id": 30555,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -113974,18 +113840,17 @@
                   "SHO": 0
                 },
                 "player_id": 7983,
-                "nhl_team": "ANA",
-                "game_status": "&#xe292;"
+                "nhl_team": "ANA"
               },
               {
                 "position": "G",
                 "name": "Carter George",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 32835,
                 "nhl_team": "LA"
@@ -114014,8 +113879,7 @@
                   "SHO": null
                 },
                 "player_id": 7579,
-                "nhl_team": "BOS",
-                "game_status": "&#xe032;"
+                "nhl_team": "BOS"
               },
               {
                 "position": "G",
@@ -114033,8 +113897,8 @@
             ]
           },
           "winner": 17,
-          "margin": 59,
-          "yahoo_status": "midevent",
+          "margin": 60,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=8&mid2=17",
           "parsing": {
             "skaters_team1": 25,
@@ -114087,8 +113951,7 @@
                   "BLK": 0
                 },
                 "player_id": 33428,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "C",
@@ -114104,11 +113967,10 @@
                   "BLK": 1
                 },
                 "player_id": 8879,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
-                "position": "C",
+                "position": "RW",
                 "name": "James Hagens",
                 "fan_points": 21,
                 "stats": {
@@ -114121,8 +113983,7 @@
                   "BLK": 0
                 },
                 "player_id": 33424,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "LW",
@@ -114141,7 +114002,7 @@
                 "nhl_team": "CAR"
               },
               {
-                "position": "LW",
+                "position": "--",
                 "name": "Alex DeBrincat",
                 "fan_points": 35,
                 "stats": {
@@ -114170,8 +114031,7 @@
                   "BLK": 1
                 },
                 "player_id": 30574,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -114222,7 +114082,7 @@
                 "nhl_team": "MIN"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Kaapo Kakko",
                 "fan_points": 5,
                 "stats": {
@@ -114238,7 +114098,7 @@
                 "nhl_team": "SEA"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Cole Knuble",
                 "fan_points": 2,
                 "stats": {
@@ -114251,11 +114111,10 @@
                   "BLK": 0
                 },
                 "player_id": 30631,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Jake Sanderson",
                 "fan_points": 10,
                 "stats": {
@@ -114268,8 +114127,7 @@
                   "BLK": 3
                 },
                 "player_id": 8645,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "D",
@@ -114285,8 +114143,7 @@
                   "BLK": 4
                 },
                 "player_id": 5370,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -114334,8 +114191,7 @@
                   "BLK": 1
                 },
                 "player_id": 32764,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "IR+",
@@ -114447,8 +114303,7 @@
                   "BLK": null
                 },
                 "player_id": 33818,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "NA",
@@ -114464,8 +114319,7 @@
                   "BLK": null
                 },
                 "player_id": 33422,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "--",
@@ -114546,8 +114400,7 @@
                   "BLK": 2
                 },
                 "player_id": 8279,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "C",
@@ -114563,8 +114416,7 @@
                   "BLK": 0
                 },
                 "player_id": 7523,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "C",
@@ -114580,8 +114432,7 @@
                   "BLK": 1
                 },
                 "player_id": 4990,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "C",
@@ -114661,8 +114512,7 @@
                   "BLK": 0
                 },
                 "player_id": 7267,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "RW",
@@ -114678,8 +114528,7 @@
                   "BLK": 0
                 },
                 "player_id": 31129,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "RW",
@@ -114695,8 +114544,7 @@
                   "BLK": 3
                 },
                 "player_id": 6862,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "RW",
@@ -114712,8 +114560,7 @@
                   "BLK": 0
                 },
                 "player_id": 5785,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "RW",
@@ -114729,8 +114576,7 @@
                   "BLK": 0
                 },
                 "player_id": 4240,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "D",
@@ -114762,8 +114608,7 @@
                   "BLK": 1
                 },
                 "player_id": 6760,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "D",
@@ -114798,7 +114643,7 @@
                 "nhl_team": "PIT"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "William Wallinder",
                 "fan_points": 13,
                 "stats": {
@@ -114862,7 +114707,7 @@
                 "nhl_team": "PIT"
               },
               {
-                "position": "IR+",
+                "position": "D",
                 "name": "Jakob Chychrun",
                 "fan_points": 0,
                 "stats": {
@@ -114981,14 +114826,13 @@
                   "SHO": null
                 },
                 "player_id": 6447,
-                "nhl_team": "NYI",
-                "game_status": "&#xe292;"
+                "nhl_team": "NYI"
               }
             ]
           },
           "winner": 9,
           "margin": 34,
-          "yahoo_status": "midevent",
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=9&mid2=20",
           "parsing": {
             "skaters_team1": 26,
@@ -115057,8 +114901,7 @@
                   "BLK": 1
                 },
                 "player_id": 5980,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "C",
@@ -115090,8 +114933,7 @@
                   "BLK": 1
                 },
                 "player_id": 4974,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "LW",
@@ -115155,8 +114997,7 @@
                   "BLK": 0
                 },
                 "player_id": 8887,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "RW",
@@ -115188,8 +115029,7 @@
                   "BLK": 3
                 },
                 "player_id": 4519,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "RW",
@@ -115205,8 +115045,7 @@
                   "BLK": 0
                 },
                 "player_id": 8301,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "D",
@@ -115222,8 +115061,7 @@
                   "BLK": 1
                 },
                 "player_id": 5496,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "D",
@@ -115239,8 +115077,7 @@
                   "BLK": 5
                 },
                 "player_id": 5749,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "D",
@@ -115272,8 +115109,7 @@
                   "BLK": 5
                 },
                 "player_id": 8665,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -115305,8 +115141,7 @@
                   "BLK": 0
                 },
                 "player_id": 7518,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "IR+",
@@ -115322,8 +115157,7 @@
                   "BLK": null
                 },
                 "player_id": 8282,
-                "nhl_team": "CHI",
-                "game_status": "W, 3-1 vs PHI"
+                "nhl_team": "CHI"
               },
               {
                 "position": "IR+",
@@ -115339,8 +115173,7 @@
                   "BLK": null
                 },
                 "player_id": 6890,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "IR+",
@@ -115478,8 +115311,7 @@
                   "SHO": 0
                 },
                 "player_id": 7541,
-                "nhl_team": "DAL",
-                "game_status": "&#xe032;"
+                "nhl_team": "DAL"
               }
             ]
           },
@@ -115537,8 +115369,7 @@
                   "BLK": 1
                 },
                 "player_id": 31759,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "C",
@@ -115682,8 +115513,7 @@
                   "BLK": 1
                 },
                 "player_id": 7527,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -115699,8 +115529,7 @@
                   "BLK": 4
                 },
                 "player_id": 31161,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "D",
@@ -115716,8 +115545,7 @@
                   "BLK": 7
                 },
                 "player_id": 5777,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "D",
@@ -115765,8 +115593,7 @@
                   "BLK": 0
                 },
                 "player_id": 30554,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -115814,8 +115641,7 @@
                   "BLK": null
                 },
                 "player_id": 32790,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "NA",
@@ -115831,8 +115657,7 @@
                   "BLK": null
                 },
                 "player_id": 32770,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "NA",
@@ -115848,8 +115673,7 @@
                   "BLK": null
                 },
                 "player_id": 33426,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "NA",
@@ -115881,8 +115705,7 @@
                   "BLK": null
                 },
                 "player_id": 30569,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "--",
@@ -115911,8 +115734,7 @@
                   "SHO": 0
                 },
                 "player_id": 9118,
-                "nhl_team": "CBJ",
-                "game_status": "&#xe292;"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "G",
@@ -115925,14 +115747,13 @@
                   "SHO": 0
                 },
                 "player_id": 7626,
-                "nhl_team": "BOS",
-                "game_status": "&#xe292;"
+                "nhl_team": "BOS"
               }
             ]
           },
           "winner": 11,
           "margin": 125,
-          "yahoo_status": "midevent",
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=11&mid2=12",
           "parsing": {
             "skaters_team1": 27,
@@ -115950,7 +115771,7 @@
           "team1": {
             "id": 13,
             "name": "Honolulu Guardians",
-            "points": 400,
+            "points": 399,
             "games_played": 39,
             "games_available": 39,
             "games_remaining": 0,
@@ -116001,25 +115822,23 @@
                   "BLK": 3
                 },
                 "player_id": 4969,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "C",
                 "name": "Jake Evans",
-                "fan_points": 10,
+                "fan_points": 9,
                 "stats": {
                   "G": 0,
                   "A": 0,
                   "PPP": 0,
                   "SHP": 0,
                   "SOG": 4,
-                  "HIT": 6,
+                  "HIT": 5,
                   "BLK": 0
                 },
                 "player_id": 6573,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "LW",
@@ -116035,8 +115854,7 @@
                   "BLK": 2
                 },
                 "player_id": 8668,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -116052,8 +115870,7 @@
                   "BLK": 2
                 },
                 "player_id": 8699,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "LW",
@@ -116069,8 +115886,7 @@
                   "BLK": 1
                 },
                 "player_id": 7636,
-                "nhl_team": "OTT",
-                "game_status": "L, 1-2 @ NYI"
+                "nhl_team": "OTT"
               },
               {
                 "position": "LW",
@@ -116134,11 +115950,10 @@
                   "BLK": 2
                 },
                 "player_id": 8682,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Ryan Winterton",
                 "fan_points": 2,
                 "stats": {
@@ -116167,11 +115982,10 @@
                   "BLK": 8
                 },
                 "player_id": 7122,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Ian Moore",
                 "fan_points": 10,
                 "stats": {
@@ -116184,8 +115998,7 @@
                   "BLK": 1
                 },
                 "player_id": 31617,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -116265,8 +116078,7 @@
                   "BLK": null
                 },
                 "player_id": 7525,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "IR+",
@@ -116314,8 +116126,7 @@
                   "BLK": null
                 },
                 "player_id": 33823,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -116331,8 +116142,7 @@
                   "BLK": null
                 },
                 "player_id": 33434,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "NA",
@@ -116348,8 +116158,7 @@
                   "BLK": null
                 },
                 "player_id": 33921,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "NA",
@@ -116365,8 +116174,7 @@
                   "BLK": null
                 },
                 "player_id": 32830,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "G",
@@ -116379,8 +116187,7 @@
                   "SHO": 0
                 },
                 "player_id": 8004,
-                "nhl_team": "STL",
-                "game_status": "&#xe032;"
+                "nhl_team": "STL"
               },
               {
                 "position": "G",
@@ -116432,8 +116239,7 @@
                   "BLK": 2
                 },
                 "player_id": 6743,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "C",
@@ -116449,8 +116255,7 @@
                   "BLK": 1
                 },
                 "player_id": 6369,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "C",
@@ -116466,8 +116271,7 @@
                   "BLK": 2
                 },
                 "player_id": 6791,
-                "nhl_team": "DAL",
-                "game_status": "L, 2-3 @ MTL"
+                "nhl_team": "DAL"
               },
               {
                 "position": "C",
@@ -116499,8 +116303,7 @@
                   "BLK": 0
                 },
                 "player_id": 8288,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "LW",
@@ -116548,8 +116351,7 @@
                   "BLK": 2
                 },
                 "player_id": 8674,
-                "nhl_team": "BOS",
-                "game_status": "W, 4-1 @ NJ"
+                "nhl_team": "BOS"
               },
               {
                 "position": "RW",
@@ -116565,8 +116367,7 @@
                   "BLK": 0
                 },
                 "player_id": 34096,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "RW",
@@ -116630,8 +116431,7 @@
                   "BLK": 2
                 },
                 "player_id": 7908,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "D",
@@ -116695,21 +116495,20 @@
                   "BLK": 7
                 },
                 "player_id": 6857,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
                 "name": "Zayne Parekh",
                 "fan_points": 0,
                 "stats": {
-                  "G": 0,
-                  "A": 0,
-                  "PPP": 0,
-                  "SHP": 0,
-                  "SOG": 0,
-                  "HIT": 0,
-                  "BLK": 0
+                  "G": null,
+                  "A": null,
+                  "PPP": null,
+                  "SHP": null,
+                  "SOG": null,
+                  "HIT": null,
+                  "BLK": null
                 },
                 "player_id": 32773,
                 "nhl_team": "CGY"
@@ -116728,12 +116527,11 @@
                   "BLK": null
                 },
                 "player_id": 5096,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "IR+",
-                "name": "Quentin Musty IR-NR",
+                "name": "Quentin Musty",
                 "fan_points": 0,
                 "stats": {
                   "G": null,
@@ -116777,8 +116575,7 @@
                   "BLK": null
                 },
                 "player_id": 31530,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "NA",
@@ -116794,8 +116591,7 @@
                   "BLK": null
                 },
                 "player_id": 31755,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "NA",
@@ -116811,8 +116607,7 @@
                   "BLK": null
                 },
                 "player_id": 32625,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "NA",
@@ -116828,8 +116623,7 @@
                   "BLK": null
                 },
                 "player_id": 31876,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "G",
@@ -116842,28 +116636,26 @@
                   "SHO": 0
                 },
                 "player_id": 30111,
-                "nhl_team": "EDM",
-                "game_status": "&#xe032;"
+                "nhl_team": "EDM"
               },
               {
                 "position": "G",
                 "name": "Tristan Jarry",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 6024,
-                "nhl_team": "EDM",
-                "game_status": "&#xe292;"
+                "nhl_team": "EDM"
               }
             ]
           },
           "winner": 13,
-          "margin": 82,
-          "yahoo_status": "midevent",
+          "margin": 81,
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=13&mid2=16",
           "parsing": {
             "skaters_team1": 25,
@@ -116919,7 +116711,7 @@
                 "nhl_team": "WPG"
               },
               {
-                "position": "C",
+                "position": "--",
                 "name": "Jack Eichel",
                 "fan_points": 28,
                 "stats": {
@@ -116948,8 +116740,7 @@
                   "BLK": 0
                 },
                 "player_id": 6427,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "LW",
@@ -116981,8 +116772,7 @@
                   "BLK": 0
                 },
                 "player_id": 5362,
-                "nhl_team": "EDM",
-                "game_status": "W, 4-3 @ CBJ"
+                "nhl_team": "EDM"
               },
               {
                 "position": "LW",
@@ -116998,8 +116788,7 @@
                   "BLK": 2
                 },
                 "player_id": 31883,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "RW",
@@ -117015,8 +116804,7 @@
                   "BLK": 3
                 },
                 "player_id": 6055,
-                "nhl_team": "STL",
-                "game_status": "L, 2-4 vs NYR"
+                "nhl_team": "STL"
               },
               {
                 "position": "RW",
@@ -117032,11 +116820,10 @@
                   "BLK": 0
                 },
                 "player_id": 5367,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Juraj Slafkovský",
                 "fan_points": 8,
                 "stats": {
@@ -117049,8 +116836,7 @@
                   "BLK": 1
                 },
                 "player_id": 9269,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -117066,11 +116852,10 @@
                   "BLK": 4
                 },
                 "player_id": 5987,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
-                "position": "D",
+                "position": "IR+",
                 "name": "Rasmus Andersson",
                 "fan_points": 3,
                 "stats": {
@@ -117099,8 +116884,7 @@
                   "BLK": 2
                 },
                 "player_id": 6799,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
                 "position": "D",
@@ -117132,11 +116916,10 @@
                   "BLK": 4
                 },
                 "player_id": 9278,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Brayden McNabb",
                 "fan_points": 8,
                 "stats": {
@@ -117152,7 +116935,7 @@
                 "nhl_team": "VGK"
               },
               {
-                "position": "IR+",
+                "position": "LW",
                 "name": "Viktor Arvidsson",
                 "fan_points": 2,
                 "stats": {
@@ -117229,8 +117012,7 @@
                   "BLK": null
                 },
                 "player_id": 33827,
-                "nhl_team": "COL",
-                "game_status": "L, 3-4 @ ANA"
+                "nhl_team": "COL"
               },
               {
                 "position": "--",
@@ -117259,8 +117041,7 @@
                   "SHO": 0
                 },
                 "player_id": 4003,
-                "nhl_team": "NYI",
-                "game_status": "&#xe032;"
+                "nhl_team": "NYI"
               },
               {
                 "position": "G",
@@ -117273,8 +117054,7 @@
                   "SHO": 0
                 },
                 "player_id": 5753,
-                "nhl_team": "NYR",
-                "game_status": "&#xe032;"
+                "nhl_team": "NYR"
               },
               {
                 "position": "G",
@@ -117326,8 +117106,7 @@
                   "BLK": 1
                 },
                 "player_id": 5376,
-                "nhl_team": "NYR",
-                "game_status": "W, 4-2 @ STL"
+                "nhl_team": "NYR"
               },
               {
                 "position": "C",
@@ -117346,7 +117125,7 @@
                 "nhl_team": "MIN"
               },
               {
-                "position": "C",
+                "position": "--",
                 "name": "Luca Del Bel Belluz",
                 "fan_points": 45,
                 "stats": {
@@ -117359,11 +117138,10 @@
                   "BLK": 3
                 },
                 "player_id": 9312,
-                "nhl_team": "CBJ",
-                "game_status": "L, 3-4 vs EDM"
+                "nhl_team": "CBJ"
               },
               {
-                "position": "C",
+                "position": "--",
                 "name": "Alex Newhook",
                 "fan_points": 3,
                 "stats": {
@@ -117376,8 +117154,7 @@
                   "BLK": 0
                 },
                 "player_id": 8294,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "LW",
@@ -117409,8 +117186,7 @@
                   "BLK": 0
                 },
                 "player_id": 8663,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
                 "position": "LW",
@@ -117426,8 +117202,7 @@
                   "BLK": 3
                 },
                 "player_id": 8683,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "LW",
@@ -117443,8 +117218,7 @@
                   "BLK": 4
                 },
                 "player_id": 5573,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "RW",
@@ -117463,7 +117237,7 @@
                 "nhl_team": "WSH"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Jack Quinn",
                 "fan_points": 5,
                 "stats": {
@@ -117479,7 +117253,7 @@
                 "nhl_team": "BUF"
               },
               {
-                "position": "RW",
+                "position": "--",
                 "name": "Connor Brown",
                 "fan_points": 9,
                 "stats": {
@@ -117492,11 +117266,10 @@
                   "BLK": 2
                 },
                 "player_id": 5846,
-                "nhl_team": "NJ",
-                "game_status": "L, 1-4 vs BOS"
+                "nhl_team": "NJ"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Noah Dobson",
                 "fan_points": 10,
                 "stats": {
@@ -117509,8 +117282,7 @@
                   "BLK": 1
                 },
                 "player_id": 7910,
-                "nhl_team": "MTL",
-                "game_status": "W, 3-2 vs DAL"
+                "nhl_team": "MTL"
               },
               {
                 "position": "D",
@@ -117526,11 +117298,10 @@
                   "BLK": 3
                 },
                 "player_id": 6383,
-                "nhl_team": "PHI",
-                "game_status": "L, 1-3 @ CHI"
+                "nhl_team": "PHI"
               },
               {
-                "position": "D",
+                "position": "--",
                 "name": "Jackson LaCombe",
                 "fan_points": 5,
                 "stats": {
@@ -117543,8 +117314,7 @@
                   "BLK": 2
                 },
                 "player_id": 30154,
-                "nhl_team": "ANA",
-                "game_status": "W, 4-3 vs COL"
+                "nhl_team": "ANA"
               },
               {
                 "position": "D",
@@ -117608,8 +117378,7 @@
                   "BLK": null
                 },
                 "player_id": 5988,
-                "nhl_team": "NYI",
-                "game_status": "W, 2-1 vs OTT"
+                "nhl_team": "NYI"
               },
               {
                 "position": "G",
@@ -117622,22 +117391,20 @@
                   "SHO": 0
                 },
                 "player_id": 4854,
-                "nhl_team": "CBJ",
-                "game_status": "&#xe032;"
+                "nhl_team": "CBJ"
               },
               {
                 "position": "G",
                 "name": "Ilya Nabokov",
                 "fan_points": 0,
                 "stats": {
-                  "W": 0,
-                  "GA": 0,
-                  "SV": 0,
-                  "SHO": 0
+                  "W": null,
+                  "GA": null,
+                  "SV": null,
+                  "SHO": null
                 },
                 "player_id": 32854,
-                "nhl_team": "COL",
-                "game_status": "&#xe292;"
+                "nhl_team": "COL"
               },
               {
                 "position": "G",
@@ -117689,8 +117456,7 @@
                   "SHO": null
                 },
                 "player_id": 34003,
-                "nhl_team": "BOS",
-                "game_status": "&#xe292;"
+                "nhl_team": "BOS"
               },
               {
                 "position": "G",
@@ -117703,8 +117469,7 @@
                   "SHO": null
                 },
                 "player_id": 32838,
-                "nhl_team": "NJ",
-                "game_status": "&#xe292;"
+                "nhl_team": "NJ"
               },
               {
                 "position": "G",
@@ -117736,7 +117501,7 @@
           },
           "winner": 14,
           "margin": 118,
-          "yahoo_status": "midevent",
+          "yahoo_status": "postevent",
           "source": "https://hockey.fantasysports.yahoo.com/hockey/4309/matchup?week=13&mid1=14&mid2=19",
           "parsing": {
             "skaters_team1": 22,
