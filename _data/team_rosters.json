@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-28T07:30:50.270Z",
+  "updated_at": "2026-12-28T08:00:50.138Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -4677,6 +4677,62 @@
           }
         },
         {
+          "player_key": "477.p.8644",
+          "name": "Lucas Raymond",
+          "position": "RW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 455,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 14,
+              "2": 23,
+              "8": 12,
+              "11": 0,
+              "14": 98,
+              "31": 17,
+              "32": 10
+            },
+            "available": true
+          },
+          "age": 24,
+          "birth_date": "2002-03-28",
+          "nhl_player_id": 8482078,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 438,
+            "goals": 137,
+            "assists": 230,
+            "points": 367,
+            "plusMinus": -73,
+            "pim": 122,
+            "powerPlayGoals": 35,
+            "powerPlayPoints": 129,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 24,
+            "shots": 944,
+            "shootingPctg": 0.1451,
+            "avgToi": "18:18"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2020,
+            "team": "DET",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 4,
+            "overall_pick": 4
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
+          }
+        },
+        {
           "player_key": "477.p.7944",
           "name": "Martin Fehervary",
           "position": "D",
@@ -5009,62 +5065,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 16
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8644",
-          "name": "Lucas Raymond",
-          "position": "RW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 455,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 14,
-              "2": 23,
-              "8": 12,
-              "11": 0,
-              "14": 98,
-              "31": 17,
-              "32": 10
-            },
-            "available": true
-          },
-          "age": 24,
-          "birth_date": "2002-03-28",
-          "nhl_player_id": 8482078,
-          "nhl_team": "DET",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 438,
-            "goals": 137,
-            "assists": 230,
-            "points": 367,
-            "plusMinus": -73,
-            "pim": 122,
-            "powerPlayGoals": 35,
-            "powerPlayPoints": 129,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 24,
-            "shots": 944,
-            "shootingPctg": 0.1451,
-            "avgToi": "18:18"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2020,
-            "team": "DET",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 4,
-            "overall_pick": 4
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 38
             }
           }
         },
@@ -9610,62 +9610,6 @@
           }
         },
         {
-          "player_key": "477.p.7528",
-          "name": "Nick Suzuki",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 494,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 15,
-              "2": 22,
-              "8": 11,
-              "11": 0,
-              "14": 80,
-              "31": 42,
-              "32": 27
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-08-10",
-          "nhl_player_id": 8480018,
-          "nhl_team": "MTL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 569,
-            "goals": 181,
-            "assists": 330,
-            "points": 511,
-            "plusMinus": -19,
-            "pim": 171,
-            "powerPlayGoals": 56,
-            "powerPlayPoints": 176,
-            "shorthandedGoals": 8,
-            "gameWinningGoals": 21,
-            "shots": 1213,
-            "shootingPctg": 0.1492,
-            "avgToi": "19:53"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "VGK",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 13,
-            "overall_pick": 13
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 32
-            }
-          }
-        },
-        {
           "player_key": "477.p.30611",
           "name": "Denver Barkey",
           "position": "C",
@@ -9718,6 +9662,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 35
+            }
+          }
+        },
+        {
+          "player_key": "477.p.33420",
+          "name": "Michael Misa",
+          "position": "C",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 273,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 11,
+              "8": 4,
+              "11": 0,
+              "14": 64,
+              "31": 19,
+              "32": 19
+            },
+            "available": true
+          },
+          "age": 19,
+          "birth_date": "2007-02-16",
+          "nhl_player_id": 8485402,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 85,
+            "goals": 16,
+            "assists": 23,
+            "points": 39,
+            "plusMinus": -12,
+            "pim": 20,
+            "powerPlayGoals": 3,
+            "powerPlayPoints": 8,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 2,
+            "shots": 122,
+            "shootingPctg": 0.1311,
+            "avgToi": "13:48"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2025,
+            "team": "SJS",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 2,
+            "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 40
             }
           }
         },
@@ -10394,58 +10394,58 @@
           }
         },
         {
-          "player_key": "477.p.33420",
-          "name": "Michael Misa",
+          "player_key": "477.p.7528",
+          "name": "Nick Suzuki",
           "position": "C",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 273,
+            "fan_points": 494,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 7,
-              "2": 11,
-              "8": 4,
+              "1": 15,
+              "2": 22,
+              "8": 11,
               "11": 0,
-              "14": 64,
-              "31": 19,
-              "32": 19
+              "14": 80,
+              "31": 42,
+              "32": 27
             },
             "available": true
           },
-          "age": 19,
-          "birth_date": "2007-02-16",
-          "nhl_player_id": 8485402,
-          "nhl_team": "SJS",
+          "age": 27,
+          "birth_date": "1999-08-10",
+          "nhl_player_id": 8480018,
+          "nhl_team": "MTL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 85,
-            "goals": 16,
-            "assists": 23,
-            "points": 39,
-            "plusMinus": -12,
-            "pim": 20,
-            "powerPlayGoals": 3,
-            "powerPlayPoints": 8,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 2,
-            "shots": 122,
-            "shootingPctg": 0.1311,
-            "avgToi": "13:48"
+            "gamesPlayed": 569,
+            "goals": 181,
+            "assists": 330,
+            "points": 511,
+            "plusMinus": -19,
+            "pim": 171,
+            "powerPlayGoals": 56,
+            "powerPlayPoints": 176,
+            "shorthandedGoals": 8,
+            "gameWinningGoals": 21,
+            "shots": 1213,
+            "shootingPctg": 0.1492,
+            "avgToi": "19:53"
           },
           "career_stats_available": true,
           "draft_info": {
-            "year": 2025,
-            "team": "SJS",
+            "year": 2017,
+            "team": "VGK",
             "team_id": null,
             "round": 1,
-            "pick_in_round": 2,
-            "overall_pick": 2
+            "pick_in_round": 13,
+            "overall_pick": 13
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 32
             }
           }
         },
@@ -10768,55 +10768,6 @@
           "featured_stats": null
         },
         {
-          "player_key": "477.p.30201",
-          "name": "Jacob Fowler",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 496,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 12,
-              "22": 61,
-              "25": 593,
-              "27": 2
-            },
-            "available": true
-          },
-          "age": 22,
-          "birth_date": "2004-11-24",
-          "nhl_player_id": 8484170,
-          "nhl_team": "MTL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 40,
-            "wins": 21,
-            "losses": 12,
-            "shutouts": 3,
-            "goalsAgainst": 102,
-            "goalsAgainstAvg": 2.547169,
-            "savePctg": 0.907441,
-            "shotsAgainst": 1102,
-            "timeOnIce": "2402:40"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2023,
-            "team": "MTL",
-            "team_id": null,
-            "round": 3,
-            "pick_in_round": 5,
-            "overall_pick": 69
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 23
-            }
-          }
-        },
-        {
           "player_key": "477.p.8794",
           "name": "Devin Cooley",
           "position": "G",
@@ -10904,6 +10855,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 6
+            }
+          }
+        },
+        {
+          "player_key": "477.p.30201",
+          "name": "Jacob Fowler",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 496,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 12,
+              "22": 61,
+              "25": 593,
+              "27": 2
+            },
+            "available": true
+          },
+          "age": 22,
+          "birth_date": "2004-11-24",
+          "nhl_player_id": 8484170,
+          "nhl_team": "MTL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 40,
+            "wins": 21,
+            "losses": 12,
+            "shutouts": 3,
+            "goalsAgainst": 102,
+            "goalsAgainstAvg": 2.547169,
+            "savePctg": 0.907441,
+            "shotsAgainst": 1102,
+            "timeOnIce": "2402:40"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2023,
+            "team": "MTL",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 5,
+            "overall_pick": 69
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
             }
           }
         }
@@ -18544,62 +18544,6 @@
           }
         },
         {
-          "player_key": "477.p.6795",
-          "name": "Rasmus Andersson",
-          "position": "D",
-          "status": "DTD",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 308,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 4,
-              "2": 9,
-              "8": 2,
-              "11": 1,
-              "14": 64,
-              "31": 9,
-              "32": 61
-            },
-            "available": true
-          },
-          "age": 30,
-          "birth_date": "1996-10-27",
-          "nhl_player_id": 8478397,
-          "nhl_team": "VGK",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 654,
-            "goals": 68,
-            "assists": 223,
-            "points": 291,
-            "plusMinus": -20,
-            "pim": 376,
-            "powerPlayGoals": 14,
-            "powerPlayPoints": 84,
-            "shorthandedGoals": 3,
-            "gameWinningGoals": 9,
-            "shots": 1218,
-            "shootingPctg": 0.0558,
-            "avgToi": "21:43"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2015,
-            "team": "CGY",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 23,
-            "overall_pick": 53
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 37
-            }
-          }
-        },
-        {
           "player_key": "477.p.6799",
           "name": "Jonas Siegenthaler",
           "position": "D",
@@ -18813,6 +18757,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
+            }
+          }
+        },
+        {
+          "player_key": "477.p.6795",
+          "name": "Rasmus Andersson",
+          "position": "D",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 308,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 4,
+              "2": 9,
+              "8": 2,
+              "11": 1,
+              "14": 64,
+              "31": 9,
+              "32": 61
+            },
+            "available": true
+          },
+          "age": 30,
+          "birth_date": "1996-10-27",
+          "nhl_player_id": 8478397,
+          "nhl_team": "VGK",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 654,
+            "goals": 68,
+            "assists": 223,
+            "points": 291,
+            "plusMinus": -20,
+            "pim": 376,
+            "powerPlayGoals": 14,
+            "powerPlayPoints": 84,
+            "shorthandedGoals": 3,
+            "gameWinningGoals": 9,
+            "shots": 1218,
+            "shootingPctg": 0.0558,
+            "avgToi": "21:43"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2015,
+            "team": "CGY",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 23,
+            "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
             }
           }
         },
