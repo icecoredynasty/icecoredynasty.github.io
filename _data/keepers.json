@@ -156,11 +156,6 @@
     "cincinnati-rivermen": {
       "keepers": [
         {
-          "player": "Dylan Larkin",
-          "pos": "C",
-          "salary": 34
-        },
-        {
           "player": "Mavrik Bourque",
           "pos": "C",
           "salary": 15
@@ -183,7 +178,12 @@
         {
           "player": "Jonathan Lekkerimäki",
           "pos": "RW",
-          "salary": 7
+          "salary": 6
+        },
+        {
+          "player": "Vincent Trocheck",
+          "pos": "C",
+          "salary": 37
         },
         {
           "player": "Nick Schmaltz",
@@ -201,9 +201,24 @@
           "salary": 38
         },
         {
+          "player": "Shayne Gostisbehere",
+          "pos": "D",
+          "salary": 25
+        },
+        {
           "player": "Dmitri Simashev",
           "pos": "D",
           "salary": 4
+        },
+        {
+          "player": "Tyler Kleven",
+          "pos": "D",
+          "salary": 4
+        },
+        {
+          "player": "Dylan Larkin",
+          "pos": "C",
+          "salary": 34
         },
         {
           "player": "Dylan Garand",
@@ -221,9 +236,14 @@
           "player": "Ryan Ufko",
           "pos": "D",
           "salary": 1
+        },
+        {
+          "player": "Jack Ivankovic",
+          "pos": "G",
+          "salary": 1
         }
       ],
-      "saved_at": "2026-12-23T20:04:08.554Z"
+      "saved_at": "2026-12-28T00:04:08.466Z"
     },
     "cleveland-forge": {
       "keepers": [
