@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-28T15:30:48.758Z",
+  "updated_at": "2026-12-28T16:00:49.208Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1197,6 +1197,55 @@
           }
         },
         {
+          "player_key": "477.p.7569",
+          "name": "Ukko-Pekka Luukkonen",
+          "position": "G",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 375,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 12,
+              "22": 61,
+              "25": 485,
+              "27": 1
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-03-09",
+          "nhl_player_id": 8480045,
+          "nhl_team": "BUF",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 211,
+            "wins": 105,
+            "losses": 80,
+            "shutouts": 9,
+            "goalsAgainst": 599,
+            "goalsAgainstAvg": 2.970194,
+            "savePctg": 0.899087,
+            "shotsAgainst": 5916,
+            "timeOnIce": "12100:13"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "BUF",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 23,
+            "overall_pick": 54
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 21
+            }
+          }
+        },
+        {
           "player_key": "477.p.30866",
           "name": "Sergei Murashov",
           "position": "G",
@@ -1291,55 +1340,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 27
-            }
-          }
-        },
-        {
-          "player_key": "477.p.7569",
-          "name": "Ukko-Pekka Luukkonen",
-          "position": "G",
-          "status": "DTD",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 375,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 12,
-              "22": 61,
-              "25": 485,
-              "27": 1
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-03-09",
-          "nhl_player_id": 8480045,
-          "nhl_team": "BUF",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 211,
-            "wins": 105,
-            "losses": 80,
-            "shutouts": 9,
-            "goalsAgainst": 599,
-            "goalsAgainstAvg": 2.970194,
-            "savePctg": 0.899087,
-            "shotsAgainst": 5916,
-            "timeOnIce": "12100:13"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "BUF",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 23,
-            "overall_pick": 54
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 21
             }
           }
         },
@@ -5079,7 +5079,7 @@
           "player_key": "477.p.9296",
           "name": "Jiri Kulich",
           "position": "C",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -13055,7 +13055,7 @@
           "nhl_team": "MTL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 267,
+            "gamesPlayed": 269,
             "goals": 11,
             "assists": 27,
             "points": 38,
@@ -13065,15 +13065,15 @@
             "powerPlayPoints": 3,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 279,
-            "shootingPctg": 0.0394,
+            "shots": 282,
+            "shootingPctg": 0.039,
             "avgToi": "14:04"
           },
           "career_stats_available": true,
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 39
             }
           }
         },
