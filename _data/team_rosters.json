@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-28T17:30:50.501Z",
+  "updated_at": "2026-12-28T18:00:47.195Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -18316,7 +18316,7 @@
           "player_key": "477.p.6480",
           "name": "Viktor Arvidsson",
           "position": "LW",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -24211,7 +24211,7 @@
           "player_key": "477.p.3638",
           "name": "Evgeni Malkin",
           "position": "C",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -26532,7 +26532,7 @@
           "player_key": "477.p.4240",
           "name": "Patrick Kane",
           "position": "RW",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
