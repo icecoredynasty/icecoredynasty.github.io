@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-29T13:00:50.797Z",
+  "updated_at": "2026-12-29T13:30:50.531Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -20292,55 +20292,6 @@
           }
         },
         {
-          "player_key": "477.p.8314",
-          "name": "Pyotr Kochetkov",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 442,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 20,
-              "22": 42,
-              "25": 429,
-              "27": 3
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-06-25",
-          "nhl_player_id": 8481611,
-          "nhl_team": "CAR",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 147,
-            "wins": 90,
-            "losses": 40,
-            "shutouts": 14,
-            "goalsAgainst": 335,
-            "goalsAgainstAvg": 2.357078,
-            "savePctg": 0.90549,
-            "shotsAgainst": 3534,
-            "timeOnIce": "8527:30"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2019,
-            "team": "CAR",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 5,
-            "overall_pick": 36
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 22
-            }
-          }
-        },
-        {
           "player_key": "477.p.5734",
           "name": "Anthony Stolarz",
           "position": "G",
@@ -20386,6 +20337,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 20
+            }
+          }
+        },
+        {
+          "player_key": "477.p.8314",
+          "name": "Pyotr Kochetkov",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 442,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 20,
+              "22": 42,
+              "25": 429,
+              "27": 3
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-06-25",
+          "nhl_player_id": 8481611,
+          "nhl_team": "CAR",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 147,
+            "wins": 90,
+            "losses": 40,
+            "shutouts": 14,
+            "goalsAgainst": 335,
+            "goalsAgainstAvg": 2.357078,
+            "savePctg": 0.90549,
+            "shotsAgainst": 3534,
+            "timeOnIce": "8527:30"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "CAR",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 5,
+            "overall_pick": 36
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 22
             }
           }
         },
@@ -24956,6 +24956,62 @@
           }
         },
         {
+          "player_key": "477.p.8331",
+          "name": "Nick Robertson",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 191,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 5,
+              "8": 0,
+              "11": 1,
+              "14": 43,
+              "31": 7,
+              "32": 20
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-09-11",
+          "nhl_player_id": 8481582,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 261,
+            "goals": 55,
+            "assists": 45,
+            "points": 100,
+            "plusMinus": -8,
+            "pim": 40,
+            "powerPlayGoals": 5,
+            "powerPlayPoints": 9,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 8,
+            "shots": 428,
+            "shootingPctg": 0.1285,
+            "avgToi": "12:00"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "TOR",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 22,
+            "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
+          }
+        },
+        {
           "player_key": "477.p.6383",
           "name": "Travis Sanheim",
           "position": "D",
@@ -25344,62 +25400,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8331",
-          "name": "Nick Robertson",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 191,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 5,
-              "8": 0,
-              "11": 1,
-              "14": 43,
-              "31": 7,
-              "32": 20
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-09-11",
-          "nhl_player_id": 8481582,
-          "nhl_team": "PIT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 261,
-            "goals": 55,
-            "assists": 45,
-            "points": 100,
-            "plusMinus": -8,
-            "pim": 40,
-            "powerPlayGoals": 5,
-            "powerPlayPoints": 9,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 8,
-            "shots": 428,
-            "shootingPctg": 0.1285,
-            "avgToi": "12:00"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2019,
-            "team": "TOR",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 22,
-            "overall_pick": 53
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 27
             }
           }
         },
