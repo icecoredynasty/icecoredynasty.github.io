@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-29T18:00:47.031Z",
+  "updated_at": "2026-12-29T18:30:47.055Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1298,7 +1298,7 @@
           "player_key": "477.p.7569",
           "name": "Ukko-Pekka Luukkonen",
           "position": "G",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -21287,7 +21287,7 @@
           "player_key": "477.p.32773",
           "name": "Zayne Parekh",
           "position": "D",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
