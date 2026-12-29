@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-29T16:30:47.224Z",
+  "updated_at": "2026-12-29T17:00:46.797Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -16464,7 +16464,7 @@
           "player_key": "477.p.7626",
           "name": "Jeremy Swayman",
           "position": "G",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -25603,7 +25603,7 @@
           "player_key": "477.p.8722",
           "name": "Nico Daws",
           "position": "G",
-          "status": "IR",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
