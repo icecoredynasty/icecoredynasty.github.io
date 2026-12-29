@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-29T19:30:46.795Z",
+  "updated_at": "2026-12-29T20:00:46.874Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1804,18 +1804,18 @@
           "nhl_team": "OTT",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 1383,
+            "gamesPlayed": 1384,
             "goals": 386,
             "assists": 799,
             "points": 1185,
-            "plusMinus": 49,
+            "plusMinus": 48,
             "pim": 536,
             "powerPlayGoals": 101,
             "powerPlayPoints": 425,
             "shorthandedGoals": 9,
             "gameWinningGoals": 62,
-            "shots": 3377,
-            "shootingPctg": 0.1143,
+            "shots": 3378,
+            "shootingPctg": 0.1142,
             "avgToi": "19:13"
           },
           "career_stats_available": true,
@@ -1829,7 +1829,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 39
             }
           }
         },
@@ -1860,18 +1860,18 @@
           "nhl_team": "EDM",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 607,
+            "gamesPlayed": 609,
             "goals": 106,
             "assists": 152,
             "points": 258,
-            "plusMinus": -7,
+            "plusMinus": -8,
             "pim": 165,
             "powerPlayGoals": 8,
             "powerPlayPoints": 28,
             "shorthandedGoals": 9,
             "gameWinningGoals": 21,
-            "shots": 977,
-            "shootingPctg": 0.1084,
+            "shots": 978,
+            "shootingPctg": 0.10830000000000001,
             "avgToi": "14:37"
           },
           "career_stats_available": true,
@@ -1885,7 +1885,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 41
             }
           }
         },
@@ -1916,18 +1916,18 @@
           "nhl_team": "LAK",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 746,
-            "goals": 245,
-            "assists": 263,
-            "points": 508,
-            "plusMinus": 36,
+            "gamesPlayed": 747,
+            "goals": 246,
+            "assists": 264,
+            "points": 510,
+            "plusMinus": 38,
             "pim": 463,
             "powerPlayGoals": 46,
             "powerPlayPoints": 142,
             "shorthandedGoals": 13,
             "gameWinningGoals": 40,
-            "shots": 1862,
-            "shootingPctg": 0.1315,
+            "shots": 1865,
+            "shootingPctg": 0.1319,
             "avgToi": "17:14"
           },
           "career_stats_available": true,
@@ -1941,7 +1941,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
@@ -1972,12 +1972,12 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 370,
+            "gamesPlayed": 371,
             "goals": 73,
-            "assists": 74,
-            "points": 147,
-            "plusMinus": 2,
-            "pim": 209,
+            "assists": 76,
+            "points": 149,
+            "plusMinus": 4,
+            "pim": 211,
             "powerPlayGoals": 10,
             "powerPlayPoints": 19,
             "shorthandedGoals": 3,
@@ -1990,7 +1990,7 @@
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 33
+              "gamesPlayed": 34
             }
           }
         },
@@ -2166,7 +2166,7 @@
           "player_key": "477.p.30221",
           "name": "Luke Hughes",
           "position": "D",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
