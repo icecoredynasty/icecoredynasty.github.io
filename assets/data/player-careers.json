@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:30:47.052Z",
+  "updated_at": "2026-12-29T10:00:46.442Z",
   "players": {
     "477.p.4786": {
       "player_key": "477.p.4786",
@@ -192823,7 +192823,7 @@
       "position": "C",
       "nhl_player_id": 8478133,
       "career_stats": {
-        "gamesPlayed": 457,
+        "gamesPlayed": 458,
         "goals": 57,
         "assists": 107,
         "points": 164,
@@ -192833,8 +192833,8 @@
         "powerPlayPoints": 1,
         "shorthandedGoals": 8,
         "gameWinningGoals": 11,
-        "shots": 520,
-        "shootingPctg": 0.1096,
+        "shots": 521,
+        "shootingPctg": 0.1094,
         "avgToi": "15:00"
       },
       "career_stats_available": true,
@@ -193293,7 +193293,7 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Montréal Canadiens",
-          "games_played": 39,
+          "games_played": 40,
           "goals": 5,
           "assists": 7,
           "points": 12,
@@ -193312,7 +193312,7 @@
         "current_season": {
           "assists": 7,
           "gameWinningGoals": 3,
-          "gamesPlayed": 39,
+          "gamesPlayed": 40,
           "goals": 5,
           "otGoals": 0,
           "pim": 4,
@@ -193320,15 +193320,15 @@
           "points": 12,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
-          "shootingPctg": 0.138889,
+          "shootingPctg": 0.135135,
           "shorthandedGoals": 1,
           "shorthandedPoints": 1,
-          "shots": 36
+          "shots": 37
         },
         "career": {
           "assists": 107,
           "gameWinningGoals": 11,
-          "gamesPlayed": 457,
+          "gamesPlayed": 458,
           "goals": 57,
           "otGoals": 1,
           "pim": 145,
@@ -193336,10 +193336,10 @@
           "points": 164,
           "powerPlayGoals": 1,
           "powerPlayPoints": 1,
-          "shootingPctg": 0.1096,
+          "shootingPctg": 0.1094,
           "shorthandedGoals": 8,
           "shorthandedPoints": 15,
-          "shots": 520
+          "shots": 521
         }
       },
       "bio": {
@@ -212317,19 +212317,19 @@
       "position": "LW",
       "nhl_player_id": 8483441,
       "career_stats": {
-        "gamesPlayed": 7,
-        "goals": 3,
+        "gamesPlayed": 8,
+        "goals": 4,
         "assists": 2,
-        "points": 5,
-        "plusMinus": 1,
+        "points": 6,
+        "plusMinus": 2,
         "pim": 0,
         "powerPlayGoals": 2,
         "powerPlayPoints": 4,
         "shorthandedGoals": 0,
         "gameWinningGoals": 0,
-        "shots": 10,
-        "shootingPctg": 0.3,
-        "avgToi": "12:48"
+        "shots": 13,
+        "shootingPctg": 0.30760000000000004,
+        "avgToi": "12:44"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -212634,11 +212634,11 @@
           "season": 20262027,
           "league": "NHL",
           "team": "New York Islanders",
-          "games_played": 7,
-          "goals": 3,
+          "games_played": 8,
+          "goals": 4,
           "assists": 2,
-          "points": 5,
-          "plus_minus": 1,
+          "points": 6,
+          "plus_minus": 2,
           "pim": 0,
           "wins": null,
           "losses": null,
@@ -212670,34 +212670,34 @@
         "current_season": {
           "assists": 2,
           "gameWinningGoals": 0,
-          "gamesPlayed": 7,
-          "goals": 3,
+          "gamesPlayed": 8,
+          "goals": 4,
           "otGoals": 0,
           "pim": 0,
-          "plusMinus": 1,
-          "points": 5,
+          "plusMinus": 2,
+          "points": 6,
           "powerPlayGoals": 2,
           "powerPlayPoints": 4,
-          "shootingPctg": 0.3,
+          "shootingPctg": 0.307692,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 10
+          "shots": 13
         },
         "career": {
           "assists": 2,
           "gameWinningGoals": 0,
-          "gamesPlayed": 7,
-          "goals": 3,
+          "gamesPlayed": 8,
+          "goals": 4,
           "otGoals": 0,
           "pim": 0,
-          "plusMinus": 1,
-          "points": 5,
+          "plusMinus": 2,
+          "points": 6,
           "powerPlayGoals": 2,
           "powerPlayPoints": 4,
-          "shootingPctg": 0.3,
+          "shootingPctg": 0.30760000000000004,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 10
+          "shots": 13
         }
       },
       "bio": {
@@ -252454,11 +252454,11 @@
           "season": 20262027,
           "league": "AHL",
           "team": "Bakersfield Condors",
-          "games_played": 9,
-          "goals": 5,
+          "games_played": 10,
+          "goals": 6,
           "assists": 4,
-          "points": 9,
-          "plus_minus": -4,
+          "points": 10,
+          "plus_minus": -3,
           "pim": 2,
           "wins": null,
           "losses": null,
