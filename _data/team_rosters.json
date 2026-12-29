@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-29T12:00:48.699Z",
+  "updated_at": "2026-12-29T12:30:47.615Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 528,
-    "players_matched_to_database": 524,
-    "players_not_in_database": 4,
-    "players_with_age": 523,
-    "players_with_career_stats": 458,
-    "players_with_fantasy_stats": 528,
+    "yahoo_roster_players": 527,
+    "players_matched_to_database": 527,
+    "players_not_in_database": 0,
+    "players_with_age": 525,
+    "players_with_career_stats": 460,
+    "players_with_fantasy_stats": 527,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -12532,6 +12532,55 @@
           }
         },
         {
+          "player_key": "477.p.7829",
+          "name": "Pius Suter",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 280,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 9,
+              "2": 9,
+              "8": 1,
+              "11": 3,
+              "14": 53,
+              "31": 34,
+              "32": 16
+            },
+            "available": true
+          },
+          "age": 30,
+          "birth_date": "1996-05-24",
+          "nhl_player_id": 8480459,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 468,
+            "goals": 104,
+            "assists": 105,
+            "points": 209,
+            "plusMinus": 8,
+            "pim": 96,
+            "powerPlayGoals": 7,
+            "powerPlayPoints": 21,
+            "shorthandedGoals": 7,
+            "gameWinningGoals": 15,
+            "shots": 775,
+            "shootingPctg": 0.1341,
+            "avgToi": "15:51"
+          },
+          "career_stats_available": true,
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 40
+            }
+          }
+        },
+        {
           "player_key": "477.p.8641",
           "name": "Alexis Lafrenière",
           "position": "LW",
@@ -13244,37 +13293,6 @@
               "gamesPlayed": 31
             }
           }
-        },
-        {
-          "player_key": "477.p.7829",
-          "name": "Pius Suter",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 280,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 9,
-              "2": 9,
-              "8": 1,
-              "11": 3,
-              "14": 53,
-              "31": 34,
-              "32": 16
-            },
-            "available": true
-          },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
         },
         {
           "player_key": "477.p.8883",
@@ -14055,6 +14073,37 @@
           }
         },
         {
+          "player_key": "477.p.7859",
+          "name": "Eric Robinson",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 256,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 9,
+              "8": 0,
+              "11": 1,
+              "14": 51,
+              "31": 60,
+              "32": 6
+            },
+            "available": true
+          },
+          "age": null,
+          "birth_date": null,
+          "nhl_player_id": null,
+          "nhl_team": null,
+          "match_status": "ambiguous",
+          "career_stats": null,
+          "career_stats_available": false,
+          "draft_info": null,
+          "featured_stats": null
+        },
+        {
           "player_key": "477.p.8887",
           "name": "Cole Sillinger",
           "position": "C",
@@ -14613,37 +14662,6 @@
               "gamesPlayed": 32
             }
           }
-        },
-        {
-          "player_key": "477.p.7859",
-          "name": "Eric Robinson",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 256,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 9,
-              "8": 0,
-              "11": 1,
-              "14": 51,
-              "31": 60,
-              "32": 6
-            },
-            "available": true
-          },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
         },
         {
           "player_key": "477.p.8282",
@@ -16496,7 +16514,7 @@
     "honolulu-guardians": {
       "team_key": "477.l.4309.t.13",
       "team_name": "Honolulu Guardians",
-      "player_count": 28,
+      "player_count": 27,
       "players": [
         {
           "player_key": "477.p.33441",
@@ -16663,6 +16681,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
+            }
+          }
+        },
+        {
+          "player_key": "477.p.32932",
+          "name": "Arttu Hyry",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 272,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 6,
+              "8": 0,
+              "11": 1,
+              "14": 64,
+              "31": 67,
+              "32": 16
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-04-06",
+          "nhl_player_id": 8484938,
+          "nhl_team": "DAL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 61,
+            "goals": 10,
+            "assists": 9,
+            "points": 19,
+            "plusMinus": 0,
+            "pim": 13,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 2,
+            "gameWinningGoals": 1,
+            "shots": 90,
+            "shootingPctg": 0.11109999999999999,
+            "avgToi": "13:21"
+          },
+          "career_stats_available": true,
+          "draft_info": null,
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
             }
           }
         },
@@ -17052,51 +17119,58 @@
           }
         },
         {
-          "player_key": "477.p.32932",
-          "name": "Arttu Hyry",
-          "position": "C",
+          "player_key": "477.p.6753",
+          "name": "Lawson Crouse",
+          "position": "LW",
           "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 272,
+            "fan_points": 334,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
-              "2": 6,
-              "8": 0,
+              "2": 5,
+              "8": 1,
               "11": 1,
-              "14": 64,
-              "31": 67,
-              "32": 16
+              "14": 72,
+              "31": 101,
+              "32": 29
             },
             "available": true
           },
-          "age": 25,
-          "birth_date": "2001-04-06",
-          "nhl_player_id": 8484938,
-          "nhl_team": "DAL",
+          "age": 29,
+          "birth_date": "1997-06-23",
+          "nhl_player_id": 8478474,
+          "nhl_team": "UTA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 61,
-            "goals": 10,
-            "assists": 9,
-            "points": 19,
-            "plusMinus": 0,
-            "pim": 13,
-            "powerPlayGoals": 0,
-            "powerPlayPoints": 0,
-            "shorthandedGoals": 2,
-            "gameWinningGoals": 1,
-            "shots": 90,
-            "shootingPctg": 0.11109999999999999,
-            "avgToi": "13:21"
+            "gamesPlayed": 706,
+            "goals": 146,
+            "assists": 125,
+            "points": 271,
+            "plusMinus": -34,
+            "pim": 428,
+            "powerPlayGoals": 18,
+            "powerPlayPoints": 30,
+            "shorthandedGoals": 7,
+            "gameWinningGoals": 23,
+            "shots": 1199,
+            "shootingPctg": 0.1217,
+            "avgToi": "14:59"
           },
           "career_stats_available": true,
-          "draft_info": null,
+          "draft_info": {
+            "year": 2015,
+            "team": "FLA",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 11,
+            "overall_pick": 11
+          },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 40
             }
           }
         },
@@ -17377,118 +17451,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 22
-            }
-          }
-        },
-        {
-          "player_key": "477.p.6753",
-          "name": "Lawson Crouse",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 334,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 5,
-              "8": 1,
-              "11": 1,
-              "14": 72,
-              "31": 101,
-              "32": 29
-            },
-            "available": true
-          },
-          "age": 29,
-          "birth_date": "1997-06-23",
-          "nhl_player_id": 8478474,
-          "nhl_team": "UTA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 706,
-            "goals": 146,
-            "assists": 125,
-            "points": 271,
-            "plusMinus": -34,
-            "pim": 428,
-            "powerPlayGoals": 18,
-            "powerPlayPoints": 30,
-            "shorthandedGoals": 7,
-            "gameWinningGoals": 23,
-            "shots": 1199,
-            "shootingPctg": 0.1217,
-            "avgToi": "14:59"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2015,
-            "team": "FLA",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 11,
-            "overall_pick": 11
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 40
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8910",
-          "name": "Ryker Evans",
-          "position": "D",
-          "status": "IR",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 301,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 5,
-              "2": 7,
-              "8": 2,
-              "11": 0,
-              "14": 32,
-              "31": 53,
-              "32": 58
-            },
-            "available": true
-          },
-          "age": 25,
-          "birth_date": "2001-12-13",
-          "nhl_player_id": 8482858,
-          "nhl_team": "SEA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 212,
-            "goals": 19,
-            "assists": 44,
-            "points": 63,
-            "plusMinus": -9,
-            "pim": 110,
-            "powerPlayGoals": 3,
-            "powerPlayPoints": 11,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 0,
-            "shots": 181,
-            "shootingPctg": 0.10490000000000001,
-            "avgToi": "19:20"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2021,
-            "team": "SEA",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 3,
-            "overall_pick": 35
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
             }
           }
         },
@@ -18319,6 +18281,62 @@
           }
         },
         {
+          "player_key": "477.p.6480",
+          "name": "Viktor Arvidsson",
+          "position": "LW",
+          "status": "O",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 358,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 10,
+              "2": 15,
+              "8": 10,
+              "11": 0,
+              "14": 93,
+              "31": 11,
+              "32": 17
+            },
+            "available": true
+          },
+          "age": 33,
+          "birth_date": "1993-04-08",
+          "nhl_player_id": 8478042,
+          "nhl_team": "DET",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 719,
+            "goals": 229,
+            "assists": 239,
+            "points": 468,
+            "plusMinus": 54,
+            "pim": 288,
+            "powerPlayGoals": 42,
+            "powerPlayPoints": 93,
+            "shorthandedGoals": 11,
+            "gameWinningGoals": 40,
+            "shots": 2054,
+            "shootingPctg": 0.1114,
+            "avgToi": "16:23"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2014,
+            "team": "NSH",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 22,
+            "overall_pick": 112
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 37
+            }
+          }
+        },
+        {
           "player_key": "477.p.6055",
           "name": "Pavel Buchnevich",
           "position": "C",
@@ -18868,62 +18886,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
-            }
-          }
-        },
-        {
-          "player_key": "477.p.6480",
-          "name": "Viktor Arvidsson",
-          "position": "LW",
-          "status": "O",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 358,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 10,
-              "2": 15,
-              "8": 10,
-              "11": 0,
-              "14": 93,
-              "31": 11,
-              "32": 17
-            },
-            "available": true
-          },
-          "age": 33,
-          "birth_date": "1993-04-08",
-          "nhl_player_id": 8478042,
-          "nhl_team": "DET",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 719,
-            "goals": 229,
-            "assists": 239,
-            "points": 468,
-            "plusMinus": 54,
-            "pim": 288,
-            "powerPlayGoals": 42,
-            "powerPlayPoints": 93,
-            "shorthandedGoals": 11,
-            "gameWinningGoals": 40,
-            "shots": 2054,
-            "shootingPctg": 0.1114,
-            "avgToi": "16:23"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2014,
-            "team": "NSH",
-            "team_id": null,
-            "round": 4,
-            "pick_in_round": 22,
-            "overall_pick": 112
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 37
             }
           }
         },
@@ -25406,15 +25368,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 25,
+          "birth_date": "2001-09-11",
+          "nhl_player_id": 8481582,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 261,
+            "goals": 55,
+            "assists": 45,
+            "points": 100,
+            "plusMinus": -8,
+            "pim": 40,
+            "powerPlayGoals": 5,
+            "powerPlayPoints": 9,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 8,
+            "shots": 428,
+            "shootingPctg": 0.1285,
+            "avgToi": "12:00"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2019,
+            "team": "TOR",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 22,
+            "overall_pick": 53
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
+            }
+          }
         },
         {
           "player_key": "477.p.5988",
@@ -26859,15 +26846,40 @@
             },
             "available": true
           },
-          "age": null,
-          "birth_date": null,
-          "nhl_player_id": null,
-          "nhl_team": null,
-          "match_status": "not_in_player_database",
-          "career_stats": null,
-          "career_stats_available": false,
-          "draft_info": null,
-          "featured_stats": null
+          "age": 27,
+          "birth_date": "1999-05-14",
+          "nhl_player_id": 8480028,
+          "nhl_team": "CGY",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 430,
+            "goals": 81,
+            "assists": 127,
+            "points": 208,
+            "plusMinus": -70,
+            "pim": 128,
+            "powerPlayGoals": 18,
+            "powerPlayPoints": 56,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 9,
+            "shots": 747,
+            "shootingPctg": 0.1084,
+            "avgToi": "15:26"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "PHI",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 27,
+            "overall_pick": 27
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
+          }
         },
         {
           "player_key": "477.p.4240",
