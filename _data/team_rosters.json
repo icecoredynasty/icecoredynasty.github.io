@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-29T19:00:50.801Z",
+  "updated_at": "2026-12-29T19:30:46.795Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -6055,7 +6055,7 @@
           "player_key": "477.p.30522",
           "name": "Mackie Samoskevich",
           "position": "RW",
-          "status": "IR",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
