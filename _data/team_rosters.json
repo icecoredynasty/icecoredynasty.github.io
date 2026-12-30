@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-30T22:30:46.792Z",
+  "updated_at": "2026-12-30T23:00:47.372Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -583,7 +583,7 @@
           "player_key": "477.p.33430",
           "name": "Victor Eklund",
           "position": "RW",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -975,7 +975,7 @@
           "player_key": "477.p.5425",
           "name": "Nikita Kucherov",
           "position": "RW",
-          "status": "O",
+          "status": "NA",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
