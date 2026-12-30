@@ -1,16 +1,16 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-30T11:00:51.735Z",
+  "updated_at": "2026-12-30T11:30:48.179Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
-    "yahoo_roster_players": 527,
-    "players_matched_to_database": 527,
+    "yahoo_roster_players": 526,
+    "players_matched_to_database": 526,
     "players_not_in_database": 0,
-    "players_with_age": 525,
-    "players_with_career_stats": 460,
-    "players_with_fantasy_stats": 527,
+    "players_with_age": 524,
+    "players_with_career_stats": 459,
+    "players_with_fantasy_stats": 526,
     "players_without_fantasy_stats": 0
   },
   "teams": {
@@ -4063,7 +4063,7 @@
     "hartford-arsenal": {
       "team_key": "477.l.4309.t.4",
       "team_name": "Hartford Arsenal",
-      "player_count": 27,
+      "player_count": 26,
       "players": [
         {
           "player_key": "477.p.8642",
@@ -4738,62 +4738,6 @@
           }
         },
         {
-          "player_key": "477.p.7944",
-          "name": "Martin Fehervary",
-          "position": "D",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 294,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 0,
-              "2": 9,
-              "8": 0,
-              "11": 0,
-              "14": 17,
-              "31": 65,
-              "32": 70
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-10-06",
-          "nhl_player_id": 8480796,
-          "nhl_team": "WSH",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 416,
-            "goals": 27,
-            "assists": 84,
-            "points": 111,
-            "plusMinus": 29,
-            "pim": 163,
-            "powerPlayGoals": 0,
-            "powerPlayPoints": 0,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 3,
-            "shots": 421,
-            "shootingPctg": 0.0641,
-            "avgToi": "19:33"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2018,
-            "team": "WSH",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 15,
-            "overall_pick": 46
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
-            }
-          }
-        },
-        {
           "player_key": "477.p.32869",
           "name": "Stian Solberg",
           "position": "D",
@@ -5018,62 +4962,6 @@
           }
         },
         {
-          "player_key": "477.p.7526",
-          "name": "Gabriel Vilardi",
-          "position": "C",
-          "status": "IR",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 354,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 8,
-              "2": 19,
-              "8": 9,
-              "11": 0,
-              "14": 72,
-              "31": 6,
-              "32": 21
-            },
-            "available": true
-          },
-          "age": 27,
-          "birth_date": "1999-08-16",
-          "nhl_player_id": 8480014,
-          "nhl_team": "WPG",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 391,
-            "goals": 128,
-            "assists": 143,
-            "points": 271,
-            "plusMinus": -1,
-            "pim": 98,
-            "powerPlayGoals": 45,
-            "powerPlayPoints": 89,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 24,
-            "shots": 716,
-            "shootingPctg": 0.1787,
-            "avgToi": "16:51"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "LAK",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 11,
-            "overall_pick": 11
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 39
-            }
-          }
-        },
-        {
           "player_key": "477.p.6936",
           "name": "Matt Roy",
           "position": "D",
@@ -5126,6 +5014,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 30
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7526",
+          "name": "Gabriel Vilardi",
+          "position": "C",
+          "status": "IR",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 354,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 8,
+              "2": 19,
+              "8": 9,
+              "11": 0,
+              "14": 72,
+              "31": 6,
+              "32": 21
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-08-16",
+          "nhl_player_id": 8480014,
+          "nhl_team": "WPG",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 391,
+            "goals": 128,
+            "assists": 143,
+            "points": 271,
+            "plusMinus": -1,
+            "pim": 98,
+            "powerPlayGoals": 45,
+            "powerPlayPoints": 89,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 24,
+            "shots": 716,
+            "shootingPctg": 0.1787,
+            "avgToi": "16:51"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "LAK",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 11,
+            "overall_pick": 11
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 39
             }
           }
         },
