@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-30T16:30:51.905Z",
+  "updated_at": "2026-12-30T17:00:47.002Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -5516,18 +5516,18 @@
           "nhl_team": "FLA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 877,
+            "gamesPlayed": 878,
             "goals": 341,
-            "assists": 375,
-            "points": 716,
+            "assists": 376,
+            "points": 717,
             "plusMinus": -59,
             "pim": 197,
             "powerPlayGoals": 138,
-            "powerPlayPoints": 252,
+            "powerPlayPoints": 253,
             "shorthandedGoals": 13,
             "gameWinningGoals": 51,
-            "shots": 2121,
-            "shootingPctg": 0.1607,
+            "shots": 2124,
+            "shootingPctg": 0.1605,
             "avgToi": "18:59"
           },
           "career_stats_available": true,
@@ -5541,7 +5541,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 39
             }
           }
         },
@@ -16975,19 +16975,19 @@
           "nhl_team": "LAK",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 276,
+            "gamesPlayed": 277,
             "goals": 67,
-            "assists": 78,
-            "points": 145,
-            "plusMinus": 7,
+            "assists": 79,
+            "points": 146,
+            "plusMinus": 9,
             "pim": 102,
             "powerPlayGoals": 11,
             "powerPlayPoints": 26,
             "shorthandedGoals": 2,
             "gameWinningGoals": 10,
-            "shots": 668,
-            "shootingPctg": 0.1002,
-            "avgToi": "16:30"
+            "shots": 671,
+            "shootingPctg": 0.0998,
+            "avgToi": "16:31"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -17000,7 +17000,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
