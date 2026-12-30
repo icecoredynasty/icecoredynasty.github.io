@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-30T13:00:48.573Z",
+  "updated_at": "2026-12-30T13:30:50.572Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -8288,6 +8288,62 @@
           }
         },
         {
+          "player_key": "477.p.9312",
+          "name": "Luca Del Bel Belluz",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 211,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 8,
+              "8": 2,
+              "11": 0,
+              "14": 24,
+              "31": 21,
+              "32": 21
+            },
+            "available": true
+          },
+          "age": 23,
+          "birth_date": "2003-11-10",
+          "nhl_player_id": 8483432,
+          "nhl_team": "CBJ",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 59,
+            "goals": 10,
+            "assists": 15,
+            "points": 25,
+            "plusMinus": 6,
+            "pim": 4,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 3,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 55,
+            "shootingPctg": 0.1818,
+            "avgToi": "12:03"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2022,
+            "team": "CBJ",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 12,
+            "overall_pick": 44
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 29
+            }
+          }
+        },
+        {
           "player_key": "477.p.7115",
           "name": "Clayton Keller",
           "position": "LW",
@@ -8452,6 +8508,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 15
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5020",
+          "name": "Tyler Toffoli",
+          "position": "LW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 321,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 12,
+              "2": 11,
+              "8": 10,
+              "11": 0,
+              "14": 76,
+              "31": 15,
+              "32": 13
+            },
+            "available": true
+          },
+          "age": 34,
+          "birth_date": "1992-04-24",
+          "nhl_player_id": 8475726,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 1010,
+            "goals": 321,
+            "assists": 326,
+            "points": 647,
+            "plusMinus": 52,
+            "pim": 264,
+            "powerPlayGoals": 86,
+            "powerPlayPoints": 165,
+            "shorthandedGoals": 10,
+            "gameWinningGoals": 44,
+            "shots": 2731,
+            "shootingPctg": 0.1175,
+            "avgToi": "16:05"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2010,
+            "team": "LAK",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 17,
+            "overall_pick": 47
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 41
             }
           }
         },
@@ -8956,118 +9068,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
-            }
-          }
-        },
-        {
-          "player_key": "477.p.9312",
-          "name": "Luca Del Bel Belluz",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 211,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 8,
-              "8": 2,
-              "11": 0,
-              "14": 24,
-              "31": 21,
-              "32": 21
-            },
-            "available": true
-          },
-          "age": 23,
-          "birth_date": "2003-11-10",
-          "nhl_player_id": 8483432,
-          "nhl_team": "CBJ",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 59,
-            "goals": 10,
-            "assists": 15,
-            "points": 25,
-            "plusMinus": 6,
-            "pim": 4,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 3,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 0,
-            "shots": 55,
-            "shootingPctg": 0.1818,
-            "avgToi": "12:03"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2022,
-            "team": "CBJ",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 12,
-            "overall_pick": 44
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 29
-            }
-          }
-        },
-        {
-          "player_key": "477.p.5020",
-          "name": "Tyler Toffoli",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 321,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 12,
-              "2": 11,
-              "8": 10,
-              "11": 0,
-              "14": 76,
-              "31": 15,
-              "32": 13
-            },
-            "available": true
-          },
-          "age": 34,
-          "birth_date": "1992-04-24",
-          "nhl_player_id": 8475726,
-          "nhl_team": "SJS",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 1010,
-            "goals": 321,
-            "assists": 326,
-            "points": 647,
-            "plusMinus": 52,
-            "pim": 264,
-            "powerPlayGoals": 86,
-            "powerPlayPoints": 165,
-            "shorthandedGoals": 10,
-            "gameWinningGoals": 44,
-            "shots": 2731,
-            "shootingPctg": 0.1175,
-            "avgToi": "16:05"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2010,
-            "team": "LAK",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 17,
-            "overall_pick": 47
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 41
             }
           }
         },
