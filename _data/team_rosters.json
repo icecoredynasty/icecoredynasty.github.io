@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T05:30:46.879Z",
+  "updated_at": "2026-12-31T06:00:46.968Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -15944,7 +15944,7 @@
           "player_key": "477.p.32762",
           "name": "Elias Pettersson",
           "position": "D",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -18218,19 +18218,19 @@
           "nhl_team": "NYI",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 8,
+            "gamesPlayed": 9,
             "goals": 4,
             "assists": 2,
             "points": 6,
-            "plusMinus": 2,
+            "plusMinus": 3,
             "pim": 0,
             "powerPlayGoals": 2,
             "powerPlayPoints": 4,
             "shorthandedGoals": 0,
             "gameWinningGoals": 0,
-            "shots": 13,
-            "shootingPctg": 0.30760000000000004,
-            "avgToi": "12:44"
+            "shots": 14,
+            "shootingPctg": 0.2857,
+            "avgToi": "13:04"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -18243,7 +18243,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 8
+              "gamesPlayed": 9
             }
           }
         },
@@ -20812,7 +20812,7 @@
           "nhl_team": "WSH",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 1609,
+            "gamesPlayed": 1610,
             "goals": 932,
             "assists": 768,
             "points": 1700,
@@ -20822,8 +20822,8 @@
             "powerPlayPoints": 625,
             "shorthandedGoals": 5,
             "gameWinningGoals": 142,
-            "shots": 7168,
-            "shootingPctg": 0.13,
+            "shots": 7170,
+            "shootingPctg": 0.12990000000000002,
             "avgToi": "20:17"
           },
           "career_stats_available": true,
@@ -20837,7 +20837,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
