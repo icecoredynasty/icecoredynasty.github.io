@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T07:30:49.592Z",
+  "updated_at": "2026-12-31T08:00:48.031Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -972,62 +972,6 @@
           }
         },
         {
-          "player_key": "477.p.5425",
-          "name": "Nikita Kucherov",
-          "position": "RW",
-          "status": "NA",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 492,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 13,
-              "2": 29,
-              "8": 15,
-              "11": 0,
-              "14": 97,
-              "31": 11,
-              "32": 9
-            },
-            "available": true
-          },
-          "age": 33,
-          "birth_date": "1993-06-17",
-          "nhl_player_id": 8476453,
-          "nhl_team": "TBL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 911,
-            "goals": 414,
-            "assists": 751,
-            "points": 1165,
-            "plusMinus": 206,
-            "pim": 444,
-            "powerPlayGoals": 109,
-            "powerPlayPoints": 416,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 66,
-            "shots": 2807,
-            "shootingPctg": 0.1474,
-            "avgToi": "19:10"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2011,
-            "team": "TBL",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 28,
-            "overall_pick": 58
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 33
-            }
-          }
-        },
-        {
           "player_key": "477.p.32775",
           "name": "Berkly Catton",
           "position": "C",
@@ -1080,6 +1024,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 24
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5425",
+          "name": "Nikita Kucherov",
+          "position": "RW",
+          "status": "NA",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 492,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 13,
+              "2": 29,
+              "8": 15,
+              "11": 0,
+              "14": 97,
+              "31": 11,
+              "32": 9
+            },
+            "available": true
+          },
+          "age": 33,
+          "birth_date": "1993-06-17",
+          "nhl_player_id": 8476453,
+          "nhl_team": "TBL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 911,
+            "goals": 414,
+            "assists": 751,
+            "points": 1165,
+            "plusMinus": 206,
+            "pim": 444,
+            "powerPlayGoals": 109,
+            "powerPlayPoints": 416,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 66,
+            "shots": 2807,
+            "shootingPctg": 0.1474,
+            "avgToi": "19:10"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2011,
+            "team": "TBL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 28,
+            "overall_pick": 58
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 33
             }
           }
         },
@@ -2506,62 +2506,6 @@
           }
         },
         {
-          "player_key": "477.p.32768",
-          "name": "Carter Yakemchuk",
-          "position": "D",
-          "status": "NA",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 83,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 1,
-              "2": 2,
-              "8": 2,
-              "11": 0,
-              "14": 23,
-              "31": 2,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 21,
-          "birth_date": "2005-09-29",
-          "nhl_player_id": 8484759,
-          "nhl_team": "OTT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 20,
-            "goals": 2,
-            "assists": 3,
-            "points": 5,
-            "plusMinus": -6,
-            "pim": 8,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 3,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 1,
-            "shots": 28,
-            "shootingPctg": 0.07139999999999999,
-            "avgToi": "16:55"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2024,
-            "team": "OTT",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 7,
-            "overall_pick": 7
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 16
-            }
-          }
-        },
-        {
           "player_key": "477.p.33857",
           "name": "Jaxon Cover",
           "position": "RW",
@@ -2620,6 +2564,62 @@
             "overall_pick": 34
           },
           "featured_stats": null
+        },
+        {
+          "player_key": "477.p.32768",
+          "name": "Carter Yakemchuk",
+          "position": "D",
+          "status": "NA",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 83,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 1,
+              "2": 2,
+              "8": 2,
+              "11": 0,
+              "14": 23,
+              "31": 2,
+              "32": 15
+            },
+            "available": true
+          },
+          "age": 21,
+          "birth_date": "2005-09-29",
+          "nhl_player_id": 8484759,
+          "nhl_team": "OTT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 20,
+            "goals": 2,
+            "assists": 3,
+            "points": 5,
+            "plusMinus": -6,
+            "pim": 8,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 3,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 28,
+            "shootingPctg": 0.07139999999999999,
+            "avgToi": "16:55"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2024,
+            "team": "OTT",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 7,
+            "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
+            }
+          }
         },
         {
           "player_key": "477.p.5853",
