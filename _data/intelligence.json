@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-31T06:00:42.267Z",
+  "updated_at": "2026-12-31T06:30:32.963Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -4149,11 +4149,11 @@
           "sweater_number": 28
         },
         "nhl_career": {
-          "gamesPlayed": 46,
+          "gamesPlayed": 47,
           "goals": 4,
-          "assists": 11,
-          "points": 15,
-          "plusMinus": 0,
+          "assists": 12,
+          "points": 16,
+          "plusMinus": 1,
           "pim": 9,
           "powerPlayGoals": 0,
           "powerPlayPoints": 0,
@@ -4161,7 +4161,7 @@
           "gameWinningGoals": 1,
           "shots": 47,
           "shootingPctg": 0.0851,
-          "avgToi": "13:03"
+          "avgToi": "13:02"
         },
         "nhl_career_available": true,
         "nhl_playoffs_career": null,
