@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T13:00:51.626Z",
+  "updated_at": "2026-12-31T13:30:48.238Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -16610,55 +16610,6 @@
           }
         },
         {
-          "player_key": "477.p.7626",
-          "name": "Jeremy Swayman",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 463,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 13,
-              "22": 85,
-              "25": 640,
-              "27": 1
-            },
-            "available": true
-          },
-          "age": 28,
-          "birth_date": "1998-11-24",
-          "nhl_player_id": 8480280,
-          "nhl_team": "BOS",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 272,
-            "wins": 145,
-            "losses": 93,
-            "shutouts": 19,
-            "goalsAgainst": 702,
-            "goalsAgainstAvg": 2.672359,
-            "savePctg": 0.907152,
-            "shotsAgainst": 7550,
-            "timeOnIce": "15761:21"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2017,
-            "team": "BOS",
-            "team_id": null,
-            "round": 4,
-            "pick_in_round": 18,
-            "overall_pick": 111
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 27
-            }
-          }
-        },
-        {
           "player_key": "477.p.7962",
           "name": "Justus Annunen",
           "position": "G",
@@ -16704,6 +16655,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 12
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7626",
+          "name": "Jeremy Swayman",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 463,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 13,
+              "22": 85,
+              "25": 640,
+              "27": 1
+            },
+            "available": true
+          },
+          "age": 28,
+          "birth_date": "1998-11-24",
+          "nhl_player_id": 8480280,
+          "nhl_team": "BOS",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 272,
+            "wins": 145,
+            "losses": 93,
+            "shutouts": 19,
+            "goalsAgainst": 702,
+            "goalsAgainstAvg": 2.672359,
+            "savePctg": 0.907152,
+            "shotsAgainst": 7550,
+            "timeOnIce": "15761:21"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2017,
+            "team": "BOS",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 18,
+            "overall_pick": 111
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 27
             }
           }
         }
