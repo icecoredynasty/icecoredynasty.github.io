@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T17:30:46.484Z",
+  "updated_at": "2026-12-31T18:00:47.161Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -10033,19 +10033,19 @@
           "nhl_team": "DET",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 181,
+            "gamesPlayed": 182,
             "goals": 33,
             "assists": 33,
             "points": 66,
-            "plusMinus": -20,
+            "plusMinus": -21,
             "pim": 78,
             "powerPlayGoals": 4,
             "powerPlayPoints": 7,
             "shorthandedGoals": 0,
             "gameWinningGoals": 5,
-            "shots": 317,
-            "shootingPctg": 0.1041,
-            "avgToi": "14:34"
+            "shots": 318,
+            "shootingPctg": 0.10369999999999999,
+            "avgToi": "14:35"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -10058,7 +10058,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 22
+              "gamesPlayed": 23
             }
           }
         },
@@ -12106,7 +12106,7 @@
           "player_key": "477.p.8522",
           "name": "Charle-Edouard D'Astous",
           "position": "D",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -16886,7 +16886,7 @@
           "player_key": "477.p.32932",
           "name": "Arttu Hyry",
           "position": "C",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
