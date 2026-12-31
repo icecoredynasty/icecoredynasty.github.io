@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T03:30:46.565Z",
+  "updated_at": "2026-12-31T04:00:47.977Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -2058,62 +2058,6 @@
           }
         },
         {
-          "player_key": "477.p.32768",
-          "name": "Carter Yakemchuk",
-          "position": "D",
-          "status": "NA",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 83,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 1,
-              "2": 2,
-              "8": 2,
-              "11": 0,
-              "14": 23,
-              "31": 2,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 21,
-          "birth_date": "2005-09-29",
-          "nhl_player_id": 8484759,
-          "nhl_team": "OTT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 20,
-            "goals": 2,
-            "assists": 3,
-            "points": 5,
-            "plusMinus": -6,
-            "pim": 8,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 3,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 1,
-            "shots": 28,
-            "shootingPctg": 0.07139999999999999,
-            "avgToi": "16:55"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2024,
-            "team": "OTT",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 7,
-            "overall_pick": 7
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 16
-            }
-          }
-        },
-        {
           "player_key": "477.p.6750",
           "name": "Zach Werenski",
           "position": "D",
@@ -2558,6 +2502,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 40
+            }
+          }
+        },
+        {
+          "player_key": "477.p.32768",
+          "name": "Carter Yakemchuk",
+          "position": "D",
+          "status": "NA",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 83,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 1,
+              "2": 2,
+              "8": 2,
+              "11": 0,
+              "14": 23,
+              "31": 2,
+              "32": 15
+            },
+            "available": true
+          },
+          "age": 21,
+          "birth_date": "2005-09-29",
+          "nhl_player_id": 8484759,
+          "nhl_team": "OTT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 20,
+            "goals": 2,
+            "assists": 3,
+            "points": 5,
+            "plusMinus": -6,
+            "pim": 8,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 3,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 28,
+            "shootingPctg": 0.07139999999999999,
+            "avgToi": "16:55"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2024,
+            "team": "OTT",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 7,
+            "overall_pick": 7
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
             }
           }
         },
