@@ -3,7 +3,7 @@
   "worker_version": "0.4.9",
   "league": "IceCore Dynasty",
   "season": "2026-27",
-  "updated_at": "2026-12-31T10:30:34.058Z",
+  "updated_at": "2026-12-31T11:00:34.648Z",
   "trigger": "manual",
   "teams": {
     "cleveland-forge": {
@@ -1650,8 +1650,8 @@
         "nhl_team": "BUF",
         "salary": 4,
         "rating": 44,
-        "fp_per_game": 6.153846153846154,
-        "games_played": 39,
+        "fp_per_game": 6,
+        "games_played": 40,
         "draft_pick": 17,
         "draft_info": {
           "year": 2019,
@@ -1672,7 +1672,7 @@
           "sweater_number": 19
         },
         "nhl_career": {
-          "gamesPlayed": 417,
+          "gamesPlayed": 418,
           "goals": 44,
           "assists": 104,
           "points": 148,
@@ -1682,8 +1682,8 @@
           "powerPlayPoints": 15,
           "shorthandedGoals": 2,
           "gameWinningGoals": 8,
-          "shots": 406,
-          "shootingPctg": 0.10830000000000001,
+          "shots": 407,
+          "shootingPctg": 0.1081,
           "avgToi": "13:44"
         },
         "nhl_career_available": true,
@@ -1707,7 +1707,7 @@
             "season": 20262027,
             "league": "NHL",
             "team": "Buffalo Sabres",
-            "games_played": 39,
+            "games_played": 40,
             "goals": 2,
             "assists": 13,
             "points": 15,
