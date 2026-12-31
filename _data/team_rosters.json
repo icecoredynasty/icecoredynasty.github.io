@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T20:30:46.951Z",
+  "updated_at": "2026-12-31T21:00:48.512Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -4005,21 +4005,21 @@
           "nhl_team": "TOR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 826,
+            "gamesPlayed": 827,
             "wins": 459,
-            "losses": 280,
+            "losses": 281,
             "shutouts": 53,
-            "goalsAgainst": 2092,
-            "goalsAgainstAvg": 2.629724,
-            "savePctg": 0.911522,
-            "shotsAgainst": 23633,
-            "timeOnIce": "47731:11"
+            "goalsAgainst": 2095,
+            "goalsAgainstAvg": 2.630264,
+            "savePctg": 0.911477,
+            "shotsAgainst": 23655,
+            "timeOnIce": "47789:50"
           },
           "career_stats_available": true,
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 20
+              "gamesPlayed": 21
             }
           }
         },
@@ -24907,11 +24907,11 @@
           "nhl_team": "VGK",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 730,
+            "gamesPlayed": 731,
             "goals": 280,
-            "assists": 464,
-            "points": 744,
-            "plusMinus": 11,
+            "assists": 465,
+            "points": 745,
+            "plusMinus": 13,
             "pim": 213,
             "powerPlayGoals": 66,
             "powerPlayPoints": 255,
@@ -24932,7 +24932,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 41
             }
           }
         },
