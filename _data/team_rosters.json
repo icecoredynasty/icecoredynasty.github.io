@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2026-12-31T19:00:50.313Z",
+  "updated_at": "2026-12-31T19:30:46.948Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -10399,62 +10399,6 @@
           }
         },
         {
-          "player_key": "477.p.32793",
-          "name": "Anton Silaev",
-          "position": "D",
-          "status": "IR",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 151,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 1,
-              "2": 2,
-              "8": 0,
-              "11": 0,
-              "14": 25,
-              "31": 62,
-              "32": 20
-            },
-            "available": true
-          },
-          "age": 20,
-          "birth_date": "2006-04-11",
-          "nhl_player_id": 8484987,
-          "nhl_team": "NJD",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 17,
-            "goals": 1,
-            "assists": 2,
-            "points": 3,
-            "plusMinus": 1,
-            "pim": 8,
-            "powerPlayGoals": 0,
-            "powerPlayPoints": 0,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 0,
-            "shots": 25,
-            "shootingPctg": 0.04,
-            "avgToi": "15:38"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2024,
-            "team": "NJD",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 10,
-            "overall_pick": 10
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 17
-            }
-          }
-        },
-        {
           "player_key": "477.p.7905",
           "name": "Quinn Hughes",
           "position": "D",
@@ -10735,6 +10679,118 @@
           }
         },
         {
+          "player_key": "477.p.33420",
+          "name": "Michael Misa",
+          "position": "C",
+          "status": "DTD",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 273,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 7,
+              "2": 11,
+              "8": 4,
+              "11": 0,
+              "14": 64,
+              "31": 19,
+              "32": 19
+            },
+            "available": true
+          },
+          "age": 19,
+          "birth_date": "2007-02-16",
+          "nhl_player_id": 8485402,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 85,
+            "goals": 16,
+            "assists": 23,
+            "points": 39,
+            "plusMinus": -12,
+            "pim": 20,
+            "powerPlayGoals": 3,
+            "powerPlayPoints": 8,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 2,
+            "shots": 122,
+            "shootingPctg": 0.1311,
+            "avgToi": "13:48"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2025,
+            "team": "SJS",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 2,
+            "overall_pick": 2
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 40
+            }
+          }
+        },
+        {
+          "player_key": "477.p.32793",
+          "name": "Anton Silaev",
+          "position": "D",
+          "status": "IR",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 151,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 1,
+              "2": 2,
+              "8": 0,
+              "11": 0,
+              "14": 25,
+              "31": 62,
+              "32": 20
+            },
+            "available": true
+          },
+          "age": 20,
+          "birth_date": "2006-04-11",
+          "nhl_player_id": 8484987,
+          "nhl_team": "NJD",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 17,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
+            "plusMinus": 1,
+            "pim": 8,
+            "powerPlayGoals": 0,
+            "powerPlayPoints": 0,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 0,
+            "shots": 25,
+            "shootingPctg": 0.04,
+            "avgToi": "15:38"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2024,
+            "team": "NJD",
+            "team_id": null,
+            "round": 1,
+            "pick_in_round": 10,
+            "overall_pick": 10
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
+            }
+          }
+        },
+        {
           "player_key": "477.p.6834",
           "name": "William Borgen",
           "position": "D",
@@ -10843,62 +10899,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 36
-            }
-          }
-        },
-        {
-          "player_key": "477.p.33420",
-          "name": "Michael Misa",
-          "position": "C",
-          "status": "DTD",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 273,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 11,
-              "8": 4,
-              "11": 0,
-              "14": 64,
-              "31": 19,
-              "32": 19
-            },
-            "available": true
-          },
-          "age": 19,
-          "birth_date": "2007-02-16",
-          "nhl_player_id": 8485402,
-          "nhl_team": "SJS",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 85,
-            "goals": 16,
-            "assists": 23,
-            "points": 39,
-            "plusMinus": -12,
-            "pim": 20,
-            "powerPlayGoals": 3,
-            "powerPlayPoints": 8,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 2,
-            "shots": 122,
-            "shootingPctg": 0.1311,
-            "avgToi": "13:48"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2025,
-            "team": "SJS",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 2,
-            "overall_pick": 2
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 40
             }
           }
         },
@@ -25913,7 +25913,7 @@
           "player_key": "477.p.5336",
           "name": "Darcy Kuemper",
           "position": "G",
-          "status": "IR",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
