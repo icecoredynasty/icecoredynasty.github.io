@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T05:30:46.879Z",
+  "updated_at": "2026-12-31T06:00:46.968Z",
   "players": {
     "477.p.4786": {
       "player_key": "477.p.4786",
@@ -210916,19 +210916,19 @@
       "position": "LW",
       "nhl_player_id": 8483441,
       "career_stats": {
-        "gamesPlayed": 8,
+        "gamesPlayed": 9,
         "goals": 4,
         "assists": 2,
         "points": 6,
-        "plusMinus": 2,
+        "plusMinus": 3,
         "pim": 0,
         "powerPlayGoals": 2,
         "powerPlayPoints": 4,
         "shorthandedGoals": 0,
         "gameWinningGoals": 0,
-        "shots": 13,
-        "shootingPctg": 0.30760000000000004,
-        "avgToi": "12:44"
+        "shots": 14,
+        "shootingPctg": 0.2857,
+        "avgToi": "13:04"
       },
       "career_stats_available": true,
       "draft_info": {
@@ -211233,11 +211233,11 @@
           "season": 20262027,
           "league": "NHL",
           "team": "New York Islanders",
-          "games_played": 8,
+          "games_played": 9,
           "goals": 4,
           "assists": 2,
           "points": 6,
-          "plus_minus": 2,
+          "plus_minus": 3,
           "pim": 0,
           "wins": null,
           "losses": null,
@@ -211269,34 +211269,34 @@
         "current_season": {
           "assists": 2,
           "gameWinningGoals": 0,
-          "gamesPlayed": 8,
+          "gamesPlayed": 9,
           "goals": 4,
           "otGoals": 0,
           "pim": 0,
-          "plusMinus": 2,
+          "plusMinus": 3,
           "points": 6,
           "powerPlayGoals": 2,
           "powerPlayPoints": 4,
-          "shootingPctg": 0.307692,
+          "shootingPctg": 0.285714,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 13
+          "shots": 14
         },
         "career": {
           "assists": 2,
           "gameWinningGoals": 0,
-          "gamesPlayed": 8,
+          "gamesPlayed": 9,
           "goals": 4,
           "otGoals": 0,
           "pim": 0,
-          "plusMinus": 2,
+          "plusMinus": 3,
           "points": 6,
           "powerPlayGoals": 2,
           "powerPlayPoints": 4,
-          "shootingPctg": 0.30760000000000004,
+          "shootingPctg": 0.2857,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 13
+          "shots": 14
         }
       },
       "bio": {
@@ -241917,7 +241917,7 @@
       "position": "LW",
       "nhl_player_id": 8471214,
       "career_stats": {
-        "gamesPlayed": 1609,
+        "gamesPlayed": 1610,
         "goals": 932,
         "assists": 768,
         "points": 1700,
@@ -241927,8 +241927,8 @@
         "powerPlayPoints": 625,
         "shorthandedGoals": 5,
         "gameWinningGoals": 142,
-        "shots": 7168,
-        "shootingPctg": 0.13,
+        "shots": 7170,
+        "shootingPctg": 0.12990000000000002,
         "avgToi": "20:17"
       },
       "career_stats_available": true,
@@ -243169,7 +243169,7 @@
           "season": 20262027,
           "league": "NHL",
           "team": "Washington Capitals",
-          "games_played": 36,
+          "games_played": 37,
           "goals": 3,
           "assists": 10,
           "points": 13,
@@ -243188,7 +243188,7 @@
         "current_season": {
           "assists": 10,
           "gameWinningGoals": 1,
-          "gamesPlayed": 36,
+          "gamesPlayed": 37,
           "goals": 3,
           "otGoals": 0,
           "pim": 2,
@@ -243196,15 +243196,15 @@
           "points": 13,
           "powerPlayGoals": 1,
           "powerPlayPoints": 3,
-          "shootingPctg": 0.05,
+          "shootingPctg": 0.048387,
           "shorthandedGoals": 0,
           "shorthandedPoints": 0,
-          "shots": 60
+          "shots": 62
         },
         "career": {
           "assists": 768,
           "gameWinningGoals": 142,
-          "gamesPlayed": 1609,
+          "gamesPlayed": 1610,
           "goals": 932,
           "otGoals": 27,
           "pim": 859,
@@ -243212,10 +243212,10 @@
           "points": 1700,
           "powerPlayGoals": 332,
           "powerPlayPoints": 625,
-          "shootingPctg": 0.13,
+          "shootingPctg": 0.12990000000000002,
           "shorthandedGoals": 5,
           "shorthandedPoints": 6,
-          "shots": 7168
+          "shots": 7170
         }
       },
       "bio": {
