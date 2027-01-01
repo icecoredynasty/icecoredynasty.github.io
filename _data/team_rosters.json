@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-01T10:30:46.556Z",
+  "updated_at": "2027-01-01T11:00:49.199Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -580,6 +580,62 @@
           }
         },
         {
+          "player_key": "477.p.8926",
+          "name": "Ville Koivunen",
+          "position": "RW",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 209,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 4,
+              "2": 13,
+              "8": 2,
+              "11": 0,
+              "14": 38,
+              "31": 5,
+              "32": 13
+            },
+            "available": true
+          },
+          "age": 23,
+          "birth_date": "2003-06-13",
+          "nhl_player_id": 8482758,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 83,
+            "goals": 6,
+            "assists": 25,
+            "points": 31,
+            "plusMinus": -10,
+            "pim": 24,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 9,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 1,
+            "shots": 89,
+            "shootingPctg": 0.0674,
+            "avgToi": "13:44"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2021,
+            "team": "CAR",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 19,
+            "overall_pick": 51
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 36
+            }
+          }
+        },
+        {
           "player_key": "477.p.32898",
           "name": "Cole Hutson",
           "position": "D",
@@ -912,62 +968,6 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 37
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8926",
-          "name": "Ville Koivunen",
-          "position": "RW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 209,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 4,
-              "2": 13,
-              "8": 2,
-              "11": 0,
-              "14": 38,
-              "31": 5,
-              "32": 13
-            },
-            "available": true
-          },
-          "age": 23,
-          "birth_date": "2003-06-13",
-          "nhl_player_id": 8482758,
-          "nhl_team": "PIT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 83,
-            "goals": 6,
-            "assists": 25,
-            "points": 31,
-            "plusMinus": -10,
-            "pim": 24,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 9,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 1,
-            "shots": 89,
-            "shootingPctg": 0.0674,
-            "avgToi": "13:44"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2021,
-            "team": "CAR",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 19,
-            "overall_pick": 51
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 36
             }
           }
         },
