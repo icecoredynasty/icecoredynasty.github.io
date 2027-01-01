@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-01T18:30:46.755Z",
+  "updated_at": "2027-01-01T19:00:47.110Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -23,7 +23,7 @@
           "player_key": "477.p.4786",
           "name": "Ryan O'Reilly",
           "position": "C",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -1522,7 +1522,7 @@
           "player_key": "477.p.7224",
           "name": "Ross Colton",
           "position": "C",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -12988,7 +12988,7 @@
           "player_key": "477.p.7264",
           "name": "Brandon Hagel",
           "position": "LW",
-          "status": "DTD",
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -20952,19 +20952,19 @@
           "nhl_team": "CGY",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 77,
+            "gamesPlayed": 78,
             "goals": 15,
             "assists": 30,
             "points": 45,
-            "plusMinus": -22,
+            "plusMinus": -23,
             "pim": 14,
             "powerPlayGoals": 5,
             "powerPlayPoints": 16,
             "shorthandedGoals": 0,
             "gameWinningGoals": 2,
-            "shots": 150,
-            "shootingPctg": 0.1,
-            "avgToi": "15:51"
+            "shots": 153,
+            "shootingPctg": 0.098,
+            "avgToi": "15:53"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -20977,7 +20977,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 41
             }
           }
         },
@@ -21169,18 +21169,18 @@
           "nhl_team": "SEA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 1177,
+            "gamesPlayed": 1178,
             "goals": 350,
-            "assists": 464,
-            "points": 814,
+            "assists": 465,
+            "points": 815,
             "plusMinus": -62,
             "pim": 307,
             "powerPlayGoals": 79,
             "powerPlayPoints": 213,
             "shorthandedGoals": 3,
             "gameWinningGoals": 51,
-            "shots": 2661,
-            "shootingPctg": 0.1315,
+            "shots": 2664,
+            "shootingPctg": 0.1313,
             "avgToi": "17:35"
           },
           "career_stats_available": true,
@@ -21194,7 +21194,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 37
+              "gamesPlayed": 38
             }
           }
         },
@@ -27013,7 +27013,7 @@
           "player_key": "477.p.4240",
           "name": "Patrick Kane",
           "position": "RW",
-          "status": "DTD",
+          "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
