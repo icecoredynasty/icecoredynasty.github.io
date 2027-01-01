@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-01T23:00:50.795Z",
+  "updated_at": "2027-01-01T23:30:48.405Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -4356,7 +4356,7 @@
           "player_key": "477.p.6766",
           "name": "Travis Konecny",
           "position": "LW",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -11175,7 +11175,7 @@
           "player_key": "477.p.33428",
           "name": "Anton Frondell",
           "position": "C",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -21513,7 +21513,7 @@
           "player_key": "477.p.9258",
           "name": "Adam Klapka",
           "position": "RW",
-          "status": "DTD",
+          "status": "IR",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -25297,7 +25297,7 @@
           "player_key": "477.p.5733",
           "name": "Jake McCabe",
           "position": "D",
-          "status": null,
+          "status": "DTD",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
