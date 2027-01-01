@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-01T13:00:56.611Z",
+  "updated_at": "2027-01-01T13:30:46.878Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -16044,11 +16044,11 @@
           "nhl_team": "TBL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 1199,
+            "gamesPlayed": 1200,
             "goals": 178,
             "assists": 643,
             "points": 821,
-            "plusMinus": 191,
+            "plusMinus": 190,
             "pim": 788,
             "powerPlayGoals": 36,
             "powerPlayPoints": 292,
@@ -16069,7 +16069,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 35
+              "gamesPlayed": 36
             }
           }
         },
@@ -16605,21 +16605,21 @@
           "nhl_team": "CBJ",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 97,
+            "gamesPlayed": 98,
             "wins": 44,
             "losses": 40,
             "shutouts": 5,
-            "goalsAgainst": 261,
-            "goalsAgainstAvg": 2.768641,
-            "savePctg": 0.907676,
-            "shotsAgainst": 2827,
-            "timeOnIce": "5656:12"
+            "goalsAgainst": 264,
+            "goalsAgainstAvg": 2.784067,
+            "savePctg": 0.907303,
+            "shotsAgainst": 2848,
+            "timeOnIce": "5689:31"
           },
           "career_stats_available": true,
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 21
+              "gamesPlayed": 22
             }
           }
         },
@@ -16755,19 +16755,19 @@
           "nhl_team": "PIT",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 113,
+            "gamesPlayed": 114,
             "goals": 24,
             "assists": 33,
             "points": 57,
-            "plusMinus": -15,
+            "plusMinus": -18,
             "pim": 24,
             "powerPlayGoals": 6,
             "powerPlayPoints": 12,
             "shorthandedGoals": 1,
             "gameWinningGoals": 5,
-            "shots": 231,
-            "shootingPctg": 0.1038,
-            "avgToi": "15:57"
+            "shots": 233,
+            "shootingPctg": 0.10300000000000001,
+            "avgToi": "16:00"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -16780,7 +16780,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 36
+              "gamesPlayed": 37
             }
           }
         },
@@ -16811,11 +16811,11 @@
           "nhl_team": "FLA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 821,
+            "gamesPlayed": 822,
             "goals": 291,
-            "assists": 506,
-            "points": 797,
-            "plusMinus": 129,
+            "assists": 507,
+            "points": 798,
+            "plusMinus": 128,
             "pim": 172,
             "powerPlayGoals": 86,
             "powerPlayPoints": 248,
@@ -16836,7 +16836,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 17
+              "gamesPlayed": 18
             }
           }
         },
@@ -17028,7 +17028,7 @@
           "nhl_team": "NYR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 289,
+            "gamesPlayed": 290,
             "goals": 66,
             "assists": 63,
             "points": 129,
@@ -17040,7 +17040,7 @@
             "gameWinningGoals": 8,
             "shots": 521,
             "shootingPctg": 0.1266,
-            "avgToi": "14:37"
+            "avgToi": "14:38"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -17053,7 +17053,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 41
             }
           }
         },
@@ -26294,7 +26294,7 @@
           "nhl_team": "CGY",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 431,
+            "gamesPlayed": 432,
             "goals": 81,
             "assists": 128,
             "points": 209,
@@ -26304,8 +26304,8 @@
             "powerPlayPoints": 57,
             "shorthandedGoals": 1,
             "gameWinningGoals": 9,
-            "shots": 749,
-            "shootingPctg": 0.1081,
+            "shots": 752,
+            "shootingPctg": 0.10769999999999999,
             "avgToi": "15:26"
           },
           "career_stats_available": true,
@@ -26319,7 +26319,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
