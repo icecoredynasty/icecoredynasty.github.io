@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-01T20:00:47.176Z",
+  "updated_at": "2027-01-01T20:30:50.862Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -4090,7 +4090,7 @@
           "player_key": "477.p.6039",
           "name": "Eric Comrie",
           "position": "G",
-          "status": null,
+          "status": "NA",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
@@ -12985,62 +12985,6 @@
           }
         },
         {
-          "player_key": "477.p.7264",
-          "name": "Brandon Hagel",
-          "position": "LW",
-          "status": "O",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 335,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 13,
-              "2": 12,
-              "8": 4,
-              "11": 0,
-              "14": 84,
-              "31": 13,
-              "32": 15
-            },
-            "available": true
-          },
-          "age": 28,
-          "birth_date": "1998-08-27",
-          "nhl_player_id": 8479542,
-          "nhl_team": "TBL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 469,
-            "goals": 174,
-            "assists": 222,
-            "points": 396,
-            "plusMinus": 66,
-            "pim": 297,
-            "powerPlayGoals": 19,
-            "powerPlayPoints": 56,
-            "shorthandedGoals": 6,
-            "gameWinningGoals": 23,
-            "shots": 1108,
-            "shootingPctg": 0.157,
-            "avgToi": "18:27"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2016,
-            "team": "BUF",
-            "team_id": null,
-            "round": 6,
-            "pick_in_round": 8,
-            "overall_pick": 159
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 23
-            }
-          }
-        },
-        {
           "player_key": "477.p.8285",
           "name": "Dylan Cozens",
           "position": "C",
@@ -13534,6 +13478,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 38
+            }
+          }
+        },
+        {
+          "player_key": "477.p.7264",
+          "name": "Brandon Hagel",
+          "position": "LW",
+          "status": "O",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 335,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 13,
+              "2": 12,
+              "8": 4,
+              "11": 0,
+              "14": 84,
+              "31": 13,
+              "32": 15
+            },
+            "available": true
+          },
+          "age": 28,
+          "birth_date": "1998-08-27",
+          "nhl_player_id": 8479542,
+          "nhl_team": "TBL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 469,
+            "goals": 174,
+            "assists": 222,
+            "points": 396,
+            "plusMinus": 66,
+            "pim": 297,
+            "powerPlayGoals": 19,
+            "powerPlayPoints": 56,
+            "shorthandedGoals": 6,
+            "gameWinningGoals": 23,
+            "shots": 1108,
+            "shootingPctg": 0.157,
+            "avgToi": "18:27"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2016,
+            "team": "BUF",
+            "team_id": null,
+            "round": 6,
+            "pick_in_round": 8,
+            "overall_pick": 159
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 23
             }
           }
         },
