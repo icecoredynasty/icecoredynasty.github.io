@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-02T11:30:46.379Z",
+  "updated_at": "2027-01-02T12:00:46.923Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1489,19 +1489,19 @@
           "nhl_team": "CAR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 221,
-            "goals": 55,
-            "assists": 74,
-            "points": 129,
-            "plusMinus": 47,
+            "gamesPlayed": 222,
+            "goals": 56,
+            "assists": 75,
+            "points": 131,
+            "plusMinus": 48,
             "pim": 49,
             "powerPlayGoals": 9,
             "powerPlayPoints": 23,
             "shorthandedGoals": 1,
             "gameWinningGoals": 8,
-            "shots": 518,
-            "shootingPctg": 0.1061,
-            "avgToi": "15:24"
+            "shots": 522,
+            "shootingPctg": 0.1072,
+            "avgToi": "15:25"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -1514,7 +1514,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 39
             }
           }
         },
@@ -1545,18 +1545,18 @@
           "nhl_team": "NSH",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 443,
+            "gamesPlayed": 444,
             "goals": 99,
             "assists": 91,
             "points": 190,
-            "plusMinus": -5,
+            "plusMinus": -6,
             "pim": 196,
             "powerPlayGoals": 13,
             "powerPlayPoints": 26,
             "shorthandedGoals": 0,
             "gameWinningGoals": 21,
-            "shots": 852,
-            "shootingPctg": 0.1161,
+            "shots": 853,
+            "shootingPctg": 0.11599999999999999,
             "avgToi": "12:54"
           },
           "career_stats_available": true,
@@ -1570,7 +1570,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
@@ -15869,25 +15869,25 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 162,
+            "gamesPlayed": 163,
             "goals": 29,
             "assists": 40,
             "points": 69,
-            "plusMinus": -7,
+            "plusMinus": -8,
             "pim": 29,
             "powerPlayGoals": 1,
             "powerPlayPoints": 6,
             "shorthandedGoals": 4,
             "gameWinningGoals": 6,
-            "shots": 210,
-            "shootingPctg": 0.138,
-            "avgToi": "16:12"
+            "shots": 211,
+            "shootingPctg": 0.1374,
+            "avgToi": "16:11"
           },
           "career_stats_available": true,
           "draft_info": null,
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 41
+              "gamesPlayed": 42
             }
           }
         },
@@ -27593,15 +27593,15 @@
           "nhl_team": "TBL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 626,
+            "gamesPlayed": 627,
             "wins": 383,
-            "losses": 188,
+            "losses": 189,
             "shutouts": 42,
-            "goalsAgainst": 1536,
-            "goalsAgainstAvg": 2.502133,
-            "savePctg": 0.916032,
-            "shotsAgainst": 18257,
-            "timeOnIce": "36832:33"
+            "goalsAgainst": 1540,
+            "goalsAgainstAvg": 2.50457,
+            "savePctg": 0.915882,
+            "shotsAgainst": 18272,
+            "timeOnIce": "36892:33"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -27614,7 +27614,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 28
+              "gamesPlayed": 29
             }
           }
         },
