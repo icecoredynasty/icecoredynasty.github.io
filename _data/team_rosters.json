@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-02T04:30:47.105Z",
+  "updated_at": "2027-01-02T05:00:46.924Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -14342,18 +14342,18 @@
           "nhl_team": "CBJ",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 406,
-            "goals": 60,
+            "gamesPlayed": 407,
+            "goals": 61,
             "assists": 97,
-            "points": 157,
-            "plusMinus": -70,
-            "pim": 198,
+            "points": 158,
+            "plusMinus": -72,
+            "pim": 200,
             "powerPlayGoals": 5,
             "powerPlayPoints": 10,
             "shorthandedGoals": 1,
             "gameWinningGoals": 7,
-            "shots": 715,
-            "shootingPctg": 0.0839,
+            "shots": 717,
+            "shootingPctg": 0.085,
             "avgToi": "15:03"
           },
           "career_stats_available": true,
@@ -14367,7 +14367,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
