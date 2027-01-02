@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-02T00:00:46.790Z",
+  "updated_at": "2027-01-02T00:30:50.079Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -1788,7 +1788,7 @@
           "player_key": "477.p.5999",
           "name": "Anthony Mantha",
           "position": "LW",
-          "status": null,
+          "status": "O",
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
