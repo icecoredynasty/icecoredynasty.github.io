@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-02T08:00:48.127Z",
+  "updated_at": "2027-01-02T08:30:48.046Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -19,62 +19,6 @@
       "team_name": "Cleveland Forge",
       "player_count": 28,
       "players": [
-        {
-          "player_key": "477.p.4786",
-          "name": "Ryan O'Reilly",
-          "position": "C",
-          "status": "O",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 484,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 13,
-              "2": 25,
-              "8": 15,
-              "11": 1,
-              "14": 73,
-              "31": 12,
-              "32": 30
-            },
-            "available": true
-          },
-          "age": 35,
-          "birth_date": "1991-02-07",
-          "nhl_player_id": 8475158,
-          "nhl_team": "NSH",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 1273,
-            "goals": 341,
-            "assists": 595,
-            "points": 936,
-            "plusMinus": -20,
-            "pim": 232,
-            "powerPlayGoals": 105,
-            "powerPlayPoints": 281,
-            "shorthandedGoals": 13,
-            "gameWinningGoals": 50,
-            "shots": 2766,
-            "shootingPctg": 0.1232,
-            "avgToi": "19:38"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2009,
-            "team": "COL",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 3,
-            "overall_pick": 33
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 40
-            }
-          }
-        },
         {
           "player_key": "477.p.6083",
           "name": "Andrew Copp",
@@ -195,14 +139,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 251,
+            "fan_points": 252,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 13,
               "8": 6,
               "11": 0,
-              "14": 49,
+              "14": 50,
               "31": 14,
               "32": 20
             },
@@ -307,14 +251,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 357,
+            "fan_points": 360,
             "points_per_game": null,
             "stats_by_id": {
               "1": 15,
               "2": 12,
               "8": 7,
               "11": 0,
-              "14": 66,
+              "14": 69,
               "31": 39,
               "32": 11
             },
@@ -419,14 +363,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 435,
+            "fan_points": 436,
             "points_per_game": null,
             "stats_by_id": {
               "1": 15,
               "2": 19,
               "8": 14,
               "11": 0,
-              "14": 75,
+              "14": 76,
               "31": 18,
               "32": 21
             },
@@ -587,7 +531,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 209,
+            "fan_points": 211,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
@@ -596,7 +540,7 @@
               "11": 0,
               "14": 38,
               "31": 5,
-              "32": 13
+              "32": 14
             },
             "available": true
           },
@@ -811,16 +755,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 357,
+            "fan_points": 361,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 18,
               "8": 9,
               "11": 0,
-              "14": 67,
-              "31": 32,
-              "32": 32
+              "14": 68,
+              "31": 33,
+              "32": 33
             },
             "available": true
           },
@@ -968,6 +912,62 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 37
+            }
+          }
+        },
+        {
+          "player_key": "477.p.4786",
+          "name": "Ryan O'Reilly",
+          "position": "C",
+          "status": "O",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 484,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 13,
+              "2": 25,
+              "8": 15,
+              "11": 1,
+              "14": 73,
+              "31": 12,
+              "32": 30
+            },
+            "available": true
+          },
+          "age": 35,
+          "birth_date": "1991-02-07",
+          "nhl_player_id": 8475158,
+          "nhl_team": "NSH",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 1273,
+            "goals": 341,
+            "assists": 595,
+            "points": 936,
+            "plusMinus": -20,
+            "pim": 232,
+            "powerPlayGoals": 105,
+            "powerPlayPoints": 281,
+            "shorthandedGoals": 13,
+            "gameWinningGoals": 50,
+            "shots": 2766,
+            "shootingPctg": 0.1232,
+            "avgToi": "19:38"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2009,
+            "team": "COL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 3,
+            "overall_pick": 33
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 40
             }
           }
         },
@@ -1260,55 +1260,6 @@
           "featured_stats": null
         },
         {
-          "player_key": "477.p.5454",
-          "name": "Jordan Binnington",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 182,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 6,
-              "22": 56,
-              "25": 320,
-              "27": 0
-            },
-            "available": true
-          },
-          "age": 33,
-          "birth_date": "1993-07-11",
-          "nhl_player_id": 8476412,
-          "nhl_team": "STL",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 390,
-            "wins": 192,
-            "losses": 141,
-            "shutouts": 19,
-            "goalsAgainst": 1085,
-            "goalsAgainstAvg": 2.892182,
-            "savePctg": 0.901731,
-            "shotsAgainst": 11031,
-            "timeOnIce": "22508:56"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2011,
-            "team": "STL",
-            "team_id": null,
-            "round": 3,
-            "pick_in_round": 27,
-            "overall_pick": 88
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 13
-            }
-          }
-        },
-        {
           "player_key": "477.p.7569",
           "name": "Ukko-Pekka Luukkonen",
           "position": "G",
@@ -1358,55 +1309,6 @@
           }
         },
         {
-          "player_key": "477.p.30866",
-          "name": "Sergei Murashov",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 305,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 6,
-              "22": 56,
-              "25": 443,
-              "27": 0
-            },
-            "available": true
-          },
-          "age": 22,
-          "birth_date": "2004-04-01",
-          "nhl_player_id": 8483703,
-          "nhl_team": "PIT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 22,
-            "wins": 7,
-            "losses": 10,
-            "shutouts": 1,
-            "goalsAgainst": 68,
-            "goalsAgainstAvg": 3.122964,
-            "savePctg": 0.889431,
-            "shotsAgainst": 615,
-            "timeOnIce": "1306:27"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2022,
-            "team": "PIT",
-            "team_id": null,
-            "round": 4,
-            "pick_in_round": 21,
-            "overall_pick": 118
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 17
-            }
-          }
-        },
-        {
           "player_key": "477.p.8651",
           "name": "Yaroslav Askarov",
           "position": "G",
@@ -1452,6 +1354,104 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 27
+            }
+          }
+        },
+        {
+          "player_key": "477.p.5454",
+          "name": "Jordan Binnington",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 182,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 6,
+              "22": 56,
+              "25": 320,
+              "27": 0
+            },
+            "available": true
+          },
+          "age": 33,
+          "birth_date": "1993-07-11",
+          "nhl_player_id": 8476412,
+          "nhl_team": "STL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 390,
+            "wins": 192,
+            "losses": 141,
+            "shutouts": 19,
+            "goalsAgainst": 1085,
+            "goalsAgainstAvg": 2.892182,
+            "savePctg": 0.901731,
+            "shotsAgainst": 11031,
+            "timeOnIce": "22508:56"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2011,
+            "team": "STL",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 27,
+            "overall_pick": 88
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 13
+            }
+          }
+        },
+        {
+          "player_key": "477.p.30866",
+          "name": "Sergei Murashov",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 320,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 6,
+              "22": 60,
+              "25": 470,
+              "27": 0
+            },
+            "available": true
+          },
+          "age": 22,
+          "birth_date": "2004-04-01",
+          "nhl_player_id": 8483703,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 22,
+            "wins": 7,
+            "losses": 10,
+            "shutouts": 1,
+            "goalsAgainst": 68,
+            "goalsAgainstAvg": 3.122964,
+            "savePctg": 0.889431,
+            "shotsAgainst": 615,
+            "timeOnIce": "1306:27"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2022,
+            "team": "PIT",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 21,
+            "overall_pick": 118
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
             }
           }
         }
@@ -1526,15 +1526,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 340,
+            "fan_points": 343,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 4,
               "8": 0,
               "11": 0,
-              "14": 70,
-              "31": 94,
+              "14": 71,
+              "31": 96,
               "32": 32
             },
             "available": true
@@ -1582,16 +1582,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 490,
+            "fan_points": 497,
             "points_per_game": null,
             "stats_by_id": {
               "1": 20,
               "2": 16,
               "8": 14,
               "11": 1,
-              "14": 91,
+              "14": 94,
               "31": 34,
-              "32": 22
+              "32": 24
             },
             "available": true
           },
@@ -1638,15 +1638,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 324,
+            "fan_points": 334,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
-              "2": 9,
+              "2": 10,
               "8": 6,
               "11": 0,
-              "14": 71,
-              "31": 49,
+              "14": 72,
+              "31": 50,
               "32": 20
             },
             "available": true
@@ -1736,7 +1736,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 236,
+            "fan_points": 237,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
@@ -1744,7 +1744,7 @@
               "8": 5,
               "11": 0,
               "14": 61,
-              "31": 17,
+              "31": 18,
               "32": 6
             },
             "available": true
@@ -2016,15 +2016,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 390,
+            "fan_points": 405,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 7,
+              "1": 8,
               "2": 8,
               "8": 3,
               "11": 1,
-              "14": 66,
-              "31": 171,
+              "14": 67,
+              "31": 177,
               "32": 11
             },
             "available": true
@@ -2065,14 +2065,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 390,
+            "fan_points": 392,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 19,
               "8": 6,
               "11": 0,
-              "14": 57,
+              "14": 59,
               "31": 15,
               "32": 65
             },
@@ -2289,15 +2289,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 177,
+            "fan_points": 180,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
               "2": 7,
               "8": 0,
               "11": 0,
-              "14": 50,
-              "31": 11,
+              "14": 51,
+              "31": 13,
               "32": 22
             },
             "available": true
@@ -2345,16 +2345,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 423,
+            "fan_points": 438,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
-              "2": 15,
+              "2": 16,
               "8": 6,
               "11": 0,
-              "14": 97,
-              "31": 16,
-              "32": 33
+              "14": 101,
+              "31": 17,
+              "32": 34
             },
             "available": true
           },
@@ -2846,14 +2846,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 350,
+            "fan_points": 363,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 11,
+              "1": 12,
               "2": 8,
               "8": 2,
               "11": 0,
-              "14": 92,
+              "14": 97,
               "31": 56,
               "32": 23
             },
@@ -3014,16 +3014,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 433,
+            "fan_points": 446,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
-              "2": 11,
+              "2": 12,
               "8": 4,
               "11": 0,
               "14": 81,
-              "31": 84,
-              "32": 30
+              "31": 87,
+              "32": 31
             },
             "available": true
           },
@@ -3462,16 +3462,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 593,
+            "fan_points": 597,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 31,
               "8": 19,
               "11": 1,
-              "14": 90,
-              "31": 44,
-              "32": 56
+              "14": 91,
+              "31": 45,
+              "32": 57
             },
             "available": true
           },
@@ -3940,12 +3940,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 443,
+            "fan_points": 455,
             "points_per_game": null,
             "stats_by_id": {
               "19": 16,
-              "22": 57,
-              "25": 521,
+              "22": 59,
+              "25": 539,
               "27": 1
             },
             "available": true
@@ -4192,14 +4192,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 370,
+            "fan_points": 373,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 19,
               "8": 15,
               "11": 0,
-              "14": 61,
+              "14": 64,
               "31": 23,
               "32": 12
             },
@@ -4360,16 +4360,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 327,
+            "fan_points": 330,
             "points_per_game": null,
             "stats_by_id": {
               "1": 8,
               "2": 11,
               "8": 5,
               "11": 0,
-              "14": 60,
+              "14": 61,
               "31": 83,
-              "32": 11
+              "32": 12
             },
             "available": true
           },
@@ -4640,14 +4640,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 187,
+            "fan_points": 188,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 6,
               "8": 4,
               "11": 0,
-              "14": 42,
+              "14": 43,
               "31": 13,
               "32": 22
             },
@@ -4752,16 +4752,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 240,
+            "fan_points": 250,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 10,
               "8": 1,
               "11": 0,
-              "14": 40,
-              "31": 36,
-              "32": 25
+              "14": 41,
+              "31": 39,
+              "32": 28
             },
             "available": true
           },
@@ -5560,15 +5560,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 439,
+            "fan_points": 449,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
-              "2": 13,
+              "2": 14,
               "8": 3,
               "11": 1,
-              "14": 98,
-              "31": 88,
+              "14": 99,
+              "31": 89,
               "32": 13
             },
             "available": true
@@ -5616,16 +5616,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 538,
+            "fan_points": 543,
             "points_per_game": null,
             "stats_by_id": {
               "1": 19,
               "2": 19,
               "8": 15,
               "11": 1,
-              "14": 118,
-              "31": 51,
-              "32": 15
+              "14": 119,
+              "31": 53,
+              "32": 16
             },
             "available": true
           },
@@ -5728,16 +5728,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 659,
+            "fan_points": 668,
             "points_per_game": null,
             "stats_by_id": {
               "1": 18,
               "2": 20,
               "8": 19,
               "11": 0,
-              "14": 133,
-              "31": 162,
-              "32": 11
+              "14": 139,
+              "31": 163,
+              "32": 12
             },
             "available": true
           },
@@ -5784,15 +5784,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 609,
+            "fan_points": 628,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 11,
-              "2": 37,
+              "1": 12,
+              "2": 38,
               "8": 22,
               "11": 0,
-              "14": 93,
-              "31": 76,
+              "14": 95,
+              "31": 77,
               "32": 6
             },
             "available": true
@@ -5896,16 +5896,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 502,
+            "fan_points": 507,
             "points_per_game": null,
             "stats_by_id": {
               "1": 16,
               "2": 22,
               "8": 8,
               "11": 0,
-              "14": 98,
-              "31": 44,
-              "32": 20
+              "14": 100,
+              "31": 45,
+              "32": 21
             },
             "available": true
           },
@@ -6120,15 +6120,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 327,
+            "fan_points": 330,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 12,
               "8": 4,
               "11": 0,
-              "14": 70,
-              "31": 37,
+              "14": 71,
+              "31": 39,
               "32": 30
             },
             "available": true
@@ -7020,16 +7020,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 348,
+            "fan_points": 369,
             "points_per_game": null,
             "stats_by_id": {
               "1": 15,
-              "2": 9,
+              "2": 11,
               "8": 8,
               "11": 1,
-              "14": 74,
+              "14": 75,
               "31": 27,
-              "32": 17
+              "32": 19
             },
             "available": true
           },
@@ -7356,14 +7356,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 317,
+            "fan_points": 319,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 13,
               "8": 8,
               "11": 0,
-              "14": 74,
+              "14": 76,
               "31": 31,
               "32": 18
             },
@@ -7468,15 +7468,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 442,
+            "fan_points": 446,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
               "2": 22,
               "8": 15,
               "11": 0,
-              "14": 79,
-              "31": 37,
+              "14": 81,
+              "31": 39,
               "32": 12
             },
             "available": true
@@ -8141,12 +8141,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 451,
+            "fan_points": 475,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 9,
-              "22": 70,
-              "25": 603,
+              "19": 10,
+              "22": 71,
+              "25": 625,
               "27": 1
             },
             "available": true
@@ -8246,16 +8246,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 375,
+            "fan_points": 378,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
               "2": 14,
               "8": 6,
               "11": 0,
-              "14": 83,
+              "14": 84,
               "31": 24,
-              "32": 16
+              "32": 17
             },
             "available": true
           },
@@ -8638,14 +8638,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 321,
+            "fan_points": 324,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
               "2": 11,
               "8": 10,
               "11": 0,
-              "14": 76,
+              "14": 79,
               "31": 15,
               "32": 13
             },
@@ -9198,16 +9198,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 198,
+            "fan_points": 203,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 5,
               "8": 0,
               "11": 0,
-              "14": 38,
-              "31": 24,
-              "32": 36
+              "14": 40,
+              "31": 25,
+              "32": 37
             },
             "available": true
           },
@@ -9692,7 +9692,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 326,
+            "fan_points": 328,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
@@ -9701,7 +9701,7 @@
               "11": 0,
               "14": 45,
               "31": 39,
-              "32": 9
+              "32": 10
             },
             "available": true
           },
@@ -10084,16 +10084,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 273,
+            "fan_points": 285,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
-              "2": 11,
+              "2": 12,
               "8": 4,
               "11": 0,
-              "14": 64,
-              "31": 19,
-              "32": 19
+              "14": 65,
+              "31": 20,
+              "32": 20
             },
             "available": true
           },
@@ -10420,14 +10420,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 542,
+            "fan_points": 571,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 10,
-              "2": 34,
+              "1": 12,
+              "2": 35,
               "8": 16,
               "11": 0,
-              "14": 97,
+              "14": 102,
               "31": 7,
               "32": 27
             },
@@ -10644,7 +10644,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 514,
+            "fan_points": 517,
             "points_per_game": null,
             "stats_by_id": {
               "1": 18,
@@ -10652,8 +10652,8 @@
               "8": 17,
               "11": 0,
               "14": 102,
-              "31": 28,
-              "32": 11
+              "31": 29,
+              "32": 12
             },
             "available": true
           },
@@ -11179,16 +11179,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 283,
+            "fan_points": 289,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 10,
               "8": 1,
               "11": 0,
-              "14": 72,
-              "31": 27,
-              "32": 23
+              "14": 74,
+              "31": 29,
+              "32": 24
             },
             "available": true
           },
@@ -11291,7 +11291,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 355,
+            "fan_points": 359,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
@@ -11299,8 +11299,8 @@
               "8": 0,
               "11": 0,
               "14": 74,
-              "31": 99,
-              "32": 39
+              "31": 101,
+              "32": 40
             },
             "available": true
           },
@@ -11627,16 +11627,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 632,
+            "fan_points": 639,
             "points_per_game": null,
             "stats_by_id": {
               "1": 19,
               "2": 27,
               "8": 14,
               "11": 0,
-              "14": 149,
-              "31": 31,
-              "32": 28
+              "14": 153,
+              "31": 32,
+              "32": 29
             },
             "available": true
           },
@@ -11683,14 +11683,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 282,
+            "fan_points": 283,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
               "2": 11,
               "8": 2,
               "11": 0,
-              "14": 59,
+              "14": 60,
               "31": 15,
               "32": 22
             },
@@ -11739,16 +11739,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 425,
+            "fan_points": 428,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 15,
               "8": 4,
               "11": 2,
-              "14": 109,
+              "14": 110,
               "31": 36,
-              "32": 59
+              "32": 60
             },
             "available": true
           },
@@ -11795,7 +11795,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 247,
+            "fan_points": 248,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
@@ -11803,7 +11803,7 @@
               "8": 0,
               "11": 1,
               "14": 39,
-              "31": 41,
+              "31": 42,
               "32": 49
             },
             "available": true
@@ -11963,7 +11963,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 257,
+            "fan_points": 265,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
@@ -11971,8 +11971,8 @@
               "8": 0,
               "11": 0,
               "14": 38,
-              "31": 27,
-              "32": 56
+              "31": 29,
+              "32": 59
             },
             "available": true
           },
@@ -12012,14 +12012,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 219,
+            "fan_points": 220,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
               "2": 4,
               "8": 0,
               "11": 0,
-              "14": 42,
+              "14": 43,
               "31": 59,
               "32": 35
             },
@@ -12453,12 +12453,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 606,
+            "fan_points": 631,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 20,
-              "22": 79,
-              "25": 743,
+              "19": 21,
+              "22": 81,
+              "25": 769,
               "27": 0
             },
             "available": true
@@ -12502,12 +12502,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 364,
+            "fan_points": 381,
             "points_per_game": null,
             "stats_by_id": {
               "19": 11,
-              "22": 56,
-              "25": 464,
+              "22": 58,
+              "25": 487,
               "27": 1
             },
             "available": true
@@ -12992,16 +12992,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 260,
+            "fan_points": 273,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 9,
+              "1": 10,
               "2": 5,
               "8": 3,
               "11": 1,
-              "14": 60,
-              "31": 25,
-              "32": 26
+              "14": 62,
+              "31": 26,
+              "32": 27
             },
             "available": true
           },
@@ -13265,7 +13265,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 347,
+            "fan_points": 353,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
@@ -13273,8 +13273,8 @@
               "8": 0,
               "11": 0,
               "14": 65,
-              "31": 82,
-              "32": 64
+              "31": 84,
+              "32": 66
             },
             "available": true
           },
@@ -14099,14 +14099,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 431,
+            "fan_points": 453,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 16,
-              "2": 17,
+              "1": 17,
+              "2": 18,
               "8": 10,
               "11": 0,
-              "14": 96,
+              "14": 102,
               "31": 31,
               "32": 10
             },
@@ -14211,14 +14211,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 648,
+            "fan_points": 667,
             "points_per_game": null,
             "stats_by_id": {
               "1": 23,
-              "2": 35,
+              "2": 37,
               "8": 18,
               "11": 0,
-              "14": 98,
+              "14": 101,
               "31": 16,
               "32": 17
             },
@@ -14379,14 +14379,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 318,
+            "fan_points": 329,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 8,
+              "1": 9,
               "2": 13,
               "8": 5,
               "11": 0,
-              "14": 66,
+              "14": 69,
               "31": 36,
               "32": 19
             },
@@ -14659,14 +14659,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 433,
+            "fan_points": 435,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
               "2": 27,
               "8": 12,
               "11": 0,
-              "14": 82,
+              "14": 84,
               "31": 5,
               "32": 29
             },
@@ -15269,14 +15269,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 327,
+            "fan_points": 329,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
               "2": 11,
               "8": 6,
               "11": 0,
-              "14": 77,
+              "14": 79,
               "31": 6,
               "32": 16
             },
@@ -15381,16 +15381,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 658,
+            "fan_points": 669,
             "points_per_game": null,
             "stats_by_id": {
               "1": 32,
-              "2": 15,
+              "2": 16,
               "8": 21,
               "11": 0,
-              "14": 167,
+              "14": 168,
               "31": 39,
-              "32": 17
+              "32": 18
             },
             "available": true
           },
@@ -15549,14 +15549,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 437,
+            "fan_points": 438,
             "points_per_game": null,
             "stats_by_id": {
               "1": 19,
               "2": 17,
               "8": 11,
               "11": 1,
-              "14": 99,
+              "14": 100,
               "31": 11,
               "32": 6
             },
@@ -15661,14 +15661,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 218,
+            "fan_points": 219,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 7,
               "8": 0,
               "11": 1,
-              "14": 45,
+              "14": 46,
               "31": 50,
               "32": 19
             },
@@ -15710,16 +15710,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 346,
+            "fan_points": 350,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 11,
               "8": 13,
               "11": 0,
-              "14": 62,
-              "31": 28,
-              "32": 19
+              "14": 63,
+              "31": 29,
+              "32": 20
             },
             "available": true
           },
@@ -16032,7 +16032,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 408,
+            "fan_points": 410,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
@@ -16041,7 +16041,7 @@
               "11": 0,
               "14": 49,
               "31": 65,
-              "32": 34
+              "32": 35
             },
             "available": true
           },
@@ -16484,12 +16484,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 183,
+            "fan_points": 214,
             "points_per_game": null,
             "stats_by_id": {
-              "19": 6,
-              "22": 35,
-              "25": 258,
+              "19": 7,
+              "22": 38,
+              "25": 293,
               "27": 0
             },
             "available": true
@@ -16533,12 +16533,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 463,
+            "fan_points": 479,
             "points_per_game": null,
             "stats_by_id": {
               "19": 13,
-              "22": 85,
-              "25": 640,
+              "22": 88,
+              "25": 665,
               "27": 1
             },
             "available": true
@@ -16631,14 +16631,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 334,
+            "fan_points": 340,
             "points_per_game": null,
             "stats_by_id": {
               "1": 7,
               "2": 15,
               "8": 2,
               "11": 0,
-              "14": 82,
+              "14": 88,
               "31": 18,
               "32": 27
             },
@@ -16687,16 +16687,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 189,
+            "fan_points": 196,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
               "2": 11,
               "8": 5,
               "11": 0,
-              "14": 34,
+              "14": 39,
               "31": 5,
-              "32": 6
+              "32": 7
             },
             "available": true
           },
@@ -16743,14 +16743,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 501,
+            "fan_points": 518,
             "points_per_game": null,
             "stats_by_id": {
               "1": 11,
-              "2": 28,
+              "2": 30,
               "8": 16,
               "11": 2,
-              "14": 71,
+              "14": 72,
               "31": 8,
               "32": 34
             },
@@ -17016,15 +17016,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 271,
+            "fan_points": 277,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 5,
               "8": 9,
               "11": 0,
-              "14": 83,
-              "31": 42,
+              "14": 88,
+              "31": 43,
               "32": 4
             },
             "available": true
@@ -17177,14 +17177,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 379,
+            "fan_points": 382,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
               "2": 20,
               "8": 6,
               "11": 0,
-              "14": 86,
+              "14": 89,
               "31": 27,
               "32": 11
             },
@@ -17289,14 +17289,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 417,
+            "fan_points": 418,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 20,
               "8": 11,
               "11": 0,
-              "14": 52,
+              "14": 53,
               "31": 49,
               "32": 51
             },
@@ -17345,16 +17345,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 397,
+            "fan_points": 404,
             "points_per_game": null,
             "stats_by_id": {
               "1": 5,
               "2": 12,
               "8": 4,
               "11": 0,
-              "14": 57,
-              "31": 74,
-              "32": 61
+              "14": 58,
+              "31": 78,
+              "32": 62
             },
             "available": true
           },
@@ -17457,14 +17457,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 349,
+            "fan_points": 350,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 14,
               "8": 3,
               "11": 0,
-              "14": 76,
+              "14": 77,
               "31": 45,
               "32": 43
             },
@@ -17569,16 +17569,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 199,
+            "fan_points": 210,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 1,
+              "1": 2,
               "2": 9,
               "8": 2,
               "11": 0,
-              "14": 23,
+              "14": 24,
               "31": 12,
-              "32": 40
+              "32": 41
             },
             "available": true
           },
@@ -18178,16 +18178,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 358,
+            "fan_points": 361,
             "points_per_game": null,
             "stats_by_id": {
               "1": 10,
               "2": 15,
               "8": 7,
               "11": 0,
-              "14": 66,
+              "14": 67,
               "31": 34,
-              "32": 22
+              "32": 23
             },
             "available": true
           },
@@ -18451,15 +18451,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 160,
+            "fan_points": 173,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
-              "2": 9,
+              "2": 10,
               "8": 3,
               "11": 0,
-              "14": 40,
-              "31": 10,
+              "14": 44,
+              "31": 11,
               "32": 4
             },
             "available": true
@@ -18507,15 +18507,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 332,
+            "fan_points": 334,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
               "2": 11,
               "8": 7,
               "11": 2,
-              "14": 62,
-              "31": 18,
+              "14": 63,
+              "31": 19,
               "32": 14
             },
             "available": true
@@ -18787,7 +18787,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 573,
+            "fan_points": 577,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
@@ -18796,7 +18796,7 @@
               "11": 0,
               "14": 33,
               "31": 28,
-              "32": 73
+              "32": 75
             },
             "available": true
           },
@@ -18892,7 +18892,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 192,
+            "fan_points": 193,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
@@ -18900,7 +18900,7 @@
               "8": 0,
               "11": 0,
               "14": 35,
-              "31": 37,
+              "31": 38,
               "32": 32
             },
             "available": true
@@ -18948,7 +18948,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 308,
+            "fan_points": 311,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
@@ -18956,8 +18956,8 @@
               "8": 0,
               "11": 0,
               "14": 32,
-              "31": 40,
-              "32": 62
+              "31": 41,
+              "32": 63
             },
             "available": true
           },
@@ -19199,12 +19199,12 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 247,
+            "fan_points": 261,
             "points_per_game": null,
             "stats_by_id": {
               "19": 7,
-              "22": 42,
-              "25": 338,
+              "22": 45,
+              "25": 361,
               "27": 0
             },
             "available": true
@@ -19285,16 +19285,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 739,
+            "fan_points": 743,
             "points_per_game": null,
             "stats_by_id": {
               "1": 17,
               "2": 41,
               "8": 21,
               "11": 1,
-              "14": 150,
+              "14": 152,
               "31": 32,
-              "32": 23
+              "32": 24
             },
             "available": true
           },
@@ -19341,16 +19341,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 370,
+            "fan_points": 379,
             "points_per_game": null,
             "stats_by_id": {
               "1": 13,
               "2": 9,
               "8": 2,
               "11": 0,
-              "14": 69,
-              "31": 59,
-              "32": 31
+              "14": 72,
+              "31": 63,
+              "32": 32
             },
             "available": true
           },
@@ -19789,16 +19789,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 488,
+            "fan_points": 512,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 16,
+              "1": 17,
               "2": 13,
               "8": 6,
               "11": 1,
-              "14": 129,
-              "31": 62,
-              "32": 24
+              "14": 134,
+              "31": 63,
+              "32": 29
             },
             "available": true
           },
@@ -19845,16 +19845,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 159,
+            "fan_points": 165,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 2,
               "8": 0,
               "11": 0,
-              "14": 22,
-              "31": 27,
-              "32": 35
+              "14": 24,
+              "31": 29,
+              "32": 36
             },
             "available": true
           },
@@ -19894,16 +19894,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 282,
+            "fan_points": 288,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 12,
               "8": 3,
               "11": 1,
-              "14": 49,
-              "31": 36,
-              "32": 33
+              "14": 50,
+              "31": 39,
+              "32": 34
             },
             "available": true
           },
@@ -20006,16 +20006,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 271,
+            "fan_points": 274,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 11,
               "8": 3,
               "11": 0,
-              "14": 44,
+              "14": 45,
               "31": 19,
-              "32": 41
+              "32": 42
             },
             "available": true
           },
@@ -20062,7 +20062,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 352,
+            "fan_points": 354,
             "points_per_game": null,
             "stats_by_id": {
               "1": 1,
@@ -20071,7 +20071,7 @@
               "11": 1,
               "14": 52,
               "31": 49,
-              "32": 54
+              "32": 55
             },
             "available": true
           },
@@ -20118,16 +20118,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 296,
+            "fan_points": 300,
             "points_per_game": null,
             "stats_by_id": {
               "1": 3,
               "2": 14,
               "8": 0,
               "11": 1,
-              "14": 48,
+              "14": 50,
               "31": 15,
-              "32": 46
+              "32": 47
             },
             "available": true
           },
@@ -20765,16 +20765,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 340,
+            "fan_points": 348,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
               "2": 3,
               "8": 0,
               "11": 3,
-              "14": 56,
-              "31": 141,
-              "32": 28
+              "14": 58,
+              "31": 145,
+              "32": 29
             },
             "available": true
           },
@@ -20933,14 +20933,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 394,
+            "fan_points": 404,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
-              "2": 18,
+              "2": 19,
               "8": 7,
               "11": 0,
-              "14": 92,
+              "14": 94,
               "31": 24,
               "32": 12
             },
@@ -21318,16 +21318,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 613,
+            "fan_points": 627,
             "points_per_game": null,
             "stats_by_id": {
               "1": 9,
-              "2": 30,
-              "8": 18,
+              "2": 31,
+              "8": 19,
               "11": 2,
-              "14": 123,
+              "14": 125,
               "31": 14,
-              "32": 59
+              "32": 60
             },
             "available": true
           },
@@ -21374,14 +21374,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 158,
+            "fan_points": 162,
             "points_per_game": null,
             "stats_by_id": {
               "1": 2,
               "2": 6,
               "8": 4,
               "11": 0,
-              "14": 41,
+              "14": 45,
               "31": 5,
               "32": 20
             },
@@ -22044,15 +22044,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 212,
+            "fan_points": 233,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 6,
+              "1": 8,
               "2": 7,
               "8": 2,
               "11": 0,
-              "14": 51,
-              "31": 31,
+              "14": 54,
+              "31": 33,
               "32": 11
             },
             "available": true
@@ -22373,11 +22373,11 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 341,
+            "fan_points": 349,
             "points_per_game": null,
             "stats_by_id": {
               "1": 16,
-              "2": 12,
+              "2": 13,
               "8": 9,
               "11": 0,
               "14": 60,
@@ -22429,14 +22429,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 212,
+            "fan_points": 213,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
               "2": 7,
               "8": 1,
               "11": 0,
-              "14": 32,
+              "14": 33,
               "31": 44,
               "32": 15
             },
@@ -22541,15 +22541,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 262,
+            "fan_points": 268,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 10,
               "8": 7,
               "11": 0,
-              "14": 58,
-              "31": 72,
+              "14": 62,
+              "31": 74,
               "32": 3
             },
             "available": true
@@ -23289,14 +23289,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 473,
+            "fan_points": 484,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 12,
+              "1": 13,
               "2": 29,
               "8": 21,
               "11": 1,
-              "14": 70,
+              "14": 73,
               "31": 8,
               "32": 10
             },
@@ -23513,16 +23513,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 609,
+            "fan_points": 623,
             "points_per_game": null,
             "stats_by_id": {
               "1": 15,
-              "2": 29,
-              "8": 16,
+              "2": 30,
+              "8": 17,
               "11": 0,
-              "14": 119,
-              "31": 58,
-              "32": 24
+              "14": 120,
+              "31": 59,
+              "32": 25
             },
             "available": true
           },
@@ -23849,14 +23849,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 533,
+            "fan_points": 534,
             "points_per_game": null,
             "stats_by_id": {
               "1": 20,
               "2": 22,
               "8": 17,
               "11": 0,
-              "14": 97,
+              "14": 98,
               "31": 24,
               "32": 21
             },
@@ -23905,16 +23905,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 514,
+            "fan_points": 532,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
-              "2": 27,
+              "2": 28,
               "8": 15,
               "11": 0,
-              "14": 110,
-              "31": 42,
-              "32": 10
+              "14": 117,
+              "31": 43,
+              "32": 11
             },
             "available": true
           },
@@ -23961,15 +23961,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 342,
+            "fan_points": 354,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 6,
+              "1": 7,
               "2": 17,
               "8": 4,
               "11": 0,
-              "14": 62,
-              "31": 14,
+              "14": 65,
+              "31": 15,
               "32": 37
             },
             "available": true
@@ -24185,7 +24185,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 238,
+            "fan_points": 241,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
@@ -24193,7 +24193,7 @@
               "8": 0,
               "11": 0,
               "14": 27,
-              "31": 83,
+              "31": 86,
               "32": 44
             },
             "available": true
@@ -24241,16 +24241,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 285,
+            "fan_points": 299,
             "points_per_game": null,
             "stats_by_id": {
               "1": 6,
-              "2": 4,
+              "2": 5,
               "8": 0,
               "11": 0,
-              "14": 27,
-              "31": 102,
-              "32": 38
+              "14": 28,
+              "31": 105,
+              "32": 39
             },
             "available": true
           },
@@ -24685,16 +24685,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 499,
+            "fan_points": 507,
             "points_per_game": null,
             "stats_by_id": {
               "1": 14,
               "2": 18,
               "8": 10,
               "11": 0,
-              "14": 125,
+              "14": 129,
               "31": 62,
-              "32": 18
+              "32": 20
             },
             "available": true
           },
@@ -24909,14 +24909,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 378,
+            "fan_points": 389,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 10,
+              "1": 11,
               "2": 10,
               "8": 4,
               "11": 1,
-              "14": 80,
+              "14": 83,
               "31": 83,
               "32": 21
             },
@@ -25133,16 +25133,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 285,
+            "fan_points": 302,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 5,
+              "1": 6,
               "2": 12,
-              "8": 2,
+              "8": 3,
               "11": 2,
-              "14": 33,
+              "14": 36,
               "31": 26,
-              "32": 38
+              "32": 40
             },
             "available": true
           },
@@ -25189,16 +25189,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 338,
+            "fan_points": 343,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 9,
               "8": 1,
               "11": 1,
-              "14": 63,
+              "14": 64,
               "31": 22,
-              "32": 71
+              "32": 73
             },
             "available": true
           },
@@ -25357,16 +25357,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 260,
+            "fan_points": 270,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
               "2": 6,
               "8": 0,
               "11": 0,
-              "14": 65,
-              "31": 29,
-              "32": 43
+              "14": 68,
+              "31": 30,
+              "32": 46
             },
             "available": true
           },
@@ -25960,16 +25960,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 641,
+            "fan_points": 653,
             "points_per_game": null,
             "stats_by_id": {
               "1": 18,
-              "2": 34,
+              "2": 35,
               "8": 14,
               "11": 0,
-              "14": 144,
+              "14": 146,
               "31": 1,
-              "32": 26
+              "32": 27
             },
             "available": true
           },
@@ -26016,15 +26016,15 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 293,
+            "fan_points": 296,
             "points_per_game": null,
             "stats_by_id": {
               "1": 12,
               "2": 11,
               "8": 4,
               "11": 0,
-              "14": 50,
-              "31": 17,
+              "14": 51,
+              "31": 19,
               "32": 17
             },
             "available": true
@@ -26408,7 +26408,7 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 333,
+            "fan_points": 336,
             "points_per_game": null,
             "stats_by_id": {
               "1": 4,
@@ -26416,8 +26416,8 @@
               "8": 8,
               "11": 0,
               "14": 63,
-              "31": 32,
-              "32": 7
+              "31": 33,
+              "32": 8
             },
             "available": true
           },
@@ -26464,16 +26464,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 363,
+            "fan_points": 389,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 9,
-              "2": 9,
+              "1": 10,
+              "2": 10,
               "8": 3,
               "11": 1,
-              "14": 50,
-              "31": 136,
-              "32": 11
+              "14": 54,
+              "31": 140,
+              "32": 12
             },
             "available": true
           },
@@ -26793,16 +26793,16 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 348,
+            "fan_points": 355,
             "points_per_game": null,
             "stats_by_id": {
               "1": 0,
               "2": 16,
               "8": 0,
               "11": 1,
-              "14": 47,
+              "14": 48,
               "31": 60,
-              "32": 54
+              "32": 57
             },
             "available": true
           },
@@ -26961,14 +26961,14 @@
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 245,
+            "fan_points": 257,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 2,
+              "1": 3,
               "2": 16,
               "8": 9,
               "11": 0,
-              "14": 50,
+              "14": 54,
               "31": 11,
               "32": 11
             },
