@@ -1,7 +1,7 @@
 {
   "version": 1.2,
   "source": "Yahoo Fantasy rosters + Yahoo fantasy stats + IceCore player database",
-  "updated_at": "2027-01-02T07:30:50.739Z",
+  "updated_at": "2027-01-02T08:00:48.127Z",
   "season": "2026-27",
   "stats": {
     "yahoo_teams": 20,
@@ -158,18 +158,18 @@
           "nhl_team": "STL",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 569,
+            "gamesPlayed": 570,
             "goals": 141,
-            "assists": 361,
-            "points": 502,
+            "assists": 362,
+            "points": 503,
             "plusMinus": 82,
             "pim": 196,
             "powerPlayGoals": 29,
-            "powerPlayPoints": 120,
+            "powerPlayPoints": 121,
             "shorthandedGoals": 8,
             "gameWinningGoals": 23,
-            "shots": 880,
-            "shootingPctg": 0.1602,
+            "shots": 883,
+            "shootingPctg": 0.15960000000000002,
             "avgToi": "17:55"
           },
           "career_stats_available": true,
@@ -183,7 +183,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
@@ -438,19 +438,19 @@
           "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 42,
+            "gamesPlayed": 43,
             "goals": 15,
             "assists": 19,
             "points": 34,
-            "plusMinus": -9,
+            "plusMinus": -10,
             "pim": 12,
             "powerPlayGoals": 6,
             "powerPlayPoints": 14,
             "shorthandedGoals": 0,
             "gameWinningGoals": 3,
-            "shots": 75,
-            "shootingPctg": 0.2,
-            "avgToi": "17:14"
+            "shots": 76,
+            "shootingPctg": 0.1973,
+            "avgToi": "17:16"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -463,7 +463,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 42
+              "gamesPlayed": 43
             }
           }
         },
@@ -494,18 +494,18 @@
           "nhl_team": "DET",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 54,
+            "gamesPlayed": 55,
             "goals": 6,
             "assists": 12,
             "points": 18,
-            "plusMinus": 9,
+            "plusMinus": 8,
             "pim": 26,
             "powerPlayGoals": 0,
             "powerPlayPoints": 1,
             "shorthandedGoals": 0,
             "gameWinningGoals": 1,
-            "shots": 88,
-            "shootingPctg": 0.0681,
+            "shots": 91,
+            "shootingPctg": 0.0659,
             "avgToi": "13:59"
           },
           "career_stats_available": true,
@@ -519,7 +519,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 41
             }
           }
         },
@@ -550,18 +550,18 @@
           "nhl_team": "CAR",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 201,
+            "gamesPlayed": 202,
             "goals": 54,
             "assists": 74,
             "points": 128,
             "plusMinus": 35,
-            "pim": 86,
+            "pim": 88,
             "powerPlayGoals": 11,
             "powerPlayPoints": 32,
             "shorthandedGoals": 0,
             "gameWinningGoals": 11,
-            "shots": 416,
-            "shootingPctg": 0.1298,
+            "shots": 420,
+            "shootingPctg": 0.1285,
             "avgToi": "15:43"
           },
           "career_stats_available": true,
@@ -575,7 +575,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
@@ -1260,55 +1260,6 @@
           "featured_stats": null
         },
         {
-          "player_key": "477.p.30866",
-          "name": "Sergei Murashov",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 305,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 6,
-              "22": 56,
-              "25": 443,
-              "27": 0
-            },
-            "available": true
-          },
-          "age": 22,
-          "birth_date": "2004-04-01",
-          "nhl_player_id": 8483703,
-          "nhl_team": "PIT",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 22,
-            "wins": 7,
-            "losses": 10,
-            "shutouts": 1,
-            "goalsAgainst": 68,
-            "goalsAgainstAvg": 3.122964,
-            "savePctg": 0.889431,
-            "shotsAgainst": 615,
-            "timeOnIce": "1306:27"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2022,
-            "team": "PIT",
-            "team_id": null,
-            "round": 4,
-            "pick_in_round": 21,
-            "overall_pick": 118
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 17
-            }
-          }
-        },
-        {
           "player_key": "477.p.5454",
           "name": "Jordan Binnington",
           "position": "G",
@@ -1403,6 +1354,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 22
+            }
+          }
+        },
+        {
+          "player_key": "477.p.30866",
+          "name": "Sergei Murashov",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 305,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 6,
+              "22": 56,
+              "25": 443,
+              "27": 0
+            },
+            "available": true
+          },
+          "age": 22,
+          "birth_date": "2004-04-01",
+          "nhl_player_id": 8483703,
+          "nhl_team": "PIT",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 22,
+            "wins": 7,
+            "losses": 10,
+            "shutouts": 1,
+            "goalsAgainst": 68,
+            "goalsAgainstAvg": 3.122964,
+            "savePctg": 0.889431,
+            "shotsAgainst": 615,
+            "timeOnIce": "1306:27"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2022,
+            "team": "PIT",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 21,
+            "overall_pick": 118
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 17
             }
           }
         },
@@ -5343,55 +5343,6 @@
           "featured_stats": null
         },
         {
-          "player_key": "477.p.6817",
-          "name": "Dan Vladar",
-          "position": "G",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 250,
-            "points_per_game": null,
-            "stats_by_id": {
-              "19": 5,
-              "22": 50,
-              "25": 375,
-              "27": 0
-            },
-            "available": true
-          },
-          "age": 29,
-          "birth_date": "1997-08-20",
-          "nhl_player_id": 8478435,
-          "nhl_team": "PHI",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 173,
-            "wins": 83,
-            "losses": 55,
-            "shutouts": 4,
-            "goalsAgainst": 468,
-            "goalsAgainstAvg": 2.838478,
-            "savePctg": 0.897033,
-            "shotsAgainst": 4516,
-            "timeOnIce": "9892:37"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2015,
-            "team": "BOS",
-            "team_id": null,
-            "round": 3,
-            "pick_in_round": 14,
-            "overall_pick": 75
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 16
-            }
-          }
-        },
-        {
           "player_key": "477.p.6078",
           "name": "Juuse Saros",
           "position": "G",
@@ -5486,6 +5437,55 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 15
+            }
+          }
+        },
+        {
+          "player_key": "477.p.6817",
+          "name": "Dan Vladar",
+          "position": "G",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 250,
+            "points_per_game": null,
+            "stats_by_id": {
+              "19": 5,
+              "22": 50,
+              "25": 375,
+              "27": 0
+            },
+            "available": true
+          },
+          "age": 29,
+          "birth_date": "1997-08-20",
+          "nhl_player_id": 8478435,
+          "nhl_team": "PHI",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 173,
+            "wins": 83,
+            "losses": 55,
+            "shutouts": 4,
+            "goalsAgainst": 468,
+            "goalsAgainstAvg": 2.838478,
+            "savePctg": 0.897033,
+            "shotsAgainst": 4516,
+            "timeOnIce": "9892:37"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2015,
+            "team": "BOS",
+            "team_id": null,
+            "round": 3,
+            "pick_in_round": 14,
+            "overall_pick": 75
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 16
             }
           }
         }
@@ -7487,18 +7487,18 @@
           "nhl_team": "BOS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 454,
+            "gamesPlayed": 455,
             "goals": 123,
             "assists": 138,
             "points": 261,
-            "plusMinus": -7,
+            "plusMinus": -6,
             "pim": 145,
             "powerPlayGoals": 28,
             "powerPlayPoints": 67,
             "shorthandedGoals": 0,
             "gameWinningGoals": 15,
-            "shots": 752,
-            "shootingPctg": 0.1635,
+            "shots": 754,
+            "shootingPctg": 0.1631,
             "avgToi": "14:29"
           },
           "career_stats_available": true,
@@ -7512,7 +7512,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 41
             }
           }
         },
@@ -9853,6 +9853,62 @@
           }
         },
         {
+          "player_key": "477.p.8002",
+          "name": "Martin Pospisil",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 446,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 8,
+              "2": 10,
+              "8": 0,
+              "11": 3,
+              "14": 57,
+              "31": 198,
+              "32": 16
+            },
+            "available": true
+          },
+          "age": 27,
+          "birth_date": "1999-11-19",
+          "nhl_player_id": 8481028,
+          "nhl_team": "CGY",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 204,
+            "goals": 21,
+            "assists": 49,
+            "points": 70,
+            "plusMinus": 17,
+            "pim": 249,
+            "powerPlayGoals": 1,
+            "powerPlayPoints": 4,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 3,
+            "shots": 307,
+            "shootingPctg": 0.0684,
+            "avgToi": "13:00"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2018,
+            "team": "CGY",
+            "team_id": null,
+            "round": 4,
+            "pick_in_round": 12,
+            "overall_pick": 105
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
+          }
+        },
+        {
           "player_key": "477.p.30680",
           "name": "Emmitt Finnie",
           "position": "C",
@@ -10021,170 +10077,58 @@
           }
         },
         {
-          "player_key": "477.p.32794",
-          "name": "Igor Chernyshov",
-          "position": "LW",
-          "status": "NA",
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 64,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 2,
-              "2": 2,
-              "8": 0,
-              "11": 0,
-              "14": 12,
-              "31": 6,
-              "32": 7
-            },
-            "available": true
-          },
-          "age": 21,
-          "birth_date": "2005-11-30",
-          "nhl_player_id": 8484994,
-          "nhl_team": "SJS",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 39,
-            "goals": 11,
-            "assists": 12,
-            "points": 23,
-            "plusMinus": 3,
-            "pim": 8,
-            "powerPlayGoals": 3,
-            "powerPlayPoints": 5,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 3,
-            "shots": 58,
-            "shootingPctg": 0.18960000000000002,
-            "avgToi": "14:38"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2024,
-            "team": "SJS",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 1,
-            "overall_pick": 33
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 11
-            }
-          }
-        },
-        {
-          "player_key": "477.p.32779",
-          "name": "Beckett Sennecke",
-          "position": "LW",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 514,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 18,
-              "2": 23,
-              "8": 17,
-              "11": 0,
-              "14": 102,
-              "31": 28,
-              "32": 11
-            },
-            "available": true
-          },
-          "age": 20,
-          "birth_date": "2006-01-28",
-          "nhl_player_id": 8484762,
-          "nhl_team": "ANA",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 119,
-            "goals": 41,
-            "assists": 60,
-            "points": 101,
-            "plusMinus": -11,
-            "pim": 94,
-            "powerPlayGoals": 9,
-            "powerPlayPoints": 30,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 6,
-            "shots": 299,
-            "shootingPctg": 0.1371,
-            "avgToi": "18:18"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2024,
-            "team": "ANA",
-            "team_id": null,
-            "round": 1,
-            "pick_in_round": 3,
-            "overall_pick": 3
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 37
-            }
-          }
-        },
-        {
-          "player_key": "477.p.8002",
-          "name": "Martin Pospisil",
+          "player_key": "477.p.33420",
+          "name": "Michael Misa",
           "position": "C",
           "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 446,
+            "fan_points": 273,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 8,
-              "2": 10,
-              "8": 0,
-              "11": 3,
-              "14": 57,
-              "31": 198,
-              "32": 16
+              "1": 7,
+              "2": 11,
+              "8": 4,
+              "11": 0,
+              "14": 64,
+              "31": 19,
+              "32": 19
             },
             "available": true
           },
-          "age": 27,
-          "birth_date": "1999-11-19",
-          "nhl_player_id": 8481028,
-          "nhl_team": "CGY",
+          "age": 19,
+          "birth_date": "2007-02-16",
+          "nhl_player_id": 8485402,
+          "nhl_team": "SJS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 204,
-            "goals": 21,
-            "assists": 49,
-            "points": 70,
-            "plusMinus": 17,
-            "pim": 249,
-            "powerPlayGoals": 1,
-            "powerPlayPoints": 4,
-            "shorthandedGoals": 1,
-            "gameWinningGoals": 3,
-            "shots": 307,
-            "shootingPctg": 0.0684,
-            "avgToi": "13:00"
+            "gamesPlayed": 85,
+            "goals": 16,
+            "assists": 23,
+            "points": 39,
+            "plusMinus": -12,
+            "pim": 20,
+            "powerPlayGoals": 3,
+            "powerPlayPoints": 8,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 2,
+            "shots": 122,
+            "shootingPctg": 0.1311,
+            "avgToi": "13:48"
           },
           "career_stats_available": true,
           "draft_info": {
-            "year": 2018,
-            "team": "CGY",
+            "year": 2025,
+            "team": "SJS",
             "team_id": null,
-            "round": 4,
-            "pick_in_round": 12,
-            "overall_pick": 105
+            "round": 1,
+            "pick_in_round": 2,
+            "overall_pick": 2
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 38
+              "gamesPlayed": 40
             }
           }
         },
@@ -10297,6 +10241,118 @@
           "featured_stats": {
             "current_season": {
               "gamesPlayed": 39
+            }
+          }
+        },
+        {
+          "player_key": "477.p.8700",
+          "name": "Gage Goncalves",
+          "position": "C",
+          "status": null,
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 221,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 4,
+              "2": 5,
+              "8": 3,
+              "11": 0,
+              "14": 44,
+              "31": 57,
+              "32": 21
+            },
+            "available": true
+          },
+          "age": 25,
+          "birth_date": "2001-01-16",
+          "nhl_player_id": 8482201,
+          "nhl_team": "TBL",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 174,
+            "goals": 23,
+            "assists": 39,
+            "points": 62,
+            "plusMinus": 24,
+            "pim": 70,
+            "powerPlayGoals": 2,
+            "powerPlayPoints": 7,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 3,
+            "shots": 182,
+            "shootingPctg": 0.1263,
+            "avgToi": "13:30"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2020,
+            "team": "TBL",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 31,
+            "overall_pick": 62
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 38
+            }
+          }
+        },
+        {
+          "player_key": "477.p.32794",
+          "name": "Igor Chernyshov",
+          "position": "LW",
+          "status": "NA",
+          "fantasy_stats": {
+            "season": "2026-27",
+            "games_played": null,
+            "fan_points": 64,
+            "points_per_game": null,
+            "stats_by_id": {
+              "1": 2,
+              "2": 2,
+              "8": 0,
+              "11": 0,
+              "14": 12,
+              "31": 6,
+              "32": 7
+            },
+            "available": true
+          },
+          "age": 21,
+          "birth_date": "2005-11-30",
+          "nhl_player_id": 8484994,
+          "nhl_team": "SJS",
+          "match_status": "matched",
+          "career_stats": {
+            "gamesPlayed": 39,
+            "goals": 11,
+            "assists": 12,
+            "points": 23,
+            "plusMinus": 3,
+            "pim": 8,
+            "powerPlayGoals": 3,
+            "powerPlayPoints": 5,
+            "shorthandedGoals": 0,
+            "gameWinningGoals": 3,
+            "shots": 58,
+            "shootingPctg": 0.18960000000000002,
+            "avgToi": "14:38"
+          },
+          "career_stats_available": true,
+          "draft_info": {
+            "year": 2024,
+            "team": "SJS",
+            "team_id": null,
+            "round": 2,
+            "pick_in_round": 1,
+            "overall_pick": 33
+          },
+          "featured_stats": {
+            "current_season": {
+              "gamesPlayed": 11
             }
           }
         },
@@ -10581,114 +10637,58 @@
           }
         },
         {
-          "player_key": "477.p.8700",
-          "name": "Gage Goncalves",
-          "position": "C",
+          "player_key": "477.p.32779",
+          "name": "Beckett Sennecke",
+          "position": "LW",
           "status": null,
           "fantasy_stats": {
             "season": "2026-27",
             "games_played": null,
-            "fan_points": 221,
+            "fan_points": 514,
             "points_per_game": null,
             "stats_by_id": {
-              "1": 4,
-              "2": 5,
-              "8": 3,
+              "1": 18,
+              "2": 23,
+              "8": 17,
               "11": 0,
-              "14": 44,
-              "31": 57,
-              "32": 21
+              "14": 102,
+              "31": 28,
+              "32": 11
             },
             "available": true
           },
-          "age": 25,
-          "birth_date": "2001-01-16",
-          "nhl_player_id": 8482201,
-          "nhl_team": "TBL",
+          "age": 20,
+          "birth_date": "2006-01-28",
+          "nhl_player_id": 8484762,
+          "nhl_team": "ANA",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 174,
-            "goals": 23,
-            "assists": 39,
-            "points": 62,
-            "plusMinus": 24,
-            "pim": 70,
-            "powerPlayGoals": 2,
-            "powerPlayPoints": 7,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 3,
-            "shots": 182,
-            "shootingPctg": 0.1263,
-            "avgToi": "13:30"
+            "gamesPlayed": 119,
+            "goals": 41,
+            "assists": 60,
+            "points": 101,
+            "plusMinus": -11,
+            "pim": 94,
+            "powerPlayGoals": 9,
+            "powerPlayPoints": 30,
+            "shorthandedGoals": 1,
+            "gameWinningGoals": 6,
+            "shots": 299,
+            "shootingPctg": 0.1371,
+            "avgToi": "18:18"
           },
           "career_stats_available": true,
           "draft_info": {
-            "year": 2020,
-            "team": "TBL",
-            "team_id": null,
-            "round": 2,
-            "pick_in_round": 31,
-            "overall_pick": 62
-          },
-          "featured_stats": {
-            "current_season": {
-              "gamesPlayed": 38
-            }
-          }
-        },
-        {
-          "player_key": "477.p.33420",
-          "name": "Michael Misa",
-          "position": "C",
-          "status": null,
-          "fantasy_stats": {
-            "season": "2026-27",
-            "games_played": null,
-            "fan_points": 273,
-            "points_per_game": null,
-            "stats_by_id": {
-              "1": 7,
-              "2": 11,
-              "8": 4,
-              "11": 0,
-              "14": 64,
-              "31": 19,
-              "32": 19
-            },
-            "available": true
-          },
-          "age": 19,
-          "birth_date": "2007-02-16",
-          "nhl_player_id": 8485402,
-          "nhl_team": "SJS",
-          "match_status": "matched",
-          "career_stats": {
-            "gamesPlayed": 85,
-            "goals": 16,
-            "assists": 23,
-            "points": 39,
-            "plusMinus": -12,
-            "pim": 20,
-            "powerPlayGoals": 3,
-            "powerPlayPoints": 8,
-            "shorthandedGoals": 0,
-            "gameWinningGoals": 2,
-            "shots": 122,
-            "shootingPctg": 0.1311,
-            "avgToi": "13:48"
-          },
-          "career_stats_available": true,
-          "draft_info": {
-            "year": 2025,
-            "team": "SJS",
+            "year": 2024,
+            "team": "ANA",
             "team_id": null,
             "round": 1,
-            "pick_in_round": 2,
-            "overall_pick": 2
+            "pick_in_round": 3,
+            "overall_pick": 3
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 40
+              "gamesPlayed": 37
             }
           }
         },
@@ -20025,18 +20025,18 @@
           "nhl_team": "BOS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 230,
+            "gamesPlayed": 231,
             "goals": 20,
             "assists": 67,
             "points": 87,
-            "plusMinus": -27,
+            "plusMinus": -26,
             "pim": 58,
             "powerPlayGoals": 4,
             "powerPlayPoints": 27,
             "shorthandedGoals": 0,
             "gameWinningGoals": 3,
-            "shots": 251,
-            "shootingPctg": 0.0796,
+            "shots": 252,
+            "shootingPctg": 0.0793,
             "avgToi": "18:01"
           },
           "career_stats_available": true,
@@ -20050,7 +20050,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 39
+              "gamesPlayed": 40
             }
           }
         },
@@ -24204,18 +24204,18 @@
           "nhl_team": "BOS",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 460,
+            "gamesPlayed": 461,
             "goals": 17,
             "assists": 71,
             "points": 88,
-            "plusMinus": 43,
+            "plusMinus": 42,
             "pim": 365,
             "powerPlayGoals": 0,
             "powerPlayPoints": 0,
             "shorthandedGoals": 1,
             "gameWinningGoals": 2,
-            "shots": 464,
-            "shootingPctg": 0.0366,
+            "shots": 465,
+            "shootingPctg": 0.0365,
             "avgToi": "16:47"
           },
           "career_stats_available": true,
@@ -24229,7 +24229,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 26
+              "gamesPlayed": 27
             }
           }
         },
@@ -25653,15 +25653,15 @@
           "nhl_team": "PIT",
           "match_status": "matched",
           "career_stats": {
-            "gamesPlayed": 80,
+            "gamesPlayed": 81,
             "wins": 36,
-            "losses": 32,
+            "losses": 33,
             "shutouts": 4,
-            "goalsAgainst": 246,
-            "goalsAgainstAvg": 3.175978,
-            "savePctg": 0.881928,
-            "shotsAgainst": 2075,
-            "timeOnIce": "4647:23"
+            "goalsAgainst": 251,
+            "goalsAgainstAvg": 3.204335,
+            "savePctg": 0.880782,
+            "shotsAgainst": 2097,
+            "timeOnIce": "4699:53"
           },
           "career_stats_available": true,
           "draft_info": {
@@ -25674,7 +25674,7 @@
           },
           "featured_stats": {
             "current_season": {
-              "gamesPlayed": 22
+              "gamesPlayed": 23
             }
           }
         },
